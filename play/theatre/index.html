@@ -1108,6 +1108,41 @@ html,body{background:#F8FAFC}
 .loader .lg{color:#0F766E!important;font-family:'Poppins',Inter,system-ui,sans-serif!important;letter-spacing:.12em!important}
 .loader .ls{color:#64748B!important}
 .loader .ring{border-color:#CCFBF1!important;border-top-color:#14B8A6!important}
+
+/* ===== round 3 (app-only Theatre) ===== */
+/* one loader: the app's own opening screen covers the page until it is ready */
+.loader{display:none!important}
+/* chat is just chat + emoji on a phone; rooms, report, receipt, duo and invite live on the dock */
+body.inapp .chat .inv,body.inapp .chat .rcb{display:none!important}
+@media (max-width:760px){
+  /* header hugs the top; dock sits lower */
+  body.inapp .top{top:6px!important;
+    background:linear-gradient(135deg,#FFFFFF 0%,#F0FDFA 100%)!important;border:1px solid #CCFBF1!important;
+    box-shadow:0 10px 26px -8px rgba(15,118,110,.22),inset 0 1px 0 rgba(255,255,255,.9)!important}
+  body.inapp .top .ib,body.inapp .top .mob{background:#FFFFFF!important;border:1px solid #E2E8F0!important}
+  html body.inapp .top .mhall,html body.inapp .mhall{background:linear-gradient(135deg,#19D3C6,#0F766E)!important;color:#FFFFFF!important;border:0!important}
+  body.inapp .mcap{top:70px!important;background:linear-gradient(135deg,#FFFFFF,#F8FAFC)!important;border:1px solid #E2E8F0!important;
+    box-shadow:0 8px 20px -8px rgba(15,23,42,.18)!important}
+  body.inapp .top5,body.inapp .seatcard{top:112px!important}
+  body.inapp .mfab{bottom:calc(env(safe-area-inset-bottom) + 4px)!important;padding:7px 6px!important;
+    background:linear-gradient(180deg,#FFFFFF 0%,#F8FAFC 100%)!important;border:1px solid #E2E8F0!important;
+    box-shadow:0 -2px 0 rgba(20,184,166,.0),0 16px 36px -10px rgba(15,23,42,.28)!important;position:fixed}
+  body.inapp .mfab::before{content:'';position:absolute;left:22%;right:22%;top:-1px;height:3px;border-radius:0 0 4px 4px;background:linear-gradient(90deg,#19D3C6,#0F766E)}
+  /* each action in its own tinted icon chip, like the app's quick actions */
+  body.inapp .mfab button svg{width:36px!important;height:36px!important;padding:8px;border-radius:13px;box-sizing:border-box}
+  body.inapp .mfab #mChat svg{background:#E6FAF7;color:#0F766E!important}
+  body.inapp .mfab #mInv svg{background:#FEF3C7;color:#B45309!important}
+  body.inapp .mfab #mRc svg{background:#EDE9FE;color:#6D28D9!important}
+  body.inapp .mfab #mRoom svg{background:#DBEAFE;color:#1D4ED8!important}
+  body.inapp .mfab #mRp svg{background:#DCFCE7;color:#15803D!important}
+  body.inapp .mfab button::after{font:600 10px Inter,system-ui,sans-serif!important;color:#334155!important}
+  /* sheets: a soft teal head band instead of flat white */
+  body.inapp .rpt .rc,body.inapp .mgp-c,body.inapp .chat:not(.min),body.inapp .wall .wc{
+    background:linear-gradient(180deg,#F0FDFA 0px,#FFFFFF 140px)!important}
+  body.inapp .chat:not(.min) .chat-h{background:transparent!important}
+  body.inapp .chat-l .cm{background:#FFFFFF!important;border:1px solid #EEF2F6;box-shadow:0 2px 6px rgba(15,23,42,.04)}
+  body.inapp .emo button{background:#FFFFFF!important;border:1px solid #E2E8F0!important;box-shadow:0 4px 10px -4px rgba(15,23,42,.15)!important}
+}
 </style>
 </head>
 <body>
@@ -1298,6 +1333,7 @@ let ytP = null; window.__ytP = () => ytP;
 { const t = document.createElement('script'); t.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(t); }
 function bindYT(el) { ytP = null; const go = () => { try { ytP = new YT.Player(el, { events: { onError: (e) => { if ([101, 150, 100].includes(e && e.data)) embedBlocked(); }, onStateChange: (e) => { if (e && e.data === 0 && window.__notes) window.__notes.done(ytNow); }, onReady: () => { if (soundOn) { ytP.unMute(); ytP.setVolume(100); ytP.playVideo(); } else ytP.mute(); } } }); } catch (e) {} };
   if (window.YT && YT.Player) go(); else { const prev = window.onYouTubeIframeAPIReady; window.onYouTubeIframeAPIReady = () => { prev && prev(); if (ytEl === el) go(); }; } }
+window.__mgSetAway = (away) => { window.__mgAway = !!away; try { if (away) yCmd('mute'); else if (soundOn) yCmd('unMute'); } catch (e) {} };   // set by the app on tab switch
 function yCmd(func, args = []) { try { if (ytP && ytP[func]) return ytP[func](...args); ytEl && ytEl.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args }), '*'); } catch (e) {} }
 function playOnScreen(id, start) {
   if (window.__walled) id = '';
@@ -1313,7 +1349,7 @@ function playOnScreen(id, start) {
   screen.visible = true; screen.material = holeMat;
 }
 if (location.search.includes('clean')) document.body.classList.add('clean');
-/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
+/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const fill = () => { const i = document.querySelector('.mgp input[name="n"]'); if (!i || i.value || i.dataset.pf) return; i.dataset.pf = '1'; const w = window.__MG_WHO || {}; let n = String(w.name || '').trim().split(/\s+/)[0] || String(w.email || '').split('@')[0].replace(/[._\-\d]+/g, ' ').trim().split(/\s+/)[0] || ''; n = n.slice(0, 20); if (n) { i.value = n.charAt(0).toUpperCase() + n.slice(1); i.dispatchEvent(new Event('input', { bubbles: true })); } }; new MutationObserver(fill).observe(document.body, { childList: true }); } { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
 // inside the app, pages outside the theatre are the app's job: Pro opens the app's subscription screen, the rest an in-app browser
 window.__mgOpen = (href) => { try { if (!document.body.classList.contains('inapp') || !window.ReactNativeWebView) return false; const u = new URL(href, location.href);
   if (u.origin === location.origin && u.pathname.startsWith('/play/theatre')) return false;
@@ -1633,7 +1669,7 @@ function showWall(kind) {
   const wi = document.getElementById('wallInv'); if (wi) wi.onclick = () => document.getElementById('inv').click();
 }
 function hideWall() { window.__walled = false; const w = document.getElementById('wall'); if (w) w.remove(); if (ROOM && RM.play) applyPlay(RM.play, true); }
-setInterval(() => { if ((ROOM || !PRO) && !window.__walled && document.visibilityState === 'visible' && !document.body.classList.contains('intro')) live.send({ t: 'tick' }); }, 30000);
+setInterval(() => { if ((ROOM || !PRO) && !window.__walled && !window.__mgAway && document.visibilityState === 'visible' && !document.body.classList.contains('intro')) live.send({ t: 'tick' }); }, 30000);
 const MYLOOK = (() => { const g = (window.MGP && MGP.g()) | 0, st = (window.MGP && MGP.style && MGP.style()) | 0; try { const p = loadProfile(); return [p.avatar | 0, p.color | 0, g, st]; } catch (e) { return [0, 5, g, st]; } })();
 const lookCache = new Map(), occ = new Map();   // seat key -> seated racer
 const GOLD = new THREE.MeshStandardMaterial({ color: 0xe8b84a, metalness: .55, roughness: .3, emissive: 0x3a2600, emissiveIntensity: .5 });
@@ -2303,7 +2339,7 @@ const TH = (() => {
     }
   }
   // ---- presence heartbeat for Duo minutes: only while the hall is open, visible and you are seated (server counts 30 s per beat, max one per 25 s)
-  setInterval(() => { if (ROOM || !signedIn || window.__walled || document.visibilityState !== 'visible' || document.body.classList.contains('intro') || !mine) return; live.send({ t: 'hb' }); }, 30000);
+  setInterval(() => { if (ROOM || !signedIn || window.__walled || window.__mgAway || document.visibilityState !== 'visible' || document.body.classList.contains('intro') || !mine) return; live.send({ t: 'hb' }); }, 30000);
   const dB = document.getElementById('thDuoB'); if (dB) dB.onclick = () => duoSheet();
   function release() { S.hold = false; const q = S.queued; S.queued = null; if (q) live.on(q); }
   function on(m) {
@@ -2548,7 +2584,7 @@ function introStep(now) {
   if (t > 8.6) endIntro();
 }
 document.getElementById('skip').onclick = endIntro;
-let loaded = false; function hideLoader() { if (loaded) return; loaded = true; document.getElementById('loader').classList.add('out'); }
+let loaded = false; function hideLoader() { if (loaded) return; loaded = true; document.getElementById('loader').classList.add('out'); try { window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify({ type: 'ready' })); } catch (e) {} }
 setTimeout(hideLoader, 8000);
 addEventListener('resize', () => { cam.aspect = W() / H(); cam.updateProjectionMatrix(); renderer.setSize(W(), H()); css.setSize(W(), H()); });
 cam.aspect = W() / H(); cam.updateProjectionMatrix();
