@@ -224,7 +224,7 @@ export class TheatreHall extends DurableObject {
         const qs = (await r.json()).questions.filter((q) => !q.retired && Array.isArray(q.options) && q.options.length === 4 && q.question.length < 160 && Number.isInteger(q.answer_index)
           && q.options.map(strip).every((o) => o.length > 2 && o.length < 60 && !/\b(above|both|neither|none of)\b/i.test(o)) && new Set(q.options.map((o) => strip(o).toLowerCase())).size === 4)
           .map((q) => ({ ...q, options: q.options.map(strip) }));
-        if (qs.length) return { ...qs[(Math.random() * qs.length) | 0], from: chapter ? String(CH.titles[set] || '').replace(/ Quiz$/, '') : '' };
+        if (qs.length) return { ...qs[(Math.random() * qs.length) | 0], from: String(CH.titles[set] || '').replace(/ Quiz$/, '') };   // always name the topic (the weak-chapters report groups by it)
       } catch {}
     }
     return null;

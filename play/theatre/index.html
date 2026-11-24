@@ -400,7 +400,7 @@ body.quizon:not(.room) .chat{visibility:hidden!important}@media (max-width:760px
   .seatcard{top:84px!important}
 }
 </style>
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<link rel="modulepreload" href="/assets/vendor/three-0.170.0/build/three.module.min.js"><link rel="modulepreload" href="/assets/vendor/three-0.170.0/examples/jsm/renderers/CSS3DRenderer.js"><link rel="modulepreload" href="/assets/vendor/three-0.170.0/examples/jsm/controls/OrbitControls.js"><link rel="modulepreload" href="/assets/vendor/three-0.170.0/examples/jsm/utils/BufferGeometryUtils.js"><link rel="modulepreload" href="/assets/vendor/three-0.170.0/examples/jsm/geometries/RoundedBoxGeometry.js"><script type="importmap">{"imports":{"three":"/assets/vendor/three-0.170.0/build/three.module.min.js","three/addons/":"/assets/vendor/three-0.170.0/examples/jsm/"}}</script>
 <meta name="mg-patch" content="growth-fixes-20261121">
 <style id="th-hooks">/* theatre-hooks-20261121: flames over Duo seats, duel VS + toast, Duo line. transform/opacity only; reduced motion respected */
 .thfx{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
@@ -1213,6 +1213,23 @@ body.inapp .chat .inv,body.inapp .chat .rcb{display:none!important}
   html body.inapp .chat:not(.min) .emo{padding:4px 10px 2px!important}
   html body.inapp .chat:not(.min) .chat-f{padding:6px 10px 8px!important;margin:0!important}
 }
+
+/* ===== round 6 2026-11-25 ===== */
+@media (max-width:760px){
+  /* dock right at the bottom edge (still a floating card) */
+  html body.inapp .mfab{bottom:calc(env(safe-area-inset-bottom) + 2px)!important;padding:5px 6px!important}
+  html body.inapp .mfab button{height:48px!important}
+  /* emoji inside the message bar: small, one line */
+  html body.inapp .chat-f{display:flex!important;align-items:center!important;gap:6px!important}
+  html body.inapp .chat-f input{flex:1 1 auto!important;min-width:0!important}
+  html body.inapp .emo.emo-in{display:flex!important;gap:2px!important;padding:0!important;margin:0!important;background:none!important;border:0!important;flex:none!important;grid-template-columns:none!important}
+  html body.inapp .emo.emo-in button{width:30px!important;height:30px!important;min-width:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+  html body.inapp .emo.emo-in button:nth-child(n+4){display:none!important}
+  html body.inapp .emo.emo-in img{width:22px!important;height:22px!important}
+  /* report / receipt sheets: no dead space under the buttons, sit on the bottom */
+  html body.inapp .rpt .rc{padding:18px 18px 12px!important;max-height:82vh!important}
+  html body.inapp .rpt .rc > :last-child{margin-bottom:0!important}
+}
 </style>
 </head>
 <body>
@@ -1277,7 +1294,7 @@ function awardXp(n) { let xp = 0; try { xp = (parseInt(localStorage.getItem('tkr
 
 const W = () => innerWidth, H = () => innerHeight;
 const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, alpha: true, premultipliedAlpha: false });
-renderer.setPixelRatio(Math.min(innerWidth < 700 ? 1.25 : 1.5, devicePixelRatio)); renderer.setSize(W(), H());
+renderer.setPixelRatio(Math.min(2, devicePixelRatio)); renderer.setSize(W(), H());
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.5;
 renderer.shadowMap.enabled = false; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const scene = new THREE.Scene(); scene.background = new THREE.Color(0x141a3d); scene.fog = new THREE.Fog(0x1b1f4a, 50, 110);
@@ -1382,20 +1399,33 @@ const frontWall = new THREE.Mesh(new THREE.PlaneGeometry(HALL_W, 14), mat(0x1612
 const SW = 21, SH = 11.8125;
 const screenFrame = new THREE.Mesh(new THREE.BoxGeometry(.01, .01, .01), mat(0x050505, .9)); screenFrame.visible = false; screenFrame.position.set(0, 7.3, -16.5); scene.add(screenFrame);
 const poster = (() => {
-  const c = document.createElement('canvas'); c.width = 2048; c.height = 1152; const g = c.getContext('2d');
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  const W = 3840, H = 2160, c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16;
+  let img = null, title = '', vid = '';
   const draw = () => {
-    const bg = g.createLinearGradient(0, 0, 2048, 1152); bg.addColorStop(0, '#0F766E'); bg.addColorStop(.55, '#134E6F'); bg.addColorStop(1, '#3B2A8F');
-    g.fillStyle = bg; g.fillRect(0, 0, 2048, 1152);
-    const glow = g.createRadialGradient(1024, 520, 40, 1024, 520, 900); glow.addColorStop(0, 'rgba(94,234,212,.28)'); glow.addColorStop(1, 'rgba(94,234,212,0)');
-    g.fillStyle = glow; g.fillRect(0, 0, 2048, 1152);
-    g.textAlign = 'center'; g.textBaseline = 'middle';
-    g.fillStyle = '#99F6E4'; g.font = '600 46px Poppins, Inter, Arial'; g.fillText('W E L C O M E   T O', 1024, 330);
-    g.fillStyle = '#FFFFFF'; g.font = '700 112px Poppins, Inter, Arial'; g.fillText("India's first live", 1024, 470); g.fillText('study theatre', 1024, 600);
-    g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(864, 700, 320, 4);
-    g.fillStyle = '#E2E8F0'; g.font = '500 54px Inter, Arial'; g.fillText('Hold your seats · the lesson is starting', 1024, 800);
-    g.fillStyle = 'rgba(226,232,240,.7)'; g.font = '600 34px Inter, Arial'; g.fillText('MINDGAINS THEATRE', 1024, 1010);
+    g.fillStyle = '#0B1026'; g.fillRect(0, 0, W, H);
+    if (img) {   // the class's own thumbnail already carries its title: show it clean, with a small status chip
+      const s = Math.max(W / img.width, H / img.height), w = img.width * s, hh = img.height * s; g.drawImage(img, (W - w) / 2, (H - hh) / 2, w, hh);
+      g.font = '700 64px Poppins, Inter, Arial'; const label = 'STARTING NOW  \u00b7  HOLD YOUR SEATS', tw = g.measureText(label).width;
+      g.fillStyle = 'rgba(8,10,30,.78)'; g.beginPath(); g.roundRect(140, H - 300, tw + 190, 140, 70); g.fill();
+      g.fillStyle = '#EF4444'; g.beginPath(); g.arc(215, H - 230, 18, 0, Math.PI * 2); g.fill();
+      g.fillStyle = '#FFFFFF'; g.textBaseline = 'middle'; g.textAlign = 'left'; g.fillText(label, 260, H - 228);
+    } else {      // no thumbnail yet: crisp welcome card
+      const bg = g.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#0F766E'); bg.addColorStop(1, '#3B2A8F'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+      g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillStyle = '#99F6E4'; g.font = '600 84px Poppins, Inter, Arial'; g.fillText('W E L C O M E   T O', W / 2, 640);
+      g.fillStyle = '#FFFFFF'; g.font = '700 210px Poppins, Inter, Arial'; g.fillText("India's first live", W / 2, 900); g.fillText('study theatre', W / 2, 1140);
+      g.fillStyle = '#E2E8F0'; g.font = '500 96px Inter, Arial'; g.fillText('Hold your seats \u00b7 the lesson is starting', W / 2, 1460);
+    }
     t.needsUpdate = true;
+  };
+  window.__posterSet = (id, ttl) => {
+    if (ttl) title = String(ttl).split('|')[0].trim().slice(0, 90);
+    if (!id || id === vid) { draw(); return; }
+    vid = id; const im = new Image(); im.crossOrigin = 'anonymous';
+    im.onload = () => { img = im.naturalWidth > 200 ? im : img; draw(); };
+    im.onerror = () => { if (!/hqdefault/.test(im.src)) im.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg'; };
+    im.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
   };
   draw(); try { document.fonts && document.fonts.ready.then(draw); } catch (e) {}
   return t;
@@ -1437,7 +1467,7 @@ function playOnScreen(id, start) {
   screen.visible = true; screen.material = holeMat;
 }
 if (location.search.includes('clean')) document.body.classList.add('clean');
-/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const top = document.querySelector('.top'), snd = document.getElementById('snd'); if (top && snd) { const q = document.createElement('div'); q.className = 'tmq'; q.innerHTML = '<i></i><div class="tmq-w"><span id="tmqT"></span></div>'; q.onclick = () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }; top.insertBefore(q, snd); let last = ''; setInterval(() => { const t = (document.getElementById('mCapT') || {}).textContent || ''; if (t && t !== last) { last = t; const s = document.getElementById('tmqT'); s.textContent = t + '   •   ' + t + '   •   '; s.style.animationDuration = Math.max(14, t.length * 0.45) + 's'; } }, 1500); } } { const mc = document.getElementById('mCap'); if (mc) mc.addEventListener('click', () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }); } { const fill = () => { const i = document.querySelector('.mgp input[name="n"]'); if (!i || i.value || i.dataset.pf) return; i.dataset.pf = '1'; const w = window.__MG_WHO || {}; let n = String(w.name || '').trim().split(/\s+/)[0] || String(w.email || '').split('@')[0].replace(/[._\-\d]+/g, ' ').trim().split(/\s+/)[0] || ''; n = n.slice(0, 20); if (n) { i.value = n.charAt(0).toUpperCase() + n.slice(1); i.dispatchEvent(new Event('input', { bubbles: true })); } }; new MutationObserver(fill).observe(document.body, { childList: true }); } { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
+/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const em = document.getElementById('reacts'), f = document.getElementById('chatF'), s = document.getElementById('chatS'); if (em && f && s) { em.classList.add('emo-in'); f.insertBefore(em, s); } } { const top = document.querySelector('.top'), snd = document.getElementById('snd'); if (top && snd) { const q = document.createElement('div'); q.className = 'tmq'; q.innerHTML = '<i></i><div class="tmq-w"><span id="tmqT"></span></div>'; q.onclick = () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }; top.insertBefore(q, snd); let last = ''; setInterval(() => { const t = (document.getElementById('mCapT') || {}).textContent || ''; if (t && t !== last) { last = t; const s = document.getElementById('tmqT'); s.textContent = t + '   •   ' + t + '   •   '; s.style.animationDuration = Math.max(14, t.length * 0.45) + 's'; } }, 1500); } } { const mc = document.getElementById('mCap'); if (mc) mc.addEventListener('click', () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }); } { const fill = () => { const i = document.querySelector('.mgp input[name="n"]'); if (!i || i.value || i.dataset.pf) return; i.dataset.pf = '1'; const w = window.__MG_WHO || {}; let n = String(w.name || '').trim().split(/\s+/)[0] || String(w.email || '').split('@')[0].replace(/[._\-\d]+/g, ' ').trim().split(/\s+/)[0] || ''; n = n.slice(0, 20); if (n) { i.value = n.charAt(0).toUpperCase() + n.slice(1); i.dispatchEvent(new Event('input', { bubbles: true })); } }; new MutationObserver(fill).observe(document.body, { childList: true }); } { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
 // inside the app, pages outside the theatre are the app's job: Pro opens the app's subscription screen, the rest an in-app browser
 window.__mgOpen = (href) => { try { if (!document.body.classList.contains('inapp') || !window.ReactNativeWebView) return false; const u = new URL(href, location.href);
   if (u.origin === location.origin && u.pathname.startsWith('/play/theatre')) return false;
@@ -1494,6 +1524,7 @@ function renderTT() {
   const on = document.querySelector('#tt .slot.on'); if (on && !renderTT.scrolled) { on.scrollIntoView({ inline: 'start', block: 'nearest' }); renderTT.scrolled = 1; }
   // until the timetable has videos, everyone watches the same filler video, in sync (10-minute loop)
   const FILL = 'jRkBF3HUlgI', nowS = Math.floor(Date.now() / 1000);
+  try { window.__posterSet && window.__posterSet(c.vid || FILL, c.cur && c.cur.title ? c.cur.title : (c.b ? c.b.block : '')); } catch (e) {}
   if (new URLSearchParams(location.search).has('poster')) return playOnScreen(null, 0);
   playOnScreen(new URLSearchParams(location.search).get('yt') || c.vid || FILL, c.vid ? c.at : nowS % 600);
 }
@@ -2488,6 +2519,7 @@ document.getElementById('mChat').onclick = () => setChat(true);
 document.getElementById('chatH').addEventListener('click', () => setTimeout(() => document.body.classList.toggle('chaton', !chatBox.classList.contains('min')), 0));
 // ---- Weak Chapters report (every live-quiz answer, per chapter, last 90 days)
 const barCol = (p) => p < 40 ? '#ff6b6b' : p < 65 ? '#f3a73b' : '#4ade80';
+const chName = (x) => (x === 'General' ? 'Mixed live questions' : x);
 async function openReport() {
   const d = document.createElement('div'); d.className = 'rpt';
   d.innerHTML = '<div class="rc"><div class="rh"><b style="display:inline-flex;align-items:center;gap:8px"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg> My weak chapters</b><button aria-label="Close">✕</button></div><div class="empty">Loading…</div></div>';
@@ -2499,8 +2531,8 @@ async function openReport() {
   let r = null; try { r = await (await fetch('/api/pro/report', { headers: { Authorization: 'Bearer ' + (await account.accessToken()) } })).json(); } catch (e) {}
   if (!r || r.error) { body('<div class="empty">Couldn\'t load your report. Try again in a moment.</div>'); return; }
   if (!r.total) { body('<div class="empty">No answers yet. Answer tonight\'s live quizzes and your report fills in chapter by chapter.</div>'); return; }
-  const row = (c) => `<div class="row"><div class="rt">${esc(c.chapter)}<span>${c.pct}% · ${c.n} Qs</span></div><div class="bar"><i style="width:${Math.max(4, c.pct)}%;background:${barCol(c.pct)}"></i></div></div>`;
-  const sum = `<div class="sum"><div class="rring" style="--p:${r.pct}"><span>${r.pct}%</span></div><p><b>${r.total} live answers tracked</b>${r.weak[0] ? `Revise <b style="display:inline;color:#ffe2a0">${esc(r.weak[0].chapter)}</b> first. It's costing you the most marks.` : 'Keep answering to find your weak spots.'}</p></div>`;
+  const row = (c) => `<div class="row"><div class="rt">${esc(chName(c.chapter))}<span>${c.pct}% · ${c.n} Qs</span></div><div class="bar"><i style="width:${Math.max(4, c.pct)}%;background:${barCol(c.pct)}"></i></div></div>`;
+  const sum = `<div class="sum"><div class="rring" style="--p:${r.pct}"><span>${r.pct}%</span></div><p><b>${r.total} live answers tracked</b>${r.weak[0] ? `Revise <b style="display:inline;color:#ffe2a0">${esc(chName(r.weak[0].chapter))}</b> first. It's costing you the most marks.` : 'Keep answering to find your weak spots.'}</p></div>`;
   if (r.pro) {
     body(sum + (r.weak.length ? '<h4>REVISE THESE FIRST</h4>' + r.weak.map(row).join('') : '') + (r.chapters.length > r.weak.length ? '<h4 style="margin-top:18px">EVERYTHING ELSE</h4>' + r.chapters.filter((c) => !r.weak.some((w) => w.chapter === c.chapter)).sort((a, b) => a.pct - b.pct).map(row).join('') : '') + '<a class="rev" href="/nationlap/" style="display:inline-flex;align-items:center;gap:4px"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:-2px;margin-right:4px"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.3 2.7A7 7 0 0 0 20 4v11a7 7 0 0 1-4.7.7C13 15 11 13 8 13a6 6 0 0 0-4 1"/></svg>Race these chapters in NationLap ›</a>');
   } else {
