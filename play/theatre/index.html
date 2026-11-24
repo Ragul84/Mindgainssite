@@ -1101,6 +1101,13 @@ body.inapp .mgp-seg{grid-template-columns:1fr 1fr 1.4fr!important}
 body.inapp .mgp-seg button{height:44px!important;font:600 13px Inter,system-ui,sans-serif!important}
 body.inapp .mgp-row{display:block!important}body.inapp .mgp-row .mgp-l{margin-bottom:8px!important}body.inapp .mgp-dots{flex-wrap:nowrap!important;justify-content:space-between!important;gap:6px!important}body.inapp .mgp-dots button{width:30px!important;height:30px!important;flex:none!important}
 body.inapp .mgp-go{height:50px!important;margin-top:4px!important;font:600 15px 'Poppins',Inter,system-ui,sans-serif!important}
+
+/* loader: app background from the very first frame (shown before scripts add body.inapp) */
+html,body{background:#F8FAFC}
+.loader{background:#F8FAFC!important}
+.loader .lg{color:#0F766E!important;font-family:'Poppins',Inter,system-ui,sans-serif!important;letter-spacing:.12em!important}
+.loader .ls{color:#64748B!important}
+.loader .ring{border-color:#CCFBF1!important;border-top-color:#14B8A6!important}
 </style>
 </head>
 <body>
@@ -1306,7 +1313,7 @@ function playOnScreen(id, start) {
   screen.visible = true; screen.material = holeMat;
 }
 if (location.search.includes('clean')) document.body.classList.add('clean');
-{ document.body.classList.add('inapp');   // Theatre is app-only: always the app design { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
+/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
 // inside the app, pages outside the theatre are the app's job: Pro opens the app's subscription screen, the rest an in-app browser
 window.__mgOpen = (href) => { try { if (!document.body.classList.contains('inapp') || !window.ReactNativeWebView) return false; const u = new URL(href, location.href);
   if (u.origin === location.origin && u.pathname.startsWith('/play/theatre')) return false;
