@@ -1200,6 +1200,19 @@ body.inapp .chat .inv,body.inapp .chat .rcb{display:none!important}
   html body.inapp .chat:not(.min) .chat-f input::placeholder{color:rgba(255,255,255,.6)!important}
   html body.inapp .chat:not(.min) .chat-r{background:rgba(255,255,255,.1)!important;color:#E2E8F0!important;border:0!important}
 }
+
+/* ===== round 5 2026-11-25 ===== */
+@media (max-width:760px){
+  html body.inapp .top{top:14px!important}
+  /* dock: same floating card, just placed low (not stretched edge to edge) */
+  html body.inapp .mfab{left:12px!important;right:12px!important;bottom:calc(env(safe-area-inset-bottom) + 6px)!important;border-radius:24px!important;
+    border:1px solid #E2E8F0!important;padding:7px 6px!important}
+  /* live chat: no dead space under the input */
+  html body.inapp .chat:not(.min){height:auto!important;max-height:52vh!important;min-height:0!important}
+  html body.inapp .chat:not(.min) .chat-l{flex:1 1 auto;min-height:120px;max-height:32vh}
+  html body.inapp .chat:not(.min) .emo{padding:4px 10px 2px!important}
+  html body.inapp .chat:not(.min) .chat-f{padding:6px 10px 8px!important;margin:0!important}
+}
 </style>
 </head>
 <body>
@@ -1363,16 +1376,34 @@ for (let i = 0; i < 4; i++) for (let j = 0; j < 6; j++) { const d = new THREE.Me
 
 // ---- stage, proscenium, curtains, screen
 const stage = new THREE.Mesh(new THREE.BoxGeometry(HALL_W, .5, 3.2), mat(0x231a52, .9)); stage.position.set(0, .25, -14.8); scene.add(stage);
-const lip = new THREE.Mesh(new THREE.BoxGeometry(HALL_W, .04, .04), LED); lip.position.set(0, .5, -13.2); scene.add(lip);
+const lip = new THREE.Mesh(new THREE.BoxGeometry(HALL_W, .04, .04), LED); lip.position.set(0, .5, -13.2);
 const frontWall = new THREE.Mesh(new THREE.PlaneGeometry(HALL_W, 14), mat(0x161241, 1)); frontWall.position.set(0, 7, -16.7); scene.add(frontWall);
 // the screen (16:9) – the YouTube player is laid exactly over it with CSS3D
 const SW = 21, SH = 11.8125;
 const screenFrame = new THREE.Mesh(new THREE.BoxGeometry(.01, .01, .01), mat(0x050505, .9)); screenFrame.visible = false; screenFrame.position.set(0, 7.3, -16.5); scene.add(screenFrame);
-const poster = new THREE.TextureLoader().load('../../assets/miga/miga-companion-scene.png', (t) => { t.colorSpace = THREE.SRGBColorSpace; });
+const poster = (() => {
+  const c = document.createElement('canvas'); c.width = 2048; c.height = 1152; const g = c.getContext('2d');
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  const draw = () => {
+    const bg = g.createLinearGradient(0, 0, 2048, 1152); bg.addColorStop(0, '#0F766E'); bg.addColorStop(.55, '#134E6F'); bg.addColorStop(1, '#3B2A8F');
+    g.fillStyle = bg; g.fillRect(0, 0, 2048, 1152);
+    const glow = g.createRadialGradient(1024, 520, 40, 1024, 520, 900); glow.addColorStop(0, 'rgba(94,234,212,.28)'); glow.addColorStop(1, 'rgba(94,234,212,0)');
+    g.fillStyle = glow; g.fillRect(0, 0, 2048, 1152);
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillStyle = '#99F6E4'; g.font = '600 46px Poppins, Inter, Arial'; g.fillText('W E L C O M E   T O', 1024, 330);
+    g.fillStyle = '#FFFFFF'; g.font = '700 112px Poppins, Inter, Arial'; g.fillText("India's first live", 1024, 470); g.fillText('study theatre', 1024, 600);
+    g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(864, 700, 320, 4);
+    g.fillStyle = '#E2E8F0'; g.font = '500 54px Inter, Arial'; g.fillText('Hold your seats · the lesson is starting', 1024, 800);
+    g.fillStyle = 'rgba(226,232,240,.7)'; g.font = '600 34px Inter, Arial'; g.fillText('MINDGAINS THEATRE', 1024, 1010);
+    t.needsUpdate = true;
+  };
+  draw(); try { document.fonts && document.fonts.ready.then(draw); } catch (e) {}
+  return t;
+})();
 const screen = new THREE.Mesh(new THREE.PlaneGeometry(SW, SH), new THREE.MeshBasicMaterial({ map: poster, toneMapped: false })); screen.position.set(0, 7.3, -16.38); scene.add(screen);
 // premium "curved screen" read: LED arcs that bow toward the audience above and below the picture, edge wings angled in, soft halo behind
 { const arc = (y) => { const pts = []; for (let i = 0; i <= 40; i++) { const u = i / 20 - 1, x = u * (SW / 2 + 1.1); pts.push(new THREE.Vector3(x, y, -16.3 + 1.25 * u * u)); } return new THREE.CatmullRomCurve3(pts); };
-  for (const y of [7.3 + SH / 2 + .45, 7.3 - SH / 2 - .45]) { const t = new THREE.Mesh(new THREE.TubeGeometry(arc(y), 80, .035, 6), new THREE.MeshBasicMaterial({ color: 0x67e8f9, toneMapped: false })); scene.add(t); }
+  for (const y of []) { const t = new THREE.Mesh(new THREE.TubeGeometry(arc(y), 80, .035, 6), new THREE.MeshBasicMaterial({ color: 0x67e8f9, toneMapped: false })); scene.add(t); }
   const wingM = new THREE.MeshStandardMaterial({ color: 0x2b2470, roughness: .35, metalness: .2, emissive: 0x3b2f9a, emissiveIntensity: .6, side: THREE.DoubleSide });
   for (const sx of [-1, 1]) { const w = new THREE.Mesh(new THREE.PlaneGeometry(1.15, SH + .9), wingM); w.position.set(sx * (SW / 2 + .55), 7.3, -16.3 + .62); w.rotation.y = -sx * .5; scene.add(w); }
   const hc = document.createElement('canvas'); hc.width = hc.height = 256; const hg = hc.getContext('2d'); const gr = hg.createRadialGradient(128, 128, 20, 128, 128, 128);
@@ -2454,7 +2485,7 @@ function setReply(m) { replyTo = m; const r = document.getElementById('chatR'); 
 document.getElementById('chatRx').onclick = () => setReply(null);
 const setChat = (open) => { chatBox.classList.toggle('min', !open); document.body.classList.toggle('chaton', open); document.getElementById('mChatN').textContent = ''; if (open) chatL.scrollTop = chatL.scrollHeight; };
 document.getElementById('mChat').onclick = () => setChat(true);
-document.getElementById('chatH').addEventListener('click', () => document.body.classList.toggle('chaton', !chatBox.classList.contains('min')));
+document.getElementById('chatH').addEventListener('click', () => setTimeout(() => document.body.classList.toggle('chaton', !chatBox.classList.contains('min')), 0));
 // ---- Weak Chapters report (every live-quiz answer, per chapter, last 90 days)
 const barCol = (p) => p < 40 ? '#ff6b6b' : p < 65 ? '#f3a73b' : '#4ade80';
 async function openReport() {
@@ -2656,7 +2687,7 @@ let t0 = performance.now();
   else { const b = tgtLook.clone().sub(tgtPos), by = Math.atan2(b.x, b.z) + yaw, bp = Math.atan2(b.y, Math.hypot(b.x, b.z)) + pitch, cp = Math.max(-1.45, Math.min(1.45, bp)), d = new THREE.Vector3(Math.sin(by) * Math.cos(cp), Math.sin(cp), Math.cos(by) * Math.cos(cp)); cam.position.copy(tgtPos); cam.lookAt(tgtPos.clone().add(d)); }
   if (mine) mine.m.emissiveIntensity = .7 + .3 * Math.sin(now / 250);
   lookAtCamera(dt);
-  if (ytObj) ytObj.visible = cam.position.z > screen.position.z + .1; renderer.render(scene, cam); css.render(cssScene, cam); if (!frame.n) { frame.n = 1; document.getElementById('ls').textContent = 'TAKING YOU TO YOUR SEAT…'; const q = new URLSearchParams(location.search); let seen = ''; try { seen = localStorage.getItem('mgt_intro'); } catch (e) {} if (!q.has('view') && !q.has('clean') && (q.has('intro') || q.get('from') === 'nationlap' || seen !== new Date().toDateString())) { startIntro(); setTimeout(hideLoader, 300); } } requestAnimationFrame(frame); })(t0);
+  if (ytObj) ytObj.visible = cam.position.z > screen.position.z + .1; renderer.render(scene, cam); css.render(cssScene, cam); if (!frame.n) { frame.n = 1; setTimeout(hideLoader, 250); document.getElementById('ls').textContent = 'TAKING YOU TO YOUR SEAT…'; const q = new URLSearchParams(location.search); let seen = ''; try { seen = localStorage.getItem('mgt_intro'); } catch (e) {} if (!q.has('view') && !q.has('clean') && (q.has('intro') || q.get('from') === 'nationlap' || seen !== new Date().toDateString())) { startIntro(); setTimeout(hideLoader, 300); } } requestAnimationFrame(frame); })(t0);
 // ---- theatre-cinematic-20261121: live mini 3D preview for the profile step (your student on a seat, warm light, a gentle sway)
 window.__mgIsPro = () => !!PRO;
 window.__mgpPreview = (canvas) => {
