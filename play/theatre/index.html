@@ -1230,6 +1230,16 @@ body.inapp .chat .inv,body.inapp .chat .rcb{display:none!important}
   html body.inapp .rpt .rc{padding:18px 18px 12px!important;max-height:82vh!important}
   html body.inapp .rpt .rc > :last-child{margin-bottom:0!important}
 }
+
+/* ===== round 7 2026-11-25: positions ===== */
+@media (max-width:760px){
+  /* inside the app the app already handles safe areas: don't add the phone's inset again (it pushed the bars inward) */
+  html body.inapp .top{top:24px!important}
+  html body.inapp .mfab{bottom:0!important;margin-bottom:0!important}
+  html body.inapp .chat:not(.min) .chat-f{padding-bottom:8px!important}
+  html body.inapp .chat:not(.min){padding-bottom:0!important}
+  html body.inapp .rpt .rc,html body.inapp .mgp-c,html body.inapp .quizc{padding-bottom:14px!important}
+}
 </style>
 </head>
 <body>
