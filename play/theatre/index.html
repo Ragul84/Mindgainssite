@@ -1156,6 +1156,50 @@ body.inapp .chat .inv,body.inapp .chat .rcb{display:none!important}
   body.inapp .mcap::after{content:'';position:absolute;right:16px;top:50%;width:8px;height:8px;margin-top:-6px;border-right:2.5px solid #0F172A;border-bottom:2.5px solid #0F172A;transform:rotate(45deg);border-radius:1px}
   body.inapp .top,body.inapp .mcap,body.inapp .mfab{z-index:9!important}
 }
+
+/* ===== live layout 2026-11-25 ===== */
+@media (max-width:760px){
+  /* no white glare / blur overlays */
+  body.inapp::before,body.inapp::after{content:none!important;display:none!important}
+  /* title lives in the header as a slow marquee; the separate title bar is gone */
+  html body.inapp .mcap{display:none!important}
+  body.inapp .top #snd{margin-left:0!important}
+  body.inapp .tmq{flex:1;min-width:0;height:40px;display:flex;align-items:center;gap:7px;padding:0 10px;border-radius:14px;background:#FFFFFF;border:1px solid #E2E8F0;overflow:hidden}
+  body.inapp .tmq i{flex:none;width:7px;height:7px;border-radius:50%;background:#EF4444;box-shadow:0 0 0 3px rgba(239,68,68,.15)}
+  body.inapp .tmq-w{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+  body.inapp .tmq-w span{display:inline-block;white-space:pre;font:600 12.5px 'Poppins',Inter,system-ui,sans-serif;color:#0F172A;padding-left:100%;animation:tmq 24s linear infinite}
+  @keyframes tmq{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+  @media (prefers-reduced-motion:reduce){body.inapp .tmq-w span{animation:none;padding-left:0}}
+  /* dock flush with the bottom edge */
+  body.inapp .mfab{left:0!important;right:0!important;bottom:0!important;border-radius:22px 22px 0 0!important;border-bottom:0!important;
+    padding:7px 6px calc(6px + env(safe-area-inset-bottom))!important}
+  /* ---- live-stream chat: the hall stays visible, chat floats over its lower part ---- */
+  html body.inapp .chat:not(.min){left:0!important;right:0!important;bottom:0!important;top:auto!important;height:50vh!important;
+    background:linear-gradient(180deg,rgba(11,14,40,0) 0%,rgba(11,14,40,.62) 22%,rgba(11,14,40,.9) 100%)!important;
+    border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;color:#E2E8F0!important}
+  html body.inapp .chat:not(.min) .chat-h{background:transparent!important;border:0!important;color:#FFFFFF!important;font:600 12px Inter,system-ui,sans-serif!important;letter-spacing:.06em!important;padding:10px 14px 4px!important}
+  html body.inapp .chat:not(.min) .chat-h svg,html body.inapp .chat:not(.min) .chat-h em{color:#FFFFFF!important}
+  html body.inapp .chat:not(.min) .chat-h i{background:rgba(255,255,255,.14)!important;color:#FFFFFF!important;border-radius:50%}
+  html body.inapp .chat-l{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 28%);mask-image:linear-gradient(180deg,transparent 0,#000 28%);padding:0 4px!important}
+  html body.inapp .chat-l .cm{position:relative;background:transparent!important;border:0!important;box-shadow:none!important;padding:5px 10px 5px 40px!important;margin:0!important;
+    font:500 13.5px/1.35 Inter,system-ui,sans-serif!important;color:#F1F5F9!important;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+  html body.inapp .chat-l .cm .nm{font:600 13px Inter,system-ui,sans-serif!important;margin-right:4px}
+  html body.inapp .chat-l .cm .nm small{color:rgba(226,232,240,.6)!important;font-weight:500}
+  html body.inapp .chat-l .cm .tx{color:#F8FAFC!important}
+  html body.inapp .chat-l .cm .cav{position:absolute;left:10px;top:5px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+    font:700 11px Inter,system-ui,sans-serif;font-style:normal;color:#FFFFFF}
+  html body.inapp .chat-l .cm.sys{color:#99F6E4!important;padding-left:12px!important;font-weight:600!important}
+  html body.inapp .chat-l .cm.me .tx{color:#CCFBF1!important}
+  html body.inapp .chat-l .cm .tag{background:rgba(255,255,255,.14)!important;color:#FDE68A!important;border:0!important}
+  html body.inapp .chat-l .cm .rp{color:rgba(255,255,255,.55)!important;background:transparent!important}
+  html body.inapp .chat-l .cm-re{color:rgba(226,232,240,.65)!important}
+  html body.inapp .chat:not(.min) .emo{gap:6px!important;padding:6px 10px!important;background:transparent!important}
+  html body.inapp .chat:not(.min) .emo button{width:38px!important;height:38px!important;background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.16)!important;box-shadow:none!important}
+  html body.inapp .chat:not(.min) .chat-f{background:transparent!important;border:0!important;padding:6px 10px calc(10px + env(safe-area-inset-bottom))!important}
+  html body.inapp .chat:not(.min) .chat-f input{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.2)!important;color:#FFFFFF!important}
+  html body.inapp .chat:not(.min) .chat-f input::placeholder{color:rgba(255,255,255,.6)!important}
+  html body.inapp .chat:not(.min) .chat-r{background:rgba(255,255,255,.1)!important;color:#E2E8F0!important;border:0!important}
+}
 </style>
 </head>
 <body>
@@ -1334,9 +1378,8 @@ const screen = new THREE.Mesh(new THREE.PlaneGeometry(SW, SH), new THREE.MeshBas
   const hc = document.createElement('canvas'); hc.width = hc.height = 256; const hg = hc.getContext('2d'); const gr = hg.createRadialGradient(128, 128, 20, 128, 128, 128);
   gr.addColorStop(0, 'rgba(34,211,238,.55)'); gr.addColorStop(1, 'rgba(124,58,237,0)'); hg.fillStyle = gr; hg.fillRect(0, 0, 256, 256);
   const halo = new THREE.Mesh(new THREE.PlaneGeometry(SW * 1.5, SH * 1.6), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(hc), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
-  halo.position.set(0, 7.3, -16.6); scene.add(halo); }
+  halo.position.set(0, 7.3, -16.6); halo.visible = false; scene.add(halo); }
 const screenLight = new THREE.RectAreaLight ? null : null;
-{ const fr = new THREE.Mesh(new THREE.PlaneGeometry(SW + .55, SH + .55), new THREE.MeshBasicMaterial({ color: 0x22d3ee, toneMapped: false })); fr.position.set(0, 7.3, -16.42); scene.add(fr); }
 const spill = new THREE.PointLight(0x67e8f9, 30, 26, 1.6); spill.position.set(0, 7, -12); scene.add(spill);
 // ---- synced broadcast: timetable.json decides what plays; everyone computes the same position from the clock
 const posterMat = screen.material, holeMat = new THREE.MeshBasicMaterial({ color: 0x000000, transparent: false, blending: THREE.NoBlending, opacity: 0 });
@@ -1363,7 +1406,7 @@ function playOnScreen(id, start) {
   screen.visible = true; screen.material = holeMat;
 }
 if (location.search.includes('clean')) document.body.classList.add('clean');
-/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const mc = document.getElementById('mCap'); if (mc) mc.addEventListener('click', () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }); } { const fill = () => { const i = document.querySelector('.mgp input[name="n"]'); if (!i || i.value || i.dataset.pf) return; i.dataset.pf = '1'; const w = window.__MG_WHO || {}; let n = String(w.name || '').trim().split(/\s+/)[0] || String(w.email || '').split('@')[0].replace(/[._\-\d]+/g, ' ').trim().split(/\s+/)[0] || ''; n = n.slice(0, 20); if (n) { i.value = n.charAt(0).toUpperCase() + n.slice(1); i.dispatchEvent(new Event('input', { bubbles: true })); } }; new MutationObserver(fill).observe(document.body, { childList: true }); } { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
+/* Theatre is app-only: always the app design */ { document.body.classList.add('inapp'); { const top = document.querySelector('.top'), snd = document.getElementById('snd'); if (top && snd) { const q = document.createElement('div'); q.className = 'tmq'; q.innerHTML = '<i></i><div class="tmq-w"><span id="tmqT"></span></div>'; q.onclick = () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }; top.insertBefore(q, snd); let last = ''; setInterval(() => { const t = (document.getElementById('mCapT') || {}).textContent || ''; if (t && t !== last) { last = t; const s = document.getElementById('tmqT'); s.textContent = t + '   •   ' + t + '   •   '; s.style.animationDuration = Math.max(14, t.length * 0.45) + 's'; } }, 1500); } } { const mc = document.getElementById('mCap'); if (mc) mc.addEventListener('click', () => { const b = document.getElementById('ttbtn'); if (b) b.click(); }); } { const fill = () => { const i = document.querySelector('.mgp input[name="n"]'); if (!i || i.value || i.dataset.pf) return; i.dataset.pf = '1'; const w = window.__MG_WHO || {}; let n = String(w.name || '').trim().split(/\s+/)[0] || String(w.email || '').split('@')[0].replace(/[._\-\d]+/g, ' ').trim().split(/\s+/)[0] || ''; n = n.slice(0, 20); if (n) { i.value = n.charAt(0).toUpperCase() + n.slice(1); i.dispatchEvent(new Event('input', { bubbles: true })); } }; new MutationObserver(fill).observe(document.body, { childList: true }); } { const L = { mChat: 'Chat', mInv: 'Invite', mRc: 'Receipt', mRoom: 'Rooms', mRp: 'Progress' }; for (const [id, t] of Object.entries(L)) { const b = document.getElementById(id); if (b) b.dataset.l = t; } } const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap'; document.head.appendChild(l); }   // inside the MindGains app (theatre tab): app theme + Poppins
 // inside the app, pages outside the theatre are the app's job: Pro opens the app's subscription screen, the rest an in-app browser
 window.__mgOpen = (href) => { try { if (!document.body.classList.contains('inapp') || !window.ReactNativeWebView) return false; const u = new URL(href, location.href);
   if (u.origin === location.origin && u.pathname.startsWith('/play/theatre')) return false;
@@ -2477,6 +2520,7 @@ function addChat(m) { const d = document.createElement('div'); const t = m.host 
     (m.teacher ? '<i class="tag tch">TEACHER</i>' : m.owner ? '<i class="tag own">HOST</i>' : m.host ? '<i class="tag">HOST</i>' : t ? `<i class="tag">${t[1]}</i>` : m.pro ? '<i class="tag"><svg class="ico" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11.6 3.3a.5.5 0 0 1 .9 0l2.9 5.5a1 1 0 0 0 1.5.3l4.3-3.7a.5.5 0 0 1 .8.5l-2.8 10.3a1 1 0 0 1-1 .7H5.8a1 1 0 0 1-1-.7L2 5.9a.5.5 0 0 1 .8-.5l4.3 3.7a1 1 0 0 0 1.5-.3z"/><path d="M5 21h14"/></svg>PRO</i>' : '') +
     `<b class="nm">${esc(m.name)}${m.seat ? ' <small>' + esc(m.seat) + '</small>' : ''}</b> <span class="tx">${esc(m.text)}</span>` +
     (m.at ? '<button class="rp" aria-label="Reply">↩</button>' : '') + (ROOM && m.id && m.uid && m.uid !== RM.me ? `<button class="rpt-f" aria-label="Report" title="Report">${ri('flag', 12)}</button>` : ''); if (m.sys) d.innerHTML = esc(m.text);
+  if (!m.sys) { const hue = [...String(m.name || '?')].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % 360, col = `hsl(${hue},75%,68%)`; const nm = d.querySelector('.nm'); if (nm) nm.style.color = col; const av = document.createElement('i'); av.className = 'cav'; av.textContent = String(m.name || '?').trim().charAt(0).toUpperCase(); av.style.background = `hsl(${hue},60%,42%)`; d.prepend(av); }
   const rf = d.querySelector('.rpt-f'); if (rf) rf.onclick = (e) => { e.stopPropagation(); if (confirm('Report this message to the batch host?')) { live.send({ t: 'report', uid: m.uid, msgId: m.id }); rf.remove(); } };
   if (m.at) { const rb = d.querySelector('.rp'); rb.onclick = () => setReply(m);
     let lp = 0, sx = 0, sy = 0, sw = false;
