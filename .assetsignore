@@ -10,10 +10,17 @@ classifier_research_harness/**
 .agents/
 .gemini/
 
+.git
+.github/**
+tmp/**
+.claude/
+.claude/**
+
 # Dependencies & build scripts
 node_modules/
 package-lock.json
 scripts/
+scripts/**
 
 # Development documentation, audits & specs
 *.md

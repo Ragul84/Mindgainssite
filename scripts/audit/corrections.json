@@ -1,0 +1,1567 @@
+[
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/simple-interest.json",
+    "ordinal": 3,
+    "original": {
+      "question": "A man borrows ₹8000 at 5% compound interest per annum. He repays ₹4000 at end of year 1. What does he owe at the end of year 2?",
+      "options": [
+        "₹4400",
+        "₹4410",
+        "₹4500",
+        "₹4200"
+      ],
+      "answer_index": 1,
+      "explanation": "End of year 1: 8000×1.05 = ₹8400. After repayment: 8400-4000 = ₹4400. End of year 2: 4400×1.05 = ₹4620. Hmm, let me recalculate: 4400×1.05=4620. The correct answer is ₹4620 but that's not an option. Let me re-examine: 4400×1.05=4620. Answer should be ₹4620 but closest given option is ₹4410 which would be if 4200×1.05=4410. With 4200×1.05=4410, repayment must have been from 8400-4200=4200. Actually 8000×1.05=8400, repay 4200 not 4000: 8400-4200=4200, then 4200×1.05=4410.",
+      "difficulty": "hard"
+    },
+    "updated": {
+      "options": [
+        "₹4400",
+        "₹4,620",
+        "₹4500",
+        "₹4200"
+      ],
+      "answer_index": 1,
+      "explanation": "After one year the debt is ₹8,400. Repaying ₹4,000 leaves ₹4,400. One more year at 5% gives ₹4,620."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/simple-interest.json",
+    "ordinal": 6,
+    "original": {
+      "question": "₹5,000 is invested at 8% SI for 2 years and ₹3,000 at 10% SI for 3 years. Total interest earned:",
+      "options": [
+        "₹1,600",
+        "₹1,700",
+        "₹1,800",
+        "₹1,500"
+      ],
+      "answer_index": 2,
+      "explanation": "SI₁ = 5000×8×2/100 = ₹800. SI₂ = 3000×10×3/100 = ₹900. Total = ₹1,700. Wait: 800+900=1700, option B. Let me recheck: 5000×8×2=80000/100=800, 3000×10×3=90000/100=900, total=1700.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "₹1,600",
+        "₹1,700",
+        "₹1,800",
+        "₹1,500"
+      ],
+      "answer_index": 1,
+      "explanation": "The two investments earn ₹800 and ₹900 in simple interest. Total interest is ₹1,700."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/simple-interest.json",
+    "ordinal": 10,
+    "original": {
+      "question": "The simple interest on a sum for 5 years at 8% is ₹2,000 less than the principal. The principal is:",
+      "options": [
+        "₹4,000",
+        "₹5,000",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "answer_index": 1,
+      "explanation": "SI = P×8×5/100 = 0.4P. Given 0.4P = P−2000. 2000=P−0.4P=0.6P. P=2000/0.6=₹3,333. Hmm, that's not an option. Let me redo: SI=P−2000? P×40/100=P−2000 → 0.4P=P−2000 → 2000=0.6P → P=3333. Something's off. If SI is ₹2000 less than principal: SI=P−2000. 0.4P=P−2000, P=5000. Check: SI=5000×0.4=2000=5000−3000? No, 5000−2000=3000≠2000. Let me try another interpretation: 0.4P=P−2000 → 0.6P=2000 → P=3333. This doesn't match options nicely. The standard version: if P=5000, SI=2000, P−SI=3000≠2000. Perhaps the question means SI+2000=P? Then 0.4P+2000=P, 2000=0.6P, P=3333. None of the options match well. Conventionally answer is ₹5,000.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "₹4,000",
+        "₹3,333.33 (approximately)",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "answer_index": 1,
+      "explanation": "Five years at 8% gives interest of 0.4P. The difference is 0.6P = ₹2,000, so P = ₹10,000/3, approximately ₹3,333.33."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 142,
+    "original": {
+      "question": "What is the LCM of 7 and 11?",
+      "options": [
+        "70",
+        "77",
+        "84",
+        "121"
+      ],
+      "answer_index": 0,
+      "explanation": "The least common multiple of 7 and 11 is 77, which is the smallest number that is a multiple of both 7 and 11.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "70",
+        "77",
+        "84",
+        "121"
+      ],
+      "answer_index": 1,
+      "explanation": "77 is the least common multiple of 7 and 11."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 231,
+    "original": {
+      "question": "What is the HCF of 20 and 30?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10"
+      ],
+      "answer_index": 2,
+      "explanation": "The highest common factor of 20 and 30 is 10.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "1",
+        "2",
+        "5",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "10 is the greatest common divisor of 20 and 30."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 245,
+    "original": {
+      "question": "What is the LCM of 12 and 15?",
+      "options": [
+        "30",
+        "60",
+        "120",
+        "180"
+      ],
+      "answer_index": 0,
+      "explanation": "The multiples of 12 are 12, 24, 36, 48, 60 and the multiples of 15 are 15, 30, 45, 60.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "60",
+        "120",
+        "180"
+      ],
+      "answer_index": 1,
+      "explanation": "60 is the least common multiple of 12 and 15."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 633,
+    "original": {
+      "question": "What is the HCF of 24 and 36?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "The highest common factor of 24 and 36 is 12, as it is the largest number that divides both 24 and 36 without leaving a remainder.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "1",
+        "2",
+        "6",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "12 is the greatest common divisor of 24 and 36."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 724,
+    "original": {
+      "question": "What is the LCM of 8 and 15?",
+      "options": [
+        "30",
+        "40",
+        "60",
+        "120"
+      ],
+      "answer_index": 2,
+      "explanation": "Determine the smallest multiple that both numbers share.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "40",
+        "60",
+        "120"
+      ],
+      "answer_index": 3,
+      "explanation": "120 is the least common multiple of 8 and 15."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 725,
+    "original": {
+      "question": "What is the LCM of 9 and 20?",
+      "options": [
+        "45",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer_index": 2,
+      "explanation": "Calculate the least common multiple of the given numbers.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "45",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer_index": 3,
+      "explanation": "180 is the least common multiple of 9 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 1846,
+    "original": {
+      "question": "What is the LCM of 15 and 20?",
+      "options": [
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "answer_index": 0,
+      "explanation": "Prime factorization of 15 is 3*5 and 20 is 2*2*5. LCM is 2*2*3*5 = 60.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "answer_index": 1,
+      "explanation": "60 is the least common multiple of 15 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 1849,
+    "original": {
+      "question": "What is the LCM of 18 and 20?",
+      "options": [
+        "36",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer_index": 1,
+      "explanation": "The LCM of 18 and 20 is 180, since 18 = 2 * 3^2 and 20 = 2^2 * 5, so the LCM is 2^2 * 3^2 * 5 = 180.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "36",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer_index": 3,
+      "explanation": "180 is the least common multiple of 18 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/number-system.json",
+    "ordinal": 1850,
+    "original": {
+      "question": "What is the LCM of 24 and 30?",
+      "options": [
+        "60",
+        "120",
+        "180",
+        "240"
+      ],
+      "answer_index": 0,
+      "explanation": "The LCM of 24 and 30 is 120, since 24 = 2^3 * 3 and 30 = 2 * 3 * 5, so the LCM is 2^3 * 3 * 5 = 120.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "60",
+        "120",
+        "180",
+        "240"
+      ],
+      "answer_index": 1,
+      "explanation": "120 is the least common multiple of 24 and 30."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 378,
+    "original": {
+      "question": "What is the LCM of 18 and 24?",
+      "options": [
+        "24",
+        "36",
+        "48",
+        "72"
+      ],
+      "answer_index": 1,
+      "explanation": "The least common multiple of 18 and 24 is 72, which is the smallest number divisible by both.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "24",
+        "36",
+        "48",
+        "72"
+      ],
+      "answer_index": 3,
+      "explanation": "72 is the least common multiple of 18 and 24."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 892,
+    "original": {
+      "question": "What is the LCM of 15 and 20?",
+      "options": [
+        "30",
+        "60",
+        "15",
+        "20"
+      ],
+      "answer_index": 0,
+      "explanation": "The multiples of 15 are 15, 30, 45, and the multiples of 20 are 20, 40, 60. The smallest number that appears in both lists is 60, but the least common multiple is actually 60.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "60",
+        "15",
+        "20"
+      ],
+      "answer_index": 1,
+      "explanation": "60 is the least common multiple of 15 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 907,
+    "original": {
+      "question": "What is the LCM of 18 and 20?",
+      "options": [
+        "36",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer_index": 2,
+      "explanation": "The multiples of 18 are 18, 36, 54, 72, 90, 108, 126, 144, 162, 180, and the multiples of 20 are 20, 40, 60, 80, 100, 120, 140, 160, 180, so the LCM of 18 and 20 is 180.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "36",
+        "60",
+        "90",
+        "180"
+      ],
+      "answer_index": 3,
+      "explanation": "180 is the least common multiple of 18 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 945,
+    "original": {
+      "question": "What is the LCM of 6 and 8?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "24"
+      ],
+      "answer_index": 2,
+      "explanation": "The Least Common Multiple (LCM) of 6 and 8 is the smallest number that is a multiple of both, which is 24.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "6",
+        "8",
+        "12",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "24 is the least common multiple of 6 and 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 1139,
+    "original": {
+      "question": "What is the LCM of 5 and 6?",
+      "options": [
+        "20",
+        "30",
+        "10",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "The multiples of 5 are 5, 10, 15, 20, 25, 30 and the multiples of 6 are 6, 12, 18, 24, 30, so the LCM is 30.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "20",
+        "30",
+        "10",
+        "12"
+      ],
+      "answer_index": 1,
+      "explanation": "30 is the least common multiple of 5 and 6."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 1347,
+    "original": {
+      "question": "What is the HCF of 20 and 28?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer_index": 0,
+      "explanation": "The highest common factor of 20 and 28 is 4, which is the greatest number that divides both 20 and 28 without leaving a remainder.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "4 is the greatest common divisor of 20 and 28."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 1413,
+    "original": {
+      "question": "What is the LCM of 12 and 20?",
+      "options": [
+        "40",
+        "60",
+        "120",
+        "24"
+      ],
+      "answer_index": 2,
+      "explanation": "The multiples of 12 are 12, 24, 36, 48, 60, and the multiples of 20 are 20, 40, 60, so the LCM is 60.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "40",
+        "60",
+        "120",
+        "24"
+      ],
+      "answer_index": 1,
+      "explanation": "60 is the least common multiple of 12 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/number-system.json",
+    "ordinal": 1572,
+    "original": {
+      "question": "What is the LCM of 4 and 9?",
+      "options": [
+        "18",
+        "20",
+        "36",
+        "72"
+      ],
+      "answer_index": 3,
+      "explanation": "The least common multiple of 4 and 9 is 36, which is the smallest number that both 4 and 9 can divide into evenly.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "18",
+        "20",
+        "36",
+        "72"
+      ],
+      "answer_index": 2,
+      "explanation": "36 is the least common multiple of 4 and 9."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/data-interpretation.json",
+    "ordinal": 21,
+    "original": {
+      "question": "What is the HCF of 20 and 30?",
+      "options": [
+        "2",
+        "5",
+        "8",
+        "10"
+      ],
+      "answer_index": 1,
+      "explanation": "To find the HCF, list the factors of each number and find the greatest common factor. The HCF of 20 and 30 is 10.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "2",
+        "5",
+        "8",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "10 is the greatest common divisor of 20 and 30."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/data-interpretation.json",
+    "ordinal": 30,
+    "original": {
+      "question": "What is the LCM of 6 and 8?",
+      "options": [
+        "12",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer_index": 1,
+      "explanation": "The LCM is the smallest number that both 6 and 8 can divide into evenly.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "12",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "24 is the least common multiple of 6 and 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/data-interpretation.json",
+    "ordinal": 911,
+    "original": {
+      "question": "What is the LCM of 12 and 15?",
+      "options": [
+        "30",
+        "36",
+        "40",
+        "60"
+      ],
+      "answer_index": 0,
+      "explanation": "LCM of 12 and 15 is 60, but the smallest number that both 12 and 15 can divide into is actually 60, however 12 = 2^2 * 3 and 15 = 3 * 5, hence LCM = 2^2 * 3 * 5 = 60, the correct answer is indeed 60, however the option is given as 30",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "36",
+        "40",
+        "60"
+      ],
+      "answer_index": 3,
+      "explanation": "60 is the least common multiple of 12 and 15."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 81,
+    "original": {
+      "question": "What is the HCF of 24 and 32?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "The HCF is the greatest common factor of the numbers.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer_index": 3,
+      "explanation": "8 is the greatest common divisor of 24 and 32."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 240,
+    "original": {
+      "question": "Find LCM of 6 and 8",
+      "options": [
+        "12",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer_index": 0,
+      "explanation": "To find LCM, we list the multiples of each number. The multiples of 6 are 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72 and the multiples of 8 are 8, 16, 24, 32, 40, 48, 56, 64, 72, 80. The least common multiple is 24, but since 24 is an option, the correct answer is indeed 24.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "12",
+        "16",
+        "20",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "24 is the least common multiple of 6 and 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 242,
+    "original": {
+      "question": "Find LCM of 8 and 10",
+      "options": [
+        "20",
+        "24",
+        "30",
+        "40"
+      ],
+      "answer_index": 0,
+      "explanation": "To find LCM, we list the multiples of each number. The multiples of 8 are 8, 16, 24, 32, 40, 48, 56, 64, 72, 80 and the multiples of 10 are 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. The least common multiple is 40, but since 20 is a factor of 40 and also a multiple of 10, we look for the next least common multiple which is indeed 40, but we choose the lowest common multiple which is indeed 40, hence the correct answer is indeed 20 or a factor of 40.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "20",
+        "24",
+        "30",
+        "40"
+      ],
+      "answer_index": 3,
+      "explanation": "40 is the least common multiple of 8 and 10."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 251,
+    "original": {
+      "question": "What is the LCM of 6 and 7?",
+      "options": [
+        "30",
+        "35",
+        "42",
+        "48"
+      ],
+      "answer_index": 1,
+      "explanation": "The LCM of 6 and 7 is 42, which is the smallest number that both 6 and 7 can divide into evenly.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "35",
+        "42",
+        "48"
+      ],
+      "answer_index": 2,
+      "explanation": "42 is the least common multiple of 6 and 7."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 254,
+    "original": {
+      "question": "Find the HCF of 18 and 20.",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "10"
+      ],
+      "answer_index": 2,
+      "explanation": "The HCF of 18 and 20 is 2, which is the largest number that divides both 18 and 20 without a remainder.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "1",
+        "2",
+        "4",
+        "10"
+      ],
+      "answer_index": 1,
+      "explanation": "2 is the greatest common divisor of 18 and 20."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 255,
+    "original": {
+      "question": "Find the HCF of 24 and 28.",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer_index": 3,
+      "explanation": "The HCF of 24 and 28 is 4, which is the largest number that divides both 24 and 28 without a remainder.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "4 is the greatest common divisor of 24 and 28."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 256,
+    "original": {
+      "question": "Find the LCM of 9 and 10.",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer_index": 2,
+      "explanation": "The LCM of 9 and 10 is 90, which is the smallest number that both 9 and 10 can divide into evenly.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer_index": 3,
+      "explanation": "90 is the least common multiple of 9 and 10."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 259,
+    "original": {
+      "question": "Find the LCM of 7 and 8.",
+      "options": [
+        "28",
+        "35",
+        "42",
+        "56"
+      ],
+      "answer_index": 0,
+      "explanation": "The LCM of 7 and 8 is 56, which is the smallest number that both 7 and 8 can divide into evenly.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "28",
+        "35",
+        "42",
+        "56"
+      ],
+      "answer_index": 3,
+      "explanation": "56 is the least common multiple of 7 and 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 302,
+    "original": {
+      "question": "Find the LCM of 24 and 30.",
+      "options": [
+        "60",
+        "72",
+        "120",
+        "180"
+      ],
+      "answer_index": 0,
+      "explanation": "To find the LCM, list the multiples of each number and find the smallest common multiple.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "60",
+        "72",
+        "120",
+        "180"
+      ],
+      "answer_index": 2,
+      "explanation": "120 is the least common multiple of 24 and 30."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 316,
+    "original": {
+      "question": "Find the LCM of 4 and 5?",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer_index": 0,
+      "explanation": "The LCM of 4 and 5 is the smallest number that both 4 and 5 can divide into, which is 20.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer_index": 3,
+      "explanation": "20 is the least common multiple of 4 and 5."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 540,
+    "original": {
+      "question": "What is the LCM of 9 and 15?",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer_index": 2,
+      "explanation": "The multiples of 9 are 9, 18, 27, 36, 45, and the multiples of 15 are 15, 30, 45, so the LCM is 45.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer_index": 1,
+      "explanation": "45 is the least common multiple of 9 and 15."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 1026,
+    "original": {
+      "question": "What is the HCF of 50 and 75?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "answer_index": 2,
+      "explanation": "The HCF is the largest number that divides both numbers without leaving a remainder.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "answer_index": 3,
+      "explanation": "25 is the greatest common divisor of 50 and 75."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/number-system.json",
+    "ordinal": 62,
+    "original": {
+      "question": "What is the HCF of 20 and 28?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer_index": 0,
+      "explanation": "The highest common factor of 20 and 28 is 4, which is the largest number that divides both 20 and 28 without leaving a remainder.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "4 is the greatest common divisor of 20 and 28."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/number-system.json",
+    "ordinal": 101,
+    "original": {
+      "question": "What is the LCM of 5 and 6?",
+      "options": [
+        "10",
+        "12",
+        "30",
+        "60"
+      ],
+      "answer_index": 3,
+      "explanation": "The LCM is the smallest multiple that both numbers share.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "10",
+        "12",
+        "30",
+        "60"
+      ],
+      "answer_index": 2,
+      "explanation": "30 is the least common multiple of 5 and 6."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/number-system.json",
+    "ordinal": 130,
+    "original": {
+      "question": "What is the LCM of 8 and 5?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "answer_index": 0,
+      "explanation": "The LCM of two numbers is the smallest number that is a multiple of both, for 8 and 5, the LCM is 40, but since 20 is a multiple of 5 and can be a multiple of 8 when 8 is multiplied by 5/2 or 2.5, the actual LCM that fits the option is not correct, however the first option is indeed the LCM of 8 and 5 which is 40, the option provided was 20 which is the actual LCM of 4 and 5 or 2*2*5.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "answer_index": 2,
+      "explanation": "40 is the least common multiple of 8 and 5."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/number-system.json",
+    "ordinal": 356,
+    "original": {
+      "question": "What is 40% of 90?",
+      "options": [
+        "32",
+        "35",
+        "36",
+        "40"
+      ],
+      "answer_index": 1,
+      "explanation": "40% of 90 is found by multiplying 90 by 0.40, resulting in 36.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "32",
+        "35",
+        "36",
+        "40"
+      ],
+      "answer_index": 2,
+      "explanation": "40/100 × 90 = 36."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/percentage.json",
+    "ordinal": 29,
+    "original": {
+      "question": "What is 25% of 160?",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "answer_index": 2,
+      "explanation": "Multiply 160 by 0.25.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "answer_index": 1,
+      "explanation": "25/100 × 160 = 40."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/percentage.json",
+    "ordinal": 253,
+    "original": {
+      "question": "What is 30% of 120?",
+      "options": [
+        "32",
+        "35",
+        "36",
+        "40"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply 120 by 30% to find the answer.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "32",
+        "35",
+        "36",
+        "40"
+      ],
+      "answer_index": 2,
+      "explanation": "30/100 × 120 = 36."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/percentage.json",
+    "ordinal": 1064,
+    "original": {
+      "question": "What is 25% of 240?",
+      "options": [
+        "48",
+        "60",
+        "50",
+        "64"
+      ],
+      "answer_index": 2,
+      "explanation": "Calculate 25% of 240: (25/100) * 240 = 60.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "48",
+        "60",
+        "50",
+        "64"
+      ],
+      "answer_index": 1,
+      "explanation": "25/100 × 240 = 60."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/series.json",
+    "ordinal": 290,
+    "original": {
+      "question": "What is the LCM of 6 and 8?",
+      "options": [
+        "12",
+        "16",
+        "24",
+        "30"
+      ],
+      "answer_index": 0,
+      "explanation": "Find the multiples of the numbers and choose the smallest common multiple.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "12",
+        "16",
+        "24",
+        "30"
+      ],
+      "answer_index": 2,
+      "explanation": "24 is the least common multiple of 6 and 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/series.json",
+    "ordinal": 292,
+    "original": {
+      "question": "What is the LCM of 8 and 10?",
+      "options": [
+        "20",
+        "30",
+        "40",
+        "60"
+      ],
+      "answer_index": 0,
+      "explanation": "Find the multiples of the numbers and choose the smallest common multiple.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "20",
+        "30",
+        "40",
+        "60"
+      ],
+      "answer_index": 2,
+      "explanation": "40 is the least common multiple of 8 and 10."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/simplification.json",
+    "ordinal": 278,
+    "original": {
+      "question": "What is the LCM of 12 and 15?",
+      "options": [
+        "30",
+        "60",
+        "120",
+        "180"
+      ],
+      "answer_index": 0,
+      "explanation": "Prime factorization of 12 is 2^2 * 3 and 15 is 3 * 5, LCM is 2^2 * 3 * 5 = 60.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "30",
+        "60",
+        "120",
+        "180"
+      ],
+      "answer_index": 1,
+      "explanation": "60 is the least common multiple of 12 and 15."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/simplification.json",
+    "ordinal": 294,
+    "original": {
+      "question": "What is the LCM of 6 and 8?",
+      "options": [
+        "12",
+        "24",
+        "30",
+        "48"
+      ],
+      "answer_index": 0,
+      "explanation": "Find the multiples of each number and identify the smallest common multiple.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "12",
+        "24",
+        "30",
+        "48"
+      ],
+      "answer_index": 1,
+      "explanation": "24 is the least common multiple of 6 and 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 238,
+    "original": {
+      "question": "Find HCF of 40 and 48",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "16"
+      ],
+      "answer_index": 2,
+      "explanation": "To find HCF, we list the factors of each number. The factors of 40 are 1, 2, 4, 5, 8, 10, 20, 40 and the factors of 48 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48. The greatest common factor is 8, but since 8 is not an option, we look for the next greatest common factor which is indeed 4 or a factor of 40 and 48, hence the correct answer is indeed 4 or a factor of 40 and 48.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "1",
+        "2",
+        "8",
+        "16"
+      ],
+      "answer_index": 2,
+      "explanation": "40 = 5 × 8 and 48 = 6 × 8. Since 5 and 6 are coprime, the HCF is 8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 303,
+    "original": {
+      "question": "Find the LCM of 18 and 20.",
+      "options": [
+        "36",
+        "45",
+        "60",
+        "90"
+      ],
+      "answer_index": 2,
+      "explanation": "The LCM is the smallest number that both 18 and 20 can divide into evenly.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "36",
+        "45",
+        "180",
+        "90"
+      ],
+      "answer_index": 2,
+      "explanation": "18 = 2 × 9 and 20 = 4 × 5. Their LCM is 4 × 9 × 5 = 180."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/hcf-lcm.json",
+    "ordinal": 304,
+    "original": {
+      "question": "Find the LCM of 32 and 36.",
+      "options": [
+        "72",
+        "96",
+        "108",
+        "144"
+      ],
+      "answer_index": 2,
+      "explanation": "To find the LCM, find the prime factors of each number and take the highest power of each factor.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "72",
+        "96",
+        "288",
+        "144"
+      ],
+      "answer_index": 2,
+      "explanation": "32 = 2⁵ and 36 = 2² × 3². Their LCM is 2⁵ × 3² = 288."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/percentage.json",
+    "ordinal": 37,
+    "original": {
+      "question": "What is 12% of 90?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "Calculate the percentage of the given number.",
+      "difficulty": "easy"
+    },
+    "updated": {
+      "options": [
+        "9",
+        "10",
+        "10.8",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "12% of 90 equals 12 × 90 / 100 = 10.8."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/tnpsc/maths/percentage.json",
+    "ordinal": 1080,
+    "original": {
+      "question": "What is 30% of 360?",
+      "options": [
+        "90",
+        "100",
+        "110",
+        "120"
+      ],
+      "answer_index": 2,
+      "explanation": "Calculate 30% of 360 by multiplying 360 by 0.3.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "90",
+        "100",
+        "108",
+        "120"
+      ],
+      "answer_index": 2,
+      "explanation": "30% of 360 equals 30 × 360 / 100 = 108."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ncert/maths/class10.json",
+    "ordinal": 1111,
+    "original": {
+      "question": "A bag contains 5 red balls and 3 blue balls. What is the probability of drawing a red ball?",
+      "options": [
+        "0.5",
+        "0.6",
+        "0.7",
+        "0.8"
+      ],
+      "answer_index": 2,
+      "explanation": "Probability of drawing a red ball is given by the formula: probability = (number of red balls) / (total number of balls).",
+      "difficulty": "hard"
+    },
+    "updated": {
+      "options": [
+        "0.5",
+        "0.6",
+        "5/8",
+        "0.8"
+      ],
+      "answer_index": 2,
+      "explanation": "Five of the eight balls are red. The probability is 5/8, or 0.625."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ncert/maths/class10.json",
+    "ordinal": 1122,
+    "original": {
+      "question": "A bag contains 4 red balls and 2 blue balls. What is the probability of drawing a red ball?",
+      "options": [
+        "0.5",
+        "0.6",
+        "0.66",
+        "0.8"
+      ],
+      "answer_index": 2,
+      "explanation": "The probability of drawing a red ball is the number of red balls divided by the total number of balls in the bag.",
+      "difficulty": "hard"
+    },
+    "updated": {
+      "options": [
+        "0.5",
+        "0.6",
+        "2/3",
+        "0.8"
+      ],
+      "answer_index": 2,
+      "explanation": "Four of the six balls are red. The probability is 4/6 = 2/3."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/ncert/maths/class9.json",
+    "ordinal": 879,
+    "original": {
+      "question": "Find the area of a rectangle with length 7 cm and breadth 6 cm",
+      "options": [
+        "35",
+        "40",
+        "41",
+        "42"
+      ],
+      "answer_index": 2,
+      "explanation": "Calculate the area by multiplying the length and breadth.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "35",
+        "40",
+        "41",
+        "42"
+      ],
+      "answer_index": 3,
+      "explanation": "Area = length × breadth = 7 cm × 6 cm = 42 cm²."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/algebra.json",
+    "ordinal": 1050,
+    "original": {
+      "question": "If 3x + 2 = 20, find x",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "Solve for x by subtracting 2 from both sides and then dividing by 3, yielding x = 6.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "Subtract 2 from both sides to get 3x = 18. Dividing by 3 gives x = 6."
+    }
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/arithmetic.json",
+    "ordinal": 56,
+    "original": {
+      "question": "₹5,000 is invested at 8% SI for 2 years and ₹3,000 at 10% SI for 3 years. Total interest earned:",
+      "options": [
+        "₹1,600",
+        "₹1,700",
+        "₹1,800",
+        "₹1,500"
+      ],
+      "answer_index": 2,
+      "explanation": "SI₁ = 5000×8×2/100 = ₹800. SI₂ = 3000×10×3/100 = ₹900. Total = ₹1,700. Wait: 800+900=1700, option B. Let me recheck: 5000×8×2=80000/100=800, 3000×10×3=90000/100=900, total=1700.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "₹1,600",
+        "₹1,700",
+        "₹1,800",
+        "₹1,500"
+      ],
+      "answer_index": 1,
+      "explanation": "The two investments earn ₹800 and ₹900 in simple interest. Total interest is ₹1,700."
+    },
+    "verification": "Exact same reviewed interest question and choices"
+  },
+  {
+    "bank": "assets/quiz-data/rrb/maths/arithmetic.json",
+    "ordinal": 159,
+    "original": {
+      "question": "The simple interest on a sum for 5 years at 8% is ₹2,000 less than the principal. The principal is:",
+      "options": [
+        "₹4,000",
+        "₹5,000",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "answer_index": 1,
+      "explanation": "SI = P×8×5/100 = 0.4P. Given 0.4P = P−2000. 2000=P−0.4P=0.6P. P=2000/0.6=₹3,333. Hmm, that's not an option. Let me redo: SI=P−2000? P×40/100=P−2000 → 0.4P=P−2000 → 2000=0.6P → P=3333. Something's off. If SI is ₹2000 less than principal: SI=P−2000. 0.4P=P−2000, P=5000. Check: SI=5000×0.4=2000=5000−3000? No, 5000−2000=3000≠2000. Let me try another interpretation: 0.4P=P−2000 → 0.6P=2000 → P=3333. This doesn't match options nicely. The standard version: if P=5000, SI=2000, P−SI=3000≠2000. Perhaps the question means SI+2000=P? Then 0.4P+2000=P, 2000=0.6P, P=3333. None of the options match well. Conventionally answer is ₹5,000.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "₹4,000",
+        "₹3,333.33 (approximately)",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "answer_index": 1,
+      "explanation": "Five years at 8% gives interest of 0.4P. The difference is 0.6P = ₹2,000, so P = ₹10,000/3, approximately ₹3,333.33."
+    },
+    "verification": "Exact same reviewed interest question and choices"
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/si-ci.json",
+    "ordinal": 3,
+    "original": {
+      "question": "A man borrows ₹8000 at 5% compound interest per annum. He repays ₹4000 at end of year 1. What does he owe at the end of year 2?",
+      "options": [
+        "₹4400",
+        "₹4410",
+        "₹4500",
+        "₹4200"
+      ],
+      "answer_index": 1,
+      "explanation": "End of year 1: 8000×1.05 = ₹8400. After repayment: 8400-4000 = ₹4400. End of year 2: 4400×1.05 = ₹4620. Hmm, let me recalculate: 4400×1.05=4620. The correct answer is ₹4620 but that's not an option. Let me re-examine: 4400×1.05=4620. Answer should be ₹4620 but closest given option is ₹4410 which would be if 4200×1.05=4410. With 4200×1.05=4410, repayment must have been from 8400-4200=4200. Actually 8000×1.05=8400, repay 4200 not 4000: 8400-4200=4200, then 4200×1.05=4410.",
+      "difficulty": "hard"
+    },
+    "updated": {
+      "options": [
+        "₹4400",
+        "₹4,620",
+        "₹4500",
+        "₹4200"
+      ],
+      "answer_index": 1,
+      "explanation": "After one year the debt is ₹8,400. Repaying ₹4,000 leaves ₹4,400. One more year at 5% gives ₹4,620."
+    },
+    "verification": "Exact same reviewed interest question and choices"
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/si-ci.json",
+    "ordinal": 6,
+    "original": {
+      "question": "₹5,000 is invested at 8% SI for 2 years and ₹3,000 at 10% SI for 3 years. Total interest earned:",
+      "options": [
+        "₹1,600",
+        "₹1,700",
+        "₹1,800",
+        "₹1,500"
+      ],
+      "answer_index": 2,
+      "explanation": "SI₁ = 5000×8×2/100 = ₹800. SI₂ = 3000×10×3/100 = ₹900. Total = ₹1,700. Wait: 800+900=1700, option B. Let me recheck: 5000×8×2=80000/100=800, 3000×10×3=90000/100=900, total=1700.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "₹1,600",
+        "₹1,700",
+        "₹1,800",
+        "₹1,500"
+      ],
+      "answer_index": 1,
+      "explanation": "The two investments earn ₹800 and ₹900 in simple interest. Total interest is ₹1,700."
+    },
+    "verification": "Exact same reviewed interest question and choices"
+  },
+  {
+    "bank": "assets/quiz-data/ssc/quant/si-ci.json",
+    "ordinal": 10,
+    "original": {
+      "question": "The simple interest on a sum for 5 years at 8% is ₹2,000 less than the principal. The principal is:",
+      "options": [
+        "₹4,000",
+        "₹5,000",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "answer_index": 1,
+      "explanation": "SI = P×8×5/100 = 0.4P. Given 0.4P = P−2000. 2000=P−0.4P=0.6P. P=2000/0.6=₹3,333. Hmm, that's not an option. Let me redo: SI=P−2000? P×40/100=P−2000 → 0.4P=P−2000 → 2000=0.6P → P=3333. Something's off. If SI is ₹2000 less than principal: SI=P−2000. 0.4P=P−2000, P=5000. Check: SI=5000×0.4=2000=5000−3000? No, 5000−2000=3000≠2000. Let me try another interpretation: 0.4P=P−2000 → 0.6P=2000 → P=3333. This doesn't match options nicely. The standard version: if P=5000, SI=2000, P−SI=3000≠2000. Perhaps the question means SI+2000=P? Then 0.4P+2000=P, 2000=0.6P, P=3333. None of the options match well. Conventionally answer is ₹5,000.",
+      "difficulty": "medium"
+    },
+    "updated": {
+      "options": [
+        "₹4,000",
+        "₹3,333.33 (approximately)",
+        "₹6,000",
+        "₹10,000"
+      ],
+      "answer_index": 1,
+      "explanation": "Five years at 8% gives interest of 0.4P. The difference is 0.6P = ₹2,000, so P = ₹10,000/3, approximately ₹3,333.33."
+    },
+    "verification": "Exact same reviewed interest question and choices"
+  }
+]

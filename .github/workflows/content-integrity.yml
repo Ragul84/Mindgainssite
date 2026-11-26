@@ -1,0 +1,16 @@
+name: Educational content integrity
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/audit/test.cjs
+      - run: node scripts/test-cutoff-run.cjs
+      - run: node scripts/audit/sync-counts.cjs --check
+      - run: python3 scripts/audit/test_math.py
+      - run: python3 scripts/audit/run.py
+
+      - run: python3 scripts/audit/key_conflicts.py

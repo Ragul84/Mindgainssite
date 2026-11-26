@@ -1,0 +1,40 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {pathToFileURL} = require('node:url');
+const {build} = require(process.env.ESBUILD || 'esbuild');
+const {held} = require('../../worker/practice-eligibility.cjs');
+const root = path.resolve(__dirname,'../..');
+
+async function testRound() {
+  const outfile=path.join(__dirname,'.bundle/test-worker.mjs');
+  await build({
+    entryPoints:[path.join(root,'worker/index.js')],outfile,format:'esm',platform:'neutral',bundle:true,
+    plugins:[{name:'local-cloudflare',setup(b){
+      b.onResolve({filter:/^cloudflare:workers$/},()=>({path:'stub',namespace:'test'}));
+      b.onLoad({filter:/.*/,namespace:'test'},()=>({contents:'export class DurableObject {}'}));
+    }}]
+  });
+  const worker=(await import(pathToFileURL(outfile))).default;
+  const set='tnpsc/maths/simple-interest';
+  const raw=fs.readFileSync(path.join(root,'assets/quiz-data',set+'.json'),'utf8');
+  const stored=JSON.parse(raw).questions;
+  const env={QUIZ_SECRET:'offline-fixture',ASSETS:{fetch:async()=>new Response(raw)}};
+  const request=(url,options)=>worker.fetch(new Request('https://audit.test'+url,options),env,{});
+  const response=await request('/api/quiz/round?set='+set);
+  assert.equal(response.status,200);
+  const {questions,ids,token}=await response.json();
+  assert.equal(questions.length,20);
+  for (const q of questions) {
+    const result=await request('/api/quiz/check',{method:'POST',body:JSON.stringify({set,ids,token,id:q.id})});
+    assert.equal(result.status,200);
+    const answer=await result.json();
+    if (q.id<stored.length) {
+      assert.deepEqual(stored[q.id].options,q.options);
+      assert.equal(answer.answer_index,stored[q.id].answer_index);
+      assert.equal(held(stored[q.id]),false);
+    }
+  }
+  console.log('Local Worker successfully issued and scored a signed quiz round.');
+}
+testRound().catch(error=>{console.error(error);process.exitCode=1;});

@@ -18,7 +18,7 @@ const ORIGIN = 'https://mindgains.ai';
 const DRY = process.argv.includes('--dry');
 
 // Directories that hold assets or tooling rather than pages.
-const SKIP_DIRS = new Set(['node_modules', '.git', '.wrangler', 'scripts', 'assets', '.cp-images', 'content']);
+const SKIP_DIRS = new Set(['node_modules', '.git', '.wrangler', 'scripts', 'assets', 'art', '.claude', '.agents', '.cp-images', 'content']);
 
 // Pages that must never be advertised to search: utility routes, dead legacy copies, and
 // anything that only makes sense mid-flow.
@@ -58,7 +58,7 @@ for (const file of walk(ROOT)) {
   let url = '/' + path.relative(ROOT, file).split(path.sep).join('/');
   url = url.replace(/\/index\.html$/, '');
   if (url === '') url = '/';
-  if (EXCLUDE.has(url)) continue;
+  if (EXCLUDE.has(url) || /^\/(?:nationlap|pro|play\/(?:theatre|cutoff-run))(?:\/|$)/.test(url)) continue;
 
   // A canonical pointing elsewhere means this URL is not the one to index.
   const canon = (html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i) || [])[1];

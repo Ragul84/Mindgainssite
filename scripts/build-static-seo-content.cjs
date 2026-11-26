@@ -56,8 +56,8 @@ function previewMarkup(item, from = 0) {
 <!-- MG_STATIC_PREVIEW_END -->
 `;
 }
-function schemaMarkup(item) {
-  const questions = item.questions.slice(0, 10).map((q) => ({
+function schemaMarkup(item, from = 0, suffix = '') {
+  const questions = item.questions.slice(from, from + 10).map((q) => ({
     '@type': 'Question', name: q.question,
     acceptedAnswer: { '@type': 'Answer', text: (q.options || [])[q.answer_index] || q.explanation || '' },
   }));
@@ -65,22 +65,24 @@ function schemaMarkup(item) {
     '@context': 'https://schema.org', '@type': ['LearningResource', 'Quiz'],
     name: `${item.topic} MCQs for ${item.examName}`,
     description: `${item.questions.length} ${item.topic} practice questions with answers for ${item.examName} ${item.subjectName}.`,
-    url: `${SITE}/${item.exam}/${item.subject}/${item.topicSlug}/`,
+    url: `${SITE}/${item.exam}/${item.subject}/${item.topicSlug}/${suffix}`,
     inLanguage: 'en-IN', educationalLevel: item.level,
     learningResourceType: 'Practice questions', teaches: `${item.topic} for ${item.examName} ${item.subjectName}`,
     numberOfItems: item.questions.length, hasPart: questions,
   };
-  return `<!-- MG_LEARNING_SCHEMA_START --><script type="application/ld+json">${JSON.stringify(schema)}</script><!-- MG_LEARNING_SCHEMA_END -->`;
+  return `<!-- MG_LEARNING_SCHEMA_START --><script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script><!-- MG_LEARNING_SCHEMA_END -->`;
 }
 function styleMarkup() {
-  return `<!-- MG_SEO_STYLE_START --><style>.mg-seo-study{margin:24px 0;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.045)}.mg-seo-kicker{margin:0 0 8px;color:#67e8f9;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.mg-seo-study h2{margin:0 0 12px;font-size:clamp(26px,4vw,38px)}.mg-seo-study>p{max-width:860px;color:#dbeafe;line-height:1.6}.mg-seo-questions{display:grid;gap:12px;margin-top:18px}.mg-seo-question{padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(0,0,0,.16)}.mg-seo-question h3{margin:0 0 12px;font-size:18px;line-height:1.4}.mg-seo-question ol{padding-left:26px;color:#dbeafe;line-height:1.6}.mg-seo-question p{color:#cbd5e1;line-height:1.55}.mg-seo-note{font-weight:700}@media(max-width:700px){.mg-seo-study{padding:17px}.mg-seo-question{padding:14px}}</style><!-- MG_SEO_STYLE_END -->`;
+  return `<!-- MG_SEO_STYLE_START --><style>.mg-seo-study{margin:24px 0;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.045)}.mg-seo-kicker{margin:0 0 8px;color:#67e8f9;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.mg-seo-study h2{margin:0 0 12px;font-size:clamp(26px,4vw,38px)}.mg-seo-study>p{max-width:860px;color:#dbeafe;line-height:1.6}.mg-seo-questions{display:grid;gap:12px;margin-top:18px}.mg-seo-question{min-width:0;overflow-wrap:anywhere;padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(0,0,0,.16)}.mg-seo-question h3{margin:0 0 12px;font-size:18px;line-height:1.4}.mg-seo-question ol{padding-left:26px;color:#dbeafe;line-height:1.6}.mg-seo-question p{color:#cbd5e1;line-height:1.55}.mg-seo-note{font-weight:700}@media(max-width:700px){.mg-seo-study{padding:17px}.mg-seo-question{padding:14px}}</style><!-- MG_SEO_STYLE_END -->`;
 }
 function mcqPage(item) {
   const url = `${SITE}/${item.exam}/${item.subject}/${item.topicSlug}/mcq-questions/`;
-  const title = `${item.topic} MCQ Questions for ${item.examName} with Answers | MindGains`;
+  const label = /^class\s*(\d+)$/i.test(item.topic)
+    ? item.topic.replace(/^class\s*(\d+)$/i, 'Class $1') + ' ' + item.subjectName : item.topic;
+  const title = `${label} MCQ Questions for ${item.examName} with Answers | MindGains`;
   const description = `Practice ${item.questions.length.toLocaleString('en-IN')} ${item.topic} MCQ questions for ${item.examName} ${item.subjectName}, with answers and explanations.`;
   const body = previewMarkup(item, item.questions.length > PREVIEW_N ? PREVIEW_N : 0).replace('<!-- MG_STATIC_PREVIEW_START -->', '').replace('<!-- MG_STATIC_PREVIEW_END -->', '');
-  const schema = schemaMarkup(item).replace('<!-- MG_LEARNING_SCHEMA_START -->', '').replace('<!-- MG_LEARNING_SCHEMA_END -->', '');
+  const schema = schemaMarkup(item, item.questions.length > PREVIEW_N ? PREVIEW_N : 0, 'mcq-questions/').replace('<!-- MG_LEARNING_SCHEMA_START -->', '').replace('<!-- MG_LEARNING_SCHEMA_END -->', '');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/quiz-hub.css">${styleMarkup()}${schema}</head><body><header class="site-nav"><a class="brand" href="/">MindGains</a><nav><a href="/quiz/">Quiz Hub</a><a href="/${item.exam}/${item.subject}/${item.topicSlug}/">Interactive quiz</a></nav></header><main><section class="topic-hero"><p class="eyebrow">${esc(item.examName)} · ${esc(item.subjectName)}</p><h1>${esc(item.topic)} MCQ Questions</h1><p>${esc(description)}</p></section>${body}<section class="app-bridge"><h2>Practise the complete set</h2><p>Take the full ${item.questions.length.toLocaleString('en-IN')}-question ${esc(item.topic)} quiz in a shuffled, interactive format.</p><a class="start" href="/${item.exam}/${item.subject}/${item.topicSlug}/">Start ${esc(item.topic)} quiz</a></section></main></body></html>`;
 }
 function updateSitemap(urls) {
@@ -152,10 +154,12 @@ function addClusterLink(cluster) {
   fs.writeFileSync(file, html);
 }
 
-createClusterBanks();
+const selectedBank = process.argv[2];
+if (!selectedBank) createClusterBanks();
 const sitemapUrls = [];
 let canonicalUpdated = 0, mcqCreated = 0, skipped = 0;
 for (const dataFile of readJsonFiles(DATA_ROOT)) {
+  if (selectedBank && path.resolve(selectedBank) !== dataFile) continue;
   const rel = path.relative(DATA_ROOT, dataFile).split(path.sep);
   if (rel.length !== 3) { skipped++; continue; }
   const [exam, subject, filename] = rel;
@@ -164,7 +168,7 @@ for (const dataFile of readJsonFiles(DATA_ROOT)) {
   let item;
   try { item = JSON.parse(fs.readFileSync(dataFile, 'utf8')); } catch { skipped++; continue; }
   if (!Array.isArray(item.questions) || !item.questions.length) { skipped++; continue; }
-  const context = { exam, subject, topicSlug, examName: item.exam || EXAM_NAMES[exam] || humanize(exam), subjectName: item.subject || subjectName(subject), topic: item.topic || humanize(topicSlug), questions: item.questions, level: /^class\d+$/i.test(topicSlug) ? topicSlug.replace(/class/i, 'Class ') : `${EXAM_NAMES[exam] || humanize(exam)} preparation` };
+  const context = { exam, subject, topicSlug, examName: item.exam || EXAM_NAMES[exam] || humanize(exam), subjectName: item.subject || subjectName(subject), topic: item.topic || humanize(topicSlug), questions: item.questions.filter(require('../worker/practice-eligibility.cjs').usable), level: /^class\d+$/i.test(topicSlug) ? topicSlug.replace(/class/i, 'Class ') : `${EXAM_NAMES[exam] || humanize(exam)} preparation` };
   if (!fs.existsSync(pageFile)) {
     if (!CLUSTER_PATHS.has(`${exam}/${subject}/${topicSlug}`)) { skipped++; continue; }
     fs.mkdirSync(path.dirname(pageFile), { recursive: true });
@@ -182,6 +186,6 @@ for (const dataFile of readJsonFiles(DATA_ROOT)) {
   sitemapUrls.push(`${SITE}/${exam}/${subject}/${topicSlug}/`, `${SITE}/${exam}/${subject}/${topicSlug}/mcq-questions/`);
   mcqCreated++;
 }
-for (const cluster of CLUSTER_BANKS) addClusterLink(cluster);
+if (!selectedBank) for (const cluster of CLUSTER_BANKS) addClusterLink(cluster);
 if (process.env.MG_SITEMAP === '1') updateSitemap(sitemapUrls);   // off by default: other builders own marked sitemap blocks
 console.log(JSON.stringify({ canonicalUpdated, mcqCreated, skipped, sitemapUrls: sitemapUrls.length, pyqPages: 0, note: 'PYQ pages skipped because current local banks have no verified year/source metadata.' }, null, 2));

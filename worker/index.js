@@ -11,6 +11,8 @@
 
 import { CANARIES, canaryGroup } from './canaries.js';
 import { makeGame } from './game.js';
+import eligibility from './practice-eligibility.cjs';
+const {usable} = eligibility;
 import { limited } from './limits.js';
 
 const ROUND_SIZE = 20;
@@ -64,13 +66,6 @@ async function loadBank(env, set) {
 }
 
 // `retired` marks a question kept only so the indices after it stay stable (ids are set#index).
-const usable = (q) => !q.retired && Array.isArray(q.options)
-  && q.options.length === 4
-  && Number.isInteger(q.answer_index)
-  && q.answer_index >= 0 && q.answer_index < 4
-  && q.options.every((o) => String(o).trim().length > 2)
-  && new Set(q.options.map((o) => String(o).trim().toLowerCase())).size === 4;
-
 function shuffle(a) {
   const x = a.slice();
   for (let i = x.length - 1; i > 0; i--) {
@@ -123,7 +118,7 @@ async function check(request, env) {
   if (!ids.includes(id)) return json({ error: 'not in round' }, 403);
   const bank = await loadBank(env, set);
   const q = bank && bank.questions[id];
-  if (!q) return json({ error: 'not found' }, 404);
+  if (!q || !usable(q)) return json({ error: 'question unavailable' }, 410);
   return json({ id, answer_index: q.answer_index, explanation: q.explanation || '' });
 }
 

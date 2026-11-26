@@ -4,8 +4,8 @@
 //   node scripts/hide-app-links.cjs
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
-const SKIP = new Set(['node_modules', '.git', 'nationlap', 'play', 'pro', 'art', 'scripts', 'worker', '.wrangler']);
-const HREF = /href\s*=\s*["'](?:https:\/\/mindgains\.ai)?\/(?:nationlap|play\/theatre|play\/cutoff-run)(?:[\/?#"'])/i;
+const SKIP = new Set(['node_modules', '.claude', '.git', 'nationlap', 'play', 'pro', 'art', 'scripts', 'worker', '.wrangler']);
+const HREF = /href\s*=\s*["'](?:https:\/\/mindgains\.ai)?\/(?:nationlap|pro|play\/theatre|play\/cutoff-run)(?:[\/?#"'])/i;
 // an <a> (no nested <a>) whose href is app-only, plus a wrapping <li> if it held only that link
 const A = /(<li\b[^>]*>\s*)?<a\b[^>]*>(?:(?!<a\b)[\s\S])*?<\/a>(\s*<\/li>)?/gi;
 let files = 0, links = 0;

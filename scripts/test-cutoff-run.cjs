@@ -39,10 +39,10 @@ assert.strictEqual(manifest.start_url, '/play/cutoff-run/');
 assert(manifest.icons.some((x) => x.sizes === '512x512'), 'manifest must have a 512 icon');
 assert(fs.statSync(path.join(root, 'assets/og-cutoff-run.jpg')).size > 10000, 'OG image must be a real asset');
 assert(headers.includes('/play/cutoff-run/*') && headers.includes("object-src 'none'"), 'game security headers must be scoped');
-assert(sitemap.includes('<loc>https://mindgains.ai/play/cutoff-run/</loc>'), 'game must be in the sitemap');
+assert(!sitemap.includes('<loc>https://mindgains.ai/play/cutoff-run/</loc>'), 'app-only game must stay outside the sitemap');
 assert(sitemap.includes('<loc>https://mindgains.ai/children-privacy/</loc>'), 'children privacy notice must be in the sitemap');
 assert(game.includes('/children-privacy/'), 'game onboarding/settings must link to the children privacy notice');
 assert(read('children-privacy/index.html').includes('Local practice mode'), 'children privacy notice must describe the under-18 safeguards');
-assert(read('pyq/upsc/2025/index.html').includes('Turn this paper into a 3-minute race'), 'PYQ launch CTA must be generated');
+assert(read('pyq/upsc/2025/index.html').includes('href="/play/cutoff-run/"') === false, 'PYQ pages must omit the app-only game link');
 
 console.log('Cut-Off Run launch checks passed');

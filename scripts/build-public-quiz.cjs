@@ -3,6 +3,8 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
+const reviewed = require('./quiz-review/progress.json');
+const {correct} = require('./audit/correct.cjs');
 const ENV_PATH = process.env.MINDGAINS_ENV || path.join(ROOT, '.env');
 const SITE_URL = (process.env.BASE_URL || process.env.SITE_URL || 'https://mindgains.ai').replace(/\/$/, '');
 
@@ -28,10 +30,6 @@ function readEnv(file) {
 const env = { ...readEnv(ENV_PATH), ...process.env };
 const REDIS_URL = env.UPSTASH_REDIS_REST_URL || env.EXPO_PUBLIC_UPSTASH_REDIS_REST_URL;
 const REDIS_TOKEN = env.UPSTASH_REDIS_REST_TOKEN || env.EXPO_PUBLIC_UPSTASH_REDIS_REST_TOKEN;
-if (!REDIS_URL || !REDIS_TOKEN) {
-  throw new Error('Missing Upstash Redis REST URL/token');
-}
-
 const EXAMS = {
   upsc: { name: 'UPSC', desc: 'Union Public Service Commission prelims practice', color: '#37e0ff' },
   tnpsc: { name: 'TNPSC', desc: 'Tamil Nadu Public Service Commission practice', color: '#00d4c7' },
@@ -163,18 +161,20 @@ function normalizeQuestion(raw) {
   try {
     parsed = typeof raw === 'string' ? JSON.parse(raw) : raw;
   } catch {
-    return null;
+    throw new Error('Malformed question JSON');
   }
+  if (!parsed || typeof parsed !== 'object') throw new Error('Missing question object');
   if (String(parsed.question_type || '').toLowerCase() === 'match') return matchToQuestion(parsed);
   const question = parsed.question_text || parsed.question || parsed.prompt || parsed.passage;
   const options = Array.isArray(parsed.options) ? parsed.options : [];
   const answerIndex = Number.isInteger(parsed.answer_index) ? parsed.answer_index : Number.isInteger(parsed.correctIndex) ? parsed.correctIndex : -1;
-  if (!question || options.length < 2 || answerIndex < 0 || answerIndex >= options.length) return null;
+  if (!question || options.length < 2 || answerIndex < 0 || answerIndex >= options.length) throw new Error('Incomplete question or invalid answer index');
+  if (options.some(x => !(typeof x === 'string' || Number.isFinite(x)) || !String(x).trim())) throw new Error('Empty or invalid option: ' + question);
   const text = String(question).trim();
   if (!text || /textbook|publisher|qr code|answer key|preface|foreword/i.test(text)) return null;
   return {
     question: text,
-    options: options.map((x) => String(x).trim()).filter(Boolean),
+    options: options.map((x) => String(x).trim()),
     answer_index: answerIndex,
     explanation: String(parsed.explanation || parsed.reason || parsed.solution || '').trim(),
     difficulty: String(parsed.difficulty || '').trim(),
@@ -337,7 +337,6 @@ function cards(items) {
 function writeQuizData(examId, subjectId, topicSlug, topic, questions) {
   const rel = `/assets/quiz-data/${examId}/${subjectId}/${topicSlug}.json`;
   const out = path.join(ROOT, rel.replace(/^\//, ''));
-  const reviewed = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/quiz-review/progress.json'), 'utf8')); } catch { return {}; } })();
   if (reviewed[`${examId}/${subjectId}/${topicSlug}`] && fs.existsSync(out)) { console.log('keep reviewed set', rel); return rel; }
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, JSON.stringify({
@@ -363,30 +362,27 @@ function updateHomeLink() {
   fs.writeFileSync(home, html, 'utf8');
 }
 
-function existingNonQuizSitemapPaths() {
-  const sitemap = path.join(ROOT, 'sitemap.xml');
-  if (!fs.existsSync(sitemap)) return [];
-  const xml = fs.readFileSync(sitemap, 'utf8');
-  return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
-    .map((match) => match[1])
-    .filter((url) => url.startsWith(SITE_URL))
-    .map((url) => {
-      const pathname = url.slice(SITE_URL.length) || '/';
-      return pathname.endsWith('/') || pathname.includes('.') ? pathname : pathname + '/';
-    })
-    .filter((pathname) => !pathname.startsWith('/quiz/'));
-}
-
 async function main() {
+  if (!REDIS_URL || !REDIS_TOKEN) throw new Error('Missing Upstash Redis REST URL/token');
   const urls = [];
   const keys = (await scanKeys('quiz:subject:*')).map(parseQuizKey).filter(Boolean);
   const topicEntries = [];
   for (const item of keys) {
-    const raw = await redis('LRANGE', item.key, 0, -1);
-    const questions = (raw || []).map(normalizeQuestion).filter(Boolean);
-    if (!questions.length) continue;
     const subjectId = slugText(item.subjectKey);
     const topicSlug = slugText(item.topicId);
+    const bank = `assets/quiz-data/${item.exam}/${subjectId}/${topicSlug}.json`;
+    const snapshot = path.join(ROOT, bank);
+    const keep = reviewed[`${item.exam}/${subjectId}/${topicSlug}`] && fs.existsSync(snapshot);
+    const questions = keep ? JSON.parse(fs.readFileSync(snapshot,'utf8')).questions
+      : (await redis('LRANGE',item.key,0,-1)).map((row,index) => {
+          try {
+            const parsed = normalizeQuestion(row);
+            return parsed && correct(parsed, bank);
+          } catch (error) {
+            throw new Error(`${bank} upstream row ${index+1}: ${error.message}`);
+          }
+        }).filter(Boolean);
+    if (!questions.length) continue;
     topicEntries.push({
       ...item,
       subjectId,
@@ -476,94 +472,22 @@ async function main() {
     }
   }
 
-  const css = `*,*:before,*:after{box-sizing:border-box}body{margin:0;background:#05060a;color:#f8fbff;font-family:Inter,Barlow,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 50% 0%,rgba(55,224,255,.22),transparent 34%),radial-gradient(circle at 10% 10%,rgba(125,108,255,.16),transparent 32%),linear-gradient(180deg,#05060a,#08111c 55%,#030407)}.site-nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(16px,4vw,56px);backdrop-filter:blur(22px);background:rgba(5,6,10,.72);border-bottom:1px solid rgba(255,255,255,.08)}.brand{display:flex;align-items:center;font-weight:700}.site-nav nav{display:flex;gap:18px;color:#cbd5e1;font-size:14px}main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:0 0 48px}.hero,.topic-hero{padding:12px 0 18px}.hero.compact{padding-top:10px}.eyebrow{margin:0 0 8px;color:#67e8f9;text-transform:uppercase;letter-spacing:2.4px;font-size:12px;font-weight:700}.hero h1,.topic-hero h1{font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(38px,6.4vw,72px);line-height:.92;margin:0;letter-spacing:0;font-weight:400}.hero p,.topic-hero p{max-width:760px;color:rgba(248,251,255,.74);font-size:clamp(15px,1.6vw,18px);line-height:1.5;margin:12px 0 0}.hub-link{display:inline-flex;margin-top:18px;padding:12px 14px;border-radius:14px;background:rgba(55,224,255,.1);border:1px solid rgba(55,224,255,.24);color:#dffbff;font-weight:800}.search-panel{margin:8px 0 22px;padding:14px;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:rgba(255,255,255,.045);backdrop-filter:blur(26px)}.search-panel label{display:block;margin:0 0 10px;color:#91a4bd;font-size:13px}.search-panel input{width:100%;border:1px solid rgba(255,255,255,.15);border-radius:16px;background:rgba(0,0,0,.22);padding:16px 18px;color:#fff;font:inherit;outline:none}.search-panel input:focus{border-color:#37e0ff;box-shadow:0 0 0 3px rgba(55,224,255,.13)}.search-results{display:grid;gap:8px;margin-top:12px}.search-results a,.search-empty{display:flex;justify-content:space-between;gap:14px;padding:12px;border-radius:14px;background:rgba(255,255,255,.06);color:#eaf8ff}.search-empty{color:#91a4bd}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:0 0 12px}.section-head h2{font-size:28px;margin:0}.section-head p{margin:0;color:#91a4bd}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{min-height:150px;padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.035));transition:transform .18s,border-color .18s,background .18s}.card:hover{transform:translateY(-3px);border-color:rgba(55,224,255,.45);background:rgba(55,224,255,.08)}.pill{display:inline-flex;margin-bottom:14px;padding:7px 10px;border-radius:999px;background:rgba(55,224,255,.1);color:#67e8f9;font-size:12px;font-weight:700}.card h2{font-size:23px;line-height:1.1;margin:0 0 10px}.card p{color:#b8c4d6;line-height:1.45;margin:0 0 12px}.meta{color:#e8fbff;font-size:13px}.stats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.stats span{padding:10px 13px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:#dffbff}.start{display:inline-flex;padding:14px 20px;border-radius:16px;background:#37e0ff;color:#001014;font-weight:800}.questions{display:grid;gap:12px}.question{padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:rgba(255,255,255,.05)}.qtop{display:flex;justify-content:space-between;color:#67e8f9;font-size:12px;text-transform:uppercase;letter-spacing:1.5px}.qtop em{font-style:normal;color:#91a4bd}.question h2{font-size:20px;line-height:1.3;margin:8px 0 12px}.question ol{display:grid;gap:8px;margin:0 0 12px;padding-left:24px}.question li{padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.045);color:#dbeafe}.question li.answer{border:1px solid rgba(52,211,153,.45);background:rgba(52,211,153,.12);color:#ecfdf5}details{border-top:1px solid rgba(255,255,255,.1);padding-top:10px;color:#cbd5e1}summary{cursor:pointer;color:#67e8f9;font-weight:700}.related{display:flex;flex-wrap:wrap;gap:10px}.related a{padding:11px 13px;border-radius:999px;background:rgba(255,255,255,.08);color:#dffbff}@media(max-width:820px){.grid{grid-template-columns:1fr}.site-nav{padding:12px 16px}.site-nav nav{gap:10px}.hero,.topic-hero{padding-top:10px}.card{min-height:auto}.section-head{display:block}.question{padding:16px}}`;
-  const extraCss = `.start{position:relative;display:inline-flex;align-items:center;justify-content:center;margin-top:30px;border:1px solid rgba(103,232,249,.65);cursor:pointer;overflow:hidden;isolation:isolate;padding:16px 24px;min-height:54px;border-radius:18px;background:linear-gradient(135deg,#37e0ff,#00d4c7);color:#001014;font-weight:900;box-shadow:0 0 0 1px rgba(55,224,255,.28),0 18px 46px rgba(0,212,199,.2),0 0 32px rgba(55,224,255,.2);transition:transform .18s ease,box-shadow .18s ease}.start:before{content:'';position:absolute;inset:-2px;border-radius:inherit;background:conic-gradient(from 0deg,rgba(255,255,255,.2),#37e0ff,#00d4c7,#7d6cff,#37e0ff,rgba(255,255,255,.2));z-index:-2;transform-origin:center;animation:startGlow 4.5s linear infinite}.start:after{content:'';position:absolute;inset:2px;border-radius:16px;background:linear-gradient(135deg,#37e0ff,#00d4c7);z-index:-1}.start:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(55,224,255,.4),0 22px 56px rgba(0,212,199,.28),0 0 44px rgba(55,224,255,.3)}@keyframes startGlow{to{transform:rotate(1turn)}}.quiz-player{margin:22px 0 22px}.quiz-shell,.app-bridge{border:1px solid rgba(255,255,255,.12);border-radius:22px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.04));padding:20px}.quiz-status{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#dffbff;font-size:14px;font-weight:700}.quiz-meter{height:8px;margin:14px 0 18px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}.quiz-meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#37e0ff,#00d4c7);transition:width .25s}.quiz-shell h2{font-size:clamp(22px,3vw,34px);line-height:1.22;margin:0 0 18px}.quiz-options{display:grid;gap:10px}.quiz-options button{width:100%;text-align:left;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.055);color:#f8fbff;padding:14px 16px;font:inherit;cursor:pointer;transition:.16s}.quiz-options button:hover{border-color:rgba(55,224,255,.45);background:rgba(55,224,255,.08)}.quiz-options button.correct{border-color:rgba(52,211,153,.68);background:rgba(52,211,153,.14)}.quiz-options button.wrong{border-color:rgba(248,113,113,.7);background:rgba(248,113,113,.12)}.quiz-options button:disabled{cursor:default}.quiz-feedback{margin-top:14px;padding:14px;border-radius:16px;background:rgba(255,255,255,.07);color:#dbeafe;line-height:1.48}.quiz-feedback strong{color:#fff}.quiz-actions{display:flex;justify-content:flex-end;margin-top:14px}.quiz-actions button,.result-actions button{border:0;border-radius:14px;background:#37e0ff;color:#001014;font-weight:800;padding:12px 16px;cursor:pointer}.quiz-actions button:disabled{opacity:.45;cursor:not-allowed}.result-card{display:grid;gap:12px}.result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.result-grid div{padding:14px;border-radius:16px;background:rgba(255,255,255,.065)}.result-grid strong{display:block;font-size:24px;color:#fff}.result-actions{display:flex;flex-wrap:wrap;gap:10px}.mistake-list{display:grid;gap:10px;margin-top:8px}.mistake-list article{padding:14px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}.app-bridge{margin:18px 0 0}.app-bridge h2{font-size:30px;margin:0 0 10px}.app-bridge p{max-width:780px;color:#cbd5e1;line-height:1.55}.app-bridge ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;padding-left:20px;color:#dffbff}@media(max-width:820px){.start{width:100%;margin-top:26px}.quiz-shell,.app-bridge{padding:16px}.quiz-status,.result-grid{grid-template-columns:1fr;display:grid}.app-bridge ul{grid-template-columns:1fr}.quiz-actions{justify-content:stretch}.quiz-actions button{width:100%}}`;
-  fs.writeFileSync(path.join(ROOT, 'assets', 'quiz-hub.css'), css + extraCss, 'utf8');
-
-  const js = `(() => {
-  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
-  let data = [];
-  let indexLoaded = false;
-  const input = document.getElementById('quiz-search');
-  const box = document.getElementById('quiz-search-results');
-
-  function searchable(item) {
-    return [item.title, item.copy, item.type, item.url].join(' ').replace(/[/-]/g, ' ').toLowerCase();
-  }
-
-  function runSearch() {
-    if (!input || !box) return;
-    const q = input.value.trim().toLowerCase();
-    if (q.length < 2) {
-      box.hidden = true;
-      box.innerHTML = '';
-      return;
-    }
-    if (!indexLoaded) {
-      box.hidden = false;
-      box.innerHTML = '<div class="search-empty">Loading quiz index...</div>';
-      return;
-    }
-    const terms = q.split(/\\s+/).filter(Boolean);
-    const hits = data
-      .map((item) => ({ item, haystack: searchable(item) }))
-      .filter(({ haystack }) => terms.every((term) => haystack.includes(term)))
-      .slice(0, 10)
-      .map(({ item }) => item);
-
-    box.hidden = false;
-    box.innerHTML = hits.length
-      ? hits.map((i) => '<a href="' + esc(i.url) + '"><span><strong>' + esc(i.title) + '</strong><small> - ' + esc(i.copy) + '</small></span><em>' + esc(i.type) + '</em></a>').join('')
-      : '<div class="search-empty">No matching quiz found. Try a topic like DPSP, photosynthesis, polity, or percentage.</div>';
-  }
-
-  if (input && box) {
-    fetch('/assets/quiz-index.json')
-      .then((r) => r.ok ? r.json() : Promise.reject(new Error('Search index unavailable')))
-      .then((x) => { data = Array.isArray(x) ? x : []; indexLoaded = true; runSearch(); })
-      .catch(() => { indexLoaded = true; data = []; runSearch(); });
-    input.addEventListener('input', runSearch);
-    input.addEventListener('focus', runSearch);
-  }
-
-  const player = document.getElementById('quiz-player');
-  const start = document.querySelector('[data-start-quiz]');
-  if (!player || !start) return;
-  const src = player.dataset.quizSrc;
-  const qEl = player.querySelector('[data-question]');
-  const optsEl = player.querySelector('[data-options]');
-  const feedback = player.querySelector('[data-feedback]');
-  const next = player.querySelector('[data-next]');
-  const progress = player.querySelector('[data-progress]');
-  const scoreEl = player.querySelector('[data-score]');
-  const meter = player.querySelector('[data-meter]');
-  let quiz = null, order = [], idx = 0, score = 0, mistakes = [], started = 0, answered = false;
-  const shuffle = (a) => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
-  async function load() { if (quiz) return quiz; const res = await fetch(src); quiz = await res.json(); return quiz; }
-  function current() { return quiz.questions[order[idx]]; }
-  function render() { const q = current(); answered = false; feedback.hidden = true; feedback.innerHTML = ''; next.disabled = true; progress.textContent = 'Question ' + (idx + 1) + ' / ' + order.length; scoreEl.textContent = 'Score ' + score; meter.style.width = Math.round((idx / order.length) * 100) + '%'; qEl.textContent = q.question; optsEl.innerHTML = q.options.map((o, i) => '<button type="button" data-option="' + i + '"><strong>' + String.fromCharCode(65 + i) + '.</strong> ' + esc(o) + '</button>').join(''); optsEl.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.option)))); }
-  function answer(choice) { if (answered) return; answered = true; const q = current(); const buttons = [...optsEl.querySelectorAll('button')]; buttons.forEach((b, i) => { b.disabled = true; if (i === q.answer_index) b.classList.add('correct'); if (i === choice && i !== q.answer_index) b.classList.add('wrong'); }); const ok = choice === q.answer_index; if (ok) score++; else mistakes.push({ q, choice }); const correct = q.options[q.answer_index]; feedback.hidden = false; feedback.innerHTML = '<strong>' + (ok ? 'Correct!' : 'Incorrect') + '</strong>' + (ok ? '' : '<p>Correct Answer: ' + esc(correct) + '</p>') + (q.explanation ? '<p>' + esc(q.explanation) + '</p>' : ''); scoreEl.textContent = 'Score ' + score; next.disabled = false; }
-  function finish() { const seconds = Math.max(1, Math.round((Date.now() - started) / 1000)); const accuracy = Math.round((score / order.length) * 100); meter.style.width = '100%'; qEl.textContent = 'Score'; optsEl.innerHTML = '<div class="result-card"><div class="result-grid"><div><span>Score</span><strong>' + score + ' / ' + order.length + '</strong></div><div><span>Time Taken</span><strong>' + Math.floor(seconds / 60) + 'm ' + (seconds % 60) + 's</strong></div><div><span>Accuracy</span><strong>' + accuracy + '%</strong></div></div><div class="result-actions"><button type="button" data-review>Review Mistakes</button><button type="button" data-retake>Retake Quiz</button></div><div class="mistake-list" data-mistakes hidden></div></div>'; feedback.hidden = true; next.disabled = true; next.textContent = 'Done'; optsEl.querySelector('[data-retake]').addEventListener('click', begin); optsEl.querySelector('[data-review]').addEventListener('click', () => { const list = optsEl.querySelector('[data-mistakes]'); list.hidden = !list.hidden; list.innerHTML = mistakes.length ? mistakes.map((m, i) => '<article><strong>Q' + (i + 1) + '. ' + esc(m.q.question) + '</strong><p>Your answer: ' + esc(m.q.options[m.choice] || 'Not answered') + '</p><p>Correct answer: ' + esc(m.q.options[m.q.answer_index]) + '</p>' + (m.q.explanation ? '<p>' + esc(m.q.explanation) + '</p>' : '') + '</article>').join('') : '<article>No mistakes in this attempt.</article>'; }); }
-  function goNext() { if (idx >= order.length - 1) { finish(); return; } idx++; render(); }
-  async function begin() { start.disabled = true; start.textContent = 'Loading quiz...'; await load(); order = shuffle(quiz.questions.map((_, i) => i)); idx = 0; score = 0; mistakes = []; started = Date.now(); next.textContent = 'Next'; player.hidden = false; start.textContent = 'Restart Quiz'; start.disabled = false; render(); player.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-  start.addEventListener('click', begin);
-  next.addEventListener('click', goNext);
-})();`;
-  fs.writeFileSync(path.join(ROOT, 'assets', 'quiz-search.js'), js, 'utf8');
+  // The maintained player uses signed Worker rounds and owns its JS and CSS.
   fs.writeFileSync(path.join(ROOT, 'assets', 'quiz-index.json'), JSON.stringify(searchIndex, null, 2), 'utf8');
 
-  fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`, 'utf8');
-  const sitemapUrls = [...new Set([...urls, ...existingNonQuizSitemapPaths()])].filter((u) => !u.startsWith('/quiz/'));
-  fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map((u) => `  <url><loc>${htmlEscape(canonical(u))}</loc><changefreq>weekly</changefreq><priority>${u === '/' ? '1.0' : u.split('/').length > 5 ? '0.7' : '0.8'}</priority></url>`).join('\n')}\n</urlset>\n`, 'utf8');
+  // robots.txt and the section-owned sitemap blocks are maintained separately.
   updateHomeLink();
   // Add server-visible question previews and distinct MCQ landing pages after
   // canonical pages/data are written. This helper preserves manually curated
   // title/H1/description overrides; it only owns marked SEO content blocks.
   require('./build-static-seo-content.cjs');
+  require('./audit/sync-counts.cjs');
+  require('./hide-app-links.cjs');
   console.log(`Generated ${urls.length} practice pages from ${topicEntries.length} Redis topics with ${totalQuestions} questions.`);
 }
 
-main().catch((error) => {
+module.exports = {normalizeQuestion};
+if (require.main === module) main().catch((error) => {
   console.error(error);
   process.exit(1);
 });

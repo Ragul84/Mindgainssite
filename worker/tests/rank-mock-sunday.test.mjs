@@ -2,12 +2,13 @@
 // Run: node worker/tests/rank-mock-sunday.test.mjs   (needs esbuild: npx esbuild, or ESBUILD=/path/to/esbuild/lib/main.js)
 // Bundles worker/theatre.js and worker/rank-mock.js with a stub for "cloudflare:workers", then drives the
 // TheatreHall alarm (fake storage, fake sockets, fake clock) and simulates N weekly mocks with rmPick.
+import {tmpdir} from 'node:os';
 import fs from 'fs'; import path from 'path'; import { fileURLToPath, pathToFileURL } from 'url'; import { createRequire } from 'module';
 const HERE = path.dirname(fileURLToPath(import.meta.url)), WORKER = path.resolve(HERE, '..');
 const require = createRequire(import.meta.url);
 const esbuild = require(process.env.ESBUILD || 'esbuild');
 const WEEKS = +(process.env.RM_WEEKS || 13);
-const tmp = fs.mkdtempSync('/tmp/rm-sunday-');
+const tmp = fs.mkdtempSync(path.join(tmpdir(),'rm-sunday-'));
 fs.writeFileSync(tmp + '/cfw.mjs', 'export class DurableObject { constructor(ctx, env) { this.ctx = ctx; this.env = env; } }\n');
 fs.writeFileSync(tmp + '/entry.mjs', `export { TheatreHall } from ${JSON.stringify(WORKER + '/theatre.js')};\nexport * from ${JSON.stringify(WORKER + '/rank-mock.js')};\n`);
 await esbuild.build({ entryPoints: [tmp + '/entry.mjs'], bundle: true, format: 'esm', platform: 'neutral', outfile: tmp + '/b.mjs', alias: { 'cloudflare:workers': tmp + '/cfw.mjs' }, loader: { '.json': 'json' }, logLevel: 'error' });
