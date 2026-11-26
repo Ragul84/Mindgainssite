@@ -12,7 +12,7 @@
 import { CANARIES, canaryGroup } from './canaries.js';
 import { makeGame } from './game.js';
 import eligibility from './practice-eligibility.cjs';
-const {usable} = eligibility;
+const {usable, explanationOf} = eligibility;
 import { limited } from './limits.js';
 
 const ROUND_SIZE = 20;
@@ -119,7 +119,7 @@ async function check(request, env) {
   const bank = await loadBank(env, set);
   const q = bank && bank.questions[id];
   if (!q || !usable(q)) return json({ error: 'question unavailable' }, 410);
-  return json({ id, answer_index: q.answer_index, explanation: q.explanation || '' });
+  return json({ id, answer_index: q.answer_index, explanation: explanationOf(q) });
 }
 
 // Cut-Off Run: /api/game/* (see game.js)

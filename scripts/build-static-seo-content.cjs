@@ -44,7 +44,7 @@ function replaceBlock(html, start, end, content, anchor) {
 // 25 questions on the topic page; the /mcq-questions/ page shows the next 25 so the two pages are not duplicates.
 const PREVIEW_N = 25;
 function previewMarkup(item, from = 0) {
-  const preview = item.questions.slice(from, from + PREVIEW_N);
+  const preview = item.examples.slice(from, from + PREVIEW_N);
   return `<!-- MG_STATIC_PREVIEW_START -->
 <section class="mg-seo-study" aria-labelledby="mg-study-title">
   <p class="mg-seo-kicker">${esc(item.examName)} ${esc(item.subjectName)} practice</p>
@@ -57,7 +57,7 @@ function previewMarkup(item, from = 0) {
 `;
 }
 function schemaMarkup(item, from = 0, suffix = '') {
-  const questions = item.questions.slice(from, from + 10).map((q) => ({
+  const questions = item.examples.slice(from, from + 10).map((q) => ({
     '@type': 'Question', name: q.question,
     acceptedAnswer: { '@type': 'Answer', text: (q.options || [])[q.answer_index] || q.explanation || '' },
   }));
@@ -81,8 +81,8 @@ function mcqPage(item) {
     ? item.topic.replace(/^class\s*(\d+)$/i, 'Class $1') + ' ' + item.subjectName : item.topic;
   const title = `${label} MCQ Questions for ${item.examName} with Answers | MindGains`;
   const description = `Practice ${item.questions.length.toLocaleString('en-IN')} ${item.topic} MCQ questions for ${item.examName} ${item.subjectName}, with answers and explanations.`;
-  const body = previewMarkup(item, item.questions.length > PREVIEW_N ? PREVIEW_N : 0).replace('<!-- MG_STATIC_PREVIEW_START -->', '').replace('<!-- MG_STATIC_PREVIEW_END -->', '');
-  const schema = schemaMarkup(item, item.questions.length > PREVIEW_N ? PREVIEW_N : 0, 'mcq-questions/').replace('<!-- MG_LEARNING_SCHEMA_START -->', '').replace('<!-- MG_LEARNING_SCHEMA_END -->', '');
+  const body = previewMarkup(item, item.examples.length > PREVIEW_N ? PREVIEW_N : 0).replace('<!-- MG_STATIC_PREVIEW_START -->', '').replace('<!-- MG_STATIC_PREVIEW_END -->', '');
+  const schema = schemaMarkup(item, item.examples.length > PREVIEW_N ? PREVIEW_N : 0, 'mcq-questions/').replace('<!-- MG_LEARNING_SCHEMA_START -->', '').replace('<!-- MG_LEARNING_SCHEMA_END -->', '');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/quiz-hub.css">${styleMarkup()}${schema}</head><body><header class="site-nav"><a class="brand" href="/">MindGains</a><nav><a href="/quiz/">Quiz Hub</a><a href="/${item.exam}/${item.subject}/${item.topicSlug}/">Interactive quiz</a></nav></header><main><section class="topic-hero"><p class="eyebrow">${esc(item.examName)} · ${esc(item.subjectName)}</p><h1>${esc(item.topic)} MCQ Questions</h1><p>${esc(description)}</p></section>${body}<section class="app-bridge"><h2>Practise the complete set</h2><p>Take the full ${item.questions.length.toLocaleString('en-IN')}-question ${esc(item.topic)} quiz in a shuffled, interactive format.</p><a class="start" href="/${item.exam}/${item.subject}/${item.topicSlug}/">Start ${esc(item.topic)} quiz</a></section></main></body></html>`;
 }
 function updateSitemap(urls) {
@@ -168,7 +168,7 @@ for (const dataFile of readJsonFiles(DATA_ROOT)) {
   let item;
   try { item = JSON.parse(fs.readFileSync(dataFile, 'utf8')); } catch { skipped++; continue; }
   if (!Array.isArray(item.questions) || !item.questions.length) { skipped++; continue; }
-  const context = { exam, subject, topicSlug, examName: item.exam || EXAM_NAMES[exam] || humanize(exam), subjectName: item.subject || subjectName(subject), topic: item.topic || humanize(topicSlug), questions: item.questions.filter(require('../worker/practice-eligibility.cjs').usable), level: /^class\d+$/i.test(topicSlug) ? topicSlug.replace(/class/i, 'Class ') : `${EXAM_NAMES[exam] || humanize(exam)} preparation` };
+  const context = { exam, subject, topicSlug, examName: item.exam || EXAM_NAMES[exam] || humanize(exam), subjectName: item.subject || subjectName(subject), topic: item.topic || humanize(topicSlug), questions: item.questions.filter(require("../worker/practice-eligibility.cjs").usable), examples: item.questions.filter(require("../worker/practice-eligibility.cjs").exampleReady), level: /^class\d+$/i.test(topicSlug) ? topicSlug.replace(/class/i, 'Class ') : `${EXAM_NAMES[exam] || humanize(exam)} preparation` };
   if (!fs.existsSync(pageFile)) {
     if (!CLUSTER_PATHS.has(`${exam}/${subject}/${topicSlug}`)) { skipped++; continue; }
     fs.mkdirSync(path.dirname(pageFile), { recursive: true });
