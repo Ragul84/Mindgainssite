@@ -1,0 +1,130 @@
+{
+  "baseline": "8679eb9a",
+  "changed_records": 569,
+  "classified": 334,
+  "conflict_groups": {
+    "source or arithmetic verified": 21,
+    "withheld": 313
+  },
+  "conflict_records": {
+    "source or arithmetic verified": 51,
+    "withheld": 789
+  },
+  "math": {
+    "Ages": {
+      "detected": 875,
+      "incorrect key": 1,
+      "parsed": 13,
+      "unique mathematical answer": 1,
+      "unresolved options": 12
+    },
+    "Algebra": {
+      "detected": 3409,
+      "incorrect key": 49,
+      "parsed": 178,
+      "unique mathematical answer": 165,
+      "unresolved options": 13,
+      "verified": 116
+    },
+    "Average": {
+      "detected": 503
+    },
+    "Basic Physics": {
+      "detected": 364
+    },
+    "Compound Interest": {
+      "detected": 1993,
+      "parsed": 8,
+      "unique mathematical answer": 8,
+      "verified": 8
+    },
+    "HCF and LCM": {
+      "detected": 2492,
+      "incorrect key": 47,
+      "parsed": 378,
+      "unique mathematical answer": 355,
+      "unresolved options": 23,
+      "verified": 308
+    },
+    "Mensuration": {
+      "detected": 3478,
+      "incorrect key": 5,
+      "parsed": 33,
+      "unique mathematical answer": 27,
+      "unresolved options": 6,
+      "verified": 22
+    },
+    "Number Systems": {
+      "detected": 2811,
+      "incorrect key": 69,
+      "parsed": 180,
+      "unique mathematical answer": 146,
+      "unresolved options": 34,
+      "verified": 77
+    },
+    "Percentage": {
+      "detected": 6421,
+      "incorrect key": 5,
+      "parsed": 79,
+      "unique mathematical answer": 79,
+      "verified": 74
+    },
+    "Probability": {
+      "detected": 247,
+      "parsed": 3,
+      "unique mathematical answer": 3,
+      "verified": 3
+    },
+    "Profit and Loss": {
+      "detected": 8589,
+      "incorrect key": 27,
+      "parsed": 83,
+      "unique mathematical answer": 70,
+      "unresolved options": 13,
+      "verified": 43
+    },
+    "Ratio and Proportion": {
+      "detected": 5105,
+      "incorrect key": 8,
+      "parsed": 20,
+      "unique mathematical answer": 20,
+      "verified": 12
+    },
+    "Simple Interest": {
+      "detected": 3866,
+      "incorrect key": 3,
+      "parsed": 22,
+      "unique mathematical answer": 16,
+      "unresolved options": 6,
+      "verified": 13
+    },
+    "Speed, Time and Distance": {
+      "detected": 4092,
+      "incorrect key": 32,
+      "parsed": 153,
+      "unique mathematical answer": 147,
+      "unresolved options": 6,
+      "verified": 115
+    },
+    "Time and Work": {
+      "detected": 2888,
+      "incorrect key": 4,
+      "parsed": 18,
+      "unique mathematical answer": 12,
+      "unresolved options": 6,
+      "verified": 8
+    }
+  },
+  "original_interest_candidates": 46,
+  "reasoning": {
+    "rewritten and verified": 15,
+    "withheld": 410
+  },
+  "reasoning_classifications": {
+    "Contradictory explanation": 44,
+    "Genuine unfinished AI reasoning": 372,
+    "Incorrect calculation or key": 7,
+    "Requires manual verification": 2
+  },
+  "scoped_hold_signatures": 826
+}
