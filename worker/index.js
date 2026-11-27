@@ -150,12 +150,15 @@ const SEC = {
   'Referrer-Policy': 'strict-origin-when-cross-origin',
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), usb=()',
 };
+const PRODUCTION_HOSTS = new Set(['mindgains.ai', 'www.mindgains.ai']);
 const site = {
   async fetch(request, env) {
     const res = await route(request, env);
     if (res.status === 101 || res.webSocket) return res;
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SEC)) if (!out.headers.has(k)) out.headers.set(k, v);
+    // Preview / staging hosts (workers.dev version previews, custom staging domains) must never be indexed.
+    if (!PRODUCTION_HOSTS.has(new URL(request.url).hostname)) out.headers.set('x-robots-tag', 'noindex, nofollow');
     return out;
   },
 };

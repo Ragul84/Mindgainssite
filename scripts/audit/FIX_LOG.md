@@ -12,12 +12,30 @@
 | scripts/build-sitemap.cjs, scripts/hide-app-links.cjs, index.html, .assetsignore | Sitemap discovery included development art and app-only destinations. Link cleanup omitted Pro and could descend into other worktrees. | Dry run verified exclusions. Removed one remaining public Pro link. Excluded worktrees, Git pointer, workflows and audit/build artifacts from the asset package. The committed sitemap did not contain these prohibited URLs. |
 | scripts/test-cutoff-run.cjs, worker/tests/rank-mock-sunday.test.mjs | Baseline test required promotion of an app-only game. Sunday test used a nonportable temporary path. | Cut-Off Run regression passed. With the cached esbuild dependency, all 40 Sunday checks passed. |
 | scripts/audit and .github/workflows/content-integrity.yml | Source data lacked offline regression comparison. | CI runs answer checks, count validation and corpus audit. Full and single-bank audits write CSV diagnostics. Current high-priority fingerprints establish a reviewed engineering baseline only for detecting regressions. |
+| scripts/audit/verify_corrections.cjs, CORRECTION_VALIDATION.csv | Stage-2 key changes were made by the same parser that found them. | Independent exact-rational solvers re-checked all 310 earlier corrections (all verified, none rejected). Ambiguous notations are excluded. |
+| scripts/data/question-corrections.json, scripts/lib/question-corrections.cjs, build_ledger.cjs, apply_ledger.cjs | correct.cjs matched by bank + exact row and only knew the 60 stage-1 edits, so a fresh pull would undo stage 2 and every copy elsewhere. | One ledger (1,113 entries) keyed by content signature with the answer stored as option text. Applied to banks (934 rows), replayed by the generator and planned for Redis. Conflicts fail before anything is written. Rebuild is byte-identical. |
+| worker/question-policy.json, build_policy.cjs, practice-eligibility.cjs, worker/index.js, build-static-seo-content.cjs | stage2-holds.json was never enforced; stage-1 and stage-2 holds had different semantics. | Single policy (held / explanation_withheld, explicit reasons, cross-bank). Worker scoring, check explanations, worked examples and counts all use it. Holds released only when independently verified. |
+| scripts/build-public-quiz.cjs | Generator aborted on any row without answer_index (56,621 Redis rows use correct_answer, 6,660 are non-MCQ) so it could not regenerate at all; it read a different answer field from the app. | Reads correct_answer like the app, skips non-MCQ rows, records unkeyed rows in INGEST_REJECTS.csv, replays the ledger, --snapshot mode for offline regeneration. Two offline regenerations were identical with 0 wrong keys. |
+| redis_snapshot.cjs, redis_map.cjs, redis_verify.cjs, REDIS_DRIFT.json, REDIS_VERIFY.csv, REDIS_MAPPING.csv | Corrections existed only in the website snapshot. | Read-only snapshot (SCAN/LLEN/LRANGE/TYPE only). Drift and solver run over all 244,059 Redis rows; mapping by content signature. |
+| redis_migrate.cjs, app_identity.cjs, test_migrate.cjs, migration/ | No safe way to carry fixes to the app. | Plan/verify/execute/rollback with an atomic guarded LSET; app ids preserved using the app's own code; mock test on 938 real rows. Not executed against production. |
+| verify_history.cjs, key_conflicts.py, test.cjs, test-round.cjs, CI workflow | Checks were tied to stage-1 inventories. | History is checked against the ledger; conflicts must be held by the policy; Worker test covers held questions and preview noindex. CI fetches full history. |
+| worker/index.js (preview hosts) | Staging previews could be indexed. | Non-production hosts send X-Robots-Tag: noindex, nofollow. |
 
 ## Running the checks
 
 Run these from the repository root. Python and Node use their standard libraries except the optional browser smoke and the existing rank-mock test.
 
 ```text
+node scripts/audit/verify_corrections.cjs
+node scripts/audit/verify_history.cjs
+node scripts/audit/apply_ledger.cjs --check
+node scripts/audit/build_policy.cjs --check
+node scripts/audit/coverage.cjs
+node scripts/audit/redis_snapshot.cjs --env C:/mindwhite/.env --out <dir>            (read-only)
+node scripts/audit/redis_verify.cjs --snapshot <dir>/redis-snapshot.json.gz
+node scripts/audit/redis_migrate.cjs plan --snapshot <snap> --out <dir>              (offline)
+node scripts/audit/test_migrate.cjs --snapshot <snap> --manifest <dir>/manifest.json (esbuild on NODE_PATH)
+node scripts/audit/cross_platform_matrix.cjs --manifest <dir>/manifest.json
 node scripts/audit/test.cjs
 node scripts/audit/test-round.cjs
 python scripts/audit/test_math.py

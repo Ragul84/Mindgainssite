@@ -7,10 +7,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # verify_corrections / verify_history compare against audit baseline commits
+      # Ledger replay, unified policy freshness, order-independent corrections, ingest rules, worked examples, counts.
       - run: node scripts/audit/test.cjs
+      # Every prior correction independently re-verified; every changed row explained by the ledger.
+      - run: node scripts/audit/verify_corrections.cjs
+      - run: node scripts/audit/verify_history.cjs
+      - run: node scripts/audit/apply_ledger.cjs --check
+      - run: node scripts/audit/build_policy.cjs --check
       - run: node scripts/test-cutoff-run.cjs
       - run: node scripts/audit/sync-counts.cjs --check
       - run: python3 scripts/audit/test_math.py
       - run: python3 scripts/audit/run.py
-
       - run: python3 scripts/audit/key_conflicts.py
+      # Local-only (need esbuild and/or the MindWhite checkout + a Redis snapshot):
+      #   ESBUILD=<path> node scripts/audit/test-round.cjs
+      #   node --test worker/tests/rank-mock-sunday.test.mjs
+      #   node scripts/audit/test_migrate.cjs --snapshot <snap> --manifest <manifest>
+      #   node scripts/audit/cross_platform_matrix.cjs --manifest <manifest>

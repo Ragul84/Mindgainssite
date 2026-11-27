@@ -1,10 +1,13 @@
 # Release checklist
 
-- [ ] Have an educational reviewer inspect the 60 correction preimages and explanations, including the replacement options. Assign the conflicting-key inventory and reasoning-marker hits and 46 Simple Interest classification leads. Preserve official accepted answers and distinguish repeated PYQs from accidental copies.
-- [ ] Review the branch against its recorded baseline and reconcile the 13 local commits ahead of origin/main plus concurrent theatre work. Build from a clean checkout with the audit asset exclusions. Record the previous deployed Worker version and matching static asset release.
-- [ ] Run the offline checks in FIX_LOG.md and the complete validation after resolving any merge conflicts. Compare summary.json and the queue with the previous run. If regenerating pages, run the app-only link cleanup and revalidate counts and sitemap.
-- [ ] Verify the production-like build with read-only staging data and deploy only to an approved preview. Check actual quiz round/check endpoints, cache behavior, redirects, metadata, Tamil rendering and mobile interaction. Verify that internal audit output is excluded from the asset manifest.
-- [ ] Review current dependency advisories and production access policies with the service owner. This branch requires no database migration or credential rotation.
-- [ ] Obtain explicit authorization for production. Deploy the approved Worker and its matching assets together using the existing Wrangler release process.
-- [ ] After release, verify the canonical and legacy URLs, the three worked examples, eligible count, random round scoring, app-only sitemap exclusions and Search Console URL inspection. Monitor field Core Web Vitals and error rates.
-- [ ] If answers, routing or the quiz break, restore the recorded previous Worker and asset version. Verify the same learner journeys after rollback. Keep correction evidence and review records.
+Each step needs explicit approval. Details: RELEASE_READINESS.md, REDIS_MIGRATION_PLAN.md, ANDROID_COMPATIBILITY.md.
+
+- [ ] Editorial sign-off: review CORRECTION_VALIDATION.csv (310), the 12 option-text fixes, a sample of ledger entries marked `generated-from-verified-calculation`, and the hold reasons in worker/question-policy.json. Polity #318 stays held until its option legend is recovered.
+- [ ] Merge `fix/content-integrity` from a clean checkout (main has unrelated uncommitted theatre work). `git pull` first. After any page generator run `node scripts/hide-app-links.cjs`. Do NOT run a full Redis regeneration in this release (it rewrites ~1,000 files because of upstream drift).
+- [ ] Run the checks in FIX_LOG.md; all must pass. Record the currently deployed Worker version id.
+- [ ] Staging: `npx wrangler versions upload`; preview hosts return `X-Robots-Tag: noindex, nofollow`. Verify the three reported Simple Interest questions, a signed round + check, a held question never appearing, Tamil pages, 390 px layout, canonicals still `https://mindgains.ai/...`, sitemap unchanged.
+- [ ] Production website: `npx wrangler deploy`. Then check canonical + legacy URLs, the worked examples, the hub count, and Search Console URL inspection.
+- [ ] Redis: fresh read-only snapshot → `redis_migrate.cjs plan` → compare with REDIS_MIGRATION_PLAN.md → one-row canary (execute, verify, rollback, execute) → full run → verify → `redis_verify.cjs` shows 0 INCORRECT_KEY → `cross_platform_matrix.cjs` passes.
+- [ ] Android: build with utils/questionServability.ts + redisService.ts change, test on a device (Quiz Hub, Quick Sprint, Daily Mission, mock, Gyan Clash), release. Consider a minimum-version gate in the same release.
+- [ ] Security: create a read-only Upstash token + a scoped writer for `daily:current_affairs:*`; after the app release has rolled out, rotate the full-access credential (SECURITY_FINDINGS.md).
+- [ ] Rollback: website → previous Worker version + assets; Redis → `redis_migrate.cjs rollback` with the same manifest; app → previous store build. Keep the manifest, logs and backups in C:\mindgains-backups.

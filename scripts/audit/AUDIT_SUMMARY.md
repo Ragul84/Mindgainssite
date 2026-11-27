@@ -1,5 +1,23 @@
 # MindGains content and website audit
 
+## Stage 3 update (27 Nov 2026) — cross-platform remediation
+
+This supersedes the counts below where they differ. Full detail: RELEASE_READINESS.md.
+
+- All 310 earlier corrections (Codex 60 + 250) re-verified with independent solvers: 310 verified, 0 rejected.
+- One verified-correction ledger (1,113 entries, content-signature keyed) now drives the website banks, the
+  generator and a planned Redis migration. 1,149 website keys changed since baseline, 0 solvable wrong keys remain.
+- One publication policy (worker/question-policy.json): 1,403 signatures held, 1,828 website occurrences;
+  229 previously held conflict records restored after independent verification; reasoning-marker rows stay held.
+- The app reads Redis directly, so website fixes never reached it. A read-only snapshot showed the three
+  originally reported errors still live in the app, plus 256 solvable wrong keys overall. The dry-run migration
+  fixes 1,084 Redis rows and marks 1,312 held rows in place, without changing list order, length or app ids.
+- Held questions cannot be hidden from installed apps; a local app gate is written and tested, and needs a release.
+- CRITICAL: the app bundle carries the full-access Redis token (SECURITY_FINDINGS.md).
+- Nothing was pushed, deployed or written to Redis/Supabase.
+
+## Stage 1 report (26 Nov 2026)
+
 **Release decision — hold broad SEO expansion.** On 26 November 2026, the public legacy Simple Interest URL followed one redirect to the canonical page with HTTP 200. Its published examples included three incorrect answers. All three, five copies of the reported errors in other exam banks, and 52 additional arithmetic defects are corrected in this branch. Production still requires a separately approved release.
 
 ## Scope and sources

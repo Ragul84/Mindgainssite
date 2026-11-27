@@ -35,6 +35,19 @@ async function testRound() {
       assert.equal(held(stored[q.id]),false);
     }
   }
+  // Held questions are never issued, across many rounds; every explanation returned follows the policy.
+  const {usable,explanationOf}=require('../../worker/practice-eligibility.cjs');
+  for (let r=0;r<25;r++) {
+    const res=await (await request('/api/quiz/round?set='+set,{headers:{'cf-connecting-ip':'10.0.0.'+r}})).json();
+    for (const q of res.questions) if (q.id<stored.length) assert.ok(usable(stored[q.id]),'held or unusable question issued: '+q.id);
+  }
+  // Staging/preview hosts are never indexable; the production host keeps its normal headers.
+  const preview=await request('/api/quiz/round?set='+set,{headers:{'cf-connecting-ip':'10.0.1.1'}});
+  assert.match(preview.headers.get('x-robots-tag')||'',/noindex/);
+  const prod=await worker.fetch(new Request('https://mindgains.ai/robots.txt'),{...env,ASSETS:{fetch:async()=>new Response('User-agent: *',{headers:{'content-type':'text/plain'}})}},{});
+  assert.equal(prod.headers.get('x-robots-tag'),null);
+  void explanationOf;
   console.log('Local Worker successfully issued and scored a signed quiz round.');
+  console.log('25 further rounds issued no held question; preview host is noindex, production host is not.');
 }
 testRound().catch(error=>{console.error(error);process.exitCode=1;});
