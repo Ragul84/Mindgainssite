@@ -1,0 +1,3251 @@
+{
+ "summary": {
+  "snapshot_taken_at": "2026-11-26T20:13:51.929Z",
+  "redis_list_keys": 539,
+  "redis_rows": 244059,
+  "keys_mapping_to_website_banks": 365,
+  "app_vs_web_answer_field_disagreements": 0,
+  "drift_totals": {
+   "banks": 323,
+   "static_rows": 169706,
+   "same_position": 55786,
+   "moved": 69532,
+   "static_not_in_redis": 42736,
+   "banks_without_single_key": 5
+  },
+  "mapping_tally": {
+   "correction:NOT_IN_REDIS": 125,
+   "correction:MAPPED_MULTI_COPY": 129,
+   "correction:MAPPED_UNIQUE": 138,
+   "correction-original-options:MAPPED_MULTI_COPY": 27,
+   "correction-original-options:NOT_IN_REDIS": 5,
+   "correction-original-options:MAPPED_UNIQUE": 2,
+   "policy:held:NOT_IN_REDIS": 136,
+   "policy:held:MAPPED_UNIQUE": 416,
+   "policy:held:MAPPED_MULTI_COPY": 701
+  }
+ },
+ "answer_field_disagreements": [],
+ "per_bank": {
+  "ncert/biology/class11": {
+   "static_rows": 420,
+   "redis_keys": [
+    "quiz:subject:biology:ncert:class11"
+   ],
+   "redis_rows": 421,
+   "same_position": 0,
+   "moved": 417,
+   "static_not_in_redis": 3
+  },
+  "ncert/biology/class12": {
+   "static_rows": 380,
+   "redis_keys": [
+    "quiz:subject:biology:ncert:class12"
+   ],
+   "redis_rows": 379,
+   "same_position": 29,
+   "moved": 345,
+   "static_not_in_redis": 6
+  },
+  "ncert/chemistry/class11": {
+   "static_rows": 887,
+   "redis_keys": [
+    "quiz:subject:chemistry:ncert:class11"
+   ],
+   "redis_rows": 887,
+   "same_position": 126,
+   "moved": 0,
+   "static_not_in_redis": 761
+  },
+  "ncert/chemistry/class12": {
+   "static_rows": 1084,
+   "redis_keys": [
+    "quiz:subject:chemistry:ncert:class12"
+   ],
+   "redis_rows": 1083,
+   "same_position": 163,
+   "moved": 315,
+   "static_not_in_redis": 606
+  },
+  "ncert/economics/class10": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:ncert:class10"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/economics/class11": {
+   "static_rows": 337,
+   "redis_keys": [
+    "quiz:subject:economics:ncert:class11"
+   ],
+   "redis_rows": 400,
+   "same_position": 9,
+   "moved": 328,
+   "static_not_in_redis": 0
+  },
+  "ncert/economics/class12": {
+   "static_rows": 330,
+   "redis_keys": [
+    "quiz:subject:economics:ncert:class12"
+   ],
+   "redis_rows": 400,
+   "same_position": 6,
+   "moved": 324,
+   "static_not_in_redis": 0
+  },
+  "ncert/economics/class9": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:ncert:class9"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/english/class10": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:english:ncert:class10"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/english/class6": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:english:ncert:class6"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/english/class7": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:english:ncert:class7"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/english/class8": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:english:ncert:class8"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/english/class9": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:english:ncert:class9"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/geography/class10": {
+   "static_rows": 305,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class10"
+   ],
+   "redis_rows": 350,
+   "same_position": 160,
+   "moved": 144,
+   "static_not_in_redis": 1
+  },
+  "ncert/geography/class11": {
+   "static_rows": 392,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class11"
+   ],
+   "redis_rows": 500,
+   "same_position": 3,
+   "moved": 379,
+   "static_not_in_redis": 10
+  },
+  "ncert/geography/class12": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class12"
+   ],
+   "redis_rows": 500,
+   "same_position": 8,
+   "moved": 390,
+   "static_not_in_redis": 2
+  },
+  "ncert/geography/class6": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class6"
+   ],
+   "redis_rows": 300,
+   "same_position": 298,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "ncert/geography/class7": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class7"
+   ],
+   "redis_rows": 300,
+   "same_position": 299,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "ncert/geography/class8": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class8"
+   ],
+   "redis_rows": 300,
+   "same_position": 299,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "ncert/geography/class9": {
+   "static_rows": 311,
+   "redis_keys": [
+    "quiz:subject:geography:ncert:class9"
+   ],
+   "redis_rows": 350,
+   "same_position": 173,
+   "moved": 136,
+   "static_not_in_redis": 2
+  },
+  "ncert/history/class10": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class10"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/history/class11": {
+   "static_rows": 455,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class11"
+   ],
+   "redis_rows": 577,
+   "same_position": 4,
+   "moved": 447,
+   "static_not_in_redis": 4
+  },
+  "ncert/history/class12": {
+   "static_rows": 466,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class12"
+   ],
+   "redis_rows": 585,
+   "same_position": 7,
+   "moved": 454,
+   "static_not_in_redis": 5
+  },
+  "ncert/history/class6": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class6"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/history/class7": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class7"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/history/class8": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class8"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/history/class9": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:ncert:class9"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/maths/class10": {
+   "static_rows": 1197,
+   "redis_keys": [
+    "quiz:subject:maths:ncert:class10"
+   ],
+   "redis_rows": 1189,
+   "same_position": 264,
+   "moved": 918,
+   "static_not_in_redis": 15
+  },
+  "ncert/maths/class6": {
+   "static_rows": 1060,
+   "redis_keys": [
+    "quiz:subject:maths:ncert:class6"
+   ],
+   "redis_rows": 1060,
+   "same_position": 1058,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "ncert/maths/class7": {
+   "static_rows": 1059,
+   "redis_keys": [
+    "quiz:subject:maths:ncert:class7"
+   ],
+   "redis_rows": 1059,
+   "same_position": 1058,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "ncert/maths/class8": {
+   "static_rows": 1069,
+   "redis_keys": [
+    "quiz:subject:maths:ncert:class8"
+   ],
+   "redis_rows": 1063,
+   "same_position": 46,
+   "moved": 1008,
+   "static_not_in_redis": 15
+  },
+  "ncert/maths/class9": {
+   "static_rows": 1064,
+   "redis_keys": [
+    "quiz:subject:maths:ncert:class9"
+   ],
+   "redis_rows": 1062,
+   "same_position": 345,
+   "moved": 713,
+   "static_not_in_redis": 6
+  },
+  "ncert/physics/class11": {
+   "static_rows": 1057,
+   "redis_keys": [
+    "quiz:subject:physics:ncert:class11"
+   ],
+   "redis_rows": 1057,
+   "same_position": 116,
+   "moved": 0,
+   "static_not_in_redis": 941
+  },
+  "ncert/physics/class12": {
+   "static_rows": 933,
+   "redis_keys": [
+    "quiz:subject:physics:ncert:class12"
+   ],
+   "redis_rows": 933,
+   "same_position": 917,
+   "moved": 0,
+   "static_not_in_redis": 16
+  },
+  "ncert/polity/class10": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class10"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/polity/class11": {
+   "static_rows": 410,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class11"
+   ],
+   "redis_rows": 494,
+   "same_position": 6,
+   "moved": 402,
+   "static_not_in_redis": 2
+  },
+  "ncert/polity/class12": {
+   "static_rows": 390,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class12"
+   ],
+   "redis_rows": 493,
+   "same_position": 13,
+   "moved": 373,
+   "static_not_in_redis": 4
+  },
+  "ncert/polity/class6": {
+   "static_rows": 335,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class6"
+   ],
+   "redis_rows": 335,
+   "same_position": 335,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/polity/class7": {
+   "static_rows": 299,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class7"
+   ],
+   "redis_rows": 300,
+   "same_position": 17,
+   "moved": 277,
+   "static_not_in_redis": 5
+  },
+  "ncert/polity/class8": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class8"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/polity/class9": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:ncert:class9"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ncert/science/class10": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:science:ncert:class10"
+   ],
+   "redis_rows": 300,
+   "same_position": 295,
+   "moved": 0,
+   "static_not_in_redis": 5
+  },
+  "ncert/science/class6": {
+   "static_rows": 359,
+   "redis_keys": [
+    "quiz:subject:science:ncert:class6"
+   ],
+   "redis_rows": 359,
+   "same_position": 355,
+   "moved": 0,
+   "static_not_in_redis": 4
+  },
+  "ncert/science/class7": {
+   "static_rows": 358,
+   "redis_keys": [
+    "quiz:subject:science:ncert:class7"
+   ],
+   "redis_rows": 358,
+   "same_position": 353,
+   "moved": 0,
+   "static_not_in_redis": 5
+  },
+  "ncert/science/class8": {
+   "static_rows": 284,
+   "redis_keys": [
+    "quiz:subject:science:ncert:class8"
+   ],
+   "redis_rows": 300,
+   "same_position": 226,
+   "moved": 55,
+   "static_not_in_redis": 3
+  },
+  "ncert/science/class9": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:science:ncert:class9"
+   ],
+   "redis_rows": 300,
+   "same_position": 297,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "ncert/social-science/class10": {
+   "static_rows": 321,
+   "redis_keys": [
+    "quiz:subject:social_science:ncert:class10"
+   ],
+   "redis_rows": 400,
+   "same_position": 5,
+   "moved": 315,
+   "static_not_in_redis": 1
+  },
+  "ncert/social-science/class6": {
+   "static_rows": 242,
+   "redis_keys": [
+    "quiz:subject:social_science:ncert:class6"
+   ],
+   "redis_rows": 300,
+   "same_position": 16,
+   "moved": 226,
+   "static_not_in_redis": 0
+  },
+  "ncert/social-science/class7": {
+   "static_rows": 249,
+   "redis_keys": [
+    "quiz:subject:social_science:ncert:class7"
+   ],
+   "redis_rows": 300,
+   "same_position": 15,
+   "moved": 234,
+   "static_not_in_redis": 0
+  },
+  "ncert/social-science/class8": {
+   "static_rows": 291,
+   "redis_keys": [
+    "quiz:subject:social_science:ncert:class8"
+   ],
+   "redis_rows": 350,
+   "same_position": 15,
+   "moved": 276,
+   "static_not_in_redis": 0
+  },
+  "ncert/social-science/class9": {
+   "static_rows": 287,
+   "redis_keys": [
+    "quiz:subject:social_science:ncert:class9"
+   ],
+   "redis_rows": 350,
+   "same_position": 8,
+   "moved": 278,
+   "static_not_in_redis": 1
+  },
+  "rrb/general-aware/current-affairs": {
+   "static_rows": 5,
+   "redis_keys": [
+    "quiz:subject:general-aware:rrb:current-affairs"
+   ],
+   "redis_rows": 5,
+   "same_position": 5,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/general-aware/sports-awards": {
+   "static_rows": 3,
+   "redis_keys": [
+    "quiz:subject:general-aware:rrb:sports-awards"
+   ],
+   "redis_rows": 3,
+   "same_position": 3,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/maths/algebra": {
+   "static_rows": 2039,
+   "redis_keys": [
+    "quiz:subject:maths:rrb:algebra"
+   ],
+   "redis_rows": 2037,
+   "same_position": 1045,
+   "moved": 987,
+   "static_not_in_redis": 7
+  },
+  "rrb/maths/arithmetic": {
+   "static_rows": 1645,
+   "redis_keys": [
+    "quiz:subject:maths:rrb:arithmetic"
+   ],
+   "redis_rows": 1639,
+   "same_position": 30,
+   "moved": 1583,
+   "static_not_in_redis": 32
+  },
+  "rrb/maths/geometry": {
+   "static_rows": 1864,
+   "redis_keys": [
+    "quiz:subject:maths:rrb:geometry"
+   ],
+   "redis_rows": 1853,
+   "same_position": 807,
+   "moved": 1044,
+   "static_not_in_redis": 13
+  },
+  "rrb/maths/number-system": {
+   "static_rows": 3093,
+   "redis_keys": [
+    "quiz:subject:maths:rrb:number-system"
+   ],
+   "redis_rows": 3068,
+   "same_position": 180,
+   "moved": 2730,
+   "static_not_in_redis": 183
+  },
+  "rrb/maths/statistics": {
+   "static_rows": 3,
+   "redis_keys": [
+    "quiz:subject:maths:rrb:statistics"
+   ],
+   "redis_rows": 3,
+   "same_position": 3,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/maths/time-work": {
+   "static_rows": 1893,
+   "redis_keys": [
+    "quiz:subject:maths:rrb:time-work"
+   ],
+   "redis_rows": 1884,
+   "same_position": 366,
+   "moved": 1518,
+   "static_not_in_redis": 9
+  },
+  "rrb/polity/polity": {
+   "static_rows": 25,
+   "redis_keys": [
+    "quiz:subject:polity:rrb:polity"
+   ],
+   "redis_rows": 25,
+   "same_position": 21,
+   "moved": 0,
+   "static_not_in_redis": 4
+  },
+  "rrb/reasoning/coding": {
+   "static_rows": 109,
+   "redis_keys": [
+    "quiz:subject:reasoning:rrb:coding"
+   ],
+   "redis_rows": 88,
+   "same_position": 10,
+   "moved": 78,
+   "static_not_in_redis": 21
+  },
+  "rrb/reasoning/direction": {
+   "static_rows": 2,
+   "redis_keys": [
+    "quiz:subject:reasoning:rrb:direction"
+   ],
+   "redis_rows": 2,
+   "same_position": 2,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/reasoning/series": {
+   "static_rows": 40,
+   "redis_keys": [
+    "quiz:subject:reasoning:rrb:series"
+   ],
+   "redis_rows": 40,
+   "same_position": 40,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/science/biology": {
+   "static_rows": 8,
+   "redis_keys": [
+    "quiz:subject:science:rrb:biology"
+   ],
+   "redis_rows": 8,
+   "same_position": 8,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/science/chemistry": {
+   "static_rows": 6,
+   "redis_keys": [
+    "quiz:subject:science:rrb:chemistry"
+   ],
+   "redis_rows": 6,
+   "same_position": 6,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "rrb/science/physics": {
+   "static_rows": 19,
+   "redis_keys": [
+    "quiz:subject:science:rrb:physics"
+   ],
+   "redis_rows": 19,
+   "same_position": 19,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "samacheer/biology/class11": {
+   "static_rows": 1063,
+   "redis_keys": [
+    "quiz:subject:biology:samacheer:class11"
+   ],
+   "redis_rows": 1835,
+   "same_position": 22,
+   "moved": 667,
+   "static_not_in_redis": 374
+  },
+  "samacheer/biology/class12": {
+   "static_rows": 997,
+   "redis_keys": [
+    "quiz:subject:biology:samacheer:class12"
+   ],
+   "redis_rows": 2108,
+   "same_position": 0,
+   "moved": 582,
+   "static_not_in_redis": 415
+  },
+  "samacheer/chemistry/class11": {
+   "static_rows": 508,
+   "redis_keys": [
+    "quiz:subject:chemistry:samacheer:class11"
+   ],
+   "redis_rows": 1406,
+   "same_position": 0,
+   "moved": 12,
+   "static_not_in_redis": 496
+  },
+  "samacheer/chemistry/class12": {
+   "static_rows": 604,
+   "redis_keys": [
+    "quiz:subject:chemistry:samacheer:class12"
+   ],
+   "redis_rows": 1563,
+   "same_position": 5,
+   "moved": 199,
+   "static_not_in_redis": 400
+  },
+  "samacheer/computer/class10": {
+   "static_rows": 254,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class10"
+   ],
+   "redis_rows": 321,
+   "same_position": 39,
+   "moved": 186,
+   "static_not_in_redis": 29
+  },
+  "samacheer/computer/class11": {
+   "static_rows": 506,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class11"
+   ],
+   "redis_rows": 1200,
+   "same_position": 22,
+   "moved": 437,
+   "static_not_in_redis": 47
+  },
+  "samacheer/computer/class12": {
+   "static_rows": 332,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class12"
+   ],
+   "redis_rows": 1057,
+   "same_position": 0,
+   "moved": 304,
+   "static_not_in_redis": 28
+  },
+  "samacheer/computer/class6": {
+   "static_rows": 134,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class6"
+   ],
+   "redis_rows": 188,
+   "same_position": 4,
+   "moved": 114,
+   "static_not_in_redis": 16
+  },
+  "samacheer/computer/class7": {
+   "static_rows": 193,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class7"
+   ],
+   "redis_rows": 253,
+   "same_position": 20,
+   "moved": 147,
+   "static_not_in_redis": 26
+  },
+  "samacheer/computer/class8": {
+   "static_rows": 194,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class8"
+   ],
+   "redis_rows": 243,
+   "same_position": 60,
+   "moved": 116,
+   "static_not_in_redis": 18
+  },
+  "samacheer/computer/class9": {
+   "static_rows": 231,
+   "redis_keys": [
+    "quiz:subject:computer:samacheer:class9"
+   ],
+   "redis_rows": 281,
+   "same_position": 56,
+   "moved": 157,
+   "static_not_in_redis": 18
+  },
+  "samacheer/economics/class11": {
+   "static_rows": 473,
+   "redis_keys": [
+    "quiz:subject:economics:samacheer:class11"
+   ],
+   "redis_rows": 891,
+   "same_position": 16,
+   "moved": 427,
+   "static_not_in_redis": 30
+  },
+  "samacheer/economics/class12": {
+   "static_rows": 431,
+   "redis_keys": [
+    "quiz:subject:economics:samacheer:class12"
+   ],
+   "redis_rows": 924,
+   "same_position": 0,
+   "moved": 406,
+   "static_not_in_redis": 25
+  },
+  "samacheer/english/class10": {
+   "static_rows": 913,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class10"
+   ],
+   "redis_rows": 1628,
+   "same_position": 313,
+   "moved": 584,
+   "static_not_in_redis": 16
+  },
+  "samacheer/english/class11": {
+   "static_rows": 792,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class11"
+   ],
+   "redis_rows": 1228,
+   "same_position": 45,
+   "moved": 747,
+   "static_not_in_redis": 0
+  },
+  "samacheer/english/class12": {
+   "static_rows": 823,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class12"
+   ],
+   "redis_rows": 1438,
+   "same_position": 308,
+   "moved": 512,
+   "static_not_in_redis": 3
+  },
+  "samacheer/english/class6": {
+   "static_rows": 878,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class6"
+   ],
+   "redis_rows": 1308,
+   "same_position": 54,
+   "moved": 822,
+   "static_not_in_redis": 2
+  },
+  "samacheer/english/class7": {
+   "static_rows": 877,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class7"
+   ],
+   "redis_rows": 1312,
+   "same_position": 85,
+   "moved": 792,
+   "static_not_in_redis": 0
+  },
+  "samacheer/english/class8": {
+   "static_rows": 835,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class8"
+   ],
+   "redis_rows": 1500,
+   "same_position": 229,
+   "moved": 602,
+   "static_not_in_redis": 4
+  },
+  "samacheer/english/class9": {
+   "static_rows": 837,
+   "redis_keys": [
+    "quiz:subject:english:samacheer:class9"
+   ],
+   "redis_rows": 1483,
+   "same_position": 202,
+   "moved": 633,
+   "static_not_in_redis": 2
+  },
+  "samacheer/geography/class10": {
+   "static_rows": 215,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class10"
+   ],
+   "redis_rows": 466,
+   "same_position": 39,
+   "moved": 162,
+   "static_not_in_redis": 14
+  },
+  "samacheer/geography/class11": {
+   "static_rows": 258,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class11"
+   ],
+   "redis_rows": 400,
+   "same_position": 17,
+   "moved": 210,
+   "static_not_in_redis": 31
+  },
+  "samacheer/geography/class12": {
+   "static_rows": 459,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class12"
+   ],
+   "redis_rows": 571,
+   "same_position": 3,
+   "moved": 423,
+   "static_not_in_redis": 33
+  },
+  "samacheer/geography/class6": {
+   "static_rows": 157,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class6"
+   ],
+   "redis_rows": 378,
+   "same_position": 1,
+   "moved": 146,
+   "static_not_in_redis": 10
+  },
+  "samacheer/geography/class7": {
+   "static_rows": 218,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class7"
+   ],
+   "redis_rows": 503,
+   "same_position": 27,
+   "moved": 160,
+   "static_not_in_redis": 31
+  },
+  "samacheer/geography/class8": {
+   "static_rows": 255,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class8"
+   ],
+   "redis_rows": 582,
+   "same_position": 21,
+   "moved": 208,
+   "static_not_in_redis": 26
+  },
+  "samacheer/geography/class9": {
+   "static_rows": 260,
+   "redis_keys": [
+    "quiz:subject:geography:samacheer:class9"
+   ],
+   "redis_rows": 522,
+   "same_position": 29,
+   "moved": 200,
+   "static_not_in_redis": 31
+  },
+  "samacheer/history/class10": {
+   "static_rows": 523,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class10"
+   ],
+   "redis_rows": 790,
+   "same_position": 9,
+   "moved": 483,
+   "static_not_in_redis": 31
+  },
+  "samacheer/history/class11": {
+   "static_rows": 361,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class11"
+   ],
+   "redis_rows": 635,
+   "same_position": 41,
+   "moved": 286,
+   "static_not_in_redis": 34
+  },
+  "samacheer/history/class12": {
+   "static_rows": 540,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class12"
+   ],
+   "redis_rows": 656,
+   "same_position": 31,
+   "moved": 470,
+   "static_not_in_redis": 39
+  },
+  "samacheer/history/class6": {
+   "static_rows": 365,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class6"
+   ],
+   "redis_rows": 1015,
+   "same_position": 0,
+   "moved": 347,
+   "static_not_in_redis": 18
+  },
+  "samacheer/history/class7": {
+   "static_rows": 375,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class7"
+   ],
+   "redis_rows": 931,
+   "same_position": 1,
+   "moved": 355,
+   "static_not_in_redis": 19
+  },
+  "samacheer/history/class8": {
+   "static_rows": 429,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class8"
+   ],
+   "redis_rows": 870,
+   "same_position": 8,
+   "moved": 404,
+   "static_not_in_redis": 17
+  },
+  "samacheer/history/class9": {
+   "static_rows": 561,
+   "redis_keys": [
+    "quiz:subject:history:samacheer:class9"
+   ],
+   "redis_rows": 1000,
+   "same_position": 2,
+   "moved": 517,
+   "static_not_in_redis": 42
+  },
+  "samacheer/maths/class10": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class10"
+   ],
+   "redis_rows": 1200,
+   "same_position": 268,
+   "moved": 23,
+   "static_not_in_redis": 9
+  },
+  "samacheer/maths/class11": {
+   "static_rows": 407,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class11"
+   ],
+   "redis_rows": 2672,
+   "same_position": 112,
+   "moved": 286,
+   "static_not_in_redis": 9
+  },
+  "samacheer/maths/class12": {
+   "static_rows": 410,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class12"
+   ],
+   "redis_rows": 2372,
+   "same_position": 129,
+   "moved": 262,
+   "static_not_in_redis": 19
+  },
+  "samacheer/maths/class6": {
+   "static_rows": 494,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class6"
+   ],
+   "redis_rows": 1437,
+   "same_position": 153,
+   "moved": 341,
+   "static_not_in_redis": 0
+  },
+  "samacheer/maths/class7": {
+   "static_rows": 517,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class7"
+   ],
+   "redis_rows": 1734,
+   "same_position": 149,
+   "moved": 366,
+   "static_not_in_redis": 2
+  },
+  "samacheer/maths/class8": {
+   "static_rows": 504,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class8"
+   ],
+   "redis_rows": 1358,
+   "same_position": 57,
+   "moved": 423,
+   "static_not_in_redis": 24
+  },
+  "samacheer/maths/class9": {
+   "static_rows": 368,
+   "redis_keys": [
+    "quiz:subject:maths:samacheer:class9"
+   ],
+   "redis_rows": 1267,
+   "same_position": 207,
+   "moved": 157,
+   "static_not_in_redis": 4
+  },
+  "samacheer/physics/class11": {
+   "static_rows": 359,
+   "redis_keys": [
+    "quiz:subject:physics:samacheer:class11"
+   ],
+   "redis_rows": 1030,
+   "same_position": 4,
+   "moved": 279,
+   "static_not_in_redis": 76
+  },
+  "samacheer/physics/class12": {
+   "static_rows": 392,
+   "redis_keys": [
+    "quiz:subject:physics:samacheer:class12"
+   ],
+   "redis_rows": 1053,
+   "same_position": 4,
+   "moved": 322,
+   "static_not_in_redis": 66
+  },
+  "samacheer/polity/class10": {
+   "static_rows": 204,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class10"
+   ],
+   "redis_rows": 358,
+   "same_position": 34,
+   "moved": 154,
+   "static_not_in_redis": 16
+  },
+  "samacheer/polity/class11": {
+   "static_rows": 222,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class11"
+   ],
+   "redis_rows": 238,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 222
+  },
+  "samacheer/polity/class12": {
+   "static_rows": 341,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class12"
+   ],
+   "redis_rows": 399,
+   "same_position": 43,
+   "moved": 273,
+   "static_not_in_redis": 25
+  },
+  "samacheer/polity/class6": {
+   "static_rows": 89,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class6"
+   ],
+   "redis_rows": 245,
+   "same_position": 0,
+   "moved": 81,
+   "static_not_in_redis": 8
+  },
+  "samacheer/polity/class7": {
+   "static_rows": 109,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class7"
+   ],
+   "redis_rows": 235,
+   "same_position": 13,
+   "moved": 93,
+   "static_not_in_redis": 3
+  },
+  "samacheer/polity/class8": {
+   "static_rows": 178,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class8"
+   ],
+   "redis_rows": 369,
+   "same_position": 26,
+   "moved": 142,
+   "static_not_in_redis": 10
+  },
+  "samacheer/polity/class9": {
+   "static_rows": 140,
+   "redis_keys": [
+    "quiz:subject:polity:samacheer:class9"
+   ],
+   "redis_rows": 246,
+   "same_position": 15,
+   "moved": 118,
+   "static_not_in_redis": 7
+  },
+  "samacheer/science/class10": {
+   "static_rows": 520,
+   "redis_keys": [
+    "quiz:subject:science:samacheer:class10"
+   ],
+   "redis_rows": 1255,
+   "same_position": 211,
+   "moved": 253,
+   "static_not_in_redis": 56
+  },
+  "samacheer/science/class6": {
+   "static_rows": 452,
+   "redis_keys": [
+    "quiz:subject:science:samacheer:class6"
+   ],
+   "redis_rows": 1069,
+   "same_position": 0,
+   "moved": 440,
+   "static_not_in_redis": 12
+  },
+  "samacheer/science/class7": {
+   "static_rows": 589,
+   "redis_keys": [
+    "quiz:subject:science:samacheer:class7"
+   ],
+   "redis_rows": 1218,
+   "same_position": 372,
+   "moved": 207,
+   "static_not_in_redis": 10
+  },
+  "samacheer/science/class8": {
+   "static_rows": 531,
+   "redis_keys": [
+    "quiz:subject:science:samacheer:class8"
+   ],
+   "redis_rows": 1204,
+   "same_position": 284,
+   "moved": 236,
+   "static_not_in_redis": 11
+  },
+  "samacheer/science/class9": {
+   "static_rows": 595,
+   "redis_keys": [
+    "quiz:subject:science:samacheer:class9"
+   ],
+   "redis_rows": 1212,
+   "same_position": 180,
+   "moved": 193,
+   "static_not_in_redis": 222
+  },
+  "samacheer/social-science/class10": {
+   "static_rows": 89,
+   "redis_keys": [
+    "quiz:subject:social_science:samacheer:class10"
+   ],
+   "redis_rows": 88,
+   "same_position": 65,
+   "moved": 20,
+   "static_not_in_redis": 4
+  },
+  "samacheer/social-science/class6": {
+   "static_rows": 138,
+   "redis_keys": [
+    "quiz:subject:social_science:samacheer:class6"
+   ],
+   "redis_rows": 138,
+   "same_position": 138,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "samacheer/social-science/class7": {
+   "static_rows": 131,
+   "redis_keys": [
+    "quiz:subject:social_science:samacheer:class7"
+   ],
+   "redis_rows": 130,
+   "same_position": 94,
+   "moved": 36,
+   "static_not_in_redis": 1
+  },
+  "samacheer/social-science/class8": {
+   "static_rows": 174,
+   "redis_keys": [
+    "quiz:subject:social_science:samacheer:class8"
+   ],
+   "redis_rows": 174,
+   "same_position": 173,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "samacheer/social-science/class9": {
+   "static_rows": 7,
+   "redis_keys": [
+    "quiz:subject:social_science:samacheer:class9"
+   ],
+   "redis_rows": 7,
+   "same_position": 7,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "samacheer/tamil/class10": {
+   "static_rows": 492,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class10"
+   ],
+   "redis_rows": 1200,
+   "same_position": 50,
+   "moved": 430,
+   "static_not_in_redis": 12
+  },
+  "samacheer/tamil/class11": {
+   "static_rows": 161,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class11"
+   ],
+   "redis_rows": 363,
+   "same_position": 9,
+   "moved": 141,
+   "static_not_in_redis": 11
+  },
+  "samacheer/tamil/class12": {
+   "static_rows": 189,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class12"
+   ],
+   "redis_rows": 772,
+   "same_position": 0,
+   "moved": 171,
+   "static_not_in_redis": 18
+  },
+  "samacheer/tamil/class6": {
+   "static_rows": 652,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class6"
+   ],
+   "redis_rows": 838,
+   "same_position": 350,
+   "moved": 295,
+   "static_not_in_redis": 7
+  },
+  "samacheer/tamil/class7": {
+   "static_rows": 618,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class7"
+   ],
+   "redis_rows": 1021,
+   "same_position": 445,
+   "moved": 156,
+   "static_not_in_redis": 17
+  },
+  "samacheer/tamil/class8": {
+   "static_rows": 615,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class8"
+   ],
+   "redis_rows": 856,
+   "same_position": 163,
+   "moved": 443,
+   "static_not_in_redis": 9
+  },
+  "samacheer/tamil/class9": {
+   "static_rows": 620,
+   "redis_keys": [
+    "quiz:subject:tamil:samacheer:class9"
+   ],
+   "redis_rows": 871,
+   "same_position": 6,
+   "moved": 602,
+   "static_not_in_redis": 12
+  },
+  "ssc/economy/banking": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:economy:ssc:banking"
+   ],
+   "redis_rows": 400,
+   "same_position": 347,
+   "moved": 0,
+   "static_not_in_redis": 53
+  },
+  "ssc/economy/economy": {
+   "static_rows": 410,
+   "redis_keys": [
+    "quiz:subject:economy:ssc:economy"
+   ],
+   "redis_rows": 410,
+   "same_position": 248,
+   "moved": 0,
+   "static_not_in_redis": 162
+  },
+  "ssc/english/comprehension": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:english:ssc:comprehension"
+   ],
+   "redis_rows": 400,
+   "same_position": 396,
+   "moved": 0,
+   "static_not_in_redis": 4
+  },
+  "ssc/english/grammar": {
+   "static_rows": 1679,
+   "redis_keys": [
+    "quiz:subject:english:ssc:grammar"
+   ],
+   "redis_rows": 479,
+   "same_position": 121,
+   "moved": 357,
+   "static_not_in_redis": 1201
+  },
+  "ssc/english/vocabulary": {
+   "static_rows": 923,
+   "redis_keys": [
+    "quiz:subject:english:ssc:vocabulary"
+   ],
+   "redis_rows": 413,
+   "same_position": 269,
+   "moved": 139,
+   "static_not_in_redis": 515
+  },
+  "ssc/geography/environment": {
+   "static_rows": 412,
+   "redis_keys": [
+    "quiz:subject:geography:ssc:environment"
+   ],
+   "redis_rows": 412,
+   "same_position": 410,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "ssc/geography/india-geo": {
+   "static_rows": 433,
+   "redis_keys": [
+    "quiz:subject:geography:ssc:india-geo"
+   ],
+   "redis_rows": 433,
+   "same_position": 410,
+   "moved": 0,
+   "static_not_in_redis": 23
+  },
+  "ssc/geography/world-geo": {
+   "static_rows": 149,
+   "redis_keys": [
+    "quiz:subject:geography:ssc:world-geo"
+   ],
+   "redis_rows": 149,
+   "same_position": 146,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "ssc/history/ancient": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:ssc:ancient"
+   ],
+   "redis_rows": 400,
+   "same_position": 389,
+   "moved": 0,
+   "static_not_in_redis": 11
+  },
+  "ssc/history/medieval": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:ssc:medieval"
+   ],
+   "redis_rows": 400,
+   "same_position": 397,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "ssc/history/modern": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:ssc:modern"
+   ],
+   "redis_rows": 400,
+   "same_position": 333,
+   "moved": 0,
+   "static_not_in_redis": 67
+  },
+  "ssc/history/world": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:ssc:world"
+   ],
+   "redis_rows": 400,
+   "same_position": 387,
+   "moved": 0,
+   "static_not_in_redis": 13
+  },
+  "ssc/polity/constitution": {
+   "static_rows": 701,
+   "redis_keys": [
+    "quiz:subject:polity:ssc:constitution"
+   ],
+   "redis_rows": 716,
+   "same_position": 674,
+   "moved": 0,
+   "static_not_in_redis": 27
+  },
+  "ssc/polity/current-gk": {
+   "static_rows": 421,
+   "redis_keys": [
+    "quiz:subject:polity:ssc:current-gk"
+   ],
+   "redis_rows": 421,
+   "same_position": 282,
+   "moved": 0,
+   "static_not_in_redis": 139
+  },
+  "ssc/polity/fundamental-rights": {
+   "static_rows": 16,
+   "redis_keys": [],
+   "redis_rows": 0,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ssc/polity/governance": {
+   "static_rows": 424,
+   "redis_keys": [
+    "quiz:subject:polity:ssc:governance"
+   ],
+   "redis_rows": 424,
+   "same_position": 424,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ssc/quant/algebra": {
+   "static_rows": 1502,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:algebra"
+   ],
+   "redis_rows": 1501,
+   "same_position": 398,
+   "moved": 1063,
+   "static_not_in_redis": 41
+  },
+  "ssc/quant/average": {
+   "static_rows": 20,
+   "redis_keys": [],
+   "redis_rows": 0,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ssc/quant/geometry": {
+   "static_rows": 1243,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:geometry"
+   ],
+   "redis_rows": 1240,
+   "same_position": 1139,
+   "moved": 97,
+   "static_not_in_redis": 7
+  },
+  "ssc/quant/number-system": {
+   "static_rows": 2787,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:number-system"
+   ],
+   "redis_rows": 2784,
+   "same_position": 194,
+   "moved": 2326,
+   "static_not_in_redis": 267
+  },
+  "ssc/quant/percentage": {
+   "static_rows": 3415,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:percentage"
+   ],
+   "redis_rows": 3415,
+   "same_position": 3359,
+   "moved": 0,
+   "static_not_in_redis": 56
+  },
+  "ssc/quant/profit-loss": {
+   "static_rows": 3493,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:profit-loss"
+   ],
+   "redis_rows": 3482,
+   "same_position": 80,
+   "moved": 3264,
+   "static_not_in_redis": 149
+  },
+  "ssc/quant/ratio-proportion": {
+   "static_rows": 3402,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:ratio-proportion"
+   ],
+   "redis_rows": 3394,
+   "same_position": 403,
+   "moved": 2974,
+   "static_not_in_redis": 25
+  },
+  "ssc/quant/si-ci": {
+   "static_rows": 3210,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:si-ci"
+   ],
+   "redis_rows": 3186,
+   "same_position": 182,
+   "moved": 2833,
+   "static_not_in_redis": 195
+  },
+  "ssc/quant/simplification": {
+   "static_rows": 267,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:simplification"
+   ],
+   "redis_rows": 264,
+   "same_position": 37,
+   "moved": 217,
+   "static_not_in_redis": 13
+  },
+  "ssc/quant/speed-distance": {
+   "static_rows": 1523,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:speed-distance"
+   ],
+   "redis_rows": 1523,
+   "same_position": 1521,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "ssc/quant/statistics": {
+   "static_rows": 1302,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:statistics"
+   ],
+   "redis_rows": 1299,
+   "same_position": 454,
+   "moved": 845,
+   "static_not_in_redis": 3
+  },
+  "ssc/quant/time-work": {
+   "static_rows": 1776,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:time-work"
+   ],
+   "redis_rows": 1776,
+   "same_position": 1775,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "ssc/quant/trigonometry": {
+   "static_rows": 1319,
+   "redis_keys": [
+    "quiz:subject:quant:ssc:trigonometry"
+   ],
+   "redis_rows": 1315,
+   "same_position": 75,
+   "moved": 1201,
+   "static_not_in_redis": 43
+  },
+  "ssc/reasoning/analogy": {
+   "static_rows": 539,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:analogy"
+   ],
+   "redis_rows": 540,
+   "same_position": 514,
+   "moved": 22,
+   "static_not_in_redis": 3
+  },
+  "ssc/reasoning/blood-relations": {
+   "static_rows": 500,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:blood-relations"
+   ],
+   "redis_rows": 500,
+   "same_position": 500,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ssc/reasoning/classification": {
+   "static_rows": 18,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:classification"
+   ],
+   "redis_rows": 18,
+   "same_position": 18,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "ssc/reasoning/coding-decoding": {
+   "static_rows": 640,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:coding-decoding"
+   ],
+   "redis_rows": 615,
+   "same_position": 15,
+   "moved": 600,
+   "static_not_in_redis": 25
+  },
+  "ssc/reasoning/direction-sense": {
+   "static_rows": 500,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:direction-sense"
+   ],
+   "redis_rows": 493,
+   "same_position": 143,
+   "moved": 350,
+   "static_not_in_redis": 7
+  },
+  "ssc/reasoning/matrix-puzzle": {
+   "static_rows": 500,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:matrix-puzzle"
+   ],
+   "redis_rows": 496,
+   "same_position": 266,
+   "moved": 230,
+   "static_not_in_redis": 4
+  },
+  "ssc/reasoning/non-verbal": {
+   "static_rows": 500,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:non-verbal"
+   ],
+   "redis_rows": 493,
+   "same_position": 141,
+   "moved": 349,
+   "static_not_in_redis": 10
+  },
+  "ssc/reasoning/series": {
+   "static_rows": 540,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:series"
+   ],
+   "redis_rows": 523,
+   "same_position": 137,
+   "moved": 386,
+   "static_not_in_redis": 17
+  },
+  "ssc/reasoning/syllogism": {
+   "static_rows": 500,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:syllogism"
+   ],
+   "redis_rows": 499,
+   "same_position": 465,
+   "moved": 33,
+   "static_not_in_redis": 2
+  },
+  "ssc/reasoning/venn-diagram": {
+   "static_rows": 500,
+   "redis_keys": [
+    "quiz:subject:reasoning:ssc:venn-diagram"
+   ],
+   "redis_rows": 500,
+   "same_position": 470,
+   "moved": 0,
+   "static_not_in_redis": 30
+  },
+  "ssc/science/biology": {
+   "static_rows": 284,
+   "redis_keys": [
+    "quiz:subject:science:ssc:biology"
+   ],
+   "redis_rows": 284,
+   "same_position": 229,
+   "moved": 0,
+   "static_not_in_redis": 55
+  },
+  "ssc/science/chemistry": {
+   "static_rows": 1339,
+   "redis_keys": [
+    "quiz:subject:science:ssc:chemistry"
+   ],
+   "redis_rows": 1339,
+   "same_position": 1037,
+   "moved": 0,
+   "static_not_in_redis": 302
+  },
+  "ssc/science/physics": {
+   "static_rows": 1118,
+   "redis_keys": [
+    "quiz:subject:science:ssc:physics"
+   ],
+   "redis_rows": 1117,
+   "same_position": 586,
+   "moved": 196,
+   "static_not_in_redis": 336
+  },
+  "ssc/science/science-tech": {
+   "static_rows": 417,
+   "redis_keys": [
+    "quiz:subject:science:ssc:science-tech"
+   ],
+   "redis_rows": 417,
+   "same_position": 330,
+   "moved": 0,
+   "static_not_in_redis": 87
+  },
+  "tnpsc/economics/agriculture": {
+   "static_rows": 581,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:agriculture"
+   ],
+   "redis_rows": 581,
+   "same_position": 548,
+   "moved": 0,
+   "static_not_in_redis": 33
+  },
+  "tnpsc/economics/banking-finance": {
+   "static_rows": 644,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:banking-finance"
+   ],
+   "redis_rows": 644,
+   "same_position": 573,
+   "moved": 0,
+   "static_not_in_redis": 71
+  },
+  "tnpsc/economics/budget-taxation": {
+   "static_rows": 580,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:budget-taxation"
+   ],
+   "redis_rows": 580,
+   "same_position": 546,
+   "moved": 0,
+   "static_not_in_redis": 34
+  },
+  "tnpsc/economics/current-schemes": {
+   "static_rows": 580,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:current-schemes"
+   ],
+   "redis_rows": 580,
+   "same_position": 572,
+   "moved": 0,
+   "static_not_in_redis": 8
+  },
+  "tnpsc/economics/industry": {
+   "static_rows": 700,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:industry"
+   ],
+   "redis_rows": 700,
+   "same_position": 681,
+   "moved": 0,
+   "static_not_in_redis": 19
+  },
+  "tnpsc/economics/international-trade": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:international-trade"
+   ],
+   "redis_rows": 300,
+   "same_position": 296,
+   "moved": 0,
+   "static_not_in_redis": 4
+  },
+  "tnpsc/economics/national-income": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:national-income"
+   ],
+   "redis_rows": 300,
+   "same_position": 225,
+   "moved": 0,
+   "static_not_in_redis": 75
+  },
+  "tnpsc/economics/planning": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:planning"
+   ],
+   "redis_rows": 295,
+   "same_position": 2,
+   "moved": 186,
+   "static_not_in_redis": 112
+  },
+  "tnpsc/economics/poverty-welfare": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:poverty-welfare"
+   ],
+   "redis_rows": 301,
+   "same_position": 61,
+   "moved": 209,
+   "static_not_in_redis": 30
+  },
+  "tnpsc/economics/tn-economy": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:economics:tnpsc:tn-economy"
+   ],
+   "redis_rows": 300,
+   "same_position": 298,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/economics/unit-ix-development-administration": {
+   "static_rows": 80,
+   "redis_keys": [],
+   "redis_rows": 0,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/geography/earth-universe": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:earth-universe"
+   ],
+   "redis_rows": 300,
+   "same_position": 293,
+   "moved": 0,
+   "static_not_in_redis": 7
+  },
+  "tnpsc/geography/india-climate": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:india-climate"
+   ],
+   "redis_rows": 300,
+   "same_position": 294,
+   "moved": 0,
+   "static_not_in_redis": 6
+  },
+  "tnpsc/geography/india-physical": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:india-physical"
+   ],
+   "redis_rows": 300,
+   "same_position": 278,
+   "moved": 0,
+   "static_not_in_redis": 22
+  },
+  "tnpsc/geography/india-resources": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:india-resources"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/geography/india-rivers": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:india-rivers"
+   ],
+   "redis_rows": 300,
+   "same_position": 288,
+   "moved": 0,
+   "static_not_in_redis": 12
+  },
+  "tnpsc/geography/india-soils": {
+   "static_rows": 299,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:india-soils"
+   ],
+   "redis_rows": 300,
+   "same_position": 272,
+   "moved": 22,
+   "static_not_in_redis": 5
+  },
+  "tnpsc/geography/tn-districts": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:tn-districts"
+   ],
+   "redis_rows": 300,
+   "same_position": 295,
+   "moved": 0,
+   "static_not_in_redis": 5
+  },
+  "tnpsc/geography/tn-geography": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:tn-geography"
+   ],
+   "redis_rows": 300,
+   "same_position": 287,
+   "moved": 0,
+   "static_not_in_redis": 13
+  },
+  "tnpsc/geography/transport-trade": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:transport-trade"
+   ],
+   "redis_rows": 300,
+   "same_position": 296,
+   "moved": 0,
+   "static_not_in_redis": 4
+  },
+  "tnpsc/geography/world-geography": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:world-geography"
+   ],
+   "redis_rows": 300,
+   "same_position": 297,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "tnpsc/geography/world-oceans": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:geography:tnpsc:world-oceans"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/history/art-culture": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:art-culture"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/history/british-rule": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:british-rule"
+   ],
+   "redis_rows": 300,
+   "same_position": 273,
+   "moved": 0,
+   "static_not_in_redis": 27
+  },
+  "tnpsc/history/chola-pandya": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:chola-pandya"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/history/freedom-struggle": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:freedom-struggle"
+   ],
+   "redis_rows": 300,
+   "same_position": 270,
+   "moved": 0,
+   "static_not_in_redis": 30
+  },
+  "tnpsc/history/gupta-post-gupta": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:gupta-post-gupta"
+   ],
+   "redis_rows": 300,
+   "same_position": 297,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "tnpsc/history/indus-valley": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:indus-valley"
+   ],
+   "redis_rows": 318,
+   "same_position": 275,
+   "moved": 0,
+   "static_not_in_redis": 25
+  },
+  "tnpsc/history/jainism-buddhism": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:jainism-buddhism"
+   ],
+   "redis_rows": 300,
+   "same_position": 299,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "tnpsc/history/maratha": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:maratha"
+   ],
+   "redis_rows": 300,
+   "same_position": 300,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/history/mauryan": {
+   "static_rows": 307,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:mauryan"
+   ],
+   "redis_rows": 307,
+   "same_position": 306,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "tnpsc/history/medieval-india": {
+   "static_rows": 314,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:medieval-india"
+   ],
+   "redis_rows": 314,
+   "same_position": 310,
+   "moved": 0,
+   "static_not_in_redis": 4
+  },
+  "tnpsc/history/mughal": {
+   "static_rows": 311,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:mughal"
+   ],
+   "redis_rows": 311,
+   "same_position": 310,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "tnpsc/history/post-independence": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:post-independence"
+   ],
+   "redis_rows": 300,
+   "same_position": 289,
+   "moved": 0,
+   "static_not_in_redis": 11
+  },
+  "tnpsc/history/social-reform": {
+   "static_rows": 306,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:social-reform"
+   ],
+   "redis_rows": 306,
+   "same_position": 259,
+   "moved": 0,
+   "static_not_in_redis": 47
+  },
+  "tnpsc/history/tamil-history": {
+   "static_rows": 322,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:tamil-history"
+   ],
+   "redis_rows": 322,
+   "same_position": 308,
+   "moved": 0,
+   "static_not_in_redis": 14
+  },
+  "tnpsc/history/unit-viii-tamil-nadu-history-culture": {
+   "static_rows": 80,
+   "redis_keys": [],
+   "redis_rows": 0,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/history/vedic-age": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:vedic-age"
+   ],
+   "redis_rows": 282,
+   "same_position": 36,
+   "moved": 237,
+   "static_not_in_redis": 27
+  },
+  "tnpsc/history/vijayanagara": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:history:tnpsc:vijayanagara"
+   ],
+   "redis_rows": 300,
+   "same_position": 299,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "tnpsc/maths/algebra": {
+   "static_rows": 1963,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:algebra"
+   ],
+   "redis_rows": 406,
+   "same_position": 0,
+   "moved": 201,
+   "static_not_in_redis": 1762
+  },
+  "tnpsc/maths/data-interpretation": {
+   "static_rows": 1962,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:data-interpretation"
+   ],
+   "redis_rows": 3,
+   "same_position": 3,
+   "moved": 0,
+   "static_not_in_redis": 1959
+  },
+  "tnpsc/maths/geometry": {
+   "static_rows": 1773,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:geometry"
+   ],
+   "redis_rows": 1667,
+   "same_position": 0,
+   "moved": 1336,
+   "static_not_in_redis": 437
+  },
+  "tnpsc/maths/hcf-lcm": {
+   "static_rows": 1828,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:hcf-lcm"
+   ],
+   "redis_rows": 1039,
+   "same_position": 0,
+   "moved": 299,
+   "static_not_in_redis": 1529
+  },
+  "tnpsc/maths/number-system": {
+   "static_rows": 1939,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:number-system"
+   ],
+   "redis_rows": 214,
+   "same_position": 9,
+   "moved": 79,
+   "static_not_in_redis": 1851
+  },
+  "tnpsc/maths/percentage": {
+   "static_rows": 1919,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:percentage"
+   ],
+   "redis_rows": 1639,
+   "same_position": 0,
+   "moved": 895,
+   "static_not_in_redis": 1024
+  },
+  "tnpsc/maths/profit-loss": {
+   "static_rows": 1940,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:profit-loss"
+   ],
+   "redis_rows": 2847,
+   "same_position": 0,
+   "moved": 1216,
+   "static_not_in_redis": 724
+  },
+  "tnpsc/maths/ratio-proportion": {
+   "static_rows": 1393,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:ratio-proportion"
+   ],
+   "redis_rows": 1433,
+   "same_position": 0,
+   "moved": 771,
+   "static_not_in_redis": 622
+  },
+  "tnpsc/maths/series": {
+   "static_rows": 1642,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:series"
+   ],
+   "redis_rows": 494,
+   "same_position": 12,
+   "moved": 245,
+   "static_not_in_redis": 1385
+  },
+  "tnpsc/maths/simple-interest": {
+   "static_rows": 1677,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:simple-interest"
+   ],
+   "redis_rows": 2368,
+   "same_position": 0,
+   "moved": 1220,
+   "static_not_in_redis": 457
+  },
+  "tnpsc/maths/simplification": {
+   "static_rows": 1110,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:simplification"
+   ],
+   "redis_rows": 36,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 1110
+  },
+  "tnpsc/maths/time-distance": {
+   "static_rows": 807,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:time-distance"
+   ],
+   "redis_rows": 1479,
+   "same_position": 0,
+   "moved": 483,
+   "static_not_in_redis": 324
+  },
+  "tnpsc/maths/time-work": {
+   "static_rows": 428,
+   "redis_keys": [
+    "quiz:subject:maths:tnpsc:time-work"
+   ],
+   "redis_rows": 881,
+   "same_position": 0,
+   "moved": 167,
+   "static_not_in_redis": 261
+  },
+  "tnpsc/polity/constitution-making": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:constitution-making"
+   ],
+   "redis_rows": 300,
+   "same_position": 285,
+   "moved": 0,
+   "static_not_in_redis": 15
+  },
+  "tnpsc/polity/dpsp": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:dpsp"
+   ],
+   "redis_rows": 300,
+   "same_position": 293,
+   "moved": 0,
+   "static_not_in_redis": 7
+  },
+  "tnpsc/polity/elections": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:elections"
+   ],
+   "redis_rows": 300,
+   "same_position": 298,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/polity/fundamental-rights": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:fundamental-rights"
+   ],
+   "redis_rows": 300,
+   "same_position": 289,
+   "moved": 0,
+   "static_not_in_redis": 11
+  },
+  "tnpsc/polity/governance": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:governance"
+   ],
+   "redis_rows": 300,
+   "same_position": 298,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/polity/judiciary": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:judiciary"
+   ],
+   "redis_rows": 300,
+   "same_position": 295,
+   "moved": 0,
+   "static_not_in_redis": 5
+  },
+  "tnpsc/polity/local-bodies": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:local-bodies"
+   ],
+   "redis_rows": 300,
+   "same_position": 298,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/polity/parliament": {
+   "static_rows": 300,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:parliament"
+   ],
+   "redis_rows": 300,
+   "same_position": 291,
+   "moved": 0,
+   "static_not_in_redis": 9
+  },
+  "tnpsc/polity/preamble": {
+   "static_rows": 280,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:preamble"
+   ],
+   "redis_rows": 280,
+   "same_position": 267,
+   "moved": 0,
+   "static_not_in_redis": 13
+  },
+  "tnpsc/polity/president-pm": {
+   "static_rows": 269,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:president-pm"
+   ],
+   "redis_rows": 269,
+   "same_position": 267,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/polity/state-govt": {
+   "static_rows": 211,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:state-govt"
+   ],
+   "redis_rows": 211,
+   "same_position": 210,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "tnpsc/polity/tn-polity": {
+   "static_rows": 137,
+   "redis_keys": [
+    "quiz:subject:polity:tnpsc:tn-polity"
+   ],
+   "redis_rows": 137,
+   "same_position": 135,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/science/biology-cells": {
+   "static_rows": 70,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:biology-cells"
+   ],
+   "redis_rows": 70,
+   "same_position": 55,
+   "moved": 0,
+   "static_not_in_redis": 15
+  },
+  "tnpsc/science/biology-human": {
+   "static_rows": 72,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:biology-human"
+   ],
+   "redis_rows": 72,
+   "same_position": 59,
+   "moved": 0,
+   "static_not_in_redis": 13
+  },
+  "tnpsc/science/biology-plants": {
+   "static_rows": 60,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:biology-plants"
+   ],
+   "redis_rows": 73,
+   "same_position": 57,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "tnpsc/science/chemistry-acids": {
+   "static_rows": 109,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:chemistry-acids"
+   ],
+   "redis_rows": 109,
+   "same_position": 52,
+   "moved": 0,
+   "static_not_in_redis": 57
+  },
+  "tnpsc/science/chemistry-matter": {
+   "static_rows": 78,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:chemistry-matter"
+   ],
+   "redis_rows": 79,
+   "same_position": 49,
+   "moved": 0,
+   "static_not_in_redis": 29
+  },
+  "tnpsc/science/chemistry-reactions": {
+   "static_rows": 60,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:chemistry-reactions"
+   ],
+   "redis_rows": 60,
+   "same_position": 55,
+   "moved": 0,
+   "static_not_in_redis": 5
+  },
+  "tnpsc/science/computer-basics": {
+   "static_rows": 60,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:computer-basics"
+   ],
+   "redis_rows": 60,
+   "same_position": 57,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "tnpsc/science/environment": {
+   "static_rows": 80,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:environment"
+   ],
+   "redis_rows": 80,
+   "same_position": 78,
+   "moved": 0,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/science/physics-electricity": {
+   "static_rows": 78,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:physics-electricity"
+   ],
+   "redis_rows": 78,
+   "same_position": 57,
+   "moved": 0,
+   "static_not_in_redis": 21
+  },
+  "tnpsc/science/physics-motion": {
+   "static_rows": 70,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:physics-motion"
+   ],
+   "redis_rows": 70,
+   "same_position": 53,
+   "moved": 0,
+   "static_not_in_redis": 17
+  },
+  "tnpsc/science/physics-optics": {
+   "static_rows": 92,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:physics-optics"
+   ],
+   "redis_rows": 70,
+   "same_position": 0,
+   "moved": 29,
+   "static_not_in_redis": 63
+  },
+  "tnpsc/science/science-tech": {
+   "static_rows": 87,
+   "redis_keys": [
+    "quiz:subject:science:tnpsc:science-tech"
+   ],
+   "redis_rows": 88,
+   "same_position": 48,
+   "moved": 0,
+   "static_not_in_redis": 39
+  },
+  "tnpsc/tamil/bhakti-literature": {
+   "static_rows": 70,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:bhakti-literature"
+   ],
+   "redis_rows": 67,
+   "same_position": 24,
+   "moved": 42,
+   "static_not_in_redis": 4
+  },
+  "tnpsc/tamil/epic-literature": {
+   "static_rows": 70,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:epic-literature"
+   ],
+   "redis_rows": 69,
+   "same_position": 21,
+   "moved": 48,
+   "static_not_in_redis": 1
+  },
+  "tnpsc/tamil/ezhuthu-ilakkanam": {
+   "static_rows": 90,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:ezhuthu-ilakkanam"
+   ],
+   "redis_rows": 88,
+   "same_position": 1,
+   "moved": 85,
+   "static_not_in_redis": 4
+  },
+  "tnpsc/tamil/modern-tamil": {
+   "static_rows": 67,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:modern-tamil"
+   ],
+   "redis_rows": 65,
+   "same_position": 11,
+   "moved": 51,
+   "static_not_in_redis": 5
+  },
+  "tnpsc/tamil/porul-ilakkanam": {
+   "static_rows": 80,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:porul-ilakkanam"
+   ],
+   "redis_rows": 80,
+   "same_position": 80,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "tnpsc/tamil/post-sangam": {
+   "static_rows": 60,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:post-sangam"
+   ],
+   "redis_rows": 58,
+   "same_position": 15,
+   "moved": 42,
+   "static_not_in_redis": 3
+  },
+  "tnpsc/tamil/sangam": {
+   "static_rows": 70,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:sangam"
+   ],
+   "redis_rows": 68,
+   "same_position": 11,
+   "moved": 53,
+   "static_not_in_redis": 6
+  },
+  "tnpsc/tamil/sol-ilakkanam": {
+   "static_rows": 90,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:sol-ilakkanam"
+   ],
+   "redis_rows": 90,
+   "same_position": 87,
+   "moved": 0,
+   "static_not_in_redis": 3
+  },
+  "tnpsc/tamil/thirukkural": {
+   "static_rows": 80,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:thirukkural"
+   ],
+   "redis_rows": 79,
+   "same_position": 56,
+   "moved": 22,
+   "static_not_in_redis": 2
+  },
+  "tnpsc/tamil/tolkappiyam": {
+   "static_rows": 80,
+   "redis_keys": [
+    "quiz:subject:tamil:tnpsc:tolkappiyam"
+   ],
+   "redis_rows": 80,
+   "same_position": 79,
+   "moved": 0,
+   "static_not_in_redis": 1
+  },
+  "upsc/csat-english/csat-english": {
+   "static_rows": 1456,
+   "redis_keys": [],
+   "redis_rows": 0,
+   "same_position": 0,
+   "moved": 0,
+   "static_not_in_redis": 0
+  },
+  "upsc/csat-quant/data-sufficiency": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:csat-quant:upsc:data-sufficiency"
+   ],
+   "redis_rows": 376,
+   "same_position": 104,
+   "moved": 261,
+   "static_not_in_redis": 35
+  },
+  "upsc/csat-quant/logical-reasoning": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:csat-quant:upsc:logical-reasoning"
+   ],
+   "redis_rows": 233,
+   "same_position": 26,
+   "moved": 204,
+   "static_not_in_redis": 170
+  },
+  "upsc/csat-quant/number-system": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:csat-quant:upsc:number-system"
+   ],
+   "redis_rows": 351,
+   "same_position": 29,
+   "moved": 315,
+   "static_not_in_redis": 56
+  },
+  "upsc/csat-quant/percentage": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:csat-quant:upsc:percentage"
+   ],
+   "redis_rows": 293,
+   "same_position": 27,
+   "moved": 259,
+   "static_not_in_redis": 114
+  },
+  "upsc/csat-quant/speed-distance": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:csat-quant:upsc:speed-distance"
+   ],
+   "redis_rows": 363,
+   "same_position": 57,
+   "moved": 299,
+   "static_not_in_redis": 44
+  },
+  "upsc/csat-quant/time-work": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:csat-quant:upsc:time-work"
+   ],
+   "redis_rows": 369,
+   "same_position": 80,
+   "moved": 287,
+   "static_not_in_redis": 33
+  },
+  "upsc/economics/agriculture-eco": {
+   "static_rows": 689,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:agriculture-eco"
+   ],
+   "redis_rows": 276,
+   "same_position": 0,
+   "moved": 207,
+   "static_not_in_redis": 482
+  },
+  "upsc/economics/budget-fiscal": {
+   "static_rows": 700,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:budget-fiscal"
+   ],
+   "redis_rows": 327,
+   "same_position": 0,
+   "moved": 244,
+   "static_not_in_redis": 456
+  },
+  "upsc/economics/economic-reforms": {
+   "static_rows": 699,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:economic-reforms"
+   ],
+   "redis_rows": 195,
+   "same_position": 0,
+   "moved": 168,
+   "static_not_in_redis": 531
+  },
+  "upsc/economics/industry-msme": {
+   "static_rows": 688,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:industry-msme"
+   ],
+   "redis_rows": 199,
+   "same_position": 0,
+   "moved": 159,
+   "static_not_in_redis": 529
+  },
+  "upsc/economics/inflation": {
+   "static_rows": 700,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:inflation"
+   ],
+   "redis_rows": 78,
+   "same_position": 1,
+   "moved": 32,
+   "static_not_in_redis": 667
+  },
+  "upsc/economics/money-banking": {
+   "static_rows": 700,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:money-banking"
+   ],
+   "redis_rows": 299,
+   "same_position": 0,
+   "moved": 139,
+   "static_not_in_redis": 561
+  },
+  "upsc/economics/national-income": {
+   "static_rows": 654,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:national-income"
+   ],
+   "redis_rows": 92,
+   "same_position": 0,
+   "moved": 18,
+   "static_not_in_redis": 636
+  },
+  "upsc/economics/poverty-inclusion": {
+   "static_rows": 692,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:poverty-inclusion"
+   ],
+   "redis_rows": 272,
+   "same_position": 0,
+   "moved": 189,
+   "static_not_in_redis": 503
+  },
+  "upsc/economics/trade-balance": {
+   "static_rows": 553,
+   "redis_keys": [
+    "quiz:subject:economics:upsc:trade-balance"
+   ],
+   "redis_rows": 289,
+   "same_position": 0,
+   "moved": 185,
+   "static_not_in_redis": 368
+  },
+  "upsc/environment/biodiversity": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:environment:upsc:biodiversity"
+   ],
+   "redis_rows": 266,
+   "same_position": 21,
+   "moved": 234,
+   "static_not_in_redis": 145
+  },
+  "upsc/environment/climate-change": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:environment:upsc:climate-change"
+   ],
+   "redis_rows": 321,
+   "same_position": 4,
+   "moved": 304,
+   "static_not_in_redis": 92
+  },
+  "upsc/environment/ecology-basics": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:environment:upsc:ecology-basics"
+   ],
+   "redis_rows": 141,
+   "same_position": 7,
+   "moved": 125,
+   "static_not_in_redis": 268
+  },
+  "upsc/environment/env-laws": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:environment:upsc:env-laws"
+   ],
+   "redis_rows": 344,
+   "same_position": 53,
+   "moved": 287,
+   "static_not_in_redis": 60
+  },
+  "upsc/environment/pollution": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:environment:upsc:pollution"
+   ],
+   "redis_rows": 288,
+   "same_position": 20,
+   "moved": 257,
+   "static_not_in_redis": 123
+  },
+  "upsc/environment/protected-areas": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:environment:upsc:protected-areas"
+   ],
+   "redis_rows": 384,
+   "same_position": 50,
+   "moved": 322,
+   "static_not_in_redis": 28
+  },
+  "upsc/geography/agriculture-geo": {
+   "static_rows": 460,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:agriculture-geo"
+   ],
+   "redis_rows": 176,
+   "same_position": 0,
+   "moved": 119,
+   "static_not_in_redis": 341
+  },
+  "upsc/geography/climate": {
+   "static_rows": 460,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:climate"
+   ],
+   "redis_rows": 177,
+   "same_position": 0,
+   "moved": 115,
+   "static_not_in_redis": 345
+  },
+  "upsc/geography/environment-eco": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:environment-eco"
+   ],
+   "redis_rows": 158,
+   "same_position": 1,
+   "moved": 90,
+   "static_not_in_redis": 309
+  },
+  "upsc/geography/map-based": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:map-based"
+   ],
+   "redis_rows": 103,
+   "same_position": 7,
+   "moved": 53,
+   "static_not_in_redis": 340
+  },
+  "upsc/geography/natural-resources": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:natural-resources"
+   ],
+   "redis_rows": 172,
+   "same_position": 0,
+   "moved": 104,
+   "static_not_in_redis": 296
+  },
+  "upsc/geography/physical-india": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:physical-india"
+   ],
+   "redis_rows": 211,
+   "same_position": 0,
+   "moved": 145,
+   "static_not_in_redis": 255
+  },
+  "upsc/geography/physical-world": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:physical-world"
+   ],
+   "redis_rows": 74,
+   "same_position": 0,
+   "moved": 24,
+   "static_not_in_redis": 376
+  },
+  "upsc/geography/population": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:population"
+   ],
+   "redis_rows": 208,
+   "same_position": 0,
+   "moved": 141,
+   "static_not_in_redis": 259
+  },
+  "upsc/geography/rivers-drainage": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:rivers-drainage"
+   ],
+   "redis_rows": 64,
+   "same_position": 0,
+   "moved": 24,
+   "static_not_in_redis": 376
+  },
+  "upsc/geography/transport-infra": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:geography:upsc:transport-infra"
+   ],
+   "redis_rows": 73,
+   "same_position": 1,
+   "moved": 41,
+   "static_not_in_redis": 358
+  },
+  "upsc/history/1857-revolt": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:1857-revolt"
+   ],
+   "redis_rows": 94,
+   "same_position": 0,
+   "moved": 54,
+   "static_not_in_redis": 346
+  },
+  "upsc/history/ancient-kingdoms": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:ancient-kingdoms"
+   ],
+   "redis_rows": 305,
+   "same_position": 0,
+   "moved": 270,
+   "static_not_in_redis": 130
+  },
+  "upsc/history/art-culture": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:art-culture"
+   ],
+   "redis_rows": 225,
+   "same_position": 1,
+   "moved": 189,
+   "static_not_in_redis": 210
+  },
+  "upsc/history/british-conquest": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:british-conquest"
+   ],
+   "redis_rows": 211,
+   "same_position": 0,
+   "moved": 162,
+   "static_not_in_redis": 238
+  },
+  "upsc/history/gandhi-era": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:gandhi-era"
+   ],
+   "redis_rows": 111,
+   "same_position": 0,
+   "moved": 33,
+   "static_not_in_redis": 367
+  },
+  "upsc/history/indus-valley": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:indus-valley"
+   ],
+   "redis_rows": 68,
+   "same_position": 0,
+   "moved": 21,
+   "static_not_in_redis": 379
+  },
+  "upsc/history/medieval-india": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:medieval-india"
+   ],
+   "redis_rows": 225,
+   "same_position": 0,
+   "moved": 187,
+   "static_not_in_redis": 213
+  },
+  "upsc/history/national-movement": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:national-movement"
+   ],
+   "redis_rows": 198,
+   "same_position": 1,
+   "moved": 139,
+   "static_not_in_redis": 260
+  },
+  "upsc/history/post-1947": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:post-1947"
+   ],
+   "redis_rows": 284,
+   "same_position": 2,
+   "moved": 250,
+   "static_not_in_redis": 148
+  },
+  "upsc/history/prehistoric": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:prehistoric"
+   ],
+   "redis_rows": 53,
+   "same_position": 0,
+   "moved": 30,
+   "static_not_in_redis": 370
+  },
+  "upsc/history/world-history": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:history:upsc:world-history"
+   ],
+   "redis_rows": 131,
+   "same_position": 5,
+   "moved": 100,
+   "static_not_in_redis": 295
+  },
+  "upsc/polity/constitution-features": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:constitution-features"
+   ],
+   "redis_rows": 363,
+   "same_position": 3,
+   "moved": 66,
+   "static_not_in_redis": 331
+  },
+  "upsc/polity/constitutional-bodies": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:constitutional-bodies"
+   ],
+   "redis_rows": 216,
+   "same_position": 1,
+   "moved": 7,
+   "static_not_in_redis": 392
+  },
+  "upsc/polity/dpsp": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:dpsp"
+   ],
+   "redis_rows": 283,
+   "same_position": 0,
+   "moved": 31,
+   "static_not_in_redis": 369
+  },
+  "upsc/polity/executive": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:executive"
+   ],
+   "redis_rows": 396,
+   "same_position": 9,
+   "moved": 57,
+   "static_not_in_redis": 334
+  },
+  "upsc/polity/federalism": {
+   "static_rows": 401,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:federalism"
+   ],
+   "redis_rows": 436,
+   "same_position": 5,
+   "moved": 21,
+   "static_not_in_redis": 375
+  },
+  "upsc/polity/fundamental-rights": {
+   "static_rows": 420,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:fundamental-rights"
+   ],
+   "redis_rows": 509,
+   "same_position": 5,
+   "moved": 81,
+   "static_not_in_redis": 334
+  },
+  "upsc/polity/int-relations": {
+   "static_rows": 407,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:int-relations"
+   ],
+   "redis_rows": 245,
+   "same_position": 0,
+   "moved": 1,
+   "static_not_in_redis": 406
+  },
+  "upsc/polity/judiciary": {
+   "static_rows": 407,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:judiciary"
+   ],
+   "redis_rows": 349,
+   "same_position": 11,
+   "moved": 19,
+   "static_not_in_redis": 377
+  },
+  "upsc/polity/local-govt": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:local-govt"
+   ],
+   "redis_rows": 364,
+   "same_position": 1,
+   "moved": 6,
+   "static_not_in_redis": 393
+  },
+  "upsc/polity/parliament": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:polity:upsc:parliament"
+   ],
+   "redis_rows": 411,
+   "same_position": 0,
+   "moved": 104,
+   "static_not_in_redis": 296
+  },
+  "upsc/science/biology": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:biology"
+   ],
+   "redis_rows": 197,
+   "same_position": 2,
+   "moved": 60,
+   "static_not_in_redis": 338
+  },
+  "upsc/science/biotech": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:biotech"
+   ],
+   "redis_rows": 233,
+   "same_position": 0,
+   "moved": 90,
+   "static_not_in_redis": 310
+  },
+  "upsc/science/chemistry": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:chemistry"
+   ],
+   "redis_rows": 83,
+   "same_position": 1,
+   "moved": 23,
+   "static_not_in_redis": 376
+  },
+  "upsc/science/defence-tech": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:defence-tech"
+   ],
+   "redis_rows": 77,
+   "same_position": 0,
+   "moved": 7,
+   "static_not_in_redis": 393
+  },
+  "upsc/science/disease-health": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:disease-health"
+   ],
+   "redis_rows": 121,
+   "same_position": 1,
+   "moved": 30,
+   "static_not_in_redis": 369
+  },
+  "upsc/science/energy": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:energy"
+   ],
+   "redis_rows": 152,
+   "same_position": 1,
+   "moved": 124,
+   "static_not_in_redis": 275
+  },
+  "upsc/science/physics": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:physics"
+   ],
+   "redis_rows": 120,
+   "same_position": 0,
+   "moved": 29,
+   "static_not_in_redis": 371
+  },
+  "upsc/science/space-tech": {
+   "static_rows": 400,
+   "redis_keys": [
+    "quiz:subject:science:upsc:space-tech"
+   ],
+   "redis_rows": 283,
+   "same_position": 1,
+   "moved": 116,
+   "static_not_in_redis": 283
+  }
+ }
+}

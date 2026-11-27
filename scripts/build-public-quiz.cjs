@@ -4,7 +4,20 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const reviewed = require('./quiz-review/progress.json');
-const {correct} = require('./audit/correct.cjs');
+// Verified corrections are replayed on every pull so a fresh Redis read can never reintroduce a fixed
+// answer. Identity is the content signature, not the row position (Redis order drifts).
+const corrections = require('./lib/question-corrections.cjs');
+const LEDGER = corrections.load();
+const CONFLICTS = [];
+const INGEST_REJECTS = [];
+function correct(row, bank) {
+  const r = corrections.apply(row, LEDGER);
+  if (r.kind === 'conflict') CONFLICTS.push({ bank, entry: r.entry.id, reason: r.reason, stem: row.question });
+  return r.kind === 'applied' ? r.row : row;
+}
+// --snapshot <redis-snapshot.json.gz>: regenerate offline from a read-only snapshot (scripts/audit/redis_snapshot.cjs).
+const SNAPSHOT_ARG = process.argv.indexOf('--snapshot');
+const SNAPSHOT = SNAPSHOT_ARG > 0 ? JSON.parse(require('zlib').gunzipSync(fs.readFileSync(process.argv[SNAPSHOT_ARG + 1]))) : null;
 const ENV_PATH = process.env.MINDGAINS_ENV || path.join(ROOT, '.env');
 const SITE_URL = (process.env.BASE_URL || process.env.SITE_URL || 'https://mindgains.ai').replace(/\/$/, '');
 
@@ -167,7 +180,11 @@ function normalizeQuestion(raw) {
   if (String(parsed.question_type || '').toLowerCase() === 'match') return matchToQuestion(parsed);
   const question = parsed.question_text || parsed.question || parsed.prompt || parsed.passage;
   const options = Array.isArray(parsed.options) ? parsed.options : [];
-  const answerIndex = Number.isInteger(parsed.answer_index) ? parsed.answer_index : Number.isInteger(parsed.correctIndex) ? parsed.correctIndex : -1;
+  // Not a multiple-choice row (fill_blank, short answer, ...): the website player cannot serve it.
+  if (!options.length) return null;
+  // Same precedence as the app (utils/redisService.ts): numeric correct_answer, then answer_index.
+  // The snapshot of 26 Nov 2026 has no row where both are numeric and disagree (REDIS_DRIFT.json).
+  const answerIndex = Number.isInteger(parsed.correct_answer) ? parsed.correct_answer : Number.isInteger(parsed.answer_index) ? parsed.answer_index : Number.isInteger(parsed.correctIndex) ? parsed.correctIndex : -1;
   if (!question || options.length < 2 || answerIndex < 0 || answerIndex >= options.length) throw new Error('Incomplete question or invalid answer index');
   if (options.some(x => !(typeof x === 'string' || Number.isFinite(x)) || !String(x).trim())) throw new Error('Empty or invalid option: ' + question);
   const text = String(question).trim();
@@ -194,6 +211,7 @@ async function redis(...args) {
 }
 
 async function scanKeys(pattern) {
+  if (SNAPSHOT) return Object.keys(SNAPSHOT.keys).filter((k) => k.startsWith(pattern.replace(/\*$/, ''))).sort();
   const keys = [];
   let cursor = '0';
   do {
@@ -363,7 +381,7 @@ function updateHomeLink() {
 }
 
 async function main() {
-  if (!REDIS_URL || !REDIS_TOKEN) throw new Error('Missing Upstash Redis REST URL/token');
+  if (!SNAPSHOT && (!REDIS_URL || !REDIS_TOKEN)) throw new Error('Missing Upstash Redis REST URL/token');
   const urls = [];
   const keys = (await scanKeys('quiz:subject:*')).map(parseQuizKey).filter(Boolean);
   const topicEntries = [];
@@ -373,12 +391,14 @@ async function main() {
     const bank = `assets/quiz-data/${item.exam}/${subjectId}/${topicSlug}.json`;
     const snapshot = path.join(ROOT, bank);
     const keep = reviewed[`${item.exam}/${subjectId}/${topicSlug}`] && fs.existsSync(snapshot);
-    const questions = keep ? JSON.parse(fs.readFileSync(snapshot,'utf8')).questions
-      : (await redis('LRANGE',item.key,0,-1)).map((row,index) => {
+    const questions = keep ? JSON.parse(fs.readFileSync(snapshot,'utf8')).questions.map((q) => (q && !q.retired ? correct(q, bank) : q))
+      : (SNAPSHOT ? SNAPSHOT.keys[item.key].rows : await redis('LRANGE',item.key,0,-1)).map((row,index) => {
           try {
             const parsed = normalizeQuestion(row);
             return parsed && correct(parsed, bank);
           } catch (error) {
+            // A row with no usable answer key cannot be served or scored; record it and leave it out.
+            if (/invalid answer index/.test(error.message)) { INGEST_REJECTS.push({ bank, upstream_row: index + 1, reason: error.message }); return null; }
             throw new Error(`${bank} upstream row ${index+1}: ${error.message}`);
           }
         }).filter(Boolean);
@@ -392,6 +412,13 @@ async function main() {
       questions,
       difficulty: questions.find((q) => q.difficulty)?.difficulty || 'mixed',
     });
+  }
+
+  fs.writeFileSync(path.join(ROOT, 'scripts/audit/INGEST_REJECTS.csv'), require('./audit/csv.cjs').stringify(INGEST_REJECTS, ['bank', 'upstream_row', 'reason']));
+  // Fail before writing anything if a verified correction no longer fits its upstream row.
+  if (CONFLICTS.length) {
+    fs.writeFileSync(path.join(ROOT, 'scripts/audit/CORRECTION_CONFLICTS.csv'), require('./audit/csv.cjs').stringify(CONFLICTS, ['bank', 'entry', 'reason', 'stem']));
+    throw new Error(`${CONFLICTS.length} correction conflicts; see scripts/audit/CORRECTION_CONFLICTS.csv. Nothing was written.`);
   }
 
   const byExam = new Map();

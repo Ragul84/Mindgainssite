@@ -61,7 +61,12 @@ else:
             sys.exit('New conflicting answer variants. Review CONFLICTING_KEYS.csv.')
 print(f'{len(conflicts)} conflicting groups, {sum(map(len,members.values()))} record occurrences')
 
-hold_file=root/'worker/practice-holds.json'
-hold_data=json.dumps(sorted(holds),ensure_ascii=False,separators=(',',':'))+'\n'
-if '--record-baseline' in sys.argv: hold_file.write_bytes(hold_data.encode())
-elif hold_file.read_bytes().decode().strip()!=hold_data.strip(): sys.exit('Publication hold inventory differs; review before refreshing.')
+# Every current conflicting group must be withheld by the unified policy (worker/question-policy.json,
+# built by build_policy.cjs). practice-holds.json is kept only as the historical stage-1 input.
+policy=json.loads((root/'worker/question-policy.json').read_bytes())
+clean=lambda value:' '.join(str(value).split())
+held={(clean(e['stem']),tuple(sorted(clean(o) for o in e['options']))) for e in policy['entries'] if e['status']=='held'}
+unheld=[h for h in holds if h not in held]
+if unheld:
+    sys.exit(f'{len(unheld)} conflicting website records are not held by question-policy.json; run build_policy.cjs and review.')
+print(f'All {len(holds)} conflicting website signatures are held by the unified policy.')

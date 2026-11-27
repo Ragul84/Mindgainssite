@@ -51,7 +51,10 @@ for (const c of require('./corrections.json')) {
   c.original.options.forEach((o, i) => { if (clean(o) !== clean(c.updated.options[i])) replace[clean(o)] = c.updated.options[i]; });
   const set = { answer_text: c.updated.options[c.updated.answer_index], explanation: c.updated.explanation };
   if (Object.keys(replace).length) set.replace_options = replace;
-  admit(c.original, 'stage1:' + c.bank.replace('assets/quiz-data/', '').replace('.json', '') + '#' + c.ordinal, set, [c.original.options[c.original.answer_index]], { explanation_source: 'reviewed' });
+  // When the solver independently verifies the corrected answer, any prior key on another copy may be replaced.
+  const sv = solve(c.original.question);
+  const anyPrior = sv && matchOptions(c.updated.options, sv.value).length === 1 && matchOptions(c.updated.options, sv.value)[0] === c.updated.answer_index;
+  admit(c.original, 'stage1:' + c.bank.replace('assets/quiz-data/', '').replace('.json', '') + '#' + c.ordinal, set, anyPrior ? '*' : [c.original.options[c.original.answer_index]], { explanation_source: 'reviewed' });
 }
 for (const f of git('diff', '--name-only', BASE, WIP, '--', 'assets/quiz-data').trim().split('\n').filter(Boolean)) {
   const a = JSON.parse(git('show', `${BASE}:${f}`)).questions, b = JSON.parse(git('show', `${WIP}:${f}`)).questions;
@@ -67,8 +70,20 @@ for (const f of git('diff', '--name-only', BASE, WIP, '--', 'assets/quiz-data').
   });
 }
 // 3 + 4: solver findings.
-for (const [file, src] of [['STATIC_VERIFY.csv', 'static-solver'], ['REDIS_VERIFY.csv', 'redis-solver']]) {
-  for (const r of csv.parse(fs.readFileSync(path.join(__dirname, file), 'utf8'))) {
+// Website findings are computed here from the fixed pre-ledger commit (WIP), so a rebuild after the banks
+// were corrected reproduces the same ledger. Redis findings come from REDIS_VERIFY.csv (read-only snapshot).
+const wipBanks = new Map();
+for (const f of git('ls-tree', '-r', '--name-only', WIP, '--', 'assets/quiz-data').trim().split(/\r?\n/).filter((x) => x.endsWith('.json')))
+  wipBanks.set(f.replace('assets/quiz-data/', '').replace('.json', ''), JSON.parse(git('show', `${WIP}:${f}`)).questions);
+const staticFindings = [];
+for (const [b, qs] of wipBanks) qs.forEach((q, i) => {
+  if (!q || q.retired || !Array.isArray(q.options) || q.options.length < 2) return;
+  const r = solve(q.question); if (!r) return;
+  const h = matchOptions(q.options.map(String), r.value);
+  if (h.length === 1 && h[0] !== q.answer_index) staticFindings.push({ status: 'INCORRECT_KEY', stem: q.question, options: q.options.join(' | '), correct_index: h[0], redis_key: 'static:' + b, redis_index: i });
+});
+for (const [rows, src] of [[staticFindings, 'static-solver'], [csv.parse(fs.readFileSync(path.join(__dirname, 'REDIS_VERIFY.csv'), 'utf8')), 'redis-solver']]) {
+  for (const r of rows) {
     if (r.status !== 'INCORRECT_KEY') continue;
     const options = r.options.split(' | ');
     const q = { question: r.stem, options };
@@ -81,7 +96,7 @@ for (const [file, src] of [['STATIC_VERIFY.csv', 'static-solver'], ['REDIS_VERIF
 // Explanations for solver entries: keep the row's own when it supports the answer, else generate.
 const DATA = path.join(ROOT, 'assets/quiz-data');
 const rowsBySig = new Map();
-(function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else if (e.name.endsWith('.json')) for (const q of JSON.parse(fs.readFileSync(p, 'utf8')).questions) if (q && Array.isArray(q.options)) { const s = signature(q); if (!rowsBySig.has(s)) rowsBySig.set(s, q); } } })(DATA);
+for (const qs of wipBanks.values()) for (const q of qs) if (q && Array.isArray(q.options)) { const s = signature(q); if (!rowsBySig.has(s)) rowsBySig.set(s, q); }
 for (const [sig, e] of entries) {
   if (e.set.explanation) continue;
   const own = rowsBySig.get(sig)?.explanation || '';

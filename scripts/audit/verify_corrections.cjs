@@ -13,7 +13,7 @@ const ROOT = path.resolve(__dirname, '..', '..');
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const PRE = arg('--pre', '295ffb8378e1623f778a5443741c47bbd0c728be'); // before stage 1
 const BASE = arg('--base', '8679eb9a');                                  // after stage 1
-const HEAD = arg('--head', 'HEAD');
+const HEAD = arg('--head', '75623bab'); // stage-2 output (WIP commit); later ledger edits are checked by verify_history.cjs
 const git = (...a) => execFileSync('git', a, { cwd: ROOT, maxBuffer: 1 << 30 }).toString();
 const bank = (rev, f) => JSON.parse(git('show', `${rev}:${f}`)).questions;
 
@@ -184,6 +184,8 @@ rule(new RegExp(`^a body starts with velocity ${NUM} m/s and accelerates uniform
   (m) => { const u = N(m[1]), a = N(m[2]), t = N(m[3]); return { value: add(mul(u, t), div(mul(a, mul(t, t)), R(2))), method: 's = ut + ½at²' }; });
 rule(new RegExp(`^a body with initial velocity ${NUM} m/s moves with uniform acceleration ${NUM} m/s² for ${NUM} s\\. its final velocity is:?$`, 'i'),
   (m) => ({ value: add(N(m[1]), mul(N(m[2]), N(m[3]))), method: 'v = u + at' }));
+rule(/^speeds of two trains are in ratio (\d+):(\d+)\. they take (\d+) and x minutes respectively to cover same distance\. x = \?$/i,
+  (m) => ({ value: div(mul(N(m[3]), N(m[1])), N(m[2])), method: 'time ∝ 1/speed: x = t·a/b' }));
 rule(/^a man can do a piece of work in (\d+) days\. how many men are required to complete the work in (\d+) days?\?$/i,
   (m) => ({ value: div(N(m[1]), N(m[2])), method: 'men = d₁ / d₂' }));
 
