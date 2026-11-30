@@ -1808,6 +1808,14 @@ function showWall(kind) {
   const wi = document.getElementById('wallInv'); if (wi) wi.onclick = () => document.getElementById('inv').click();
 }
 function hideWall() { window.__walled = false; const w = document.getElementById('wall'); if (w) w.remove(); if (ROOM && RM.play) applyPlay(RM.play, true); }
+let playbackSeconds = 0, lastPlaybackSample = 0;
+setInterval(() => {
+  const now = performance.now(), elapsed = (now-lastPlaybackSample)/1000; lastPlaybackSample = now;
+  if (ROOM || window.__walled || window.__mgAway || document.hidden || document.body.classList.contains('intro') ||
+      ytP?.getPlayerState?.() !== 1 || elapsed > 2) return;
+  playbackSeconds += elapsed;
+  if (playbackSeconds >= 30) { playbackSeconds -= 30; live.send({t:'playback'}); }
+},1000);
 setInterval(() => { if ((ROOM || !PRO) && !window.__walled && !window.__mgAway && document.visibilityState === 'visible' && !document.body.classList.contains('intro')) live.send({ t: 'tick' }); }, 30000);
 const MYLOOK = (() => { const g = (window.MGP && MGP.g()) | 0, st = (window.MGP && MGP.style && MGP.style()) | 0; try { const p = loadProfile(); return [p.avatar | 0, p.color | 0, g, st]; } catch (e) { return [0, 5, g, st]; } })();
 const lookCache = new Map(), occ = new Map();   // seat key -> seated racer

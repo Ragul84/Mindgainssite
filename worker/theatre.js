@@ -8,6 +8,7 @@
 import { DurableObject } from 'cloudflare:workers';
 import TT from '../play/theatre/timetable.json';
 import CH from '../play/theatre/chapters.json';
+import { dailyBoard, creditPlayback } from './daily-board.mjs';
 import { verifyUser } from './auth.js';
 import { proUntil, addWatch, watchedToday, recordAnswers, FREE_SECS } from './pro.js';
 // PRO_SEATS, SEAT_RE and clean are shared with the engagement hooks (./theatre-hooks.js)
@@ -96,6 +97,12 @@ export class TheatreHall extends DurableObject {
           this.chat.push(msg); this.all({ t: 'chat', m: msg }); this.all({ t: 'board', top: this.top() });
         }
       }
+    } else if (m.t === 'playback') {
+      const now = Date.now();
+      if (!a.uid || now - (a.lastPlayback || 0) < 29000) return;
+      if (!a.pro && (await watchedToday(this.env,a.who)) >= FREE_SECS) return;
+      a.lastPlayback = now; ws.serializeAttachment(a);
+      await creditPlayback(this.env.GAME_DB,a.uid,a.name,now);
     } else if (m.t === 'tick') {   // the page is open and visible: count 30 s toward today's free allowance
       if (!a.uid) return this.send(ws, { t: 'wall', why: 'signin' });   // watching needs an account
       const now = Date.now(); if (a.pro || now - (a.lt || 0) < 25000) return; a.lt = now; ws.serializeAttachment(a);
@@ -257,6 +264,7 @@ async function latestNews() {
   return data;
 }
 export function theatreRoute(request, env, pathname) {
+  if (pathname === '/api/theatre/daily-board') return dailyBoard(request, env);
   if (pathname === '/api/theatre/profile') return MGPROF.route(request, env);
   if (pathname === '/api/theatre/news') return latestNews().then((d) => new Response(JSON.stringify(d), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=1800' } }));
   const m = pathname.match(/^\/api\/theatre\/(main|tnpsc)\/ws$/);
