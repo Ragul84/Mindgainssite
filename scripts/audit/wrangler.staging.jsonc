@@ -1,0 +1,9 @@
+{
+  "name": "mindgains-content-audit-preview",
+  "main": "staging-worker.mjs",
+  "compatibility_date": "2026-08-14",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "../..", "binding": "ASSETS", "run_worker_first": true },
+  "dev": { "ip": "127.0.0.1", "port": 8794, "local_protocol": "http" }
+}

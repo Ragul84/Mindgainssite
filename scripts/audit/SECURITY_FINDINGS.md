@@ -29,3 +29,26 @@ simply swapping in a read-only token would break that feature.
    app never holds Redis credentials. This is a larger change and was not started.
 
 Rotation breaks installed versions that still use the old token, so step 3 must be planned with the release.
+
+## Implemented locally (30 Nov 2026)
+
+- App (`C:\mindwhite\utils\redisService.ts`): reads only `EXPO_PUBLIC_UPSTASH_REDIS_READONLY_TOKEN`; every
+  non-read command is refused in the client; the only write (`setDailyCurrentAffairs`, a shared cache of a random
+  daily sample) is now a no-op, so each device samples its own set. No Worker change was needed.
+- Verified with `npx expo export --platform android`: the full-access token is not in the bundle. Two stale
+  build outputs that contained it (`dist/`, `android/app/build/generated/...`) were deleted.
+- `.env` keeps the full-access token only as `UPSTASH_REDIS_REST_TOKEN` and the legacy `EXPO_PUBLIC_*` name used
+  by ~30 server-side admin push scripts; app code no longer references that name, so Expo does not inline it.
+
+## Time-bounded revocation
+
+| When | Action |
+|---|---|
+| Day 0 | Create the Upstash Read-Only Token; put it in `EXPO_PUBLIC_UPSTASH_REDIS_READONLY_TOKEN`; build and submit the app. |
+| Release day | New build live. Move admin scripts to `UPSTASH_REDIS_REST_TOKEN` (rename only). |
+| Release + 14 days, hard limit 30 days | Reset the database password in Upstash (revokes the leaked token and the default REST token); update Worker secrets (`REDIS_TOKEN`), `C:\mindwhite\.env` and CI with the new full-access token (server-side only). |
+
+Impact on older installs: from the reset onward, builds older than this release can no longer read Redis, so their
+quizzes stop loading questions (they fail empty, not with wrong answers) until the user updates. Before the reset
+they keep working and still show held questions. The 14–30 day window is the trade-off between that breakage and
+leaving a public write credential live; it should not be extended.

@@ -35,6 +35,15 @@ async function testRound() {
       assert.equal(held(stored[q.id]),false);
     }
   }
+  // A new isolate can serve the same positional IDs from a newer asset release.
+  const nextWorker=(await import(pathToFileURL(outfile).href+'?release=next')).default;
+  const changed=JSON.parse(raw);
+  changed.questions[0].explanation+=' Revised.';
+  const nextEnv={...env,ASSETS:{fetch:async()=>Response.json(changed)}};
+  const stale=await nextWorker.fetch(new Request('https://audit.test/api/quiz/check',{
+    method:'POST',body:JSON.stringify({set,ids,token,id:ids[0]})
+  }),nextEnv,{});
+  assert.equal(stale.status,409);
   // Held questions are never issued, across many rounds; every explanation returned follows the policy.
   const {usable,explanationOf}=require('../../worker/practice-eligibility.cjs');
   for (let r=0;r<25;r++) {

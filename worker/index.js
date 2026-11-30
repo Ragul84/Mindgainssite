@@ -59,7 +59,9 @@ async function loadBank(env, set) {
   // Trap questions ride along with the real ones (see canaries.js).
   const group = canaryGroup(set);
   if (group) questions.push(...CANARIES[group]);
-  const bank = { questions };
+  const digest = await crypto.subtle.digest('SHA-256', enc.encode(JSON.stringify(questions)));
+  const revision = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+  const bank = { questions, revision };
   if (bankCache.size > 40) bankCache.delete(bankCache.keys().next().value);
   bankCache.set(set, bank);
   return bank;
@@ -97,7 +99,7 @@ async function round(request, env) {
   if (!bank) return json({ error: 'not found' }, 404);
   const ids = pickRound(bank.questions);
   const exp = Date.now() + TOKEN_TTL_MS;
-  const token = `${exp}.${await hmac(env.QUIZ_SECRET, `${set}|${ids.join(',')}|${exp}`)}`;
+  const token = `${exp}.${bank.revision}.${await hmac(env.QUIZ_SECRET, `${set}|${ids.join(',')}|${exp}|${bank.revision}`)}`;
   return json({
     set, token, ids,
     questions: ids.map((i) => ({ id: i, question: bank.questions[i].question, options: bank.questions[i].options })),
@@ -112,11 +114,12 @@ async function check(request, env) {
   try { body = await request.json(); } catch { return json({ error: 'bad body' }, 400); }
   const { set, ids, token, id } = body || {};
   if (!SET_RE.test(set || '') || !Array.isArray(ids) || ids.length > ROUND_SIZE || typeof token !== 'string') return json({ error: 'bad request' }, 400);
-  const [exp, sig] = token.split('.');
+  const [exp, revision, sig] = token.split('.');
   if (!(Number(exp) > Date.now())) return json({ error: 'expired' }, 403);
-  if (sig !== await hmac(env.QUIZ_SECRET, `${set}|${ids.join(',')}|${exp}`)) return json({ error: 'bad token' }, 403);
+  if (!sig || sig !== await hmac(env.QUIZ_SECRET, `${set}|${ids.join(',')}|${exp}|${revision}`)) return json({ error: 'bad token' }, 403);
   if (!ids.includes(id)) return json({ error: 'not in round' }, 403);
   const bank = await loadBank(env, set);
+  if (bank && revision !== bank.revision) return json({ error: 'question bank changed; start a new round' }, 409);
   const q = bank && bank.questions[id];
   if (!q || !usable(q)) return json({ error: 'question unavailable' }, 410);
   return json({ id, answer_index: q.answer_index, explanation: explanationOf(q) });
