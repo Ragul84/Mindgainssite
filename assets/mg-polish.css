@@ -1,24 +1,43 @@
 /* MindGains polish (Dec 2026): flowing brand stripe, mobile spacing rhythm, PYQ entry card.
    Linked by scripts/apply-polish.cjs on pages with the shared header + the quiz hub. Layout/visual only. */
 
-/* ---- Flowing stripe: mirrors the app's Daily Dose card (two counter-flowing waves, deep teal -> teal -> sky -> indigo,
-   ~6.3 s linear loop, soft blurred glow fading into white). transform-only animation (GPU), static when reduced motion. */
-.mg-flow{position:absolute;left:0;right:0;top:0;height:6px;overflow:hidden;pointer-events:none;background:#0f766e;z-index:1}
-.mg-flow::before,.mg-flow::after,.mg-flow-glow::before{content:"";position:absolute;top:0;bottom:0;left:0;width:200%;will-change:transform;
-  background:linear-gradient(90deg,#0f766e 0%,#00d4c7 17%,#38bdf8 34%,#6366f1 50%,#38bdf8 66%,#00d4c7 83%,#0f766e 100%) 0 0/50% 100% repeat-x;
-  animation:mgFlow 6.3s linear infinite}
-.mg-flow::after{opacity:.55;background-image:linear-gradient(270deg,#6366f1 0%,#38bdf8 17%,#00d4c7 34%,#7be3d4 50%,#00d4c7 66%,#38bdf8 83%,#6366f1 100%);animation-duration:6.6s;animation-direction:reverse;mix-blend-mode:screen}
-.mg-flow-glow{position:absolute;left:0;right:0;top:0;height:30px;overflow:hidden;pointer-events:none;opacity:.32;filter:blur(12px) saturate(1.6);z-index:0}
-@keyframes mgFlow{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
-@keyframes mgFlowY{from{background-position:0 0}to{background-position:0 -200%}}
+/* ---- Fluid glow (Gemini-style response gradient). One continuous liquid colour wash: two very wide, seamlessly repeating
+   multi-stop LINEAR gradients (no radial shapes, so no blobs or circles can ever appear) slide past each other at different
+   speeds and directions and are blurred together. Colours come from the site tokens: teal #00d4c7 (--mg-teal), cyan, mint #7be3b0
+   (--accent), a soft blue, and only a touch of lavender and pink. The line sits on the card's top edge, the halo bleeds ~84px
+   into the card and fades to white. transform-only animation (GPU); static filter blur; static gradient under reduced motion;
+   paused offscreen (mgFlowObserve in the page script). ---- */
+.mg-flow,.mg-flow-glow{position:absolute;left:0;right:0;top:0;pointer-events:none;overflow:hidden;contain:strict;isolation:isolate}
+.mg-flow{height:7px;z-index:2;filter:blur(.5px)}
+.mg-flow-glow{height:88px;z-index:0;filter:blur(20px) saturate(1.15);
+  -webkit-mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,.7) 38%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,.7) 38%,transparent 100%);
+  animation:mgBreathe 11s ease-in-out infinite alternate}
+.mg-flow::before,.mg-flow::after,.mg-flow-glow::before,.mg-flow-glow::after{content:"";position:absolute;top:-30%;bottom:-30%;left:0;
+  will-change:transform;transform:translate3d(0,0,0);animation-iteration-count:infinite;animation-timing-function:linear}
+/* layer A: one period = 100% of the container, 3 periods wide */
+.mg-flow::before,.mg-flow-glow::before{width:300%;
+  background:linear-gradient(100deg,#00d4c7 0%,#22d3ee 14%,#7be3b0 27%,#38bdf8 40%,#7aa7f7 52%,#b9a6f5 61%,#f4b3d6 69%,#7be3b0 81%,#00d4c7 100%) 0 0/33.3334% 100% repeat-x;
+  animation-name:mgWashA;animation-duration:16s}
+/* layer B: slower, opposite direction, softer, different period (50%) so the two never line up */
+.mg-flow::after,.mg-flow-glow::after{width:400%;opacity:.55;
+  background:linear-gradient(80deg,#7be3b0 0%,#00d4c7 22%,#38bdf8 44%,#a5c8fb 60%,#d8c9fb 72%,#00d4c7 90%,#7be3b0 100%) 0 0/25% 100% repeat-x;
+  animation-name:mgWashB;animation-duration:23s}
+.mg-flow-glow::after{animation-delay:-9s}.mg-flow::after{animation-delay:-9s}.mg-flow-glow::before{animation-delay:-4s}
+@keyframes mgWashA{from{transform:translate3d(0,0,0)}to{transform:translate3d(-33.3334%,0,0)}}
+@keyframes mgWashB{from{transform:translate3d(-25%,0,0)}to{transform:translate3d(0,0,0)}}
+@keyframes mgBreathe{0%{opacity:.38}100%{opacity:.62}}
+.mg-paused,.mg-paused::before,.mg-paused::after{animation-play-state:paused!important}
+@keyframes mgFlowY{0%{background-position:0 0}100%{background-position:0 100%}}
 
-/* explanation accent: flows only where a single explanation is on screen (player feedback, an answered PYQ) */
+/* explanation accent: a slim fluid bar on the left of a single visible explanation (player feedback, an answered PYQ) */
 html body :is(.quiz-feedback, .py .pq.d) .mg-x{border-left-color:transparent!important}
-html body :is(.quiz-feedback, .py .pq.d) .mg-x::before{content:"";position:absolute;left:-3px;top:0;bottom:0;width:3px;border-radius:3px;
-  background:linear-gradient(180deg,#0f766e,#00d4c7,#38bdf8,#6366f1,#38bdf8,#00d4c7,#0f766e) 0 0/100% 200%;animation:mgFlowY 6.3s linear infinite}
+html body :is(.quiz-feedback, .py .pq.d) .mg-x::before{content:"";position:absolute;left:-3px;top:0;bottom:0;width:4px;border-radius:4px;
+  background:linear-gradient(180deg,#00d4c7,#22d3ee,#7be3b0,#38bdf8,#7aa7f7,#00d4c7) 0 0/100% 300%;box-shadow:0 0 10px rgba(0,212,199,.35);
+  animation:mgFlowY 9s ease-in-out infinite alternate}
 
 @media (prefers-reduced-motion:reduce){
-  .mg-flow::before,.mg-flow::after,.mg-flow-glow::before,html body :is(.quiz-feedback,.py .pq.d) .mg-x::before{animation:none!important}
+  .mg-flow::before,.mg-flow::after,.mg-flow-glow::before,.mg-flow-glow::after,html body :is(.quiz-feedback,.py .pq.d) .mg-x::before{animation:none!important}
+  .mg-flow-glow{animation:none!important;opacity:.5}.mg-flow::before,.mg-flow-glow::before{transform:translate3d(-8%,0,0)}.mg-flow::after,.mg-flow-glow::after{transform:translate3d(-12%,0,0)}
 }
 
 /* ---- PYQ entry on the homepage ---- */

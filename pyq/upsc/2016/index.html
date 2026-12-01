@@ -165,7 +165,7 @@ body.inner-v2 main.pyqm{width:min(1120px,calc(100% - 32px))!important}
 /* hero */
 body.inner-v2 .py .pyh{position:relative;display:block!important;width:auto!important;max-width:none!important;margin:14px 0 0!important;padding:clamp(24px,4.4vw,48px)!important;border:1.5px solid var(--ln)!important;border-radius:28px!important;background:#fff!important;box-shadow:0 6px 0 var(--ln)!important;overflow:hidden}
 @media(min-width:1000px){body.inner-v2 .py .pyh{display:grid!important;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);column-gap:56px;align-items:start}
-  .py .pyh>:not(.mg-flow):not(.mg-flow-glow){grid-column:1}.py .pyh .eyebrow-chip{justify-self:start}.py .pyh .meta{grid-column:2;grid-row:1/4;align-self:center;display:grid;grid-template-columns:1fr 1fr;margin:0}
+  .py .pyh>*{grid-column:1}.py .pyh>.mg-flow,.py .pyh>.mg-flow-glow{grid-column:auto;grid-row:auto}.py .pyh .eyebrow-chip{justify-self:start}.py .pyh .meta{grid-column:2;grid-row:1/4;align-self:center;display:grid;grid-template-columns:1fr 1fr;margin:0}
   .py .pyh .meta>:only-child,.py .pyh .meta>:nth-child(3){grid-column:1/-1}.py .pyh .cta{margin-top:24px}.py .pyh .meta .tag{justify-content:center}}
 .py .pyh .eyebrow-chip{display:inline-flex;align-items:center;gap:8px;padding:7px 13px 7px 10px;border-radius:999px;background:#e6fbf9;color:var(--td);font:800 12.5px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 .py .pyh .eyebrow-chip .ic{width:16px;height:16px}
@@ -313,7 +313,7 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:15.5px!i
   .py .runcta{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.py *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
-<link rel="stylesheet" href="/assets/mg-polish.css?v=cc457120">
+<link rel="stylesheet" href="/assets/mg-polish.css?v=1a7a7009">
 </head>
 <body class="inner-v2">
 <header class="hh">
@@ -569,7 +569,7 @@ Which of the statements given above is/are correct?</h3><div class="o"><button t
   </div>
   <div class="mg-foot-legal"><span>© 2026 MindGains Labs Private Limited</span><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refunds/">Refunds</a><a href="/data-deletion/">Data deletion</a><a href="/contact/">Contact</a><a href="/sitemap.xml">Sitemap</a><a href="https://www.instagram.com/mindgains_ai/" rel="me noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/company/mindgains-ai" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/MindgainsIndia" rel="me noopener" target="_blank">X</a></div>
 </footer>
-<script>(function(){var L=document.querySelector('.qlist');var bar=document.querySelector('.pbar');var h=document.querySelector('.hh');var py=document.querySelector('.py');if(h&&py)py.style.setProperty('--hh',h.offsetHeight+'px');
+<script>(function(){var f=document.querySelectorAll('.mg-flow,.mg-flow-glow');if(!f.length||!('IntersectionObserver' in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mg-paused',!e.isIntersecting)})});f.forEach(function(n){o.observe(n)})})();(function(){var L=document.querySelector('.qlist');var bar=document.querySelector('.pbar');var h=document.querySelector('.hh');var py=document.querySelector('.py');if(h&&py)py.style.setProperty('--hh',h.offsetHeight+'px');
 var qs=document.querySelectorAll('.pq'),N=qs.length,a=0,c=0,cnt=bar&&bar.querySelector('[data-cnt]'),fill=bar&&bar.querySelector('.pfill');
 function upd(){if(cnt)cnt.textContent=a+'/'+N+' answered \u00b7 '+c+' correct';if(fill)fill.style.width=(N?a/N*100:0)+'%'}
 qs.forEach(function(q){q.querySelectorAll('.o button').forEach(function(b){b.onclick=function(){if(q.classList.contains('d'))return;q.classList.add('d');a++;b.setAttribute('aria-pressed','true');if(b.dataset.c){b.classList.add('ok');c++}else{b.classList.add('no');q.querySelectorAll('[data-c]').forEach(function(x){x.classList.add('ok')})}upd()}})});

@@ -48,6 +48,7 @@ function homeCard() {
       </div>
     </div>
   </section>
+  <script>(function(){var f=document.querySelectorAll('.mg-flow,.mg-flow-glow');if(!f.length||!('IntersectionObserver' in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mg-paused',!e.isIntersecting)})});f.forEach(function(n){o.observe(n)})})();</script>
   <!-- pyq-entry:end -->`;
 }
 function patch(file) {
