@@ -62,11 +62,22 @@ function build(records) {
     exams: [analyzeExam(records, 'upsc'), analyzeExam(records, 'tnpsc', { excludeTamil: true })],
   };
 }
+// Subject icons for the topic cards (decoration only; the visible text is unchanged).
+const SUBJECT_ICONS = {
+  Polity: '<path d="M12 3v18M6 21h12M5 7h14M6 7l-3 7a3.5 3.5 0 0 0 6 0zM18 7l-3 7a3.5 3.5 0 0 0 6 0z"/>',
+  History: '<path d="M3 21h18M4 10h16M12 3l9 6H3zM6 10v8M10 10v8M14 10v8M18 10v8"/>',
+  Geography: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',
+  Economy: '<path d="M7 4h10M7 8.5h10M8 4c6 0 6 9 0 9h-1l8 7"/>',
+  Environment: '<path d="M5 20c0-9 6-15 15-15 0 9-5 15-14 15"/><path d="M5 20l7-7"/>',
+  'Science and Technology': '<circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(-60 12 12)"/>',
+};
+const subjectIcon = (subject) => `<span class="ti"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${SUBJECT_ICONS[subject] || SUBJECT_ICONS.Polity}</svg></span>`;
 function render(analysis) {
   const examBlocks = analysis.exams.map((exam) => {
-    const topics = exam.topics.map((row) => `<li><a href="${row.url}">${row.subject}: ${row.topic}</a><span>${row.count} literal matches · ${row.years.join(', ')}</span></li>`).join('');
-    const years = exam.yearlyCounts.map((row) => `<li>${row.year}<span>${row.questions} official-key questions</span></li>`).join('');
-    return `<h3>${exam.exam}${exam.exam === 'TNPSC' ? ' · English phrase matches' : ' · GS Paper I'}</h3><p>${exam.officialKeyQuestionCount.toLocaleString('en-IN')} official-key records across ${exam.years[0]}–${exam.years.at(-1)} in this analysis scope.</p><h4>Year-wise official-key coverage</h4><ul>${years}</ul><h4>Literal topic phrase matches</h4><ul>${topics || '<li>No phrase matches in this sample.</li>'}</ul>`;
+    const topics = exam.topics.map((row) => `<li data-s="${row.subject}"><a href="${row.url}">${subjectIcon(row.subject)}${row.subject}: ${row.topic}</a><span>${row.count} literal matches · ${row.years.join(', ')}</span></li>`).join('');
+    const max = Math.max(1, ...exam.yearlyCounts.map((row) => row.questions));
+    const years = exam.yearlyCounts.map((row) => `<li>${row.year}<i style="--w:${Math.round((row.questions / max) * 100)}%"></i><span>${row.questions} official-key questions</span></li>`).join('');
+    return `<h3>${exam.exam}${exam.exam === 'TNPSC' ? ' · English phrase matches' : ' · GS Paper I'}</h3><p>${exam.officialKeyQuestionCount.toLocaleString('en-IN')} official-key records across ${exam.years[0]}–${exam.years.at(-1)} in this analysis scope.</p><h4>Year-wise official-key coverage</h4><ul class="tf-years">${years}</ul><h4>Literal topic phrase matches</h4><ul class="tf-topics">${topics || '<li>No phrase matches in this sample.</li>'}</ul>`;
   }).join('');
   return `<section class="topic-frequency" id="pyq-topic-intelligence"><h2>Explore topic mentions in verified previous-year questions</h2><p>Counts below use question records carrying official answer-key provenance. They are literal phrase matches in stems and options, not a validated topic classification or complete topic weightage. One question can appear in multiple topic counts; translations and questions that express a concept without these phrases may be missed. TNPSC topic matches are limited to non-Tamil-slugged records and English phrase patterns. Use the linked subject pages for interactive practice.</p>${examBlocks}</section>`;
 }
