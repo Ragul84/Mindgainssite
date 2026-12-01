@@ -2,6 +2,7 @@
 // Finds numeric MCQs whose stored key contradicts the row's OWN worked explanation.
 // Rule (conservative, shares the exact-rational option parser of verify_corrections.cjs):
 //   * every plain-arithmetic step "a op b = c" in the explanation must evaluate correctly
+//   * the final clause must not be an input ("evaluate it at x = 2", "substitute x = 2", "let x = 3")
 //   * "... = N" must follow checkable arithmetic or a single named quantity; worded conclusions need other working
 //   * the explanation's final clause ends in a number ("... = 3", "... is 60 degrees"), introduced by =, is, gives, ...
 //   * no reasoning/hedge marker anywhere (wait, closest, however, re-calculate, approx, ...)
@@ -54,6 +55,9 @@ function conclusion(expl) {
   if (!m) return null;
   const before = e.slice(0, m.index).trimEnd();
   if (!LEAD.test(before) || !arithmeticHolds(e)) return null;
+  // "... then evaluate it at x = 2", "substitute x = 2": the number is an input, not the result
+  const lastClause = before.split(/[,;:]/).pop();
+  if (/\b(at|when|where|put|putting|substitut\w*|plug\w*|let)\s+(?:the\s+)?[\w\s'θ]{0,20}(=|\bis)$/i.test(lastClause)) return null;
   if (/=$/.test(before)) {
     // "... = 60": the side before the final "=" must be checkable arithmetic (already verified above) or a single
     // named quantity ("x", "AC", "Girls", "the radius"); anything symbolic ("(x - 1)^2", "sin^2 + cos^2") is rejected.
@@ -74,6 +78,8 @@ function findings(banks) {
   const out = [];
   for (const [bank, qs] of banks) qs.forEach((q, i) => {
     if (!q || q.retired || !Array.isArray(q.options) || q.options.length !== 4 || !Number.isInteger(q.answer_index)) return;
+    // ill-posed premise: "LCM of two numbers is 120 and one number is 30" has several valid answers; leave for review
+    if (/\bLCM of (?:the )?two numbers is \d+,? and one (?:of the )?numbers? is\b/i.test(q.question) && !/HCF|GCD|H\.C\.F/i.test(q.question)) return;
     const c = conclusion(q.explanation);
     if (!c) return;
     const hits = matchOptions(q.options.map(String), c.v);

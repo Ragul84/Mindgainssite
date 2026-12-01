@@ -602,29 +602,6 @@
    "explanation_source": "existing-explanation-supports-answer"
   },
   {
-   "id": "qc-01e2ef6e97b8",
-   "match": {
-    "stem": "What is the value of the expression 25 mod 3?",
-    "options": [
-     "1",
-     "2",
-     "3",
-     "0"
-    ]
-   },
-   "before": [
-    "2"
-   ],
-   "set": {
-    "answer_text": "1",
-    "explanation": "The remainder when 25 is divided by 3 is 1."
-   },
-   "sources": [
-    "explanation-conclusion:rrb/maths/number-system#702"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-01e352762e30",
    "match": {
     "stem": "A sum of Rs. 1200 is divided into two parts in the ratio 2:3. What is the value of the smaller part?",
@@ -869,29 +846,6 @@
    },
    "sources": [
     "explanation-conclusion:tnpsc/maths/ratio-proportion#392"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-030dded8b00e",
-   "match": {
-    "stem": "If the LCM of two numbers is 40 and one of the numbers is 10, what is the other number?",
-    "options": [
-     "4",
-     "8",
-     "20",
-     "40"
-    ]
-   },
-   "before": [
-    "20"
-   ],
-   "set": {
-    "answer_text": "4",
-    "explanation": "LCM * HCF = product of two numbers, so the other number is 40 * HCF / 10, and since 10 * 4 = 40, the other number is 4 or 40 / 10 = 4."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#597"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -1957,29 +1911,6 @@
     "redis-factcheck:quiz:subject:quant:ssc:percentage#1499"
    ],
    "explanation_source": "redis-math-recompute"
-  },
-  {
-   "id": "qc-0651b522c091",
-   "match": {
-    "stem": "If LCM of two numbers is 60 and one number is 20, what is the other number?",
-    "options": [
-     "3",
-     "4",
-     "5",
-     "12"
-    ]
-   },
-   "before": [
-    "5"
-   ],
-   "set": {
-    "answer_text": "3",
-    "explanation": "The other number must be a factor of 60, and since 20 * 3 = 60, the other number is 3."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#216"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
   },
   {
    "id": "qc-0675c2f1604a",
@@ -5710,29 +5641,6 @@
    "explanation_source": "redis-math-recompute"
   },
   {
-   "id": "qc-135ba6a22dad",
-   "match": {
-    "stem": "If LCM of two numbers is 90 and one of the numbers is 15, what is the other number?",
-    "options": [
-     "5",
-     "6",
-     "9",
-     "10"
-    ]
-   },
-   "before": [
-    "9"
-   ],
-   "set": {
-    "answer_text": "6",
-    "explanation": "The other number can be found by dividing the LCM by the given number, so other number = LCM / given number = 90 / 15 = 6."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#743"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-136ea770257d",
    "match": {
     "stem": "If the area of a triangle is 30 sq cm and the base is 5 cm, what is the height?",
@@ -7992,29 +7900,6 @@
    },
    "sources": [
     "explanation-conclusion:ncert/maths/class9#1008"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-1a662303e84a",
-   "match": {
-    "stem": "If LCM of two numbers is 120 and one of the numbers is 24, what is the other number?",
-    "options": [
-     "5",
-     "6",
-     "8",
-     "10"
-    ]
-   },
-   "before": [
-    "8"
-   ],
-   "set": {
-    "answer_text": "5",
-    "explanation": "The other number can be found by dividing the LCM by the given number, so other number = LCM / given number = 120 / 24 = 5."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#744"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -34522,29 +34407,6 @@
    "explanation_source": "existing-explanation-supports-answer"
   },
   {
-   "id": "qc-6edf226c953f",
-   "match": {
-    "stem": "If LCM of two numbers is 40 and one number is 10, what is the other number?",
-    "options": [
-     "4",
-     "5",
-     "8",
-     "20"
-    ]
-   },
-   "before": [
-    "20"
-   ],
-   "set": {
-    "answer_text": "4",
-    "explanation": "The other number must be a factor of 40, and since 10 * 4 = 40, the other number is 4."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#213"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-6ee252d623dd",
    "match": {
     "stem": "Select the missing term in the series: 1, 4, 7, 10, ?",
@@ -36628,29 +36490,6 @@
    "sources": [
     "static-solver:static:rrb/maths/number-system#1828",
     "redis-factcheck:quiz:subject:maths:rrb:number-system#1824"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-7542a3e6706a",
-   "match": {
-    "stem": "If x is a positive integer and 7^x + 1 is a perfect square, then what can be the value of x?",
-    "options": [
-     "2",
-     "3",
-     "1",
-     "0"
-    ]
-   },
-   "before": [
-    "1"
-   ],
-   "set": {
-    "answer_text": "3",
-    "explanation": "We need to find a value of x such that 7^x + 1 is a perfect square, which can be achieved when x is 3."
-   },
-   "sources": [
-    "explanation-conclusion:ssc/quant/number-system#2247"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -38790,29 +38629,6 @@
    },
    "sources": [
     "explanation-conclusion:tnpsc/maths/profit-loss#121"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-7c8311cb04c8",
-   "match": {
-    "stem": "If LCM of two numbers is 72 and one of the numbers is 18, what is the other number?",
-    "options": [
-     "4",
-     "6",
-     "8",
-     "12"
-    ]
-   },
-   "before": [
-    "12"
-   ],
-   "set": {
-    "answer_text": "4",
-    "explanation": "The other number can be found by dividing the LCM by the given number, so other number = LCM / given number = 72 / 18 = 4."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#742"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -43655,29 +43471,6 @@
    "explanation_source": "existing-explanation-supports-answer"
   },
   {
-   "id": "qc-8a6eda42e4aa",
-   "match": {
-    "stem": "If LCM of two numbers is 200 and one of the numbers is 40, what is the other number?",
-    "options": [
-     "4",
-     "5",
-     "8",
-     "10"
-    ]
-   },
-   "before": [
-    "8"
-   ],
-   "set": {
-    "answer_text": "5",
-    "explanation": "The other number can be found by dividing the LCM by the given number, so other number = LCM / given number = 200 / 40 = 5."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#749"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-8a8923de2aef",
    "match": {
     "stem": "If a + b = 15 and a = 6, what is b?",
@@ -44945,29 +44738,6 @@
    "explanation_source": "stage2-verified-calculation"
   },
   {
-   "id": "qc-8e6a841dc7ba",
-   "match": {
-    "stem": "If the LCM of two numbers is 210 and one number is 35, what is the other number?",
-    "options": [
-     "6",
-     "10",
-     "14",
-     "42"
-    ]
-   },
-   "before": [
-    "42"
-   ],
-   "set": {
-    "answer_text": "6",
-    "explanation": "The other number is found by dividing the LCM by the given number, which results in 6, and then finding the factor that, when multiplied by 35, gives 210, which is 6."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#89"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-8e8bec3a7bac",
    "match": {
     "stem": "A set of numbers has a mean of 12 and a standard deviation of 3. What is the z-score of the value 18?",
@@ -45216,29 +44986,6 @@
    },
    "sources": [
     "explanation-conclusion:ssc/quant/statistics#106"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-8f7ea501a0e4",
-   "match": {
-    "stem": "If LCM of two numbers is 240 and one of the numbers is 48, what is the other number?",
-    "options": [
-     "5",
-     "6",
-     "8",
-     "10"
-    ]
-   },
-   "before": [
-    "8"
-   ],
-   "set": {
-    "answer_text": "5",
-    "explanation": "The other number can be found by dividing the LCM by the given number, so other number = LCM / given number = 240 / 48 = 5."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#750"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -46849,29 +46596,6 @@
    },
    "sources": [
     "explanation-conclusion:ncert/maths/class6#622"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-93e1fa443608",
-   "match": {
-    "stem": "If LCM of two numbers is 160 and one of the numbers is 32, what is the other number?",
-    "options": [
-     "5",
-     "8",
-     "10",
-     "20"
-    ]
-   },
-   "before": [
-    "8"
-   ],
-   "set": {
-    "answer_text": "5",
-    "explanation": "The other number can be found by dividing the LCM by the given number, so other number = LCM / given number = 160 / 32 = 5."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#748"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -50700,29 +50424,6 @@
    "explanation_source": "existing-explanation-supports-answer"
   },
   {
-   "id": "qc-a05b761da006",
-   "match": {
-    "stem": "What is the length of the altitude of an equilateral triangle with side length 6 cm?",
-    "options": [
-     "3 sqrt(3) cm",
-     "6 sqrt(3) cm",
-     "1.5 sqrt(3) cm",
-     "6 cm"
-    ]
-   },
-   "before": [
-    "3 sqrt(3) cm"
-   ],
-   "set": {
-    "answer_text": "6 cm",
-    "explanation": "To find the altitude, we use the formula (sqrt(3)/2) * side length, where the side length is 6 cm."
-   },
-   "sources": [
-    "explanation-conclusion:rrb/maths/geometry#638"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-a08128f0d892",
    "match": {
     "stem": "If tan θ = 3/4, then what is the value of (sin θ + cos θ) / (sin θ - cos θ)?",
@@ -51969,29 +51670,6 @@
     "redis-factcheck:quiz:subject:maths:rrb:number-system#1985"
    ],
    "explanation_source": "redis-math-recompute"
-  },
-  {
-   "id": "qc-a40c4f203f3f",
-   "match": {
-    "stem": "If LCM of two numbers is 84 and one number is 28, what is the other number?",
-    "options": [
-     "3",
-     "6",
-     "12",
-     "21"
-    ]
-   },
-   "before": [
-    "21"
-   ],
-   "set": {
-    "answer_text": "3",
-    "explanation": "The other number is 84 * HCF / 28, since 28 * 3 = 84, the other number is 3."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#1079"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
   },
   {
    "id": "qc-a43bddf42079",
@@ -53286,29 +52964,6 @@
    },
    "sources": [
     "explanation-conclusion:rrb/maths/algebra#1813"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-a7c7866d81e5",
-   "match": {
-    "stem": "If a function f(x) is defined as f(x) = x^2 - 4x + 3, then what is the value of f'(2)?",
-    "options": [
-     "2",
-     "0",
-     "-2",
-     "4"
-    ]
-   },
-   "before": [
-    "-2"
-   ],
-   "set": {
-    "answer_text": "2",
-    "explanation": "First, find the derivative of f(x), then evaluate it at x = 2."
-   },
-   "sources": [
-    "explanation-conclusion:samacheer/maths/class12#162"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -57767,29 +57422,6 @@
    "explanation_source": "redis-math-recompute"
   },
   {
-   "id": "qc-b54a1877f021",
-   "match": {
-    "stem": "A number when divided by 119 leaves a remainder of 19. If the same number is divided by 17, what will be the remainder?",
-    "options": [
-     "0",
-     "2",
-     "7",
-     "19"
-    ]
-   },
-   "before": [
-    "7"
-   ],
-   "set": {
-    "answer_text": "2",
-    "explanation": "Let the number be N. N = 119q + 19. Since 119 is a multiple of 17 (119 = 17 * 7), we can write N = 17 * 7q + 17 + 2. So, N = 17(7q + 1) + 2. The remainder when N is divided by 17 is 2."
-   },
-   "sources": [
-    "explanation-conclusion:ssc/quant/number-system#15"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-b55e9f7acfbf",
    "match": {
     "stem": "What is the value of the expression 17 mod 3?",
@@ -58064,29 +57696,6 @@
     "redis-factcheck:quiz:subject:maths:rrb:algebra#579"
    ],
    "explanation_source": "generated-from-verified-calculation"
-  },
-  {
-   "id": "qc-b62aecff52d4",
-   "match": {
-    "stem": "A number when divided by 4 leaves a remainder of 1, what is the smallest such number?",
-    "options": [
-     "1",
-     "3",
-     "5",
-     "9"
-    ]
-   },
-   "before": [
-    "3"
-   ],
-   "set": {
-    "answer_text": "5",
-    "explanation": "The smallest number that leaves a remainder of 1 when divided by 4 is 5."
-   },
-   "sources": [
-    "explanation-conclusion:rrb/maths/number-system#2584"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
   },
   {
    "id": "qc-b63a8ef2b7c3",
@@ -58534,29 +58143,6 @@
    "sources": [
     "explanation-conclusion:rrb/maths/arithmetic#1160",
     "redis-factcheck:quiz:subject:maths:rrb:arithmetic#1156"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-b79ab3c9b364",
-   "match": {
-    "stem": "What is the value of the expression 9 mod 4?",
-    "options": [
-     "1",
-     "2",
-     "3",
-     "0"
-    ]
-   },
-   "before": [
-    "2"
-   ],
-   "set": {
-    "answer_text": "1",
-    "explanation": "The remainder when 9 is divided by 4 is 1."
-   },
-   "sources": [
-    "explanation-conclusion:rrb/maths/number-system#703"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -62447,29 +62033,6 @@
    },
    "sources": [
     "explanation-conclusion:ssc/quant/statistics#570"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-c3f2fa5ebfc8",
-   "match": {
-    "stem": "The value of lim_{x->2} (x^2 - 4)/(x - 2) is",
-    "options": [
-     "0",
-     "2",
-     "4",
-     "Undefined"
-    ]
-   },
-   "before": [
-    "4"
-   ],
-   "set": {
-    "answer_text": "2",
-    "explanation": "Factor the numerator as (x+2)(x-2), cancel (x-2), and substitute x = 2."
-   },
-   "sources": [
-    "explanation-conclusion:samacheer/maths/class11#95"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -73719,52 +73282,6 @@
    "explanation_source": "existing-explanation-supports-answer"
   },
   {
-   "id": "qc-e69088f87d15",
-   "match": {
-    "stem": "If LCM of two numbers is 30 and one number is 10, what is the other number?",
-    "options": [
-     "2",
-     "3",
-     "5",
-     "15"
-    ]
-   },
-   "before": [
-    "5"
-   ],
-   "set": {
-    "answer_text": "15",
-    "explanation": "Since the LCM is 30 and one number is 10, the other number must be a factor of 30 that, when multiplied by 10, gives a product that is a multiple of 30, so the other number is 15."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#222"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-e6a4c648e87d",
-   "match": {
-    "stem": "If LCM of two numbers is 80 and one number is 20, what is the other number?",
-    "options": [
-     "2",
-     "4",
-     "5",
-     "8"
-    ]
-   },
-   "before": [
-    "5"
-   ],
-   "set": {
-    "answer_text": "8",
-    "explanation": "Since the LCM is 80 and one number is 20, the other number must be a factor of 80 that, when multiplied by 20, gives a product that is a multiple of 80, so the other number is 8."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#229"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
    "id": "qc-e6a935209468",
    "match": {
     "stem": "The ratio of the ages of two friends is 5:7. If the sum of their ages is 60 years, what is the age of the younger friend?",
@@ -73849,29 +73366,6 @@
    },
    "sources": [
     "explanation-conclusion:ncert/maths/class6#557"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-e6f7e408a4eb",
-   "match": {
-    "stem": "If the LCM of two numbers is 120 and one number is 30, what is the other number?",
-    "options": [
-     "4",
-     "8",
-     "12",
-     "24"
-    ]
-   },
-   "before": [
-    "24"
-   ],
-   "set": {
-    "answer_text": "4",
-    "explanation": "LCM * HCF = product of numbers, so the other number must be 120 * HCF / 30, which simplifies to 4 * HCF, and since HCF of 30 and 120 is 30, the other number is 4."
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#85"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
@@ -77026,18 +76520,15 @@
      "15"
     ]
    },
-   "before": [
-    "12"
-   ],
+   "before": "*",
    "set": {
     "answer_text": "6",
-    "explanation": "Other number = LCM / Given number = 60 / 10 = 6"
+    "explanation": "Other number = LCM / Given number = 60 / 10 = 6. Correct answer: 6."
    },
    "sources": [
-    "explanation-conclusion:rrb/maths/number-system#1193",
     "redis-factcheck:quiz:subject:maths:rrb:number-system#1190"
    ],
-   "explanation_source": "existing-explanation-supports-answer"
+   "explanation_source": "redis-math-recompute"
   },
   {
    "id": "qc-f0e46ee6efb4",
@@ -77059,29 +76550,6 @@
    },
    "sources": [
     "explanation-conclusion:ssc/quant/time-work#1343"
-   ],
-   "explanation_source": "existing-explanation-supports-answer"
-  },
-  {
-   "id": "qc-f0f5352e6a4a",
-   "match": {
-    "stem": "If the LCM of two numbers is 24 and one of the numbers is 3, find the other number",
-    "options": [
-     "2",
-     "4",
-     "6",
-     "8"
-    ]
-   },
-   "before": [
-    "6"
-   ],
-   "set": {
-    "answer_text": "8",
-    "explanation": "The other number is equal to LCM / given number = 24 / 3 = 8"
-   },
-   "sources": [
-    "explanation-conclusion:tnpsc/maths/hcf-lcm#454"
    ],
    "explanation_source": "existing-explanation-supports-answer"
   },
