@@ -1,0 +1,943 @@
+{
+  "generatedFrom": "scripts/data/pyq.json",
+  "answerProvenance": "Only records tagged src=key are included in the official-key analysis.",
+  "method": "Case-insensitive literal regular-expression matches over question stems and options. This is exploratory phrase matching, not validated topic classification or comprehensive syllabus weightage. A question can match several topics. Matching can miss synonyms, translations and implicit concepts.",
+  "exams": [
+    {
+      "exam": "UPSC",
+      "languageScope": "Available official-key records",
+      "officialKeyQuestionCount": 1492,
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearlyCounts": [
+        {
+          "year": 2011,
+          "questions": 100
+        },
+        {
+          "year": 2012,
+          "questions": 100
+        },
+        {
+          "year": 2013,
+          "questions": 100
+        },
+        {
+          "year": 2014,
+          "questions": 100
+        },
+        {
+          "year": 2015,
+          "questions": 100
+        },
+        {
+          "year": 2016,
+          "questions": 100
+        },
+        {
+          "year": 2017,
+          "questions": 100
+        },
+        {
+          "year": 2018,
+          "questions": 100
+        },
+        {
+          "year": 2019,
+          "questions": 100
+        },
+        {
+          "year": 2020,
+          "questions": 98
+        },
+        {
+          "year": 2021,
+          "questions": 99
+        },
+        {
+          "year": 2022,
+          "questions": 99
+        },
+        {
+          "year": 2023,
+          "questions": 99
+        },
+        {
+          "year": 2024,
+          "questions": 97
+        },
+        {
+          "year": 2025,
+          "questions": 100
+        }
+      ],
+      "topics": [
+        {
+          "subject": "Polity",
+          "topic": "Fundamental Rights",
+          "url": "/upsc/polity/",
+          "count": 22,
+          "years": [
+            2011,
+            2013,
+            2015,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Directive Principles",
+          "url": "/upsc/polity/",
+          "count": 18,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2017,
+            2018,
+            2020,
+            2021,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Constitutional Preamble",
+          "url": "/upsc/polity/",
+          "count": 6,
+          "years": [
+            2014,
+            2015,
+            2017,
+            2020
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Parliament",
+          "url": "/upsc/polity/",
+          "count": 47,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Constitutional Amendments",
+          "url": "/upsc/polity/",
+          "count": 7,
+          "years": [
+            2013,
+            2017,
+            2018,
+            2019,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Fundamental Duties",
+          "url": "/upsc/polity/",
+          "count": 8,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2017,
+            2020,
+            2025
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Ancient India",
+          "url": "/upsc/history/",
+          "count": 31,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Medieval India",
+          "url": "/upsc/history/",
+          "count": 11,
+          "years": [
+            2012,
+            2019,
+            2021,
+            2022,
+            2023
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Modern India",
+          "url": "/upsc/history/",
+          "count": 25,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2019,
+            2021,
+            2023,
+            2025
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Art and Culture",
+          "url": "/upsc/history/",
+          "count": 11,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2021,
+            2022,
+            2023
+          ]
+        },
+        {
+          "subject": "Geography",
+          "topic": "Indian Rivers and Drainage",
+          "url": "/upsc/geography/",
+          "count": 21,
+          "years": [
+            2011,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2019,
+            2021,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Geography",
+          "topic": "Climate and Monsoon",
+          "url": "/upsc/geography/",
+          "count": 59,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Geography",
+          "topic": "Landforms and Earth Processes",
+          "url": "/upsc/geography/",
+          "count": 17,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2016,
+            2018,
+            2019,
+            2020,
+            2021,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "National Income",
+          "url": "/upsc/economics/",
+          "count": 9,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2015,
+            2017,
+            2018
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "Banking and Monetary Policy",
+          "url": "/upsc/economics/",
+          "count": 38,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "Public Finance",
+          "url": "/upsc/economics/",
+          "count": 19,
+          "years": [
+            2011,
+            2012,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "External Sector",
+          "url": "/upsc/economics/",
+          "count": 9,
+          "years": [
+            2011,
+            2013,
+            2017,
+            2019,
+            2022
+          ]
+        },
+        {
+          "subject": "Environment",
+          "topic": "Biodiversity and Conservation",
+          "url": "/upsc/environment/",
+          "count": 46,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2025
+          ]
+        },
+        {
+          "subject": "Environment",
+          "topic": "Climate Change",
+          "url": "/upsc/environment/",
+          "count": 43,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Environment",
+          "topic": "Pollution and Environmental Protection",
+          "url": "/upsc/environment/",
+          "count": 2,
+          "years": [
+            2021,
+            2025
+          ]
+        },
+        {
+          "subject": "Science and Technology",
+          "topic": "Biology and Health",
+          "url": "/upsc/science/",
+          "count": 31,
+          "years": [
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Science and Technology",
+          "topic": "Space and Satellites",
+          "url": "/upsc/science/",
+          "count": 20,
+          "years": [
+            2011,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2021,
+            2022,
+            2023,
+            2025
+          ]
+        },
+        {
+          "subject": "Science and Technology",
+          "topic": "Energy and Materials",
+          "url": "/upsc/science/",
+          "count": 10,
+          "years": [
+            2011,
+            2012,
+            2015,
+            2016,
+            2018,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        }
+      ]
+    },
+    {
+      "exam": "TNPSC",
+      "languageScope": "Non-Tamil slugged records; literal English phrase matching only",
+      "officialKeyQuestionCount": 3393,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "yearlyCounts": [
+        {
+          "year": 2012,
+          "questions": 100
+        },
+        {
+          "year": 2013,
+          "questions": 496
+        },
+        {
+          "year": 2014,
+          "questions": 298
+        },
+        {
+          "year": 2015,
+          "questions": 300
+        },
+        {
+          "year": 2016,
+          "questions": 100
+        },
+        {
+          "year": 2017,
+          "questions": 200
+        },
+        {
+          "year": 2018,
+          "questions": 100
+        },
+        {
+          "year": 2019,
+          "questions": 300
+        },
+        {
+          "year": 2021,
+          "questions": 200
+        },
+        {
+          "year": 2022,
+          "questions": 400
+        },
+        {
+          "year": 2023,
+          "questions": 200
+        },
+        {
+          "year": 2024,
+          "questions": 300
+        },
+        {
+          "year": 2025,
+          "questions": 399
+        }
+      ],
+      "topics": [
+        {
+          "subject": "Polity",
+          "topic": "Fundamental Rights",
+          "url": "/tnpsc/polity/",
+          "count": 45,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2017,
+            2018,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Directive Principles",
+          "url": "/tnpsc/polity/",
+          "count": 25,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2017,
+            2018,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Constitutional Preamble",
+          "url": "/tnpsc/polity/",
+          "count": 1,
+          "years": [
+            2019
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Parliament",
+          "url": "/tnpsc/polity/",
+          "count": 25,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2019,
+            2022,
+            2025
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Constitutional Amendments",
+          "url": "/tnpsc/polity/",
+          "count": 12,
+          "years": [
+            2013,
+            2015,
+            2019,
+            2021,
+            2022,
+            2024
+          ]
+        },
+        {
+          "subject": "Polity",
+          "topic": "Fundamental Duties",
+          "url": "/tnpsc/polity/",
+          "count": 9,
+          "years": [
+            2013,
+            2015,
+            2017,
+            2019,
+            2021,
+            2022,
+            2024
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Ancient India",
+          "url": "/tnpsc/history/",
+          "count": 61,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2018,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Medieval India",
+          "url": "/tnpsc/history/",
+          "count": 9,
+          "years": [
+            2014,
+            2016,
+            2017,
+            2019,
+            2021,
+            2022,
+            2024
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Modern India",
+          "url": "/tnpsc/history/",
+          "count": 40,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "History",
+          "topic": "Art and Culture",
+          "url": "/tnpsc/history/",
+          "count": 6,
+          "years": [
+            2013,
+            2015,
+            2019,
+            2021,
+            2022
+          ]
+        },
+        {
+          "subject": "Geography",
+          "topic": "Indian Rivers and Drainage",
+          "url": "/tnpsc/geography/",
+          "count": 32,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2019,
+            2021,
+            2022,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Geography",
+          "topic": "Climate and Monsoon",
+          "url": "/tnpsc/geography/",
+          "count": 35,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2017,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Geography",
+          "topic": "Landforms and Earth Processes",
+          "url": "/tnpsc/geography/",
+          "count": 11,
+          "years": [
+            2013,
+            2014,
+            2015,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "National Income",
+          "url": "/tnpsc/economics/",
+          "count": 14,
+          "years": [
+            2013,
+            2014,
+            2017,
+            2019,
+            2021,
+            2022,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "Banking and Monetary Policy",
+          "url": "/tnpsc/economics/",
+          "count": 16,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "Public Finance",
+          "url": "/tnpsc/economics/",
+          "count": 20,
+          "years": [
+            2014,
+            2015,
+            2019,
+            2021,
+            2022,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Economy",
+          "topic": "External Sector",
+          "url": "/tnpsc/economics/",
+          "count": 3,
+          "years": [
+            2014,
+            2022,
+            2025
+          ]
+        },
+        {
+          "subject": "Environment",
+          "topic": "Biodiversity and Conservation",
+          "url": "/tnpsc/environment/",
+          "count": 8,
+          "years": [
+            2013,
+            2014,
+            2021,
+            2022
+          ]
+        },
+        {
+          "subject": "Environment",
+          "topic": "Climate Change",
+          "url": "/tnpsc/environment/",
+          "count": 12,
+          "years": [
+            2012,
+            2013,
+            2019,
+            2021,
+            2022,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Environment",
+          "topic": "Pollution and Environmental Protection",
+          "url": "/tnpsc/environment/",
+          "count": 5,
+          "years": [
+            2014,
+            2019,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Science and Technology",
+          "topic": "Biology and Health",
+          "url": "/tnpsc/science/",
+          "count": 22,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Science and Technology",
+          "topic": "Space and Satellites",
+          "url": "/tnpsc/science/",
+          "count": 24,
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "subject": "Science and Technology",
+          "topic": "Energy and Materials",
+          "url": "/tnpsc/science/",
+          "count": 8,
+          "years": [
+            2013,
+            2014,
+            2017,
+            2022,
+            2023,
+            2024
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -97,6 +97,7 @@ function srcNote(qs) {
 }
 const urls = ['/pyq/'];
 const HOME = ['Home', '/'], HUB = ['Previous year questions', '/pyq/'];
+const pyqTopicIntelligence = require('./seo/intelligence/pyq-topic-intelligence.cjs');
 const yrs = (qs) => [...new Set(qs.map((q) => q.year))].sort((a, b) => b - a);
 const papersOf = (qs) => [...new Set(qs.map((q) => q.slug))].map((s) => qs.filter((q) => q.slug === s));
 const upscTopicPatterns = [
@@ -176,10 +177,10 @@ for (const y of uy) {
 }
 {
   const url = '/pyq/upsc/'; urls.push(url);
-  const topicAnalysis = upscTopicFrequency(up.filter((q) => q.slug === 'gs1'));
-  fs.writeFileSync(path.join(ROOT, 'scripts/seo/intelligence/upsc-polity-frequency.json'), JSON.stringify({ generatedFrom: 'scripts/data/pyq.json', answerProvenance: 'source=key', method: 'Case-insensitive literal regular-expression match over verified question stem and options. Questions may match multiple topic groups.', sampleSize: topicAnalysis.officialQuestionCount, years: topicAnalysis.yearsAvailable, topics: topicAnalysis.rows }, null, 2) + '\n');
+  const topicAnalysis = pyqTopicIntelligence.build(Q);
+  pyqTopicIntelligence.writeReport(ROOT, topicAnalysis);
   const body = hero('UPSC Prelims', 'UPSC Prelims Previous Year Question Papers with Answers', `Every UPSC Civil Services prelims General Studies paper from ${uy[uy.length - 1]} to ${uy[0]}, with the official UPSC answer key. ${up.length} available questions.`, [`${up.length} available questions`, `${uy[uy.length - 1]}–${uy[0]}`, 'Official answer keys']) +
-    upscTopicFrequencyHtml(topicAnalysis) +
+    pyqTopicIntelligence.render(topicAnalysis) +
     `<h2>GS Paper I by year</h2><div class="yr">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y && q.slug === 'gs1').length} questions`)).join('')}</div>` +
     `<h2>CSAT (GS Paper II)</h2><div class="yr">${uy.filter((y) => up.some((q) => q.year === y && q.slug === 'csat')).map((y) => card(`/pyq/upsc/${y}/csat/`, y, `${up.filter((q) => q.year === y && q.slug === 'csat').length} questions`)).join('')}</div>` +
     `<h2>TNPSC by year</h2><div class="yr">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `TNPSC · ${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`;
