@@ -34,6 +34,7 @@ const CSS = `<style>
 .pq .fig{display:block;max-width:100%;height:auto;margin:10px 0 0;border-radius:8px;background:#fff}
 .pq .uo{color:#b45309;font-size:13px}
 .note{font:400 13px/1.6 Inter;color:#64748b;background:#f8fafc;border-radius:12px;padding:12px 14px;margin:18px 0 0}
+.topic-frequency{margin:28px 0;padding:20px;border:1px solid rgba(13,27,42,.1);border-radius:16px;background:#f8fafc}.topic-frequency p{color:#526176;font:400 14px/1.6 Inter}.topic-frequency ul{padding:0;list-style:none}.topic-frequency li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #e2e8f0}.topic-frequency li a{font-weight:700}.topic-frequency li span{color:#526176;text-align:right}
 .runcta{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:28px 0;padding:20px;border-radius:18px;background:linear-gradient(135deg,#13213d,#244f9e);color:#fff}.runcta b{display:block;font:800 19px/1.25 'Inter Tight',Inter}.runcta span{display:block;margin-top:4px;font:500 13px/1.5 Inter;color:#dbeafe}.runcta a{flex:0 0 auto;padding:11px 16px;border-radius:999px;background:#ffd23f;color:#14213d;text-decoration:none;font:800 14px Inter}@media(max-width:560px){.runcta{align-items:flex-start;flex-direction:column}.runcta a{width:100%;text-align:center}}
 </style>`;
 const JS = `<script>document.querySelectorAll('.pq').forEach(function(q){q.querySelectorAll('.o button').forEach(function(b){b.onclick=function(){if(q.classList.contains('d'))return;q.classList.add('d');if(b.dataset.c)b.classList.add('ok');else{b.classList.add('no');q.querySelectorAll('[data-c]').forEach(function(c){c.classList.add('ok')})}}})})</script>`;
@@ -98,6 +99,26 @@ const urls = ['/pyq/'];
 const HOME = ['Home', '/'], HUB = ['Previous year questions', '/pyq/'];
 const yrs = (qs) => [...new Set(qs.map((q) => q.year))].sort((a, b) => b - a);
 const papersOf = (qs) => [...new Set(qs.map((q) => q.slug))].map((s) => qs.filter((q) => q.slug === s));
+const upscTopicPatterns = [
+  ['Fundamental Rights', /fundamental rights|right to equality|right to freedom|article 1[2456-9]|article 3[0-2]/i],
+  ['Directive Principles', /directive principles|article 3[6-9]|article 4[0-9]|article 5[01]/i],
+  ['Constitutional Preamble', /preamble to the constitution|preamble of the constitution/i],
+  ['Parliament', /parliament of india|lok sabha|rajya sabha|speaker of the lok sabha/i],
+  ['Constitutional Amendments', /constitutional amendment|amendment to the constitution/i],
+  ['Fundamental Duties', /fundamental duties|article 51a/i],
+];
+function upscTopicFrequency(qs) {
+  const official = qs.filter((q) => q.src === 'key');
+  const yearsAvailable = [...new Set(official.map((q) => q.year))].sort((a, b) => a - b);
+  const rows = upscTopicPatterns.map(([topic, pattern]) => {
+    const matches = official.filter((q) => pattern.test(`${q.q} ${q.opts.join(' ')}`));
+    return { topic, count: matches.length, years: [...new Set(matches.map((q) => q.year))].sort((a, b) => a - b) };
+  }).filter((row) => row.count);
+  return { officialQuestionCount: official.length, yearsAvailable, rows };
+}
+function upscTopicFrequencyHtml(analysis) {
+  return `<section class="topic-frequency"><h2>Polity concepts in available UPSC prelims questions</h2><p>Text-match counts from ${analysis.officialQuestionCount} questions with official-key provenance across ${analysis.yearsAvailable[0]}–${analysis.yearsAvailable.at(-1)}. These are literal topic references in question stems and options, not a full syllabus classification. One question may match multiple topics.</p><ul>${analysis.rows.map((r) => `<li><a href="/upsc/polity/">${esc(r.topic)}</a><span>${r.count} questions · ${r.years.join(', ')}</span></li>`).join('')}</ul></section>`;
+}
 const card = (href, big, small) => `<a href="${href}"><b>${esc(big)}</b><small>${esc(small)}</small></a>`;
 const tn = Q.filter((q) => q.exam === 'tnpsc'), up = Q.filter((q) => q.exam === 'upsc'), years = yrs(tn), uy = yrs(up);
 
@@ -137,25 +158,28 @@ function paperPage(exam, y, ps, url, crumbs, siblings) {
 // TNPSC: /pyq/tnpsc/<year>/ lists papers, /pyq/tnpsc/<year>/<paper>/ holds the questions
 for (const y of years) {
   const qs = tn.filter((q) => q.year === y), ps = papersOf(qs), url = `/pyq/tnpsc/${y}/`; urls.push(url);
-  const cards = ps.map((p) => card(`${url}${p[0].slug}/`, p[0].paper.replace(/ · .*/, ''), `${p[0].paper.includes(' · ') ? p[0].paper.split(' · ')[1] + ' · ' : ''}${p.length} questions`));
+  const cards = ps.map((p) => card(`${url}${p[0].slug}/`, p[0].paper.replace(/ · .*/, ''), `${p[0].paper.includes(' · ') ? p[0].paper.split(' · ')[1] + ' · ' : ''}${p.length} available questions`));
   ps.forEach((p, k) => paperPage('tnpsc', y, p, `${url}${p[0].slug}/`, [HOME, HUB, ['TNPSC ' + y, url], [p[0].paper, `${url}${p[0].slug}/`]], cards.filter((_, j) => j !== k)));
-  const body = hero('TNPSC · ' + y, `TNPSC ${y} Previous Year Question Papers with Answers`, `${qs.length} questions across ${ps.length} TNPSC ${y} paper${ps.length > 1 ? 's' : ''}. Pick a paper to practise it question by question.`, [`${qs.length} questions`, `${ps.length} paper${ps.length > 1 ? 's' : ''}`]) +
+  const body = hero('TNPSC · ' + y, `TNPSC ${y} Previous Year Question Papers with Answers`, `${qs.length} available questions across ${ps.length} TNPSC ${y} paper${ps.length > 1 ? 's' : ''}. Choose a section to practise questions one by one and check each answer.`, [`${qs.length} available questions`, `${ps.length} paper${ps.length > 1 ? 's' : ''}`]) +
     `<h2>Papers</h2><div class="yr">${cards.join('')}</div>` +
     `<h2>Other years</h2><div class="yr">${years.filter((x) => x !== y).map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}${card('/pyq/upsc/', 'UPSC', 'Prelims papers')}</div>`;
   out(`pyq/tnpsc/${y}`, page({ url, title: `TNPSC ${y} Question Papers with Answers (${qs.length} Qs) | MindGains`,
-    desc: `TNPSC ${y} previous year question papers with answers: ${ps.map((p) => p[0].paper).join(', ')}. ${qs.length} questions, free.`,
+    desc: `Choose a TNPSC ${y} paper section and practise ${qs.length} available previous year questions online with answers. Free.`,
     crumbs: [HOME, HUB, ['TNPSC ' + y, url]], body }));
 }
 // UPSC: /pyq/upsc/ lists years, /pyq/upsc/<year>/ = GS Paper I, /pyq/upsc/<year>/csat/
 for (const y of uy) {
   const ps = papersOf(up.filter((q) => q.year === y)), base = `/pyq/upsc/${y}/`;
   const href = (p) => p[0].slug === 'gs1' ? base : `${base}${p[0].slug}/`;
-  const cards = ps.map((p) => card(href(p), p[0].slug === 'gs1' ? 'GS Paper I' : 'CSAT', `${p.length} questions`));
+  const cards = ps.map((p) => card(href(p), p[0].slug === 'gs1' ? 'GS Paper I' : 'CSAT', `${p.length} available questions`));
   ps.forEach((p, k) => paperPage('upsc', y, p, href(p), [HOME, HUB, ['UPSC', '/pyq/upsc/'], [`UPSC ${y}`, base], ...(p[0].slug === 'gs1' ? [] : [['CSAT', href(p)]])], cards.filter((_, j) => j !== k)));
 }
 {
   const url = '/pyq/upsc/'; urls.push(url);
-  const body = hero('UPSC Prelims', 'UPSC Prelims Previous Year Question Papers with Answers', `Every UPSC Civil Services prelims General Studies paper from ${uy[uy.length - 1]} to ${uy[0]}, with the official UPSC answer key. ${up.length} questions in all.`, [`${up.length} questions`, `${uy[uy.length - 1]}–${uy[0]}`, 'Official answer keys']) +
+  const topicAnalysis = upscTopicFrequency(up.filter((q) => q.slug === 'gs1'));
+  fs.writeFileSync(path.join(ROOT, 'scripts/seo/intelligence/upsc-polity-frequency.json'), JSON.stringify({ generatedFrom: 'scripts/data/pyq.json', answerProvenance: 'source=key', method: 'Case-insensitive literal regular-expression match over verified question stem and options. Questions may match multiple topic groups.', sampleSize: topicAnalysis.officialQuestionCount, years: topicAnalysis.yearsAvailable, topics: topicAnalysis.rows }, null, 2) + '\n');
+  const body = hero('UPSC Prelims', 'UPSC Prelims Previous Year Question Papers with Answers', `Every UPSC Civil Services prelims General Studies paper from ${uy[uy.length - 1]} to ${uy[0]}, with the official UPSC answer key. ${up.length} available questions.`, [`${up.length} available questions`, `${uy[uy.length - 1]}–${uy[0]}`, 'Official answer keys']) +
+    upscTopicFrequencyHtml(topicAnalysis) +
     `<h2>GS Paper I by year</h2><div class="yr">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y && q.slug === 'gs1').length} questions`)).join('')}</div>` +
     `<h2>CSAT (GS Paper II)</h2><div class="yr">${uy.filter((y) => up.some((q) => q.year === y && q.slug === 'csat')).map((y) => card(`/pyq/upsc/${y}/csat/`, y, `${up.filter((q) => q.year === y && q.slug === 'csat').length} questions`)).join('')}</div>` +
     `<h2>TNPSC by year</h2><div class="yr">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `TNPSC · ${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`;
