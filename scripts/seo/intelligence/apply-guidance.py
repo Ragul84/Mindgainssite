@@ -12,16 +12,20 @@ for row in rows:
     page=ROOT/route/"index.html"
     html=page.read_text(encoding="utf-8")
     marker="seo-guidance-"+GUIDANCE.stem.removeprefix("page-guidance-")
-    if marker in html:
-        continue
-    main=html.find("<main")
-    if main<0: raise SystemExit(f"Missing main element: {route}")
-    hero_end=html.find("</section>", main)
-    if hero_end<0: raise SystemExit(f"Missing hero section: {route}")
     text=escape(row["introductory_study_guidance"], quote=False)
     block=("<section class=\"search-intent-guide\" data-seo-guidance=\""+marker+"\" "
            "aria-label=\"Study guidance\"><p>"+text+"</p></section>")
-    insert=hero_end+len("</section>")
-    html=html[:insert]+block+html[insert:]
+    if marker in html:
+        start=html.find('<section class="search-intent-guide" data-seo-guidance="'+marker+'"')
+        end=html.find("</section>",start)
+        if start<0 or end<0: raise SystemExit(f"Malformed existing guidance: {route}")
+        html=html[:start]+block+html[end+len("</section>"):]
+    else:
+        main=html.find("<main")
+        if main<0: raise SystemExit(f"Missing main element: {route}")
+        hero_end=html.find("</section>", main)
+        if hero_end<0: raise SystemExit(f"Missing hero section: {route}")
+        insert=hero_end+len("</section>")
+        html=html[:insert]+block+html[insert:]
     page.write_text(html,encoding="utf-8")
 print(f"Applied topic guidance to {len(rows)} existing routes.")

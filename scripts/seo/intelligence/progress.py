@@ -11,8 +11,10 @@ def write(path,rows):
  with path.open("w",encoding="utf-8-sig",newline="") as f:
   w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
 completed={}
-for name in ("priorities.csv","page-guidance-batch-2.csv","page-guidance-batch-3.csv"):
- for r in read(HERE/name):
+manifests=[HERE/"priorities.csv", *sorted(HERE.glob("page-guidance-batch-*.csv"))]
+for manifest in manifests:
+ name=manifest.name
+ for r in read(manifest):
   url=r.get("proposed_canonical") or "https://mindgains.ai"+r.get("canonical_path","").strip().replace("/ ","/")
   route=url.replace("https://mindgains.ai","").rstrip("/") or "/"
   completed[route]=name
