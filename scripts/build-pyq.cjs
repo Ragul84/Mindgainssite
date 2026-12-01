@@ -199,4 +199,5 @@ const smP = path.join(ROOT, 'sitemap.xml'); let sm = fs.readFileSync(smP, 'utf8'
 sm = sm.replace(/\s*<!-- PYQ_START -->[\s\S]*?<!-- PYQ_END -->/, '');
 sm = sm.replace('</urlset>', `  <!-- PYQ_START -->\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}\n  <!-- PYQ_END -->\n</urlset>`);
 fs.writeFileSync(smP, sm);
+require('./seo/intelligence/apply-guidance.cjs').applyAll(ROOT);
 console.log('pages', urls);

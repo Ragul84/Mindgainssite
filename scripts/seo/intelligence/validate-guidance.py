@@ -6,20 +6,28 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 HERE = Path(__file__).resolve().parent
-files = sys.argv[1:] or [str(path) for path in sorted(HERE.glob("page-guidance-batch-*.csv"))]
+files = sys.argv[1:] or [str(HERE / "priorities.csv"), *[str(path) for path in sorted(HERE.glob("page-guidance-batch-*.csv"))]]
 errors = []
-seen = set()
+seen = {}
 checked = 0
 for filename in files:
     source = Path(filename)
     rows = csv.DictReader(source.open(encoding="utf-8-sig", newline=""))
-    marker = "seo-guidance-" + source.stem.removeprefix("page-guidance-")
+    is_priority = source.name == "priorities.csv"
+    marker = None if is_priority else "seo-guidance-" + source.stem.removeprefix("page-guidance-")
     for row in rows:
-        route = row["canonical_path"].strip().replace("/ ", "/").strip("/")
+        if None in row and not is_priority:
+            errors.append(f"{source.name}: malformed CSV row for {row.get('canonical_path', '(unknown route)')}")
+            continue
+        if not is_priority and (row.get("status") != "PREPARED" or not row.get("introductory_study_guidance", "").strip()):
+            errors.append(f"{source.name}: missing guidance or PREPARED status for {row.get('canonical_path', '(unknown route)')}")
+            continue
+        canonical = row.get("proposed_canonical") or row.get("canonical_path", "")
+        route = canonical.replace("https://mindgains.ai", "").strip().replace("/ ", "/").strip("/")
         page = ROOT / route / "index.html"
-        if route in seen:
+        if route in seen and not (is_priority or seen[route]):
             errors.append(f"{route}: duplicate route across guidance manifests")
-        seen.add(route)
+        seen[route] = seen.get(route, False) or is_priority
         if not page.is_file():
             errors.append(f"{route}: page does not exist")
             continue
@@ -33,9 +41,9 @@ for filename in files:
         ):
             if not re.search(pattern, html, re.S | re.I):
                 errors.append(f"{route}: missing {label}")
-        if marker not in html:
+        if marker and marker not in html:
             errors.append(f"{route}: missing {marker}")
-        if html.count(marker) != 1:
+        if marker and html.count(marker) != 1:
             errors.append(f"{route}: expected one {marker}, found {html.count(marker)}")
         if "noindex" in html.lower():
             errors.append(f"{route}: noindex directive present")

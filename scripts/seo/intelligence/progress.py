@@ -19,8 +19,11 @@ for manifest in manifests:
   route=url.replace("https://mindgains.ai","").rstrip("/") or "/"
   completed[route]=name
 pages=defaultdict(list)
+corrections={r["keyword"].strip().casefold():r for r in read(HERE/"keyword-map-corrections.csv")} if (HERE/"keyword-map-corrections.csv").exists() else {}
 for r in read(HERE/"keywords.csv"):
- route=r["existing_canonical_mindgains_url"].replace("https://mindgains.ai","").rstrip("/")
+ correction=corrections.get(r["keyword"].strip().casefold())
+ route=(correction["corrected_canonical_url"] if correction else r["existing_canonical_mindgains_url"]).replace("https://mindgains.ai","").rstrip("/")
+ if correction:r["mapping_correction"]=correction["reason"]
  if route:pages[route].append(r)
 queue=[]
 for route,terms in pages.items():
@@ -29,7 +32,9 @@ for route,terms in pages.items():
  if not (ROOT/route.strip("/")/"index.html").exists():status="Review canonical output"
  elif route in completed:status="Enhanced; retain and revisit after new GSC data"
  else:status="Pending page-specific review"
- queue.append({"canonical_route":route,"top_keyword":best["keyword"],"examination":best["examination"],"grouped_keyword_count":len(terms),"gsc_impressions":best["gsc_impressions"],"gsc_clicks":best["gsc_clicks"],"gsc_ctr":best["gsc_ctr"],"gsc_position":best["gsc_average_position"],"planner_monthly_estimate":best["planner_monthly_searches_estimate"],"priority_basis":"GSC impressions, then historical Keyword Planner estimate","status":status,"batch":completed.get(route,"")})
+ corrected=[x["keyword"] for x in terms if x.get("mapping_correction")]
+ if corrected:status="Enhanced; retain and revisit after new GSC data" if route in completed else "Pending page-specific review"
+ queue.append({"canonical_route":route,"top_keyword":best["keyword"],"examination":best["examination"],"grouped_keyword_count":len(terms),"gsc_impressions":best["gsc_impressions"],"gsc_clicks":best["gsc_clicks"],"gsc_ctr":best["gsc_ctr"],"gsc_position":best["gsc_average_position"],"planner_monthly_estimate":best["planner_monthly_searches_estimate"],"priority_basis":"GSC impressions, then historical Keyword Planner estimate","mapping_corrections":"; ".join(corrected),"status":status,"batch":completed.get(route,"")})
 queue.sort(key=lambda r:(r["status"]!="Pending page-specific review",-int(r["gsc_impressions"] or 0),-int(r["planner_monthly_estimate"] or 0)))
 write(HERE/"page-work-queue.csv",queue)
 print(len(queue),"canonical routes",sum(r["status"]=="Pending page-specific review" for r in queue),"pending")

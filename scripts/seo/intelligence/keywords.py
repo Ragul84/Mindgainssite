@@ -166,6 +166,17 @@ def collect(gsc_path, observation_date):
         exam = parts[1] if parts[0]=="pyq" else parts[0]
         intent = "Previous-year exam practice" if parts[0]=="pyq" else "Topic practice"
         candidates[k]=((True,0),exam,route,intent,r["observed_result_urls"])
+    correction_file=Path(__file__).with_name("keyword-map-corrections.csv")
+    if correction_file.exists():
+        with correction_file.open(encoding="utf-8-sig",newline="") as f:
+            for correction in csv.DictReader(f):
+                key=correction["keyword"].strip().casefold()
+                if key in candidates:
+                    priority, _, _, intent, source=candidates[key]
+                    route=correction["corrected_canonical_url"].removeprefix(SITE)
+                    parts=route.strip("/").split("/")
+                    exam=parts[1] if parts[0]=="pyq" else parts[0]
+                    candidates[key]=(priority,exam,route,intent,source)
     output=[]
     for k, (_,exam,route,intent,source) in candidates.items():
         vol, file, window=planner.get(k,("","",""))

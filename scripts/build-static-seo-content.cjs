@@ -188,4 +188,5 @@ for (const dataFile of readJsonFiles(DATA_ROOT)) {
 }
 if (!selectedBank) for (const cluster of CLUSTER_BANKS) addClusterLink(cluster);
 if (process.env.MG_SITEMAP === '1') updateSitemap(sitemapUrls);   // off by default: other builders own marked sitemap blocks
+require('./seo/intelligence/apply-guidance.cjs').applyAll(ROOT);
 console.log(JSON.stringify({ canonicalUpdated, mcqCreated, skipped, sitemapUrls: sitemapUrls.length, pyqPages: 0, note: 'PYQ pages skipped because current local banks have no verified year/source metadata.' }, null, 2));
