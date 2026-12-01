@@ -8,7 +8,7 @@ const HEADER = tpl.slice(tpl.indexOf('<header class="hh">'), tpl.indexOf('</head
 const FOOTER = tpl.slice(tpl.indexOf('<footer class="mg-foot">'), tpl.indexOf('</footer>') + 9);
 const HEADSTY = tpl.slice(tpl.indexOf('<link rel="preconnect"'), tpl.indexOf('</head>'))
   .replace(/<!-- MG_LEARNING_SCHEMA_START -->[\s\S]*?<!-- MG_LEARNING_SCHEMA_END -->/g, '')
-  .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<link rel="canonical"[^>]*>/g, '');
+  .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<link rel="canonical"[^>]*>/g, '').replace(/<link rel="stylesheet" href="\/assets\/mg-polish\.css[^"]*">\n?/g, '');
 const BENTO = tpl.slice(tpl.indexOf('<section class="ibento"'), tpl.indexOf('</section>', tpl.indexOf('<section class="ibento"')) + 10);
 const SITE = 'https://mindgains.ai';
 const POLISH_V = require('crypto').createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-polish.css'))).digest('hex').slice(0, 8);
