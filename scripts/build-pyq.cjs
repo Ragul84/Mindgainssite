@@ -100,26 +100,6 @@ const HOME = ['Home', '/'], HUB = ['Previous year questions', '/pyq/'];
 const pyqTopicIntelligence = require('./seo/intelligence/pyq-topic-intelligence.cjs');
 const yrs = (qs) => [...new Set(qs.map((q) => q.year))].sort((a, b) => b - a);
 const papersOf = (qs) => [...new Set(qs.map((q) => q.slug))].map((s) => qs.filter((q) => q.slug === s));
-const upscTopicPatterns = [
-  ['Fundamental Rights', /fundamental rights|right to equality|right to freedom|article 1[2456-9]|article 3[0-2]/i],
-  ['Directive Principles', /directive principles|article 3[6-9]|article 4[0-9]|article 5[01]/i],
-  ['Constitutional Preamble', /preamble to the constitution|preamble of the constitution/i],
-  ['Parliament', /parliament of india|lok sabha|rajya sabha|speaker of the lok sabha/i],
-  ['Constitutional Amendments', /constitutional amendment|amendment to the constitution/i],
-  ['Fundamental Duties', /fundamental duties|article 51a/i],
-];
-function upscTopicFrequency(qs) {
-  const official = qs.filter((q) => q.src === 'key');
-  const yearsAvailable = [...new Set(official.map((q) => q.year))].sort((a, b) => a - b);
-  const rows = upscTopicPatterns.map(([topic, pattern]) => {
-    const matches = official.filter((q) => pattern.test(`${q.q} ${q.opts.join(' ')}`));
-    return { topic, count: matches.length, years: [...new Set(matches.map((q) => q.year))].sort((a, b) => a - b) };
-  }).filter((row) => row.count);
-  return { officialQuestionCount: official.length, yearsAvailable, rows };
-}
-function upscTopicFrequencyHtml(analysis) {
-  return `<section class="topic-frequency"><h2>Polity concepts in available UPSC prelims questions</h2><p>Text-match counts from ${analysis.officialQuestionCount} questions with official-key provenance across ${analysis.yearsAvailable[0]}–${analysis.yearsAvailable.at(-1)}. These are literal topic references in question stems and options, not a full syllabus classification. One question may match multiple topics.</p><ul>${analysis.rows.map((r) => `<li><a href="/upsc/polity/">${esc(r.topic)}</a><span>${r.count} questions · ${r.years.join(', ')}</span></li>`).join('')}</ul></section>`;
-}
 const card = (href, big, small) => `<a href="${href}"><b>${esc(big)}</b><small>${esc(small)}</small></a>`;
 const tn = Q.filter((q) => q.exam === 'tnpsc'), up = Q.filter((q) => q.exam === 'upsc'), years = yrs(tn), uy = yrs(up);
 

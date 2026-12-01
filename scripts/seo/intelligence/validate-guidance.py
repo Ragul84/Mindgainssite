@@ -41,6 +41,10 @@ for filename in files:
         ):
             if not re.search(pattern, html, re.S | re.I):
                 errors.append(f"{route}: missing {label}")
+        canonical = re.search(r'<link rel="canonical" href="([^"]+)"', html, re.I)
+        expected = f"https://mindgains.ai/{route}/"
+        if canonical and canonical.group(1) != expected:
+            errors.append(f"{route}: canonical points to {canonical.group(1)}, expected {expected}")
         if marker and marker not in html:
             errors.append(f"{route}: missing {marker}")
         if marker and html.count(marker) != 1:

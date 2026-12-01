@@ -2,6 +2,7 @@
   "generatedFrom": "scripts/data/pyq.json",
   "answerProvenance": "Only records tagged src=key are included in the official-key analysis.",
   "method": "Case-insensitive literal regular-expression matches over question stems and options. This is exploratory phrase matching, not validated topic classification or comprehensive syllabus weightage. A question can match several topics. Matching can miss synonyms, translations and implicit concepts.",
+  "textbookReferenceCoverage": "Not calculated: the PYQ export does not contain verified textbook chapter identifiers.",
   "exams": [
     {
       "exam": "UPSC",
