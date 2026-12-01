@@ -126,12 +126,12 @@ function gapNote(exam, y, ps) {
 function paperPage(exam, y, ps, url, crumbs, siblings) {
   const mixed = ps.some((q) => q.src === "mg") && !ps.every((q) => q.src === "mg"); ps.forEach((q) => { q.part = mixed; });
   const name = `${exam.toUpperCase()} ${y} ${ps[0].paper}`;
-  const body = hero(`${exam.toUpperCase()} · ${y}`, `${name}: Questions with Answers`, `All ${ps.length} questions from the ${name} paper, in paper order. Tap an option to check your answer instantly.`, [`${ps.length} questions`, ps.every((q) => q.src === 'mg') ? 'Unofficial answers' : ps.some((q) => q.src === 'ticked') ? 'Verified answers' : 'Official answer key']) + gapNote(exam, y, ps) +
+  const body = hero(`${exam.toUpperCase()} · ${y}`, `${name}: Questions with Answers`, `Attempt ${ps.length} available questions from the ${name} paper in paper order. Tap an option to check your answer instantly.`, [`${ps.length} available questions`, ps.every((q) => q.src === 'mg') ? 'Unofficial answers' : ps.some((q) => q.src === 'ticked') ? 'Verified answers' : 'Official answer key']) + gapNote(exam, y, ps) +
     ps.map((q, i) => qcard(q, i + 1)).join('') + srcNote(ps) + runCta(exam) +
     (siblings.length ? `<h2>More ${exam.toUpperCase()} ${y} papers</h2><div class="yr">${siblings.join('')}</div>` : '');
   urls.push(url);
-  out(url.slice(1, -1), page({ url, title: `${name} Question Paper with Answers (${ps.length} Qs) | MindGains`,
-    desc: `${name} previous year question paper with answers: all ${ps.length} questions, tap to check each answer. Free.`, crumbs, body, ld: [quizLd(`${name} previous year questions`, url, ps)] }));
+  out(url.slice(1, -1), page({ url, title: `${name} Question Paper with Answers (${ps.length} available) | MindGains`,
+    desc: `Practise ${ps.length} available ${name} previous year questions online. Tap each option to check the answer. ${ps.some((q) => q.src === 'key') ? `Answers follow the official ${exam.toUpperCase()} final key.` : 'Answer source is explained on the page.'} Free.`, crumbs, body, ld: [quizLd(`${name} previous year questions`, url, ps)] }));
 }
 
 // TNPSC: /pyq/tnpsc/<year>/ lists papers, /pyq/tnpsc/<year>/<paper>/ holds the questions
@@ -165,9 +165,9 @@ for (const y of uy) {
 }
 // hub
 out('pyq', page({ url: '/pyq/', title: 'TNPSC & UPSC Previous Year Question Papers with Answers | MindGains',
-  desc: `Full TNPSC and UPSC prelims previous year question papers with official answer keys, year-wise. ${Q.length} questions, free.`,
+  desc: `Choose a TNPSC or UPSC exam year and practise available previous year questions online, with answer sources shown. ${Q.length} questions, free.`,
   crumbs: [HOME, HUB],
-  body: hero('Previous year questions', 'Previous Year Question Papers, Year-wise', `Full TNPSC and UPSC prelims papers with answers from the official keys. ${Q.length.toLocaleString('en-IN')} questions.`, [`${Q.length.toLocaleString('en-IN')} questions`, 'TNPSC', 'UPSC']) +
+  body: hero('Previous year questions', 'Attempt TNPSC & UPSC Previous Year Questions Online', `Choose an exam and year, then practise available questions in paper order. Tap each option to check the answer and review its source. ${Q.length.toLocaleString('en-IN')} questions across TNPSC and UPSC.`, [`${Q.length.toLocaleString('en-IN')} available questions`, 'TNPSC', 'UPSC']) +
     `<h2>TNPSC</h2><div class="yr">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>` +
     `<h2>UPSC prelims</h2><div class="yr">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y).length} questions`)).join('')}</div>` }));
 // sitemap
