@@ -73,10 +73,13 @@ function conclusion(expl) {
   return parseOption(m[1].replace(/,/g, ''));
 }
 
+// Numeric subjects only; a number in a polity/GK explanation is not a computed result.
+const QUANT = /^[^/]+\/(maths|quant|reasoning|csat-quant)\//;
+
 // banks: Map(bankId -> questions[]). Returns [{bank,row(1-based),stem,options,old_index,new_index,solver}]
 function findings(banks) {
   const out = [];
-  for (const [bank, qs] of banks) qs.forEach((q, i) => {
+  for (const [bank, qs] of banks) if (QUANT.test(bank)) qs.forEach((q, i) => {
     if (!q || q.retired || !Array.isArray(q.options) || q.options.length !== 4 || !Number.isInteger(q.answer_index)) return;
     // ill-posed premise: "LCM of two numbers is 120 and one number is 30" has several valid answers; leave for review
     if (/\bLCM of (?:the )?two numbers is \d+,? and one (?:of the )?numbers? is\b/i.test(q.question) && !/HCF|GCD|H\.C\.F/i.test(q.question)) return;
