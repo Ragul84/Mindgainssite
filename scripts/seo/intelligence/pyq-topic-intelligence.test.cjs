@@ -14,6 +14,7 @@ const tnpsc = result.exams.find((exam) => exam.exam === 'TNPSC');
 assert.equal(upsc.officialKeyQuestionCount, 1, 'Only official-key UPSC GS-I records are counted');
 assert.equal(upsc.topics.find((topic) => topic.topic === 'Fundamental Rights').count, 1);
 assert.equal(tnpsc.officialKeyQuestionCount, 1, 'Tamil-slugged TNPSC items are excluded from English phrase analysis');
+assert.ok(tnpsc.topics.every((topic) => topic.subject !== 'Environment' || topic.url === '/tnpsc/science/environment/'), 'TNPSC environment matches link to the existing environment quiz');
 assert.equal(tnpsc.topics.find((topic) => topic.topic === 'Indian Rivers and Drainage').url, '/tnpsc/geography/');
 assert.match(render(result), /not a validated topic classification/);
 console.log('PYQ topic intelligence provenance, paper scope, language filtering and canonical links passed.');

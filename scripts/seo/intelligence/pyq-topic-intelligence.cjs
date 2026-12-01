@@ -27,7 +27,7 @@ const GROUPS = [
     ['Public Finance', /fiscal deficit|revenue deficit|union budget|goods and services tax|\bgst\b|taxation/i],
     ['External Sector', /balance of payments|foreign exchange|exchange rate|current account deficit|trade deficit/i],
   ] },
-  { subject: 'Environment', url: '/upsc/environment/', topics: [
+  { subject: 'Environment', url: '/upsc/environment/', tnpscUrl: '/tnpsc/science/environment/', topics: [
     ['Biodiversity and Conservation', /biodiversity|biosphere reserve|national park|wildlife sanctuary|endemic species|wetland/i],
     ['Climate Change', /climate change|greenhouse gas|carbon emission|global warming|\bco2\b/i],
     ['Pollution and Environmental Protection', /air pollution|water pollution|particulate matter|environmental impact|ozone depletion/i],
@@ -46,7 +46,10 @@ function analyzeExam(records, exam, { excludeTamil = false } = {}) {
   const yearlyCounts = years(official).map((year) => ({ year, questions: official.filter((row) => Number(row.year) === year).length }));
   const topics = GROUPS.flatMap((group) => group.topics.map(([topic, pattern]) => {
     const matched = official.filter((row) => pattern.test(questionText(row)));
-    return { subject: group.subject, topic, url: `/${exam}${group.url.replace('/upsc', '')}`, count: matched.length, years: years(matched) };
+    const url = exam === 'tnpsc' && group.tnpscUrl
+      ? group.tnpscUrl
+      : `/${exam}${group.url.replace('/upsc', '')}`;
+    return { subject: group.subject, topic, url, count: matched.length, years: years(matched) };
   })).filter((row) => row.count > 0);
   return { exam: exam.toUpperCase(), languageScope: excludeTamil ? 'Non-Tamil slugged records; literal English phrase matching only' : 'Available official-key records', officialKeyQuestionCount: official.length, years: years(official), yearlyCounts, topics };
 }
