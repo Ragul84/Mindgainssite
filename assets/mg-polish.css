@@ -1,0 +1,101 @@
+/* MindGains polish (Dec 2026): flowing brand stripe, mobile spacing rhythm, PYQ entry card.
+   Linked by scripts/apply-polish.cjs on pages with the shared header + the quiz hub. Layout/visual only. */
+
+/* ---- Flowing stripe: mirrors the app's Daily Dose card (two counter-flowing waves, deep teal -> teal -> sky -> indigo,
+   ~6.3 s linear loop, soft blurred glow fading into white). transform-only animation (GPU), static when reduced motion. */
+.mg-flow{position:absolute;left:0;right:0;top:0;height:6px;overflow:hidden;pointer-events:none;background:#0f766e;z-index:1}
+.mg-flow::before,.mg-flow::after,.mg-flow-glow::before{content:"";position:absolute;top:0;bottom:0;left:0;width:200%;will-change:transform;
+  background:linear-gradient(90deg,#0f766e 0%,#00d4c7 17%,#38bdf8 34%,#6366f1 50%,#38bdf8 66%,#00d4c7 83%,#0f766e 100%) 0 0/50% 100% repeat-x;
+  animation:mgFlow 6.3s linear infinite}
+.mg-flow::after{opacity:.55;background-image:linear-gradient(270deg,#6366f1 0%,#38bdf8 17%,#00d4c7 34%,#7be3d4 50%,#00d4c7 66%,#38bdf8 83%,#6366f1 100%);animation-duration:6.6s;animation-direction:reverse;mix-blend-mode:screen}
+.mg-flow-glow{position:absolute;left:0;right:0;top:0;height:30px;overflow:hidden;pointer-events:none;opacity:.32;filter:blur(12px) saturate(1.6);z-index:0}
+@keyframes mgFlow{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes mgFlowY{from{background-position:0 0}to{background-position:0 -200%}}
+
+/* explanation accent: flows only where a single explanation is on screen (player feedback, an answered PYQ) */
+html body :is(.quiz-feedback, .py .pq.d) .mg-x{border-left-color:transparent!important}
+html body :is(.quiz-feedback, .py .pq.d) .mg-x::before{content:"";position:absolute;left:-3px;top:0;bottom:0;width:3px;border-radius:3px;
+  background:linear-gradient(180deg,#0f766e,#00d4c7,#38bdf8,#6366f1,#38bdf8,#00d4c7,#0f766e) 0 0/100% 200%;animation:mgFlowY 6.3s linear infinite}
+
+@media (prefers-reduced-motion:reduce){
+  .mg-flow::before,.mg-flow::after,.mg-flow-glow::before,html body :is(.quiz-feedback,.py .pq.d) .mg-x::before{animation:none!important}
+}
+
+/* ---- PYQ entry on the homepage ---- */
+.pyq-entry{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:32px;border-radius:24px;border:1.5px solid var(--line,#e3eaf0);background:#fff;box-shadow:0 5px 0 var(--line,#e3eaf0)}
+.pyq-entry .pe-k{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#e6fbf9;color:#0a6f68;font:800 12px/1 Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase}
+.pyq-entry h2{margin:14px 0 0;font-size:clamp(24px,3.2vw,32px);line-height:1.15}
+.pyq-entry .pe-copy p{margin:10px 0 0;color:var(--ink-3,#4a5b70);font-size:15.5px;line-height:1.6}
+.pyq-entry .pe-stats{display:flex;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.pyq-entry .pe-stats li{flex:1;padding:10px 12px;border-radius:14px;background:#f4f8fa;font:600 12.5px/1.3 Inter,sans-serif;color:#4a5b70}
+.pyq-entry .pe-stats b{display:block;font:800 20px/1.15 "Inter Tight",Inter,sans-serif;color:#0d1b2a}
+.pyq-entry .pe-links{display:grid;gap:10px}
+.pyq-entry .pe-links a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;border:2px solid var(--line,#e3eaf0);background:#fff;color:#0d1b2a;text-decoration:none;box-shadow:0 4px 0 var(--line,#e3eaf0);transition:transform .12s,border-color .12s}
+.pyq-entry .pe-links a:hover{border-color:#00d4c7;transform:translateY(-1px)}
+.pyq-entry .pe-links a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.pyq-entry .pe-ic{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:13px;background:#e6fbf9;color:#0a6f68}
+.pyq-entry .pe-links a:nth-child(2) .pe-ic{background:#eef4ff;color:#1d4ed8}.pyq-entry .pe-links a:nth-child(3) .pe-ic{background:#f4efff;color:#6d28d9}
+.pyq-entry .pe-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pyq-entry .pe-t{flex:1;min-width:0}.pyq-entry .pe-t b{display:block;font:800 16px/1.3 Inter,sans-serif}.pyq-entry .pe-t small{display:block;margin-top:2px;color:#4a5b70;font:500 13px/1.4 Inter,sans-serif}
+.pyq-entry .pe-go{width:18px;height:18px;color:#9aabbb;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:860px){.pyq-entry{grid-template-columns:1fr;gap:20px;padding:26px 20px 22px}}
+
+/* Tamil: proper fallback + line height wherever Tamil text appears in question cards */
+:is(.mg-seo-question,.pq,.quiz-feedback,.quiz-player) :lang(ta),.mg-seo-question[lang="ta"]{font-family:"Noto Sans Tamil","Nirmala UI",Latha,"Tamil Sangam MN",Inter,system-ui,sans-serif}
+.mg-ta :is(.mg-seo-question h3,.mg-seo-question li,.mg-seo-question p){font-family:Inter,"Noto Sans Tamil","Nirmala UI",Latha,"Tamil Sangam MN",system-ui,sans-serif!important;line-height:1.75!important}
+.mg-ta .mg-seo-question h3{font-weight:600!important}
+
+/* ---- Mobile rhythm (360-600px). Desktop untouched. ---- */
+@media (max-width:600px){
+  /* shared header: a little more air */
+  .hh .hin{gap:10px}
+  /* homepage + exam hubs (exam-hub-v2.css) */
+  .hub-v2 .sec{padding-top:44px!important}
+  .hub-v2 .sec-head{margin-bottom:18px}
+  .hub-v2 .sec-head h2{font-size:24px;line-height:1.2}
+  .hub-v2 .sec-head p{font-size:14.5px;line-height:1.55;margin-top:8px}
+  .hub-v2 .hero-in{gap:20px}
+  .hub-v2 .hero h1{font-size:clamp(32px,9vw,40px);line-height:1.08}
+  .hub-v2 .hero p{font-size:15.5px;line-height:1.6}
+  .hub-v2 .hero .btn,.hub-v2 .hero .cta{margin-top:20px}
+  .hub-v2 .stats{margin-top:24px;padding:14px 0}
+  .hub-v2 .subjects{gap:12px}
+  .hub-v2 .subj{padding:16px}
+  .hub-v2 .feats,.hub-v2 .bento,.hub-v2 .bento3{gap:14px}
+  .hub-v2 .band{padding:22px 18px;gap:16px}
+  .home .home-art{max-width:170px}
+  .pyq-entry .pe-stats li{padding:9px 10px}.pyq-entry .pe-stats b{font-size:18px}
+  .pyq-entry .pe-links a{padding:12px 14px}
+
+  /* class / topic pages (inner-v2) */
+  .inner-v2 main :is(a,p,li,h1,h2,h3){overflow-wrap:anywhere}
+  .inner-v2 main>section,.inner-v2 main>.ibento{margin-top:32px!important}
+  .inner-v2 main>.topic-hero{margin-top:14px!important}
+  .inner-v2 .topic-hero{padding:22px 18px!important;border-radius:20px!important}
+  .inner-v2 .topic-hero h1{font-size:clamp(26px,7.6vw,32px)!important;line-height:1.12!important}
+  .inner-v2 .topic-hero>p{font-size:15px!important;margin-top:12px!important}
+  .inner-v2 .start-wrapper{margin-top:18px!important}
+  .inner-v2 .mg-seo-study h2{font-size:22px!important;line-height:1.25!important;margin:4px 0 10px!important}
+  .inner-v2 .mg-seo-study>p{font-size:14.5px!important;line-height:1.6!important;margin-bottom:6px!important}
+  .inner-v2 .mg-seo-questions{gap:16px!important;margin-top:18px!important}
+  .inner-v2 .mg-seo-question{padding:18px 16px!important;border-radius:18px!important}
+  .inner-v2 .mg-seo-question h3{font-size:16px!important;line-height:1.5!important;margin-bottom:14px!important}
+  .inner-v2 .mg-seo-question ol:not(.mg-x-steps){gap:8px!important;margin-bottom:14px!important}
+  .inner-v2 .mg-seo-question ol:not(.mg-x-steps) li{padding:11px 12px!important;line-height:1.45}
+  html body .inner-v2 .mg-seo-question .mg-x{margin-top:14px!important;padding:12px 12px 12px 14px!important;font-size:14.5px!important}
+  html body .inner-v2 .mg-seo-question .mg-x p.mg-x-key{font-size:16px!important;margin-bottom:10px!important}
+  .inner-v2 .section-head{margin-bottom:14px!important}
+  .inner-v2 .related{gap:10px!important}
+  .inner-v2 .ibento{gap:12px!important}
+  .inner-v2 .crumbs{margin-top:16px!important}
+
+  /* quiz hub */
+  .exam-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  .exam-grid .exam{padding:16px 14px!important}
+  .exam-grid .exam p{font-size:13px!important;line-height:1.45!important}
+  body:has(.exam-grid) .section{padding:48px 0!important}
+  body:has(.exam-grid) .topic-grid{gap:12px!important}
+}
+@media (max-width:380px){
+  .exam-grid{grid-template-columns:1fr!important}
+}

@@ -20,6 +20,7 @@ const HEADER = `<header class="hh">
     <div class="hnav">
       <a class="lnk" href="/">All exams</a>
       <a class="lnk" href="/quiz/">Quiz Hub</a>
+      <a class="lnk" href="/pyq/">PYQs</a>
       <a class="lnk" href="/nationlap/?affairs=1">Current affairs</a>
       <a class="lnk" href="/nationlap/">NationLap</a>
       <a class="btn sm hbtn" href="/get/">Get the app</a>

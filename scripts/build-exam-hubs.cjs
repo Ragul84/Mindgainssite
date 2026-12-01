@@ -508,6 +508,7 @@ function page(id, hub) {
     <div class="hnav">
       <a class="lnk" href="/">All exams</a>
       <a class="lnk" href="#subjects">Subjects</a>
+      <a class="lnk" href="/pyq/">PYQs</a>
       <a class="lnk" href="/nationlap/?affairs=1">Current affairs</a>
       <a class="lnk" href="/nationlap/">NationLap</a>
       <a class="btn sm" href="/get/">Get the app</a>

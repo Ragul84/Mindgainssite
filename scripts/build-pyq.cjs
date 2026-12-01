@@ -11,6 +11,7 @@ const HEADSTY = tpl.slice(tpl.indexOf('<link rel="preconnect"'), tpl.indexOf('</
   .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, '').replace(/<link rel="canonical"[^>]*>/g, '');
 const BENTO = tpl.slice(tpl.indexOf('<section class="ibento"'), tpl.indexOf('</section>', tpl.indexOf('<section class="ibento"')) + 10);
 const SITE = 'https://mindgains.ai';
+const POLISH_V = require('crypto').createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-polish.css'))).digest('hex').slice(0, 8);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const L = 'ABCDE';
 // ---- PYQ design (Dec 2026): white, roomy, MindGains teal + blue/cyan/purple/pink accents. Layout only: every question,
@@ -25,9 +26,8 @@ body.inner-v2 main.pyqm{width:min(1120px,calc(100% - 32px))!important}
 .py :focus-visible{outline:3px solid var(--b)!important;outline-offset:2px!important;border-radius:10px}
 /* hero */
 body.inner-v2 .py .pyh{position:relative;display:block!important;width:auto!important;max-width:none!important;margin:14px 0 0!important;padding:clamp(24px,4.4vw,48px)!important;border:1.5px solid var(--ln)!important;border-radius:28px!important;background:#fff!important;box-shadow:0 6px 0 var(--ln)!important;overflow:hidden}
-.py .pyh .stripe{position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--t) 0 30%,var(--c) 30% 50%,var(--b) 50% 70%,var(--p) 70% 85%,var(--k) 85%)}
 @media(min-width:1000px){body.inner-v2 .py .pyh{display:grid!important;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);column-gap:56px;align-items:start}
-  .py .pyh>:not(.stripe){grid-column:1}.py .pyh .eyebrow-chip{justify-self:start}.py .pyh .meta{grid-column:2;grid-row:1/4;align-self:center;display:grid;grid-template-columns:1fr 1fr;margin:0}
+  .py .pyh>:not(.mg-flow):not(.mg-flow-glow){grid-column:1}.py .pyh .eyebrow-chip{justify-self:start}.py .pyh .meta{grid-column:2;grid-row:1/4;align-self:center;display:grid;grid-template-columns:1fr 1fr;margin:0}
   .py .pyh .meta>:only-child,.py .pyh .meta>:nth-child(3){grid-column:1/-1}.py .pyh .cta{margin-top:24px}.py .pyh .meta .tag{justify-content:center}}
 .py .pyh .eyebrow-chip{display:inline-flex;align-items:center;gap:8px;padding:7px 13px 7px 10px;border-radius:999px;background:#e6fbf9;color:var(--td);font:800 12.5px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 .py .pyh .eyebrow-chip .ic{width:16px;height:16px}
@@ -77,7 +77,7 @@ body.inner-v2 .py h2 .ico{display:inline-grid;place-items:center;width:38px;heig
 .py .yr.chips a{flex-direction:row;align-items:baseline;gap:8px;padding:9px 14px;border-radius:999px;box-shadow:0 3px 0 var(--ln)}
 .py .yr.chips a b{font-size:16px}.py .yr.chips a small{font-size:12.5px}
 .py .exams{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin:28px 0 0}
-.py .exam{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:24px;border:2px solid var(--ln);background:#fff;box-shadow:0 5px 0 var(--ln)}
+.py .exam{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:24px;border:2px solid var(--ln);background:#fff;box-shadow:0 5px 0 var(--ln)}
 .py .exam .ei{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#e6fbf9;color:var(--td)}.py .exam .ei .ic{width:26px;height:26px}
 .py .exam.up .ei{background:#eef4ff;color:#1d4ed8}
 .py .exam h3{margin:0!important;font:800 24px/1.2 "Inter Tight",Inter,sans-serif!important}
@@ -158,8 +158,20 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:15.5px!i
 .py .tf-topics li[data-s="Economy"] .ti{background:#eef4ff;color:#1d4ed8}.py .tf-topics li[data-s="Science and Technology"] .ti{background:#f4efff;color:#6d28d9}
 .py .tf-topics li span{font:500 12.5px/1.5 Inter,sans-serif;color:var(--mu)}
 @media(max-width:1059px){.py .pbar{padding:9px 10px;gap:7px;border-radius:16px}.py .pbar .jl{display:none}.py .pbar .rv{min-height:36px;padding:0 11px;white-space:nowrap}.py .pbar .cnt{font-size:13px}.py .pbar .trk{height:7px}}
-@media(max-width:600px){.py .meta .st{flex:1 1 calc(50% - 10px);min-width:0}.py .btn{width:100%}.py .cta{flex-direction:column}
-  body.inner-v2 .py .pq{padding:16px!important;border-radius:18px!important}.py .exam{padding:20px}.py .yr{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+@media(max-width:600px){.py .sec{margin-top:40px}body.inner-v2 .py h2{font-size:22px!important;margin-bottom:14px!important}body.inner-v2 .py h2 .ico{width:32px;height:32px;border-radius:10px}
+  body.inner-v2 .py .pyh{padding:26px 18px 22px!important;border-radius:22px!important}body.inner-v2 .py .pyh h1{font-size:clamp(26px,7.8vw,32px)!important;line-height:1.1!important;margin-top:14px!important}
+  body.inner-v2 .py .pyh>p{font-size:15px!important;margin-top:12px!important}.py .meta{gap:8px;margin-top:18px}.py .meta .st{padding:10px 12px;border-radius:14px}.py .meta .st b{font-size:20px}.py .meta .tag{min-height:40px;font-size:13px}
+  .py .cta{gap:10px;margin-top:20px}.py .btn{min-height:48px;font-size:15px}
+  .py .yr{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.py .yr a{padding:11px 10px 10px;border-radius:14px}.py .yr a b{font-size:19px}.py .yr a small{font-size:11.5px}
+  .py .yr.big{grid-template-columns:1fr}.py .yr.big a{padding:14px;border-radius:16px}.py .yr.big a b{font-size:16.5px}.py .yr.big a small{font-size:12.5px}
+  .py .yr.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px 8px;scroll-snap-type:x proximity}.py .yr.chips::-webkit-scrollbar{display:none}.py .yr.chips a{flex:none;scroll-snap-align:start}
+  .py .inav{margin-top:14px}.py .exams{gap:14px;margin-top:22px}
+  .py .topic-frequency{margin-top:40px;padding:20px 16px;border-radius:20px}.py .topic-frequency>p{font-size:13px}
+  .py .tf-years,.py .tf-topics{display:flex;overflow-x:auto;scrollbar-width:none;gap:10px;margin:0 -16px;padding:2px 16px 6px;scroll-snap-type:x proximity}.py .tf-years::-webkit-scrollbar,.py .tf-topics::-webkit-scrollbar{display:none}
+  .py .tf-years li{flex:0 0 132px;scroll-snap-align:start}.py .tf-topics li{flex:0 0 78%;scroll-snap-align:start}
+  .py .qlist{gap:16px}.py .pwrap{gap:16px;margin-top:22px}.py .note{margin-top:20px}.py .runcta{margin-top:24px;padding:18px 16px}
+  .py .meta .st{flex:1 1 calc(50% - 10px);min-width:0}.py .btn{width:100%}.py .cta{flex-direction:column}
+  body.inner-v2 .py .pq{padding:16px!important;border-radius:18px!important}.py .exam{padding:20px}
   .py .runcta{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.py *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>`;
@@ -211,6 +223,7 @@ ${HEADSTY}
 <script type="application/ld+json">${JSON.stringify(bc)}</script>
 ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join('\n')}
 ${CSS}
+<link rel="stylesheet" href="/assets/mg-polish.css?v=${POLISH_V}">
 </head>
 <body class="inner-v2">
 ${HEADER}
@@ -230,7 +243,7 @@ ${JS}
 }
 // meta strings keep their exact text; a leading number becomes the big stat figure
 const stat = (m) => { const x = String(m).match(/^([\d,]+|\d{4}–\d{4})(\s.*)?$/); return x ? `<span class="st"><b>${esc(x[1])}</b>${esc(x[2] || '')}</span>` : `<span class="tag">${I('check')}${esc(m)}</span>`; };
-const hero = (chip, h1, p, meta, cta = '', icon = 'book') => `<section class="topic-hero pyh"><span class="stripe" aria-hidden="true"></span><div class="eyebrow-chip">${I(icon)}${esc(chip)}</div><h1>${esc(h1)}</h1><p>${p}</p><div class="meta">${meta.map(stat).join('')}</div>${cta ? `<div class="cta">${cta}</div>` : ''}</section>`;
+const hero = (chip, h1, p, meta, cta = '', icon = 'book') => `<section class="topic-hero pyh"><span class="mg-flow-glow" aria-hidden="true"></span><span class="mg-flow" aria-hidden="true"></span><div class="eyebrow-chip">${I(icon)}${esc(chip)}</div><h1>${esc(h1)}</h1><p>${p}</p><div class="meta">${meta.map(stat).join('')}</div>${cta ? `<div class="cta">${cta}</div>` : ''}</section>`;
 const btn = (href, label, icon = 'play', kind = 'p') => `<a class="btn btn-${kind}" href="${href}">${I(icon)}<span>${esc(label)}</span></a>`;
 const sec = (id, icon, h, body, sub = '') => `<section class="sec" id="${id}"><h2><span class="ico">${I(icon)}</span>${h}</h2>${sub ? `<p class="sec-n">${sub}</p>` : ''}${body}</section>`;
 const okSet = (q) => q.acc || [q.a];
@@ -373,7 +386,7 @@ out('pyq', page({ url: '/pyq/', title: 'TNPSC & UPSC Previous Year Question Pape
   desc: `Choose a TNPSC or UPSC exam year and practise available previous year questions online, with answer sources shown. ${Q.length} questions, free.`,
   crumbs: [HOME, HUB],
   body: hero('Previous year questions', 'Attempt TNPSC & UPSC Previous Year Questions Online', `Choose an exam and year, then practise available questions in paper order. Tap each option to check the answer and review its source. ${Q.length.toLocaleString('en-IN')} questions across TNPSC and UPSC.`, [`${Q.length.toLocaleString('en-IN')} available questions`, 'TNPSC', 'UPSC'], '', 'book') +
-    `<div class="exams"><div class="exam"><span class="ei">${I('layers')}</span><h3>TNPSC papers</h3><p>${n(tn.length)} questions · Group 1, 2, 2A and 4 · ${years[years.length - 1]}–${years[0]}</p>${btn('/pyq/tnpsc/', 'Open TNPSC papers', 'arrow')}</div><div class="exam up"><span class="ei">${I('landmark')}</span><h3>UPSC prelims</h3><p>${n(up.length)} questions · GS Paper I and CSAT · ${uy[uy.length - 1]}–${uy[0]}</p>${btn('/pyq/upsc/', 'Open UPSC papers', 'arrow')}</div></div>` +
+    `<div class="exams"><div class="exam"><span class="mg-flow" aria-hidden="true"></span><span class="ei">${I('layers')}</span><h3>TNPSC papers</h3><p>${n(tn.length)} questions · Group 1, 2, 2A and 4 · ${years[years.length - 1]}–${years[0]}</p>${btn('/pyq/tnpsc/', 'Open TNPSC papers', 'arrow')}</div><div class="exam up"><span class="mg-flow" aria-hidden="true"></span><span class="ei">${I('landmark')}</span><h3>UPSC prelims</h3><p>${n(up.length)} questions · GS Paper I and CSAT · ${uy[uy.length - 1]}–${uy[0]}</p>${btn('/pyq/upsc/', 'Open UPSC papers', 'arrow')}</div></div>` +
     `<section class="sec" id="tnpsc"><h2>TNPSC</h2><div class="yr">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div></section>` +
     `<section class="sec" id="upsc"><h2>UPSC prelims</h2><div class="yr">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y).length} questions`)).join('')}</div></section>` }));
 // sitemap
