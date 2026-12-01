@@ -187,6 +187,22 @@
     input.addEventListener('focus', runSearch);
   }
 
+  // ── explanation presentation (shared with the static pages: /assets/mg-explain.js + .css) ──
+  // Presentation only: the full text is always rendered; if the formatter fails to load, plain text is shown.
+  if (document.getElementById('quiz-player')) {
+    if (!document.querySelector('link[href*="/assets/mg-explain.css"]')) {
+      const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/assets/mg-explain.css?v=1'; document.head.appendChild(l);
+    }
+    if (!window.MGExplain && !document.querySelector('script[src*="/assets/mg-explain.js"]')) {
+      const sc = document.createElement('script'); sc.src = '/assets/mg-explain.js?v=1'; sc.async = true; document.head.appendChild(sc);
+    }
+  }
+  function explainHtml(text) {
+    if (!text) return '';
+    try { if (window.MGExplain) { const h = window.MGExplain.html(text); if (h) return h; } } catch (e) { /* fall through to plain text */ }
+    return `<div class="explanation"><span class="explanation-label">Explanation</span>${esc(text)}</div>`;
+  }
+
   // ── quiz player ──────────────────────────────────────────────────────────
   const player = document.getElementById('quiz-player');
   const startBtn = document.querySelector('[data-start-quiz]');
@@ -491,9 +507,7 @@
 
     feedback.hidden = false;
     feedback.className = `quiz-feedback ${ok ? 'is-correct' : 'is-wrong'}`;
-    feedback.innerHTML = q.explanation
-      ? `<div class="explanation"><span class="explanation-label">Explanation</span>${esc(q.explanation)}</div>`
-      : '';
+    feedback.innerHTML = explainHtml(q.explanation);
 
     scoreEl.textContent = `✦ ${score} pts`;
     nextBtn.disabled = false;
@@ -556,7 +570,7 @@
                     <strong>Q${i + 1}. ${esc(m.q.question)}</strong>
                     <p>Your answer: ${esc((m.effectiveOptions || m.q.options)[m.choice] || 'Not answered')}</p>
                     <p>Correct answer: <strong>${esc((m.effectiveOptions || m.q.options)[m.q.answer_index])}</strong></p>
-                    ${m.q.explanation ? `<p>${esc(m.q.explanation)}</p>` : ''}
+                    ${explainHtml(m.q.explanation)}
                   </article>`
               )
               .join('')

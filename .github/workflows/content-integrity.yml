@@ -17,6 +17,8 @@ jobs:
       - run: node scripts/audit/apply_ledger.cjs --check
       - run: node scripts/audit/build_policy.cjs --check
       - run: node scripts/test-cutoff-run.cjs
+      # Explanation formatter (assets/mg-explain.js): keeps every word, escapes HTML, logs every cleanup.
+      - run: node scripts/audit/test-explain.cjs
       - run: node scripts/audit/sync-counts.cjs --check
       - run: python3 scripts/audit/test_math.py
       - run: python3 scripts/audit/run.py

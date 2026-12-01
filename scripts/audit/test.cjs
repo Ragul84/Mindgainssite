@@ -11,6 +11,7 @@ const fixes = require('./corrections.json');
 const bank = require('../../assets/quiz-data/tnpsc/maths/simple-interest.json');
 const html = fs.readFileSync(path.join(root,'tnpsc/maths/simple-interest/index.html'),'utf8');
 const hub = fs.readFileSync(path.join(root,'quiz/index.html'),'utf8');
+const visible = (h) => h.replace(/<[^>]+>/g,'').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&').replace(/\*/g,'×').replace(/\s+/g,'');
 const expected = [(8000*1.05-4000)*1.05,5000*.08*2+3000*.10*3,2000/(1-.08*5)];
 for (const [i, change] of fixes.slice(0,3).entries()) {
   const row = bank.questions[change.ordinal-1];
@@ -21,7 +22,8 @@ for (const [i, change] of fixes.slice(0,3).entries()) {
     assert.throws(()=>correct({...change.original,answer_index:(change.original.options.findIndex((o,k)=>k!==change.original.answer_index&&o!==row.options[row.answer_index]))}));
   const answer = row.options[row.answer_index];
   assert.equal(Number(answer.match(/[\d,.]+/)[0].replaceAll(',','')),Number(expected[i].toFixed(2)));
-  assert.ok(html.includes(row.explanation));
+  // explanations are styled by assets/mg-explain.js (equation chips, fractions), so compare the visible text, not raw markup
+  assert.ok(visible(html).includes(visible(row.explanation)), 'published page must still carry the full explanation text');
   assert.ok(html.includes('<strong>Answer:</strong> '+answer));
 }
 assert.ok(hub.includes('TNPSC Maths · '+bank.questions.filter(require('../../worker/practice-eligibility.cjs').usable).length.toLocaleString('en-IN')+' questions'));

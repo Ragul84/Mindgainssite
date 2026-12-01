@@ -12,6 +12,9 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
+// Explanation presentation (key step, numbered working, styled maths) is shared with the player: assets/mg-explain.js
+const MGX = require('../assets/mg-explain.js');
+const MGX_CSS_V = require('crypto').createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets', 'mg-explain.css'))).digest('hex').slice(0, 8);
 const SITE = 'https://mindgains.ai';
 const DATA_ROOT = path.join(ROOT, 'assets', 'quiz-data');
 const EXAM_NAMES = { upsc: 'UPSC', tnpsc: 'TNPSC', ssc: 'SSC', rrb: 'RRB', ncert: 'NCERT', samacheer: 'Samacheer Kalvi' };
@@ -50,7 +53,7 @@ function previewMarkup(item, from = 0) {
   <p class="mg-seo-kicker">${esc(item.examName)} ${esc(item.subjectName)} practice</p>
   <h2 id="mg-study-title">${esc(item.topic)} MCQs with answers</h2>
   <p>Use these ${preview.length} worked ${esc(item.topic)} questions to revise the ${esc(item.examName)} ${esc(item.subjectName)} syllabus. Each answer includes an explanation; the full practice set contains ${item.questions.length.toLocaleString('en-IN')} questions.</p>
-  <div class="mg-seo-questions">${preview.map((q, index) => `<article class="mg-seo-question"><h3>${from + index + 1}. ${esc(q.question)}</h3><ol type="A">${(q.options || []).map((option) => `<li>${esc(option)}</li>`).join('')}</ol><p><strong>Answer:</strong> ${esc((q.options || [])[q.answer_index] || 'See explanation')}</p>${q.explanation ? `<p><strong>Explanation:</strong> ${escLines(q.explanation)}</p>` : ''}</article>`).join('')}</div>
+  <div class="mg-seo-questions">${preview.map((q, index) => `<article class="mg-seo-question"><h3>${from + index + 1}. ${esc(q.question)}</h3><ol type="A">${(q.options || []).map((option) => `<li>${esc(option)}</li>`).join('')}</ol><p><strong>Answer:</strong> ${esc((q.options || [])[q.answer_index] || 'See explanation')}</p>${q.explanation ? MGX.html(q.explanation) : ''}</article>`).join('')}</div>
   <p class="mg-seo-note">Start the interactive quiz below to practise every question in a shuffled order.</p>
 </section>
 <!-- MG_STATIC_PREVIEW_END -->
@@ -73,7 +76,7 @@ function schemaMarkup(item, from = 0, suffix = '') {
   return `<!-- MG_LEARNING_SCHEMA_START --><script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script><!-- MG_LEARNING_SCHEMA_END -->`;
 }
 function styleMarkup() {
-  return `<!-- MG_SEO_STYLE_START --><style>.mg-seo-study{margin:24px 0;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.045)}.mg-seo-kicker{margin:0 0 8px;color:#67e8f9;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.mg-seo-study h2{margin:0 0 12px;font-size:clamp(26px,4vw,38px)}.mg-seo-study>p{max-width:860px;color:#dbeafe;line-height:1.6}.mg-seo-questions{display:grid;gap:12px;margin-top:18px}.mg-seo-question{min-width:0;overflow-wrap:anywhere;padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(0,0,0,.16)}.mg-seo-question h3{margin:0 0 12px;font-size:18px;line-height:1.4}.mg-seo-question ol{padding-left:26px;color:#dbeafe;line-height:1.6}.mg-seo-question p{color:#cbd5e1;line-height:1.55}.mg-seo-note{font-weight:700}@media(max-width:700px){.mg-seo-study{padding:17px}.mg-seo-question{padding:14px}}</style><!-- MG_SEO_STYLE_END -->`;
+  return `<!-- MG_SEO_STYLE_START --><link rel="stylesheet" href="/assets/mg-explain.css?v=${MGX_CSS_V}"><style>.mg-seo-study{margin:24px 0;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.045)}.mg-seo-kicker{margin:0 0 8px;color:#67e8f9;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.mg-seo-study h2{margin:0 0 12px;font-size:clamp(26px,4vw,38px)}.mg-seo-study>p{max-width:860px;color:#dbeafe;line-height:1.6}.mg-seo-questions{display:grid;gap:12px;margin-top:18px}.mg-seo-question{min-width:0;overflow-wrap:anywhere;padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(0,0,0,.16)}.mg-seo-question h3{margin:0 0 12px;font-size:18px;line-height:1.4}.mg-seo-question ol{padding-left:26px;color:#dbeafe;line-height:1.6}.mg-seo-question p{color:#cbd5e1;line-height:1.55}.mg-seo-note{font-weight:700}@media(max-width:700px){.mg-seo-study{padding:17px}.mg-seo-question{padding:14px}}</style><!-- MG_SEO_STYLE_END -->`;
 }
 function mcqPage(item) {
   const url = `${SITE}/${item.exam}/${item.subject}/${item.topicSlug}/mcq-questions/`;

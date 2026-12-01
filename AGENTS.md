@@ -62,3 +62,13 @@ Checked: G2 2013/2015 Tamil, G2A 2016/2017 Tamil, G4 2016/2018 Tamil, G4 2024 GS
 
 ### Counts (22 Nov 2026)
 UPSC 1,892 · TNPSC 5,174 · total 7,066.
+
+## Explanation presentation (2 Dec 2026)
+Explanations on the static class pages (`/ncert`, `/samacheer`, `/tnpsc`, `/ssc`, `/rrb`, `/upsc`, incl. `mcq-questions/`) and in the
+player feedback are rendered by `assets/mg-explain.js` (one UMD file used by `build-static-seo-content.cjs` and `quiz-search.js`) and styled by
+`assets/mg-explain.css`. It is presentation only: key step, numbered working, styled fractions/powers, with the **full text kept in the HTML**.
+The only text it drops is generation junk it can detect reliably (see `clean()`: bookkeeping like "Correct index is 3", pure "Wait, let me recheck"
+sentences, a "Corrected explanation:" draft, markdown `**`, solver labels, exact repeats). The question bank is never edited.
+- `node scripts/redesign-explanations.cjs` rewrites only the explanation blocks of already-built pages (safe when pages are older than the bank).
+- `node scripts/audit/verify-explanation-redesign.cjs <baseRef>` proves nothing but explanations and the style link changed.
+- `node scripts/audit/test-explain.cjs` is the corpus test (runs in CI).
