@@ -10,6 +10,19 @@ const corrections = require('./lib/question-corrections.cjs');
 const LEDGER = corrections.load();
 const CONFLICTS = [];
 const INGEST_REJECTS = [];
+const { verifiedRedisKey } = require('./audit/redis_factcheck.cjs');
+const { policyOf } = require('../worker/practice-eligibility.cjs');
+const REDIS_FACTCHECK = [];
+// A kept (reviewed) row takes the verified upstream key when no ledger entry covers it and policy does not hold it.
+function fromVerifiedUpstream(row, verified) {
+  if (!row || !Array.isArray(row.options) || !verified.size) return row;
+  const sig = corrections.signature({ question: corrections.stemOf(row), options: row.options });
+  const v = verified.get(sig);
+  if (!v || LEDGER.bySig.has(sig) || policyOf(row) !== 'ok') return row;
+  const target = row.options.findIndex((o) => String(o).trim().replace(/\s+/g, ' ') === String(v.answer_text).trim().replace(/\s+/g, ' '));
+  if (target < 0 || target === row.answer_index) return row;
+  return { ...row, answer_index: target, explanation: v.explanation };
+}
 function correct(row, bank) {
   const r = corrections.apply(row, LEDGER);
   if (r.kind === 'conflict') CONFLICTS.push({ bank, entry: r.entry.id, reason: r.reason, stem: row.question });
@@ -355,7 +368,16 @@ function cards(items) {
 function writeQuizData(examId, subjectId, topicSlug, topic, questions) {
   const rel = `/assets/quiz-data/${examId}/${subjectId}/${topicSlug}.json`;
   const out = path.join(ROOT, rel.replace(/^\//, ''));
-  if (reviewed[`${examId}/${subjectId}/${topicSlug}`] && fs.existsSync(out)) { console.log('keep reviewed set', rel); return rel; }
+  if (reviewed[`${examId}/${subjectId}/${topicSlug}`] && fs.existsSync(out)) {
+    // Reviewed sets: `questions` are the curated rows of this very file (same order and length) with the ledger and
+    // gated upstream keys replayed (see main). Write back only those rows; every other field of the file is kept.
+    // Before 2026-12-02 this returned early, so ledger and verified Redis key fixes never reached reviewed banks.
+    const cur = JSON.parse(fs.readFileSync(out, 'utf8'));
+    if (!Array.isArray(cur.questions) || cur.questions.length !== questions.length) throw new Error('reviewed set changed shape: ' + rel);
+    if (JSON.stringify(cur.questions) !== JSON.stringify(questions)) { fs.writeFileSync(out, JSON.stringify({ ...cur, questions }), 'utf8'); console.log('reviewed set: keys replayed', rel); }
+    else console.log('keep reviewed set', rel);
+    return rel;
+  }
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, JSON.stringify({
     title: `${topic.topicName} Quiz`,
@@ -391,8 +413,19 @@ async function main() {
     const bank = `assets/quiz-data/${item.exam}/${subjectId}/${topicSlug}.json`;
     const snapshot = path.join(ROOT, bank);
     const keep = reviewed[`${item.exam}/${subjectId}/${topicSlug}`] && fs.existsSync(snapshot);
-    const questions = keep ? JSON.parse(fs.readFileSync(snapshot,'utf8')).questions.map((q) => (q && !q.retired ? correct(q, bank) : q))
-      : (SNAPSHOT ? SNAPSHOT.keys[item.key].rows : await redis('LRANGE',item.key,0,-1)).map((row,index) => {
+    const upstream = SNAPSHOT ? SNAPSHOT.keys[item.key].rows : await redis('LRANGE',item.key,0,-1);
+    // Reviewed sets keep their curated rows (order, ids, explanations), but a key re-verified upstream by the math
+    // recompute (fact_check math-recompute-*) must still reach the site. Only rows that pass the shared gate in
+    // scripts/audit/redis_factcheck.cjs are taken; the ledger wins over Redis and held questions are never touched.
+    const verifiedUpstream = new Map();
+    upstream.forEach((raw, index) => {
+      const v = verifiedRedisKey(raw);
+      if (!v) return;
+      REDIS_FACTCHECK.push({ redis_key: item.key, redis_index: index, stem: v.question, options: JSON.stringify(v.options), answer_text: v.answer_text, explanation: v.explanation, fact_check: v.fact_check });
+      if (keep) verifiedUpstream.set(corrections.signature({ question: v.question, options: v.options }), v);
+    });
+    const questions = keep ? JSON.parse(fs.readFileSync(snapshot,'utf8')).questions.map((q) => (q && !q.retired ? correct(fromVerifiedUpstream(q, verifiedUpstream), bank) : q))
+      : upstream.map((row,index) => {
           try {
             const parsed = normalizeQuestion(row);
             return parsed && correct(parsed, bank);
@@ -414,6 +447,9 @@ async function main() {
     });
   }
 
+  // Every verified upstream key seen in a reviewed set; build_ledger.cjs (source 6) turns these into ledger entries
+  // so verify_history.cjs can explain each published change.
+  fs.writeFileSync(path.join(ROOT, 'scripts/audit/REDIS_FACTCHECK.csv'), require('./audit/csv.cjs').stringify(REDIS_FACTCHECK, ['redis_key', 'redis_index', 'stem', 'options', 'answer_text', 'explanation', 'fact_check']));
   fs.writeFileSync(path.join(ROOT, 'scripts/audit/INGEST_REJECTS.csv'), require('./audit/csv.cjs').stringify(INGEST_REJECTS, ['bank', 'upstream_row', 'reason']));
   // Fail before writing anything if a verified correction no longer fits its upstream row.
   if (CONFLICTS.length) {

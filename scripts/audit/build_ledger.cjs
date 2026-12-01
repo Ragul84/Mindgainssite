@@ -5,6 +5,10 @@
 //   2. stage-2 key/explanation changes between 8679eb9a and 75623bab (250 keys)        -> verify_corrections.cjs
 //   3. solver findings on the website banks  (STATIC_VERIFY.csv, INCORRECT_KEY)       -> redis_verify.cjs --static
 //   4. solver findings on the Redis snapshot (REDIS_VERIFY.csv, INCORRECT_KEY)        -> redis_verify.cjs
+//   5. numeric keys contradicted by the row's own worked explanation, found at EXPL_BASE  -> explanation_keys.cjs
+//      (only when no earlier source covers the signature, the solver does not disagree, and the question is not held)
+//   6. Redis keys verified by the 2026-11-09 math recompute that the website never received (REDIS_FACTCHECK.csv,
+//      written by redis_factcheck.cjs / build-public-quiz.cjs through the same gate)
 // Only VERIFIED rows are admitted. Explanations: a verified explanation is kept; otherwise the row's own
 // explanation is kept when it already supports the verified answer; otherwise a short explanation is
 // generated from the verified calculation (marked explanation_source=generated).
@@ -91,6 +95,51 @@ for (const [rows, src] of [[staticFindings, 'static-solver'], [csv.parse(fs.read
     const sig = signature(q);
     if (entries.has(sig)) { admit(q, src + ':' + r.redis_key + '#' + r.redis_index, { answer_text: answer }, '*'); continue; }
     admit(q, src + ':' + r.redis_key + '#' + r.redis_index, { answer_text: answer }, '*', { explanation_source: 'pending' });
+  }
+}
+// 5: explanation-conclusion findings (2026-12-02 answer-key repair). Computed from a fixed commit so a rebuild is
+// reproducible. The row's own explanation is kept verbatim (it is the evidence) and only the stored prior key may be
+// replaced (before = [old option text]), so a later editorial fix is never overwritten.
+{
+  const EXPL_BASE = '6fd10a38';
+  const { findings, banksAt } = require('./explanation_keys.cjs');
+  const held = new Set(require('../../worker/question-policy.json').entries.map((e) => signature({ question: e.stem, options: e.options })));
+  const base = banksAt(ROOT, EXPL_BASE);
+  const bySig = new Map();
+  for (const f of findings(base)) {
+    const q = base.get(f.bank)[f.row - 1];
+    const sig = signature(q);
+    if (entries.has(sig) || held.has(sig)) continue;
+    const answer = String(q.options[f.new_index]);
+    const prev = bySig.get(sig);
+    if (prev === undefined) bySig.set(sig, { q, answer, before: new Set([String(q.options[q.answer_index])]), src: ['explanation-conclusion:' + f.bank + '#' + f.row] });
+    else if (prev && clean(prev.answer) === clean(answer)) { prev.before.add(String(q.options[q.answer_index])); prev.src.push('explanation-conclusion:' + f.bank + '#' + f.row); }
+    else bySig.set(sig, null); // copies disagree: leave for review
+  }
+  for (const [, v] of bySig) {
+    if (!v || MARKER.test(v.q.explanation || '')) continue;
+    for (const src of v.src) admit(v.q, src, { answer_text: v.answer, explanation: v.q.explanation }, [...v.before], { explanation_source: 'existing-explanation-supports-answer' });
+  }
+}
+// 6: verified Redis recompute keys (gate: redis_factcheck.cjs). The Redis explanation travels with the key.
+{
+  const file = path.join(__dirname, 'REDIS_FACTCHECK.csv');
+  const held = new Set(require('../../worker/question-policy.json').entries.map((e) => signature({ question: e.stem, options: e.options })));
+  const bySig = new Map();
+  for (const r of fs.existsSync(file) ? csv.parse(fs.readFileSync(file, 'utf8')) : []) {
+    const q = { question: r.stem, options: JSON.parse(r.options) };
+    const sig = signature(q);
+    if (held.has(sig)) continue;
+    const prev = bySig.get(sig);
+    if (prev === undefined) bySig.set(sig, { q, r, src: [`redis-factcheck:${r.redis_key}#${r.redis_index}`] });
+    else if (prev && clean(prev.r.answer_text) === clean(r.answer_text)) prev.src.push(`redis-factcheck:${r.redis_key}#${r.redis_index}`);
+    else bySig.set(sig, null); // copies disagree: leave for review
+  }
+  for (const [sig, v] of bySig) {
+    if (!v) continue;
+    const prev = entries.get(sig);
+    if (prev) { if (clean(prev.set.answer_text) === clean(v.r.answer_text)) prev.sources = [...new Set([...prev.sources, ...v.src])]; continue; } // earlier source wins
+    for (const src of v.src) admit(v.q, src, { answer_text: v.r.answer_text, explanation: v.r.explanation }, '*', { explanation_source: 'redis-math-recompute' });
   }
 }
 // Explanations for solver entries: keep the row's own when it supports the answer, else generate.

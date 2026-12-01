@@ -54,3 +54,30 @@ node scripts/build-sitemap.cjs --dry
 Full mode writes CONTENT_ERRORS.csv, MANUAL_REVIEW_QUEUE.csv, SEO_AUDIT.csv and summary.json. Incremental mode writes separate files under incremental/ and detects duplicates within the selected bank. Full mode covers cross-bank duplicates. The compressed queue contains the same CSV delivered in the worktree. Use a full scan after cross-bank, routing or generator changes. Review before accepting a new baseline with --record-baseline. The fingerprint gate rejects newly detected high-priority findings even when other findings were resolved. CI does not verify every factual claim or block on every historical review item. Independent content generation jobs must run the gate before publication.
 
 Use the branch diff against 295ffb8378e1623f778a5443741c47bbd0c728be for the exact per-file change list. The branch and correction ledger support reversal. For a release rollback use the previous known-good Worker plus matching assets. Revert the audit commit on a separate branch if needed. Avoid resetting a shared checkout.
+
+## 2026-12-02 — numeric answer keys contradicted by their own explanation; reviewed-set export guard
+
+Reported: "all answers are showing wrong" (e.g. NCERT class 10 "a number subtracted from its double is 3" marked
+1.5; triangle 50°/70° marked 50). Cause: AI-generated numeric MCQs whose stored key is off by one option while the
+explanation computes the right value, plus an exporter guard that froze "reviewed" sets so verified Redis
+re-keys (fact_check math-recompute-20261109) never reached the website.
+
+* `scripts/audit/explanation_keys.cjs` (new): finds rows whose explanation ends in a number equal to exactly one
+  other option. Gates: no reasoning/hedge marker; every plain-arithmetic step in the explanation evaluates
+  correctly; "... = N" must follow checkable arithmetic or a single named quantity; worded conclusions need other
+  working; the independent solver must not disagree; stored key not numerically equal. 2,073 findings at 6fd10a38.
+* `scripts/audit/redis_factcheck.cjs` (new): the single gate for publishing a Redis math-recompute key
+  (verified_at present, explanation supports the key, no ambiguous power notation, solver does not disagree,
+  not held). Writes `REDIS_FACTCHECK.csv`.
+* `build_ledger.cjs`: source 5 (explanation-conclusion, `before` = old option text, own explanation kept) and
+  source 6 (REDIS_FACTCHECK.csv, Redis explanation). Earlier sources always win; held questions are skipped;
+  copies that disagree are left for review. The 1,113 earlier entries are byte-identical. Ledger: 3,605 entries.
+* `build-public-quiz.cjs`: `writeQuizData` no longer returns early for reviewed sets; it writes back the curated
+  rows of the same file (same length/order, other fields kept) with the ledger and gated upstream keys replayed.
+  Tested with `--snapshot` of the 54 touched lists: output is identical to `apply_ledger.cjs` for all 46 reviewed
+  sets; with the old ledger the guard alone publishes 472 verified Redis keys, all equal to the ledger result.
+* Banks: 2,199 rows re-keyed in 50 banks (apply_ledger). All CI checks pass.
+* Redis: answer_index/correct_answer (both — the app and exporter read correct_answer first) set for the same
+  ledger entries in the 54 source lists, guarded per row (LINDEX == planned before → LSET after). Backup of every
+  touched list: /workspace/mg-quiz-audit/redis-backup-20261202/ on the agent box (SHA256SUMS inside).
+* Not covered: non-numeric questions (reasoning, GK, polity, science) still need review.
