@@ -146,6 +146,14 @@ const ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" strok
 const kcard = (k, link, big) => `<${link ? `a href="/thirukkural/kural/${k.n}/"` : 'article'} class="kc${big ? ' kbig' : ''}"><div class="kn"><small>குறள்</small>${k.n}</div><div class="ta">“${esc(k.l1)}<br>${esc(k.l2)}”</div>${PORUL[k.n] ? `<div class="po"><span class="lbl">பொருள்</span>${esc(PORUL[k.n])}</div>` : ''}<div class="en"><span class="lbl">English · G.U. Pope</span>${pope(k.pope)}</div>${link ? `<span class="go">${ARROW}</span>` : ''}</${link ? 'a' : 'article'}>`;
 const HUB = ['Home', '/'], TKH = ['திருக்குறள்', '/thirukkural/'];
 const urls = ['/thirukkural/'];
+// Sitemap only: unindexed kurals with no search impressions (evidence in the file). Pages are still built and linked.
+const SITEMAP_EXCLUDED = new Set(require('./data/thirukkural-sitemap-exclusions.json').excluded);
+// Verified TNPSC PYQs per adhikaram (official key / answer-ticked booklet only): node scripts/thirukkural-pyq-map.cjs
+const PYQ = require('./data/thirukkural-pyq.json').adhikarams;
+const TNPSC_QUIZ = '/tnpsc/tamil/thirukkural/';
+const pyqBox = (n) => { const v = PYQ[n]; if (!v) return '';
+  const seen = new Set(); const items = v.filter((x) => !seen.has(x.url + x.n) && seen.add(x.url + x.n));
+  return `<section class="mg-seo-study"><p class="mg-seo-kicker">TNPSC previous year questions</p><h2>இந்த அதிகாரத்திலிருந்து கேட்கப்பட்ட TNPSC வினாக்கள்</h2><p>This adhikaram has been tested in ${items.length === 1 ? 'a TNPSC exam' : `${items.length} TNPSC exam questions`} (official answer keys):</p><ul>${items.map((x) => `<li><a href="${x.url}" style="color:#37e0ff">TNPSC ${esc(x.paper)} ${x.year}, Q${x.n}</a></li>`).join('')}</ul></section>`; };
 
 // ---- hub
 {
@@ -156,11 +164,17 @@ const urls = ['/thirukkural/'];
     return `<section class="paal"><p class="mg-seo-kicker">பால் ${p} · அதிகாரம் ${cs[0].n}–${cs[cs.length - 1].n} · குறள் ${cs[0].s}–${cs[cs.length - 1].e}</p><h2 class="paal-h">${esc(pp.ta)} <span>${esc(pp.en)}</span></h2>${iy}</section>`; }).join('\n');
   seed = 7;
   const qs = [1, 100, 391, 423, 1].slice(0, 4).map((n, i) => [qChapter, qMeaning, qBlank, qChapter][i](K(n)));
-  out('thirukkural', page({ url: '/thirukkural/', title: 'திருக்குறள் 1330 குறள்கள் பொருளுடன் & Quiz | Thirukkural All Kurals with Meaning | MindGains',
-    desc: 'All 1330 Thirukkural kurals in 133 adhikarams with English meaning (G.U. Pope), transliteration and a free quiz for every chapter. Practice for TNPSC Tamil.',
+  // Intent: browse all kurals with meaning + a kural quiz per adhikaram. The single full test ("Thirukkural quiz in Tamil
+  // with answers", TNPSC questions) belongs to /tnpsc/tamil/thirukkural/, linked prominently instead of competing.
+  const asked = Object.keys(PYQ).map(Number).sort((a, b) => a - b);
+  out('thirukkural', page({ url: '/thirukkural/', title: 'திருக்குறள் பொருளுடன்: 1330 Kurals & Kural Quiz for Every Adhikaram | MindGains',
+    desc: 'திருக்குறள் பொருளுடன்: all 1330 kurals with Tamil porul and English meaning, and a free kural quiz (திருக்குறள் வினாடி வினா) for each of the 133 adhikarams.',
     crumbs: [HUB, TKH],
-    body: `<h1>திருக்குறள் · Thirukkural</h1><p class="sub">திருவள்ளுவர் இயற்றிய 1330 குறள்கள், 133 அதிகாரங்கள், மூன்று பால்கள். Every kural with transliteration and English translation, and a quiz for every adhikaram. Useful for TNPSC Group 1, 2 and 4 Tamil.</p>
+    body: `<h1>திருக்குறள் பொருளுடன் · Kural Quizzes</h1><p class="sub">திருவள்ளுவர் இயற்றிய 1330 குறள்கள், 133 அதிகாரங்கள், மூன்று பால்கள். Every kural with Tamil porul, transliteration and English meaning, and a short kural quiz (திருக்குறள் வினாடி வினா) at the end of each adhikaram.</p>
 <div class="meta"><span>1330 குறள்கள்</span><span>133 அதிகாரங்கள்</span><span>அறம் · பொருள் · இன்பம்</span><span>ஒவ்வொரு அதிகாரத்திற்கும் quiz</span></div>
+<a class="jump" href="${TNPSC_QUIZ}">TNPSC Thirukkural quiz with answers ›</a>
+<h2>Kural quizzes by adhikaram</h2><p>Open an adhikaram to read its ten kurals with meaning, then take its 10-question quiz: complete the couplet, match the meaning, or name the adhikaram. Preparing for TNPSC? The <a href="${TNPSC_QUIZ}" style="color:#37e0ff">TNPSC Thirukkural quiz</a> is a full test with answers in Tamil.</p>
+${asked.length ? `<p>Adhikarams asked in recent TNPSC exams (official answer keys): ${asked.map((n) => `<a href="/thirukkural/${n}/" style="color:#37e0ff">${n}. ${esc(chapters[n - 1].ta)}</a>`).join(' · ')}.</p>` : ''}
 ${groups}`,
     extraLd: [{ '@context': 'https://schema.org', '@type': 'Book', name: 'திருக்குறள் (Thirukkural)', author: { '@type': 'Person', name: 'திருவள்ளுவர் (Thiruvalluvar)' }, inLanguage: 'ta', url: SITE + '/thirukkural/' }] }));
 }
@@ -183,6 +197,8 @@ for (const c of chapters) {
 ${ks.map((k) => kcard(k, true)).join('\n')}
 <div id="quiz"></div>
 ${quizHTML(qs, `அதிகாரம் ${c.n} Quiz · ${c.ta}`)}
+${pyqBox(c.n)}
+<p>Practise more: <a href="${TNPSC_QUIZ}" style="color:#37e0ff">TNPSC Thirukkural quiz with answers</a> · <a href="/thirukkural/" style="color:#37e0ff">all 133 adhikarams</a></p>
 <div class="pn">${prev ? `<a href="/thirukkural/${prev.n}/">‹ ${prev.n}. ${esc(prev.ta)}</a>` : '<span></span>'}${next ? `<a href="/thirukkural/${next.n}/">${next.n}. ${esc(next.ta)} ›</a>` : '<span></span>'}</div>` }));
 }
 
@@ -191,7 +207,7 @@ for (const k of kurals) {
   seed = 5000 + k.n;
   const c = chOf(k.n);
   const qs = PORUL[k.n] ? [qPorul(k), qBlank(k), qChapter(k), qMeaning(k)] : [qBlank(k), qChapter(k), qMeaning(k)];
-  const url = `/thirukkural/kural/${k.n}/`; urls.push(url);
+  const url = `/thirukkural/kural/${k.n}/`; if (!SITEMAP_EXCLUDED.has(k.n)) urls.push(url);
   const sib = kurals.slice(c.s - 1, c.e).filter((x) => x.n !== k.n);
   out(`thirukkural/kural/${k.n}`, page({ url,
     title: `திருக்குறள் ${k.n}: ${k.l1.replace(/[.,]$/, '')} – பொருள் & Quiz | Kural ${k.n} Meaning`,
@@ -200,6 +216,7 @@ for (const k of kurals) {
     body: `<h1>திருக்குறள் ${k.n}</h1><p class="sub">அதிகாரம் ${c.n}: <a href="/thirukkural/${c.n}/" style="color:#37e0ff">${esc(c.ta)}</a> (${esc(c.en)}) · ${esc(c.paal.ta)} · ${esc(c.iyal.ta)}</p>
 ${kcard(k, false, true)}
 ${quizHTML(qs, `குறள் ${k.n} Quiz`)}
+<p>${PYQ[c.n] ? `This adhikaram has appeared in TNPSC exams: see <a href="/thirukkural/${c.n}/" style="color:#37e0ff">அதிகாரம் ${c.n}</a>. ` : ''}Full test: <a href="${TNPSC_QUIZ}" style="color:#37e0ff">TNPSC Thirukkural quiz</a></p>
 <h2>இதே அதிகாரத்தின் மற்ற குறள்கள்</h2><div class="chg">${sib.map((x) => `<a href="/thirukkural/kural/${x.n}/"><small>குறள் ${x.n}</small><b>${esc(x.l1)}</b></a>`).join('')}</div>
 <div class="pn">${k.n > 1 ? `<a href="/thirukkural/kural/${k.n - 1}/">‹ குறள் ${k.n - 1}</a>` : '<span></span>'}${k.n < 1330 ? `<a href="/thirukkural/kural/${k.n + 1}/">குறள் ${k.n + 1} ›</a>` : '<span></span>'}</div>`,
     extraLd: [{ '@context': 'https://schema.org', '@type': 'Quotation', text: k.l1 + ' ' + k.l2, inLanguage: 'ta', creator: { '@type': 'Person', name: 'திருவள்ளுவர்' }, isPartOf: { '@type': 'Book', name: 'திருக்குறள்' } }] }));
