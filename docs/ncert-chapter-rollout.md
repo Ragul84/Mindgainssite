@@ -16,6 +16,7 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 1 | Class 6 Social Science (Exploring Society: India and Beyond, fees1) | 14 | 387 |
 | 2 | Class 7 Social Science (Exploring Society: India and Beyond Part 1 gees1 ch 1–12, Part 2 gees2 ch 1–8) | 20 | 607 |
 | 3 | Class 8 Social Science (Exploring Society: India and Beyond Part 1 hees1 ch 1–7, Part 2 hees2 ch 1–8) | 15 | 452 |
+| 4 | Class 6 Science (Curiosity fecu1 ch 1–12; 8 reviewed existing items kept) | 12 | 330 |
 
 ## Part II books (verified 2 Dec 2026)
 

@@ -51,6 +51,8 @@ const cases = [
   ['banks and the magic of finance class 7', { top: ['/ncert/social-science/class7/banks-and-the-magic-of-finance/'] }],
   ['class 8 rise of the marathas', { top: ['/ncert/social-science/class8/the-rise-of-the-marathas/'] }],
   ['dynamics of population class 8', { top: ['/ncert/social-science/class8/dynamics-of-population/'] }],
+  ['class 6 exploring magnets', { top: ['/ncert/science/class6/exploring-magnets/'] }],
+  ['temperature and its measurement class 6', { top: ['/ncert/science/class6/temperature-and-its-measurement/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],
