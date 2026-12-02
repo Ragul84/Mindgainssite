@@ -103,12 +103,84 @@ function markup(chunk, off, terms) {
   return out + esc(chunk.slice(pos));
 }
 // full h3 inner html (after the question number): body span (foldable when long) + ask span; text content equals the original text
+// ---- statement blocks: "Statement I: ...", "Assertion [A]: ... Reason [R]: ...", "1. ... 2. ...", "(a) ... (b) ...", "(i) ... (ii) ..." ----
+// Each marker + its text becomes its own block. The marker text stays in the DOM exactly as written ("Statement I:", "1.", "(a)").
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI'], roman = ['i', 'ii', 'iii', 'iv', 'v', 'vi'];
+const FAMILIES = [
+  { re: /(?<=^|\s)Statement[\s-]*(I{1,3}|IV|V|VI|[1-9])\s*[:.\-\u2013)]/g, keys: [ROMAN, ['1', '2', '3', '4', '5', '6']], norm: (k) => k.toUpperCase() },
+  { re: /(?<=^|\s)(Assertion|Reason)\s*(?:[\[(][A-Za-z][\])])?\s*:/g, keys: [['ASSERTION', 'REASON']], norm: (k) => k.toUpperCase() },
+  { re: /(?<=^|\s)(\d{1,2})[.)]\s+(?=\S)/g, keys: [['1', '2', '3', '4', '5', '6', '7', '8', '9']], norm: (k) => k },
+  { re: /(?<=^|\s)\((i{1,3}|iv|v|vi)\)\s/g, keys: [roman], norm: (k) => k },
+  { re: /(?<=^|\s)([a-e])\)\s+(?=\S)/g, keys: [['a', 'b', 'c', 'd', 'e']], norm: (k) => k },
+  { re: /(?<=^|\s)\(([a-e])\)\s/g, keys: [['a', 'b', 'c', 'd', 'e']], norm: (k) => k },
+  { re: /(?<=^|\s)\(([A-E])\)\s/g, keys: [['A', 'B', 'C', 'D', 'E']], norm: (k) => k },
+  { re: /(?<=^|\s)\(([P-S])\)\s/g, keys: [['P', 'Q', 'R', 'S']], norm: (k) => k },
+];
+function findFamily(t, f) {
+  for (const order of f.keys) {
+    const found = []; let k = 0;
+    for (const m of t.matchAll(f.re)) {
+      if (f.norm(m[1]) === order[k]) { found.push({ i: m.index, mk: m[0].replace(/\s+$/, ''), end: m.index + m[0].length }); k++; if (k >= order.length) break; }
+    }
+    if (found.length >= 2) return found;
+  }
+  return null;
+}
+function findMarkers(t) {
+  // statement / assertion lists win; otherwise take the list that starts first, so "(a) pair 1. value" lines split on (a), (b)...
+  for (const f of FAMILIES.slice(0, 2)) { const r = findFamily(t, f); if (r) return r; }
+  let best = null;
+  for (const f of FAMILIES.slice(2)) { const r = findFamily(t, f); if (r && (!best || r[0].i < best[0].i)) best = r; }
+  return best;
+}
+// one group: { lead:{s,off}|null, items:[{label,text,textOff}] } or null when there is no list
+function parseGroup(t, off) {
+  const mk = findMarkers(t); if (!mk) return null;
+  const lead = t.slice(0, mk[0].i).replace(/\s+$/, '');
+  const items = mk.map((m, k) => {
+    const next = k + 1 < mk.length ? mk[k + 1].i : t.length;
+    const raw = t.slice(m.end, next), lead = raw.length - raw.replace(/^\s+/, '').length, text = raw.replace(/^\s+|\s+$/g, '');
+    let tail = null, tx = text;
+    if (k === mk.length - 1) { const nl = text.indexOf('\n'); if (nl > 0 && text.slice(nl).trim()) { tx = text.slice(0, nl).replace(/\s+$/, ''); tail = { s: text.slice(nl).replace(/^\s+/, ''), off: off + m.end + lead + nl + (text.slice(nl).length - text.slice(nl).replace(/^\s+/, '').length) }; } }
+    return { label: m.mk, text: tx, textOff: off + m.end + lead, tail };
+  });
+  return { lead: lead ? { s: lead, off } : null, items };
+}
+function structure(body) {
+  if (TA.test(body)) return null;
+  // list columns can be joined by " — ", "--" or " | " (match-the-following); each side is parsed on its own
+  const parts = []; let last = 0;
+  for (const m of body.matchAll(/(?:\s(\u2014|--|\|)\s|(?<=\n)(?=List[\s-]*II\b))/g)) { parts.push({ s: body.slice(last, m.index), off: last, sep: m[1] || null }); last = m.index + m[0].length; }
+  parts.push({ s: body.slice(last), off: last, sep: null });
+  if (parts.length > 1) {
+    const g = parts.map((p) => parseGroup(p.s, p.off));
+    if (g.slice(1).some(Boolean) && g[0]) return parts.map((p, k) => ({ g: g[k], p }));
+  }
+  const g = parseGroup(body, 0);
+  return g ? [{ g, p: { s: body, off: 0, sep: null } }] : null;
+}
+function structHtml(groups, terms) {
+  let out = '';
+  groups.forEach(({ g, p }, gi) => {
+    if (!g) { out += `<span class="ql2">${markup(p.s, p.off, terms)}</span>`; }
+    else {
+      if (g.lead) out += `<span class="${gi ? 'ql2' : 'ql'}">${markup(g.lead.s, g.lead.off, terms)}</span> `;
+      for (const it of g.items) {
+        out += `<span class="it"><span class="sl">${esc(it.label)}</span> <span class="sx">${markup(it.text, it.textOff, terms)}</span></span> `;
+        if (it.tail) out += `<span class="tr">${markup(it.tail.s, it.tail.off, terms)}</span> `;
+      }
+    }
+    if (p.sep) out += `<span class="gs">${esc(p.sep)}</span> `;
+  });
+  return out.trim();
+}
 function stemHtml(q, pre = '', post = '') {
   const t = String(q.q), terms = keyTerms(q, 4), sp = splitAsk(t);
-  if (!sp) return { html: `<span class="qb">${pre}${markup(t, 0, terms)}${post}</span>`, fold: false, split: false };
-  const bl = sp.body.length, sl = sp.sep.length;
-  const long = bl > 210;
-  const body = markup(sp.body, 0, terms), ask = markup(sp.ask, bl + sl, terms);
-  return { html: `<span class="qb"${long ? ' data-f="1"' : ''}>${pre}${body}</span>${sp.sep.includes('\n') ? '\n' : ' '}<span class="qa">${ask}${post}</span>`, fold: long, split: true };
+  const body = sp ? sp.body : t, bl = body.length;
+  const st = structure(body), cls = st ? 'qb bl' : 'qb';
+  const inner = st ? structHtml(st, terms) : markup(body, 0, terms);
+  if (!sp) return { html: `<span class="${cls}">${pre}${inner}${post}</span>`, fold: false, split: false, struct: !!st };
+  const long = bl > 210, ask = markup(sp.ask, bl + sp.sep.length, terms);
+  return { html: `<span class="${cls}"${long ? ' data-f="1"' : ''}>${pre}${inner}</span>${sp.sep.includes('\n') ? '\n' : ' '}<span class="qa">${ask}${post}</span>`, fold: long, split: true, struct: !!st };
 }
 module.exports = { splitAsk, keyTerms, topicChip, stemHtml, markup };

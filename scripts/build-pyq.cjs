@@ -110,6 +110,13 @@ body.inner-v2 .py .pq h3{display:flex;flex-direction:column;max-width:32em;margi
 body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq .qb{order:1;display:block}.py .pq .qa{order:3;display:block;margin-top:12px;font-weight:600}.py .pq .fb{order:2}
 .py .pq .qb.f{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.py .pq .qb.bl{white-space:normal}.py .pq .qb.bl.f{display:block;-webkit-line-clamp:unset;max-height:158px;-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent)}
+.py .pq .ql,.py .pq .ql2,.py .pq .sx,.py .pq .tr{white-space:pre-line}.py .pq .ql{display:block}
+.py .pq .ql2{display:block;margin-top:16px;font-weight:600;font-size:15px;color:var(--ink)}
+.py .pq .it{display:block;margin-top:10px;padding:1px 0 1px 12px;border-left:2px solid #cdeeea;font:400 15.5px/1.55 Inter,"Noto Sans Tamil",sans-serif;letter-spacing:0;color:#475569}
+.py .pq .ql+.it{margin-top:12px}
+.py .pq .it .sl{display:inline;margin-right:3px;color:var(--td);font:600 13.5px/1 Inter,sans-serif;letter-spacing:.01em}
+.py .pq .gs{display:none}.py .pq .tr{display:block;margin-top:12px;white-space:pre-line;font:400 15px/1.55 Inter,sans-serif;color:#64748b}
 .py .pq .fb{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:36px;margin-top:6px;padding:0;border:0;background:none;color:var(--td);font:600 14.5px Inter,sans-serif;cursor:pointer;white-space:normal}
 .py .pq .fb:hover span{text-decoration:underline;text-underline-offset:4px}
 .py .pq .fb .ic{width:16px;height:16px;transition:transform .2s}.py .pq .fb[aria-expanded="true"] .ic{transform:rotate(180deg)}
