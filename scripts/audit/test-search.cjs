@@ -61,6 +61,8 @@ const cases = [
   ['keeping time with the skies class 8', { top: ['/ncert/science/class8/keeping-time-with-the-skies/'] }],
   ['journey inside the atom class 9', { top: ['/ncert/science/class9/journey-inside-the-atom/'] }],
   ['sound waves characteristics and applications class 9', { top: ['/ncert/science/class9/sound-waves-characteristics-and-applications/'] }],
+  ['the other side of zero class 6 maths', { top: ['/ncert/maths/class6/the-other-side-of-zero/'] }],
+  ['prime time class 6', { top: ['/ncert/maths/class6/prime-time/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],

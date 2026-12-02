@@ -1,0 +1,432 @@
+{
+ "title": "Class 6 Maths Chapter 3: Number Play",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Number Play",
+ "chapter": 3,
+ "cls": 6,
+ "redis_key": "quiz:ncertv2:maths:class6:ch03-number-play",
+ "source": "MindGains original practice set from the NCERT Class 6 Maths textbook (Ganita Prakash). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_16a5b0e6b954",
+   "question": "Estimate: 39,800 is closest to which round number?",
+   "options": [
+    "30,000",
+    "39,000",
+    "40,000",
+    "50,000"
+   ],
+   "answer_index": 2,
+   "explanation": "It is only 200 less than 40,000.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_33aca4dd6d01",
+   "question": "The Kaprekar constant for 4-digit numbers is:",
+   "options": [
+    "1729",
+    "6174",
+    "4321",
+    "9999"
+   ],
+   "answer_index": 1,
+   "explanation": "Repeating largest minus smallest always reaches it.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_540b0a7cffa7",
+   "question": "In a table of numbers, a supercell is a cell whose number is:",
+   "options": [
+    "Larger than all the numbers in its adjacent cells",
+    "Smaller than all its neighbours",
+    "Always an even number",
+    "The largest number in the whole table only"
+   ],
+   "answer_index": 0,
+   "explanation": "Each cell is compared only with its adjacent cells.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_709330ba7857",
+   "question": "The Collatz conjecture says that from any starting whole number the sequence:",
+   "options": [
+    "Always grows forever",
+    "Always reaches 6174",
+    "Always reaches 1",
+    "Always ends in a palindrome"
+   ],
+   "answer_index": 2,
+   "explanation": "No counterexample is known.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7ccf2e6168ee",
+   "question": "Numbers that read the same from left to right and from right to left are called:",
+   "options": [
+    "Supercells",
+    "Palindromes",
+    "Primes",
+    "Kaprekar numbers"
+   ],
+   "answer_index": 1,
+   "explanation": "Examples are 66, 848 and 1111.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d3145f0258e5",
+   "question": "Which of these numbers is NOT a palindrome?",
+   "options": [
+    "1221",
+    "848",
+    "1231",
+    "575"
+   ],
+   "answer_index": 2,
+   "explanation": "1231 reversed is 1321.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e849953e1772",
+   "question": "The Collatz sequence starting at 12 eventually reaches:",
+   "options": [
+    "0",
+    "12 again",
+    "1",
+    "100"
+   ],
+   "answer_index": 2,
+   "explanation": "12, 6, 3, 10, 5, 16, 8, 4, 2, 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eba8aa913513",
+   "question": "The largest 5-digit number is:",
+   "options": [
+    "10,000",
+    "99,999",
+    "99,990",
+    "1,00,000"
+   ],
+   "answer_index": 1,
+   "explanation": "Adding 1 gives the smallest 6-digit number.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ebde55a69ee0",
+   "question": "Which of these is a palindrome?",
+   "options": [
+    "4747",
+    "7744",
+    "4774",
+    "4477"
+   ],
+   "answer_index": 2,
+   "explanation": "4774 reversed is 4774.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ec04a994d775",
+   "question": "What is the sum of the digits of 9999?",
+   "options": [
+    "36",
+    "9",
+    "27",
+    "40"
+   ],
+   "answer_index": 0,
+   "explanation": "9 + 9 + 9 + 9 = 36.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_10adc014864c",
+   "question": "In the Collatz sequence, if the number is odd, the next number is:",
+   "options": [
+    "3 times the number plus 1",
+    "Half the number",
+    "The number plus 1",
+    "Twice the number"
+   ],
+   "answer_index": 0,
+   "explanation": "Even numbers are halved.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_11c8edad5545",
+   "question": "The smallest 5-digit number with all different digits is:",
+   "options": [
+    "12,345",
+    "10,234",
+    "10,000",
+    "01,234"
+   ],
+   "answer_index": 1,
+   "explanation": "Start with 1, then 0, 2, 3, 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3f19f52afd71",
+   "question": "A 3-digit number has its tens digit double the ones digit and its hundreds digit double the tens digit. If the ones digit is 1, the number is:",
+   "options": [
+    "124",
+    "842",
+    "421",
+    "241"
+   ],
+   "answer_index": 2,
+   "explanation": "Ones 1, tens 2, hundreds 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_512233fe99a4",
+   "question": "In 8 steps or fewer, Kaprekar's process on any 4-digit number (with at least two different digits) reaches:",
+   "options": [
+    "0",
+    "9999",
+    "6174",
+    "1000"
+   ],
+   "answer_index": 2,
+   "explanation": "It is called the Kaprekar constant.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_66996ad064db",
+   "question": "The digit sum of 68 is the same as that of:",
+   "options": [
+    "176",
+    "168",
+    "86 plus 1",
+    "608"
+   ],
+   "answer_index": 0,
+   "explanation": "6 + 8 = 14 and 1 + 7 + 6 = 14.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_707898267246",
+   "question": "Which starting number is suspected never to reach a palindrome by reverse-and-add?",
+   "options": [
+    "89",
+    "121",
+    "196",
+    "10"
+   ],
+   "answer_index": 2,
+   "explanation": "No one has found a palindrome from 196 so far.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8322503e134d",
+   "question": "Using the digits 4, 7, 3 and 2, the largest 4-digit number minus the smallest is:",
+   "options": [
+    "4085",
+    "5805",
+    "5085",
+    "9779"
+   ],
+   "answer_index": 2,
+   "explanation": "7432 − 2347 = 5085.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_982982c0434a",
+   "question": "Adding two 5-digit numbers can give a sum with at most how many digits?",
+   "options": [
+    "6",
+    "5",
+    "10",
+    "7"
+   ],
+   "answer_index": 0,
+   "explanation": "99,999 + 99,999 = 1,99,998.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9aae1af10719",
+   "question": "In a row of children, each child says how many immediate neighbours are taller. The largest number any child can say is:",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "Any number"
+   ],
+   "answer_index": 1,
+   "explanation": "A child has at most two immediate neighbours.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_aea45a4d2579",
+   "question": "D. R. Kaprekar, who discovered a famous magic number, was a school teacher in:",
+   "options": [
+    "Chennai, Tamil Nadu",
+    "Devlali, Maharashtra",
+    "Kolkata, West Bengal",
+    "Patna, Bihar"
+   ],
+   "answer_index": 1,
+   "explanation": "He loved playing with numbers.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b53d943db5e0",
+   "question": "Can the cell with the largest number in a table ever fail to be a supercell?",
+   "options": [
+    "Yes, always",
+    "No, it is always a supercell",
+    "Only if it is odd",
+    "Only if it is in a corner"
+   ],
+   "answer_index": 1,
+   "explanation": "It is larger than every other number, including its neighbours.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bd3186227380",
+   "question": "Starting the Collatz sequence at 12, the numbers go 12, 6, 3, 10, 5, ... What comes after 5?",
+   "options": [
+    "15",
+    "8",
+    "16",
+    "2"
+   ],
+   "answer_index": 2,
+   "explanation": "5 is odd: 3 × 5 + 1 = 16.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c03e8345b0e1",
+   "question": "The Collatz conjecture was proposed in 1937 by:",
+   "options": [
+    "D. R. Kaprekar",
+    "Lothar Collatz",
+    "Srinivasa Ramanujan",
+    "Euclid"
+   ],
+   "answer_index": 1,
+   "explanation": "It remains unproved today.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_130c7ef02b96",
+   "question": "The difference 7432 − 2347 shows that the largest number formed from some digits minus the smallest is:",
+   "options": [
+    "Always a multiple of 9",
+    "Always a palindrome",
+    "Always odd",
+    "Always 6174"
+   ],
+   "answer_index": 0,
+   "explanation": "5085 = 9 × 565.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_17d0ab2ddd22",
+   "question": "How many times is the digit 7 written when writing all numbers from 1 to 100?",
+   "options": [
+    "10",
+    "20",
+    "11",
+    "19"
+   ],
+   "answer_index": 1,
+   "explanation": "10 times in the units place and 10 times in the tens place.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4e62c1c7f366",
+   "question": "How many 3-digit palindromes are there in all?",
+   "options": [
+    "100",
+    "81",
+    "99",
+    "90"
+   ],
+   "answer_index": 3,
+   "explanation": "9 choices for the outer digit and 10 for the middle.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_682b68266efa",
+   "question": "How many 3-digit palindromes can be made using each of the digits 1, 2 and 3 any number of times?",
+   "options": [
+    "6",
+    "27",
+    "9",
+    "3"
+   ],
+   "answer_index": 2,
+   "explanation": "Choose the outer digit (3 ways) and the middle digit (3 ways).",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6c00fbdb1f88",
+   "question": "Starting with 3524, the first step of Kaprekar's process gives:",
+   "options": [
+    "2178",
+    "1998",
+    "5324",
+    "3087"
+   ],
+   "answer_index": 3,
+   "explanation": "5432 − 2345 = 3087.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_85cc5a31b5e6",
+   "question": "Reversing 39 and adding gives 39 + 93. Doing reverse-and-add once more on that result gives:",
+   "options": [
+    "132",
+    "363",
+    "231",
+    "393"
+   ],
+   "answer_index": 1,
+   "explanation": "39 + 93 = 132; 132 + 231 = 363, a palindrome.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_95766949bdcf",
+   "question": "How many 2-digit numbers have a digit sum of 14?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer_index": 1,
+   "explanation": "59, 68, 77, 86, 95.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

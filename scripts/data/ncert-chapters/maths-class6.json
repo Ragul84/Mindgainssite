@@ -1,0 +1,151 @@
+{
+ "subject": "maths",
+ "name": "Maths",
+ "cls": 6,
+ "hub": "/ncert/maths/class6/",
+ "up": "/ncert/maths/",
+ "icon": "chart",
+ "alsoHubs": [],
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "patterns-in-mathematics",
+   "title": "Patterns in Mathematics",
+   "summary": "This chapter presents mathematics as the search for patterns and the explanations for why they exist. It introduces number theory and important number sequences — counting, odd and even numbers, triangular numbers, squares, cubes, Virahānka numbers and powers of 2 and 3 — and how to visualise them with pictures. It shows surprising relations between sequences, such as sums of odd numbers giving squares, and studies shape sequences in geometry: regular polygons, complete graphs, stacked squares and triangles, and Koch snowflake iterations.",
+   "facts": [
+    "Mathematics is the search for patterns and for explanations of why those patterns exist.",
+    "Number theory studies patterns in whole numbers; geometry studies patterns in shapes.",
+    "Triangular numbers are 1, 3, 6, 10, 15, ...; squares are 1, 4, 9, 16, 25, ...; cubes are 1, 8, 27, 64, 125, ...",
+    "Virahānka numbers are 1, 2, 3, 5, 8, 13, 21, ..., each being the sum of the previous two.",
+    "Adding consecutive odd numbers starting from 1 gives square numbers, e.g. 1 + 3 + 5 + 7 + 9 + 11 = 36.",
+    "Regular polygons have equal sides and equal angles; the Koch snowflake has 3, 12, 48, ... sides (3 times powers of 4)."
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "lines-and-angles",
+   "title": "Lines and Angles",
+   "summary": "This chapter introduces the basic ideas of geometry: points, line segments, lines and rays, and angles formed by two rays with a common vertex. It explains the size of an angle as the amount of turn, comparing angles by superimposition, right angles and straight angles, measuring angles in degrees with a protractor (a full turn is 360°, a straight angle 180° and a right angle 90°), and classifying angles as acute, right, obtuse, straight and reflex, with examples from clocks, scissors and paper folding.",
+   "facts": [
+    "A line segment is the shortest path between two points; a line extends endlessly in both directions; a ray starts at a point and goes on endlessly in one direction.",
+    "An angle is formed by two rays with a common starting point called the vertex; the rays are the arms of the angle.",
+    "The size of an angle is the amount of rotation about the vertex needed to turn one arm onto the other; it does not depend on the lengths of the arms.",
+    "A full turn is divided into 360 equal parts called degrees; a straight angle is 180° and a right angle is 90°.",
+    "An acute angle is less than 90°, an obtuse angle is between 90° and 180°, and a reflex angle is between 180° and 360°.",
+    "A protractor is used to measure and draw angles in degrees."
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "number-play",
+   "title": "Number Play",
+   "summary": "This chapter plays with numbers to find patterns. It covers numbers that tell us things, supercells (numbers larger than all their neighbours in a table), patterns of numbers on the number line, digit sums, digit detectives counting how often a digit appears, palindromic numbers and the reverse-and-add process, D. R. Kaprekar's magic number 6174, clock and calendar numbers, mental maths by estimation and breaking numbers apart, and the unsolved Collatz conjecture.",
+   "facts": [
+    "A supercell is a cell whose number is larger than the numbers in all its adjacent cells.",
+    "Palindromes read the same from left to right and right to left, such as 66, 848 and 1111.",
+    "Repeatedly reversing and adding often produces a palindrome; it is suspected that starting with 196 never does.",
+    "D. R. Kaprekar, a teacher from Devlali, found that the largest-minus-smallest process on 4-digit numbers reaches 6174, the Kaprekar constant.",
+    "Collatz conjecture (1937): if a number is even halve it, if odd multiply by 3 and add 1; the sequence is believed always to reach 1.",
+    "While writing numbers from 1 to 100, the digit 7 is written 20 times."
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "data-handling-and-presentation",
+   "title": "Data Handling and Presentation",
+   "summary": "This chapter explains how to collect, organise and present data. It covers deciding when data collection is needed, recording data with tally marks, frequency tables, sorting data, pictographs with a key or scale, bar graphs with equal-width bars and a suitable scale, reading and interpreting pictographs and bar graphs (such as traffic counts and children's sleep habits), and drawing conclusions from them, including choosing a scale so that a graph fits on paper.",
+   "facts": [
+    "Data is a collection of facts or numbers gathered to answer a question; organising it makes it easier to understand.",
+    "Tally marks group counts in fives: four vertical strokes crossed by a fifth.",
+    "The number of times an item occurs in data is its frequency.",
+    "A pictograph uses pictures or symbols to show data, with a key stating how much one symbol represents.",
+    "A bar graph shows data with bars of equal width and uniform gaps; bar heights or lengths are proportional to the values.",
+    "A scale (for example 1 unit = 10 students) is chosen so that the bars fit on the paper; consecutive numbers on the axis have equal gaps."
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "prime-time",
+   "title": "Prime Time",
+   "summary": "This chapter, Prime Time, explores factors and multiples through the Idli-Vada game, common multiples and common factors, and the jumping-jackrabbit treasure games. It defines prime numbers (exactly two factors) and composite numbers, lists primes with the Sieve of Eratosthenes, introduces co-prime numbers (no common factor other than 1), prime factorisation and using it to check co-primality and divisibility, and divisibility tests for 2, 4, 5, 8 and 10, with fun puzzles on prime puzzles and special numbers.",
+   "facts": [
+    "A common multiple of two numbers is a multiple of both; a common factor divides both.",
+    "A prime number has exactly two factors, 1 and itself; a composite number has more than two factors; 1 is neither prime nor composite.",
+    "The Sieve of Eratosthenes, devised by a Greek mathematician about 2200 years ago, lists primes by crossing out multiples.",
+    "Two numbers are co-prime if their only common factor is 1, e.g. 4 and 9.",
+    "Every number greater than 1 can be written as a product of primes in exactly one way (its prime factorisation), e.g. 56 = 2 × 2 × 2 × 7.",
+    "Divisibility: by 10 if the last digit is 0, by 5 if it is 0 or 5, by 2 if even, by 4 if the last two digits form a multiple of 4, by 8 if the last three digits form a multiple of 8."
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "perimeter-and-area",
+   "title": "Perimeter and Area",
+   "summary": "This chapter studies perimeter and area. Perimeter is the length of the boundary of a closed figure: 2 × (length + breadth) for a rectangle, 4 × side for a square, the sum of sides for a triangle or any polygon, with examples such as lace around a tablecloth and running tracks. Area is the amount of region enclosed, measured in square units: length × breadth for a rectangle and side × side for a square. It estimates areas on squared paper, explores tangram pieces, the area of a triangle as half a rectangle, and shows that figures with the same area can have different perimeters and vice versa.",
+   "facts": [
+    "Perimeter is the length of the boundary of a closed figure; for a polygon it is the sum of its sides.",
+    "Perimeter of a rectangle = 2 × (length + breadth); perimeter of a square = 4 × side.",
+    "Area is the amount of region enclosed by a closed figure, measured in square units.",
+    "Area of a rectangle = length × breadth; area of a square = side × side.",
+    "On squared paper, count full squares as 1, more than half as 1, exactly half as ½, and ignore less than half.",
+    "Shapes with the same area can have different perimeters, and shapes with the same perimeter can have different areas."
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "fractions",
+   "title": "Fractions",
+   "summary": "This chapter builds understanding of fractions as equal shares and as lengths. It introduces fractional units (unit fractions) such as 1/2, 1/3 and 1/4, reading and writing fractions, marking fractions on the number line, fractions greater than one written as mixed numbers, equivalent fractions using a fraction wall, fractions in lowest terms, comparing fractions with the same and different denominators, and adding and subtracting fractions, including the ancient Indian method recorded by Brahmagupta. It also notes Indian names for fractions such as tri-pada for 3/4 in the Rig Veda.",
+   "facts": [
+    "A fraction with numerator 1, such as 1/2 or 1/5, is a fractional unit or unit fraction.",
+    "In a fraction, the numerator counts parts and the denominator tells how many equal parts make a whole.",
+    "Fractions greater than one can be written as mixed numbers, e.g. 7/2 = 3 1/2.",
+    "Equivalent fractions name the same length or amount, e.g. 1/2 = 2/4 = 4/8; multiplying numerator and denominator by the same number gives an equivalent fraction.",
+    "To add or compare fractions with different denominators, first write them as equivalent fractions with a common denominator.",
+    "The Rig Veda calls 3/4 tri-pada; Brahmagupta described the general method of adding and subtracting fractions."
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "playing-with-constructions",
+   "title": "Playing with Constructions",
+   "summary": "This chapter explores geometric constructions with a ruler and compass. It uses the compass to draw circles and arcs, defines a circle as all points at a fixed distance (radius) from its centre, and reviews the properties of rectangles and squares — opposite sides equal and all angles 90°, with all sides equal in a square. It constructs rectangles and squares from given measures, explores their diagonals (equal in length and bisecting each other, meeting at right angles in a square), constructs points at given distances from two points using intersecting arcs, and creates designs and artwork with these tools.",
+   "facts": [
+    "A compass draws circles and arcs; a circle is the set of all points at a fixed distance (the radius) from its centre.",
+    "The diameter of a circle is twice its radius.",
+    "A rectangle has opposite sides equal and all four angles equal to 90°; a square has all sides equal and all angles 90°.",
+    "The diagonals of a rectangle are equal and bisect each other; in a square they also meet at right angles.",
+    "A point at given distances from two points is found where arcs drawn from both points intersect.",
+    "Constructions use only a ruler (for straight lines) and a compass (for arcs and circles)."
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "symmetry",
+   "title": "Symmetry",
+   "summary": "This chapter studies symmetry. A line of symmetry divides a figure into two parts that overlap exactly when folded along it, like a mirror image. It counts lines of symmetry for shapes such as squares, rectangles, equilateral triangles and circles, creates symmetric figures on dot grids and by paper folding and ink blots, and introduces rotational symmetry: a figure that looks the same after a rotation less than a full turn about its centre of rotation. It lists angles of symmetry (360° is always one) and the order of rotational symmetry, with examples like a paper windmill, rangoli and kolam designs.",
+   "facts": [
+    "A line of symmetry divides a figure into two parts that exactly overlap when folded along it.",
+    "A square has 4 lines of symmetry, a rectangle 2, an equilateral triangle 3 and a circle infinitely many.",
+    "A figure has rotational symmetry if it looks exactly the same after rotation by an angle less than 360° about a fixed point called the centre of rotation.",
+    "Angles at which a figure looks the same are its angles of symmetry; 360° is always an angle of symmetry.",
+    "The order of rotational symmetry is the number of angles of symmetry between 0° and 360°, including 360°.",
+    "A paper windmill has rotational symmetry with angles 90°, 180°, 270° and 360° but no line of symmetry."
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "the-other-side-of-zero",
+   "title": "The Other Side of Zero",
+   "summary": "This chapter, The Other Side of Zero, introduces negative numbers and integers. Using Bela's Building of Fun with floors above and below the ground floor (Floor 0) and a lift with + and – buttons, it explains positive and negative numbers, the number line, comparing integers, and adding and subtracting integers. A token model with positive and negative tokens and zero pairs shows why subtracting a negative number is the same as adding a positive one. It applies integers to bank credits and debits, temperatures, and heights above and below sea level, and notes that Brahmagupta gave rules for negative numbers in 628 CE.",
+   "facts": [
+    "Numbers with a + sign are positive and those with a – sign are negative; zero is neither positive nor negative.",
+    "Integers are the whole numbers together with their negatives: …, –3, –2, –1, 0, 1, 2, 3, ….",
+    "On a number line, numbers increase to the right; any negative number is less than zero and less than every positive number.",
+    "A positive token and a negative token together form a zero pair that cancels out.",
+    "Subtracting a negative number is the same as adding the corresponding positive number: (+6) – (–9) = (+6) + (+9).",
+    "Brahmagupta stated rules for working with negative numbers (debts) and zero in 628 CE."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "title": "Class 6 Maths Chapter 7: Fractions",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Fractions",
+ "chapter": 7,
+ "cls": 6,
+ "redis_key": "quiz:ncertv2:maths:class6:ch07-fractions",
+ "source": "MindGains original practice set from the NCERT Class 6 Maths textbook (Ganita Prakash). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_2413d18a8058",
+   "question": "A roti is shared equally among 4 children. How much does each child get?",
+   "options": [
+    "4 rotis",
+    "1/2 of the roti",
+    "1/4 of the roti",
+    "1/3 of the roti"
+   ],
+   "answer_index": 2,
+   "explanation": "One whole into 4 equal parts.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3e70cfad2515",
+   "question": "On a number line from 0 to 1 divided into 5 equal parts, the third mark from 0 shows:",
+   "options": [
+    "1/3",
+    "3/5",
+    "5/3",
+    "3/10"
+   ],
+   "answer_index": 1,
+   "explanation": "Each part is 1/5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4294dc072e67",
+   "question": "Are 1/3 and 2/6 equivalent fractions?",
+   "options": [
+    "No, they are different amounts",
+    "Only on a number line",
+    "Only if added",
+    "Yes, they name the same amount"
+   ],
+   "answer_index": 3,
+   "explanation": "2/6 = (1 × 2)/(3 × 2).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6301e91b9fdb",
+   "question": "A fraction such as 1/2, 1/3 or 1/10, with numerator 1, is called a:",
+   "options": [
+    "Mixed number",
+    "Improper fraction",
+    "Whole number",
+    "Unit fraction"
+   ],
+   "answer_index": 3,
+   "explanation": "It is also called a fractional unit.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6dc23ae9e7ea",
+   "question": "2/9 + 5/9 equals:",
+   "options": [
+    "7/18",
+    "7/9",
+    "10/9",
+    "3/9"
+   ],
+   "answer_index": 1,
+   "explanation": "Add numerators when denominators are equal.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_73541fae0d44",
+   "question": "Three guavas of roughly equal size together weigh 1 kg. Each guava weighs about:",
+   "options": [
+    "3 kg",
+    "1/2 kg",
+    "1/3 kg",
+    "1/4 kg"
+   ],
+   "answer_index": 2,
+   "explanation": "1 kg shared into 3 equal parts.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_79db29d598be",
+   "question": "In the fraction 5/8, the denominator 8 tells us:",
+   "options": [
+    "How many parts are taken",
+    "How many equal parts make one whole",
+    "The total number of wholes",
+    "The remainder"
+   ],
+   "answer_index": 1,
+   "explanation": "The numerator 5 counts the parts taken.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_82ab2e008398",
+   "question": "Which fraction is equivalent to 1/2?",
+   "options": [
+    "4/8",
+    "2/3",
+    "3/8",
+    "1/4"
+   ],
+   "answer_index": 0,
+   "explanation": "Multiply numerator and denominator by 4.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9112279be205",
+   "question": "Which of these fractions is greater than 1?",
+   "options": [
+    "7/9",
+    "4/5",
+    "1/2",
+    "9/7"
+   ],
+   "answer_index": 3,
+   "explanation": "The numerator is larger than the denominator.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ebf4dc86e81c",
+   "question": "Which fractional unit is larger, 1/5 or 1/8?",
+   "options": [
+    "1/8",
+    "Both are equal",
+    "1/5",
+    "Cannot be compared"
+   ],
+   "answer_index": 2,
+   "explanation": "Fewer equal parts means each part is larger.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ee76fa9b83a7",
+   "question": "Which is greater, 3/7 or 5/7?",
+   "options": [
+    "3/7",
+    "They are equal",
+    "Cannot be compared",
+    "5/7"
+   ],
+   "answer_index": 3,
+   "explanation": "Same denominator: compare numerators.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_04ade9667218",
+   "question": "How many whole units are there in 7/2?",
+   "options": [
+    "7 whole units",
+    "2 whole units",
+    "3 whole units and a half",
+    "3.7 whole units"
+   ],
+   "answer_index": 2,
+   "explanation": "7/2 = 3 + 1/2.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0baef56ef374",
+   "question": "A big bottle holds 1/2 litre and a small one 1/4 litre. Together they hold:",
+   "options": [
+    "2/6 litre",
+    "1/6 litre",
+    "3/4 litre",
+    "1 litre"
+   ],
+   "answer_index": 2,
+   "explanation": "1/2 = 2/4, and 2/4 + 1/4 = 3/4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0c6cf305aeb7",
+   "question": "A wrong way to add fractions is 1/2 + 1/3 = 2/5. The sum should actually be:",
+   "options": [
+    "2/5",
+    "5/6",
+    "1/6",
+    "2/6"
+   ],
+   "answer_index": 1,
+   "explanation": "Fractions are added using a common denominator.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_115e7f376824",
+   "question": "The general method (first described explicitly in 628 CE) for adding and subtracting fractions was described by the Indian mathematician:",
+   "options": [
+    "Aryabhata",
+    "D. R. Kaprekar",
+    "Virahānka",
+    "Brahmagupta"
+   ],
+   "answer_index": 3,
+   "explanation": "He first described it in general in 628 CE.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1a8706526c33",
+   "question": "The fraction 18/24 in lowest terms is:",
+   "options": [
+    "9/12",
+    "6/8",
+    "3/4",
+    "2/3"
+   ],
+   "answer_index": 2,
+   "explanation": "Divide both by 6.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2969e2a1baf9",
+   "question": "If a recipe needs 3/4 cup of sugar and you have 1/2 cup, how much more do you need?",
+   "options": [
+    "1/2 cup",
+    "1/4 cup",
+    "1 cup",
+    "3/4 cup"
+   ],
+   "answer_index": 1,
+   "explanation": "3/4 − 2/4 = 1/4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_349d8ce66a96",
+   "question": "The mixed number 2 3/5 written as a fraction is:",
+   "options": [
+    "23/5",
+    "6/5",
+    "13/5",
+    "10/5"
+   ],
+   "answer_index": 2,
+   "explanation": "2 × 5 + 3 = 13.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_411c02a46c61",
+   "question": "Fill in the blank: 3/5 = ?/20",
+   "options": [
+    "12",
+    "15",
+    "9",
+    "60"
+   ],
+   "answer_index": 0,
+   "explanation": "Multiply both by 4: 3 × 4 = 12.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_44b8a7fb8fd0",
+   "question": "How many 1/4 pieces make 3 whole units?",
+   "options": [
+    "4",
+    "7",
+    "3",
+    "12"
+   ],
+   "answer_index": 3,
+   "explanation": "4 quarters make 1 whole.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4549f319fe15",
+   "question": "The improper fraction 13/4 written as a mixed number is:",
+   "options": [
+    "4 1/3",
+    "3 1/4",
+    "1 3/4",
+    "3 3/4"
+   ],
+   "answer_index": 1,
+   "explanation": "13 = 3 × 4 + 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_acbf434dd912",
+   "question": "5/6 − 1/3 equals:",
+   "options": [
+    "4/3",
+    "1/2",
+    "2/3",
+    "1/3"
+   ],
+   "answer_index": 1,
+   "explanation": "5/6 − 2/6 = 3/6 = 1/2.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b91aa35e493a",
+   "question": "Which is greater, 2/3 or 3/5?",
+   "options": [
+    "3/5",
+    "They are equal",
+    "2/3",
+    "Cannot be compared"
+   ],
+   "answer_index": 2,
+   "explanation": "2/3 = 10/15 and 3/5 = 9/15.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_de7665444371",
+   "question": "Two rotis are shared equally among 3 children. Each child gets:",
+   "options": [
+    "2/3 of a roti",
+    "3/2 rotis",
+    "1/3 of a roti",
+    "1/2 of a roti"
+   ],
+   "answer_index": 0,
+   "explanation": "2 ÷ 3 = 2/3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e0bcc0811b1b",
+   "question": "Arrange 1/2, 1/3 and 1/6 from smallest to largest:",
+   "options": [
+    "1/2, 1/3, 1/6",
+    "1/6, 1/3, 1/2",
+    "1/3, 1/6, 1/2",
+    "1/6, 1/2, 1/3"
+   ],
+   "answer_index": 1,
+   "explanation": "Larger denominators give smaller unit fractions.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eac465adeb03",
+   "question": "1/2 + 1/3 equals:",
+   "options": [
+    "2/5",
+    "5/6",
+    "1/5",
+    "2/6"
+   ],
+   "answer_index": 1,
+   "explanation": "3/6 + 2/6 = 5/6.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ebe6494665f3",
+   "question": "The fraction 35/50 in lowest terms is:",
+   "options": [
+    "5/7",
+    "3/5",
+    "7/10",
+    "7/5"
+   ],
+   "answer_index": 2,
+   "explanation": "Divide both by 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f6c41e3f135c",
+   "question": "In the Rig Veda, the fraction 3/4 is called:",
+   "options": [
+    "Ardha",
+    "Ekapada",
+    "Chaturtha",
+    "Tri-pada"
+   ],
+   "answer_index": 3,
+   "explanation": "It matches 'teen paav' in Hindi and 'mukkaal' in Tamil.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3deaf4dd77a9",
+   "question": "3/4 − 1/6 equals:",
+   "options": [
+    "2/2",
+    "7/12",
+    "1/2",
+    "5/12"
+   ],
+   "answer_index": 1,
+   "explanation": "9/12 − 2/12 = 7/12.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8125a7632ddb",
+   "question": "1/2 + 1/4 + 1/8 equals:",
+   "options": [
+    "3/14",
+    "3/8",
+    "1",
+    "7/8"
+   ],
+   "answer_index": 3,
+   "explanation": "4/8 + 2/8 + 1/8 = 7/8.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

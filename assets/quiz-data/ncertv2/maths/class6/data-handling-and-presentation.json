@@ -1,0 +1,432 @@
+{
+ "title": "Class 6 Maths Chapter 4: Data Handling and Presentation",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Data Handling and Presentation",
+ "chapter": 4,
+ "cls": 6,
+ "redis_key": "quiz:ncertv2:maths:class6:ch04-data-handling-and-presentation",
+ "source": "MindGains original practice set from the NCERT Class 6 Maths textbook (Ganita Prakash). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1d12b5700a32",
+   "question": "In a list of children's favourite sweets, the number of times jalebi appears is its:",
+   "options": [
+    "Frequency",
+    "Scale",
+    "Key",
+    "Bar width"
+   ],
+   "answer_index": 0,
+   "explanation": "Frequency counts occurrences.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2a75e8f60e68",
+   "question": "To find the most popular game in your class, the first step is to:",
+   "options": [
+    "Draw a bar graph immediately",
+    "Guess the answer",
+    "Collect data by asking classmates",
+    "Choose a scale"
+   ],
+   "answer_index": 2,
+   "explanation": "Data must be collected before it is presented.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_39b73e744c64",
+   "question": "The statement telling how many items one picture stands for in a pictograph is called the:",
+   "options": [
+    "Key",
+    "Frequency",
+    "Tally",
+    "Bar"
+   ],
+   "answer_index": 0,
+   "explanation": "For example, one picture = 10 children.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_49b0a5e9b291",
+   "question": "Sorting a list of 30 responses into a frequency table helps us:",
+   "options": [
+    "Remove all data",
+    "See quickly how many times each response occurs",
+    "Make the data longer",
+    "Avoid counting"
+   ],
+   "answer_index": 1,
+   "explanation": "Organised data is easier to read.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4ec18d1bc56a",
+   "question": "In a pictograph where one symbol = 10 children, how many symbols show 70 children?",
+   "options": [
+    "10",
+    "70",
+    "17",
+    "7"
+   ],
+   "answer_index": 3,
+   "explanation": "70 ÷ 10 = 7.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_505fdcfa68b7",
+   "question": "Beetles 5, mites 6, caterpillars 10, butterflies 3, grasshoppers 2. Which insect has the tallest bar?",
+   "options": [
+    "Mites",
+    "Beetles",
+    "Caterpillars",
+    "Grasshoppers"
+   ],
+   "answer_index": 2,
+   "explanation": "10 is the largest count.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_746b8c197fb0",
+   "question": "Sweets: jalebi 6, gulab jamun 9, laddu 4, barfi 7. Which sweet is least liked?",
+   "options": [
+    "Jalebi",
+    "Laddu",
+    "Barfi",
+    "Gulab jamun"
+   ],
+   "answer_index": 1,
+   "explanation": "4 is the smallest frequency.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_78fcfbeead75",
+   "question": "Village B has 30 tractors and Village C has 55. How many more tractors does Village C have?",
+   "options": [
+    "85",
+    "35",
+    "25",
+    "15"
+   ],
+   "answer_index": 2,
+   "explanation": "55 − 30 = 25.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8905bae2940c",
+   "question": "In a bar graph, all bars should have:",
+   "options": [
+    "Different widths",
+    "Different colours only",
+    "Equal width and uniform gaps",
+    "No gaps ever"
+   ],
+   "answer_index": 2,
+   "explanation": "Only the heights or lengths show the values.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9a288b7a96f5",
+   "question": "In tally marks, the number 5 is shown as:",
+   "options": [
+    "Five separate dots",
+    "The digit 5 in a box",
+    "Four vertical strokes crossed by a fifth stroke",
+    "One long line"
+   ],
+   "answer_index": 2,
+   "explanation": "Grouping in fives makes counting quick.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9d050eddc90e",
+   "question": "Sleep data: Always 40, Sometimes 30, Never 10. With 1 symbol = 10 children, 'Always' needs how many symbols?",
+   "options": [
+    "40",
+    "4",
+    "10",
+    "3"
+   ],
+   "answer_index": 1,
+   "explanation": "40 ÷ 10 = 4.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9d1a3759a448",
+   "question": "Bars in a bar graph may be drawn:",
+   "options": [
+    "Only vertically",
+    "Either vertically or horizontally",
+    "Only horizontally",
+    "Only as circles"
+   ],
+   "answer_index": 1,
+   "explanation": "Both orientations show the same data.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_be2bc1e8d499",
+   "question": "A scale like 1 unit = 10 students is chosen mainly so that:",
+   "options": [
+    "The bars fit nicely on the paper",
+    "The data changes",
+    "All bars become equal",
+    "No key is needed"
+   ],
+   "answer_index": 0,
+   "explanation": "Large numbers need a scale.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c5592a5bd752",
+   "question": "In a bar graph, the value of each item is shown by the bar's:",
+   "options": [
+    "Width",
+    "Colour",
+    "Position on the page only",
+    "Height or length"
+   ],
+   "answer_index": 3,
+   "explanation": "Heights are proportional to values.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c6016700ec12",
+   "question": "Tally marks showing two complete groups of five and three more strokes represent:",
+   "options": [
+    "13",
+    "10",
+    "8",
+    "23"
+   ],
+   "answer_index": 0,
+   "explanation": "5 + 5 + 3 = 13.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cb23addf14d5",
+   "question": "A graph that uses pictures or symbols to represent data is a:",
+   "options": [
+    "Bar graph",
+    "Number line",
+    "Pie of numbers",
+    "Pictograph"
+   ],
+   "answer_index": 3,
+   "explanation": "A key tells what each symbol stands for.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_dd2f29932032",
+   "question": "A collection of numbers or facts gathered to answer a question is called:",
+   "options": [
+    "A pictograph only",
+    "A scale",
+    "A key",
+    "Data"
+   ],
+   "answer_index": 3,
+   "explanation": "Organised data is easier to understand.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fbb5d8f2724f",
+   "question": "Sweets: jalebi 6, gulab jamun 9, laddu 4, barfi 7. How many more students like gulab jamun than laddu?",
+   "options": [
+    "13",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer_index": 2,
+   "explanation": "9 − 4 = 5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_105e81f8f726",
+   "question": "Which is the best scale for a bar graph whose values range from 0 to 600?",
+   "options": [
+    "1 unit = 100",
+    "1 unit = 1",
+    "1 unit = 1000",
+    "1 unit = 7"
+   ],
+   "answer_index": 0,
+   "explanation": "It gives at most 6 units, which fits well.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_18b3eba683d3",
+   "question": "If 3 pictograph symbols show 60 books, one symbol represents:",
+   "options": [
+    "3 books",
+    "60 books",
+    "20 books",
+    "180 books"
+   ],
+   "answer_index": 2,
+   "explanation": "60 ÷ 3 = 20.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2081dc138f63",
+   "question": "On the axis of a bar graph, consecutive numbers must have:",
+   "options": [
+    "Different gaps",
+    "No numbers",
+    "Only odd numbers",
+    "The same gap"
+   ],
+   "answer_index": 3,
+   "explanation": "Equal gaps keep the graph uniform.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_59cdd583e4a1",
+   "question": "Sweets: jalebi 6, gulab jamun 9, laddu 4, barfi 7. How many students were asked?",
+   "options": [
+    "24",
+    "28",
+    "9",
+    "26"
+   ],
+   "answer_index": 3,
+   "explanation": "6 + 9 + 4 + 7 = 26.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7cc00bdb97a1",
+   "question": "Beetles 5, mites 6, caterpillars 10, butterflies 3, grasshoppers 2. How many insects were counted in all?",
+   "options": [
+    "25",
+    "20",
+    "30",
+    "26"
+   ],
+   "answer_index": 3,
+   "explanation": "6 + 10 + 5 + 3 + 2 = 26.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8741ecfaaf2a",
+   "question": "If 1 unit length on a bar graph represents 100 vehicles, a bar 6 units tall represents:",
+   "options": [
+    "6 vehicles",
+    "60 vehicles",
+    "600 vehicles",
+    "106 vehicles"
+   ],
+   "answer_index": 2,
+   "explanation": "6 × 100 = 600.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8d2408b4d666",
+   "question": "In a pictograph, one symbol represents 10 children. Four and a half symbols represent:",
+   "options": [
+    "45 children",
+    "4 children",
+    "40 children",
+    "50 children"
+   ],
+   "answer_index": 0,
+   "explanation": "4.5 × 10 = 45.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ba25b1d477b2",
+   "question": "Sleep data: Always 40, Sometimes 30, Never 10 children. How many children were surveyed?",
+   "options": [
+    "80",
+    "70",
+    "40",
+    "100"
+   ],
+   "answer_index": 0,
+   "explanation": "40 + 30 + 10 = 80.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e79eee941341",
+   "question": "In a pictograph where one symbol = 10 children, 25 children are best shown by:",
+   "options": [
+    "Two and a half symbols",
+    "Twenty-five symbols",
+    "Two symbols",
+    "Five symbols"
+   ],
+   "answer_index": 0,
+   "explanation": "25 ÷ 10 = 2.5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e8628839cc43",
+   "question": "A bar for 250 students using a scale of 1 unit = 50 students should be how many units long?",
+   "options": [
+    "50",
+    "5",
+    "25",
+    "2"
+   ],
+   "answer_index": 1,
+   "explanation": "250 ÷ 50 = 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eed8993714dd",
+   "question": "Which question does NOT need data collection to answer?",
+   "options": [
+    "What is the favourite fruit of students in my class?",
+    "How many students cycle to school?",
+    "What time do classmates sleep?",
+    "How many days are there in a week?"
+   ],
+   "answer_index": 3,
+   "explanation": "Its answer is already known.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f1cf5aee2f91",
+   "question": "A bar graph of the number of vehicles passing a crossing each hour helps traffic police to:",
+   "options": [
+    "Count the colours of cars",
+    "Measure road length",
+    "Find the busiest time of day",
+    "Decide the speed limit of each car"
+   ],
+   "answer_index": 2,
+   "explanation": "The tallest bar shows the busiest hour.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

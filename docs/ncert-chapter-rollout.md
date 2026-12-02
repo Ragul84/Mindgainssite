@@ -20,6 +20,7 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 5 | Class 7 Science (Curiosity gecu1 ch 1–12; 4 reviewed existing items kept; search budget now 40 KB + 64 B per chapter row) | 12 | 336 |
 | 6 | Class 8 Science (Curiosity hecu1 ch 1–13; 5 reviewed existing items kept) | 13 | 371 |
 | 7 | Class 9 Science (Exploration iesc1 ch 1–13; 12 reviewed existing items kept) | 13 | 415 |
+| 8 | Class 6 Maths (Ganita Prakash fegp1 ch 1–10; all numeric answers solver-verified; 0 existing items kept — legacy bank had wrong keys) | 10 | 302 |
 
 ## Part II books (verified 2 Dec 2026)
 
