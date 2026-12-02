@@ -1,0 +1,433 @@
+{
+ "title": "Class 8 Maths Part 2 Chapter 4: Exploring Some Geometric Themes",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Exploring Some Geometric Themes",
+ "chapter": 4,
+ "part": 2,
+ "cls": 8,
+ "redis_key": "quiz:ncertv2:maths:class8:p2-ch04-exploring-some-geometric-themes",
+ "source": "MindGains original practice set from the NCERT Class 8 Maths textbook (Ganita Prakash Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_0dd369e19c0f",
+   "question": "A pyramid with a square base is called a:",
+   "options": [
+    "Triangular prism",
+    "Square pyramid",
+    "Cuboid",
+    "Cone"
+   ],
+   "answer_index": 1,
+   "explanation": "Pyramids are named by base shape.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_100efb1b8370",
+   "question": "A tetrahedron whose faces are all equilateral triangles is called:",
+   "options": [
+    "A cube",
+    "A square pyramid",
+    "A triangular prism",
+    "A regular tetrahedron"
+   ],
+   "answer_index": 3,
+   "explanation": "It has 4 identical faces.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_20760b837462",
+   "question": "A shape that repeats the same pattern at smaller and smaller scales is a:",
+   "options": [
+    "Polygon",
+    "Prism",
+    "Tessellation only",
+    "Fractal"
+   ],
+   "answer_index": 3,
+   "explanation": "It is self-similar.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_23dfb9d293dd",
+   "question": "A triangular prism has how many faces?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "9"
+   ],
+   "answer_index": 2,
+   "explanation": "2 triangles and 3 rectangles.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_77bd03f98a84",
+   "question": "After one step of the Sierpinski triangle, the number of shaded triangles is:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "9"
+   ],
+   "answer_index": 1,
+   "explanation": "Three corner triangles remain.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7a5f88c6293a",
+   "question": "A cube has how many faces, edges and vertices?",
+   "options": [
+    "6, 8, 12",
+    "8, 12, 6",
+    "6, 12, 8",
+    "4, 6, 4"
+   ],
+   "answer_index": 2,
+   "explanation": "F − E + V = 2 checks it.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8868db168de0",
+   "question": "A triangular pyramid has how many faces?",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "answer_index": 2,
+   "explanation": "Base triangle and 3 sides.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a1f169f87f05",
+   "question": "A natural example of a fractal is the:",
+   "options": [
+    "Fern",
+    "Cube-shaped salt crystal",
+    "Straight bamboo",
+    "Round pebble"
+   ],
+   "answer_index": 0,
+   "explanation": "Each frond looks like the whole leaf.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a9a50e8ec9ac",
+   "question": "The shadow of a cube under light from directly above, on the floor, is a:",
+   "options": [
+    "Triangle",
+    "Circle",
+    "Square",
+    "Hexagon"
+   ],
+   "answer_index": 2,
+   "explanation": "Its top face projection.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b24d2805cc3c",
+   "question": "Self-similar means that:",
+   "options": [
+    "All sides are equal",
+    "Parts of the shape look like the whole",
+    "It has no angles",
+    "It is a circle"
+   ],
+   "answer_index": 1,
+   "explanation": "Key property of fractals.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c623bf06fa27",
+   "question": "The front, top and side views of a solid are called its:",
+   "options": [
+    "Nets",
+    "Fractals",
+    "Projections",
+    "Cross-sections only"
+   ],
+   "answer_index": 2,
+   "explanation": "Views on flat planes.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d7b99ddcf632",
+   "question": "A square pyramid has how many vertices?",
+   "options": [
+    "5",
+    "4",
+    "8",
+    "6"
+   ],
+   "answer_index": 0,
+   "explanation": "4 base corners and the apex.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f7fd6f856f69",
+   "question": "A shape with a circular base and a single apex is a:",
+   "options": [
+    "Cylinder",
+    "Cone",
+    "Pyramid",
+    "Prism"
+   ],
+   "answer_index": 1,
+   "explanation": "It tapers to a point.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fb20215b3908",
+   "question": "A net of a cube consists of:",
+   "options": [
+    "4 squares",
+    "8 triangles",
+    "6 rectangles of different sizes",
+    "6 squares joined edge to edge"
+   ],
+   "answer_index": 3,
+   "explanation": "Folds into a cube.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ffc2a9e84297",
+   "question": "Drawings of solids on triangular dot grid paper that show three faces at once are called:",
+   "options": [
+    "Isometric drawings",
+    "Pie charts",
+    "Nets",
+    "Fractals"
+   ],
+   "answer_index": 0,
+   "explanation": "Equal measures along three axes.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0061e2ef2505",
+   "question": "After 3 steps of the Sierpinski triangle, the number of smallest shaded triangles is:",
+   "options": [
+    "9",
+    "12",
+    "81",
+    "27"
+   ],
+   "answer_index": 3,
+   "explanation": "3³.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_16d3be1379ea",
+   "question": "A given projection, such as a circle seen from above, is made by:",
+   "options": [
+    "Exactly one object",
+    "No object",
+    "Only a sphere",
+    "Many different objects"
+   ],
+   "answer_index": 3,
+   "explanation": "A cylinder, cone or sphere can give it.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_79f0148f96a0",
+   "question": "A temple whose structure is made of smaller copies of itself is the:",
+   "options": [
+    "Sun Temple, Konark",
+    "Meenakshi Temple, Madurai",
+    "Somnath Temple, Gujarat",
+    "Kandariya Mahadev Temple, Khajuraho"
+   ],
+   "answer_index": 3,
+   "explanation": "Completed around 1025 CE.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8fa36b1b8d79",
+   "question": "Helge von Koch was a mathematician from:",
+   "options": [
+    "India",
+    "Poland",
+    "Greece",
+    "Sweden"
+   ],
+   "answer_index": 3,
+   "explanation": "He described the snowflake curve.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_aefa5e6cb85b",
+   "question": "For polyhedra like the cube, faces − edges + vertices equals:",
+   "options": [
+    "2",
+    "0",
+    "1",
+    "4"
+   ],
+   "answer_index": 0,
+   "explanation": "6 − 12 + 8 = 2.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b9cf586d9a40",
+   "question": "The Kandariya Mahadev Temple was completed around:",
+   "options": [
+    "1904 CE",
+    "1025 CE",
+    "300 BCE",
+    "1650 CE"
+   ],
+   "answer_index": 1,
+   "explanation": "In Madhya Pradesh.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bb36e63c8bed",
+   "question": "A Koch snowflake starting from a triangle of perimeter 9 cm has, after one step, perimeter:",
+   "options": [
+    "12 cm",
+    "9 cm",
+    "27 cm",
+    "6.75 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "9 × 4/3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c548ba2625f6",
+   "question": "In the Sierpinski carpet, each step removes the middle square out of:",
+   "options": [
+    "4 equal squares",
+    "16 equal squares",
+    "9 equal squares",
+    "6 equal squares"
+   ],
+   "answer_index": 2,
+   "explanation": "8/9 of the area remains.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d8e9edd88455",
+   "question": "The Koch snowflake was first described in:",
+   "options": [
+    "1904",
+    "1025",
+    "1804",
+    "1970"
+   ],
+   "answer_index": 0,
+   "explanation": "By Helge von Koch.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_dca8d6b49e1a",
+   "question": "After one step of the Sierpinski triangle, the remaining area is:",
+   "options": [
+    "3/4 of the original",
+    "1/2 of the original",
+    "1/4 of the original",
+    "2/3 of the original"
+   ],
+   "answer_index": 0,
+   "explanation": "The middle quarter is removed.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ee906de01366",
+   "question": "After two steps of the Sierpinski triangle, the remaining area is:",
+   "options": [
+    "9/16 of the original",
+    "1/2 of the original",
+    "3/8 of the original",
+    "6/8 of the original"
+   ],
+   "answer_index": 0,
+   "explanation": "(3/4)².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fa3584be9c50",
+   "question": "A square pyramid has how many edges?",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer_index": 2,
+   "explanation": "4 base edges and 4 slant edges.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fdfcf5d852fe",
+   "question": "When a solid is projected onto a plane we generally:",
+   "options": [
+    "Lose information about its shape",
+    "Gain extra faces",
+    "Keep all details",
+    "Double its volume"
+   ],
+   "answer_index": 0,
+   "explanation": "Depth is lost.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3116046ca421",
+   "question": "At each step of the Koch snowflake, the perimeter is multiplied by:",
+   "options": [
+    "4/3",
+    "3/4",
+    "2",
+    "3"
+   ],
+   "answer_index": 0,
+   "explanation": "Each segment becomes 4 segments of 1/3 length.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4f91de058800",
+   "question": "In the Sierpinski triangle, the remaining area after n steps is:",
+   "options": [
+    "(1/4)ⁿ",
+    "(3/4)ⁿ of the original",
+    "3n/4",
+    "1 − n/4"
+   ],
+   "answer_index": 1,
+   "explanation": "Each step keeps 3/4.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

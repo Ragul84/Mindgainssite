@@ -1,0 +1,433 @@
+{
+ "title": "Class 8 Maths Part 2 Chapter 6: Algebra Play",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Algebra Play",
+ "chapter": 6,
+ "part": 2,
+ "cls": 8,
+ "redis_key": "quiz:ncertv2:maths:class8:p2-ch06-algebra-play",
+ "source": "MindGains original practice set from the NCERT Class 8 Maths textbook (Ganita Prakash Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_0552acd21254",
+   "question": "If 10a + b − (10b + a) = 27, then a − b is:",
+   "options": [
+    "27",
+    "9",
+    "3",
+    "2"
+   ],
+   "answer_index": 2,
+   "explanation": "9(a − b) = 27.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_110d8dd9b6b7",
+   "question": "28 + 82 equals:",
+   "options": [
+    "100",
+    "110",
+    "120",
+    "101"
+   ],
+   "answer_index": 1,
+   "explanation": "A number plus its reverse.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_13131c345397",
+   "question": "Taking 12: reverse is 21, and 12 + 21 is:",
+   "options": [
+    "33",
+    "11",
+    "24",
+    "42"
+   ],
+   "answer_index": 0,
+   "explanation": "11 × (1 + 2).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_41aba640f70f",
+   "question": "In a 3-row number pyramid each number is the sum of the two below. Bottom row 1, 2, 3 gives top:",
+   "options": [
+    "8",
+    "6",
+    "5",
+    "9"
+   ],
+   "answer_index": 0,
+   "explanation": "Middle row 3, 5; top 8.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_56190d2de203",
+   "question": "A two-digit number with digits a and b is written as:",
+   "options": [
+    "a + b",
+    "10a + b",
+    "a × b",
+    "10b + a"
+   ],
+   "answer_index": 1,
+   "explanation": "Tens digit times 10 plus units.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_74d61c0babff",
+   "question": "The 2 × 2 block 5, 6, 12, 13 sums to:",
+   "options": [
+    "35",
+    "24",
+    "40",
+    "36"
+   ],
+   "answer_index": 3,
+   "explanation": "4 × 5 + 16.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_798b30735ae0",
+   "question": "73 − 37 equals:",
+   "options": [
+    "46",
+    "26",
+    "110",
+    "36"
+   ],
+   "answer_index": 3,
+   "explanation": "9 × (7 − 3).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a3acb3b9c5a1",
+   "question": "The sum of three consecutive numbers n, n + 1, n + 2 is 3 times:",
+   "options": [
+    "The first number",
+    "The middle number",
+    "The last number",
+    "Their product"
+   ],
+   "answer_index": 1,
+   "explanation": "3n + 3 = 3(n + 1).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ba7400459353",
+   "question": "Think of a number, double it, add 10, halve it, and subtract the original. The result is always:",
+   "options": [
+    "10",
+    "5",
+    "The original number",
+    "0"
+   ],
+   "answer_index": 1,
+   "explanation": "(2x + 10)/2 − x = 5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f3c4324face3",
+   "question": "Think of a number, multiply by 5, add 15, divide by 5, subtract 3. You get:",
+   "options": [
+    "5",
+    "3",
+    "15",
+    "The original number"
+   ],
+   "answer_index": 3,
+   "explanation": "(5x + 15)/5 − 3 = x.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_18ecd3cb81f6",
+   "question": "The sum of a 2 × 2 calendar block with smallest date n is:",
+   "options": [
+    "4n + 8",
+    "4 × n",
+    "2n + 16",
+    "4n + 16"
+   ],
+   "answer_index": 3,
+   "explanation": "n + (n + 1) + (n + 7) + (n + 8).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_25ea21d1aaeb",
+   "question": "A two-digit number plus its reverse is always a multiple of:",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "2"
+   ],
+   "answer_index": 1,
+   "explanation": "(10a + b) + (10b + a) = 11(a + b).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2dcc6323100d",
+   "question": "In a 2 × 2 calendar block with smallest date n, the dates are:",
+   "options": [
+    "n, n + 1, n + 2, n + 3",
+    "n, n + 2, n + 7, n + 9",
+    "n, n + 7, n + 14, n + 21",
+    "n, n + 1, n + 7, n + 8"
+   ],
+   "answer_index": 3,
+   "explanation": "A week has 7 days.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_33c39ab205f3",
+   "question": "Shubham added a number and its reverse and got 121. The digits add up to:",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "121"
+   ],
+   "answer_index": 2,
+   "explanation": "11(a + b) = 121.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6f601018745c",
+   "question": "The sum of the numbers in a 2 × 2 calendar block is always:",
+   "options": [
+    "A multiple of 4",
+    "Odd",
+    "A multiple of 7",
+    "Prime"
+   ],
+   "answer_index": 0,
+   "explanation": "4n + 16 = 4(n + 4).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8a08e0f5add6",
+   "question": "Using digits 2, 3 and 5 once each in (two-digit) × (one-digit), the largest product is:",
+   "options": [
+    "53 × 2 = 106",
+    "32 × 5 = 160",
+    "52 × 3 = 156",
+    "35 × 2 = 70"
+   ],
+   "answer_index": 1,
+   "explanation": "Largest digit as the multiplier.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9b4cd600fcc0",
+   "question": "Mukta's trick: a date was turned into 1390, and subtracting 165 gives 1225. The date is:",
+   "options": [
+    "25th December",
+    "12th May",
+    "1st December",
+    "22nd May"
+   ],
+   "answer_index": 0,
+   "explanation": "1225 → month 12, day 25.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a63cfcd65a61",
+   "question": "A number pyramid has bottom a, b, c. The top is:",
+   "options": [
+    "a + b + c",
+    "2a + b + 2c",
+    "a + 2b + c",
+    "abc"
+   ],
+   "answer_index": 2,
+   "explanation": "Middle (a + b), (b + c).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a672a0926403",
+   "question": "A 2 × 2 calendar block sums to 52. The smallest date is:",
+   "options": [
+    "13",
+    "12",
+    "9",
+    "8"
+   ],
+   "answer_index": 2,
+   "explanation": "4n + 16 = 52.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b6b874ea4762",
+   "question": "A two-digit number minus its reverse is always a multiple of:",
+   "options": [
+    "11",
+    "10",
+    "9",
+    "7"
+   ],
+   "answer_index": 2,
+   "explanation": "9(a − b).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bb14a4b16f32",
+   "question": "In the same heads-and-legs problem, the number of chickens is:",
+   "options": [
+    "20",
+    "35",
+    "30",
+    "40"
+   ],
+   "answer_index": 1,
+   "explanation": "55 − 20.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c599b484292e",
+   "question": "In a 3-row pyramid with Virahāṅka numbers 1, 2, 3 at the bottom, the top number is:",
+   "options": [
+    "8",
+    "5",
+    "13",
+    "6"
+   ],
+   "answer_index": 0,
+   "explanation": "Also a Virahāṅka number.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d0de26068aa3",
+   "question": "If a number is subtracted from its reverse to give 45, the digits differ by:",
+   "options": [
+    "4",
+    "9",
+    "5",
+    "45"
+   ],
+   "answer_index": 2,
+   "explanation": "9(a − b) = 45.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_dc801ab13dcb",
+   "question": "55 heads and 150 legs belong to chickens and cows. The number of cows is:",
+   "options": [
+    "35",
+    "20",
+    "25",
+    "15"
+   ],
+   "answer_index": 1,
+   "explanation": "2 × 55 = 110; extra 40 legs ÷ 2.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ed9df8c6cbc8",
+   "question": "Think of a number x, add 4, multiply by 3, subtract 12, and divide by 3. The result is:",
+   "options": [
+    "4",
+    "3 × x",
+    "x (the original number)",
+    "x + 4"
+   ],
+   "answer_index": 2,
+   "explanation": "(3(x + 4) − 12)/3 = x.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f13cc4a5df39",
+   "question": "If a dosa sells for ₹50 and costs ₹30 to make, how many dosas give a profit of ₹2000 (ignoring fixed costs)?",
+   "options": [
+    "40",
+    "100",
+    "67",
+    "2000"
+   ],
+   "answer_index": 1,
+   "explanation": "₹20 profit each.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_467e5cb39c97",
+   "question": "A three-digit number abc minus its reverse cba is always a multiple of:",
+   "options": [
+    "11 only",
+    "10",
+    "101",
+    "99"
+   ],
+   "answer_index": 3,
+   "explanation": "99(a − c).",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_62f4d4bb14fa",
+   "question": "For digits p < q < r, the largest product of a two-digit and one-digit number is:",
+   "options": [
+    "rq × p",
+    "rp × q",
+    "pq × r",
+    "qp × r"
+   ],
+   "answer_index": 3,
+   "explanation": "r should be the single multiplier.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8e74f556c006",
+   "question": "Using 3, 5, 9 once each in (two-digit) × (one-digit), the largest product is:",
+   "options": [
+    "95 × 3 = 285",
+    "93 × 5 = 465",
+    "53 × 9 = 477",
+    "59 × 3 = 177"
+   ],
+   "answer_index": 2,
+   "explanation": "Put 9 alone and 5 in the tens place.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d0732dea496f",
+   "question": "Any 3 × 3 calendar block sums to 9 times:",
+   "options": [
+    "The first date",
+    "The last date",
+    "The centre date",
+    "7"
+   ],
+   "answer_index": 2,
+   "explanation": "Pairs around the centre balance.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

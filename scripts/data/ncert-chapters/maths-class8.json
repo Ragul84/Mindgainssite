@@ -1,0 +1,221 @@
+{
+ "subject": "maths",
+ "name": "Maths",
+ "cls": 8,
+ "hub": "/ncert/maths/class8/",
+ "up": "/ncert/maths/",
+ "icon": "chart",
+ "alsoHubs": [],
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "a-square-and-a-cube",
+   "title": "A Square and A Cube",
+   "summary": "This chapter, A Square and A Cube, explores perfect squares and perfect cubes. It begins with the locker puzzle, where only lockers with square numbers stay open because squares have an odd number of factors. It covers patterns of squares such as the sum of the first n odd numbers being n², the last digits of squares, numbers between consecutive squares, square roots by repeated subtraction and prime factorisation, estimating square roots, perfect cubes, cube roots, the taxicab number 1729 (Ramanujan), consecutive odd numbers summing to cubes, and the history of square and cube tables on Mesopotamian clay tablets and the Indian term mula for root.",
+   "facts": [
+    "The sum of the first n odd numbers is n², e.g. 1 + 3 + 5 + 7 = 16.",
+    "Perfect squares end only in 0, 1, 4, 5, 6 or 9; a number ending in 2, 3, 7 or 8 is never a perfect square.",
+    "There are 2n non-square numbers between n² and (n + 1)².",
+    "In the locker puzzle, lockers with square numbers stay open because only square numbers have an odd number of factors.",
+    "1729 = 1³ + 12³ = 9³ + 10³ is the smallest number expressible as a sum of two cubes in two different ways (the Hardy–Ramanujan number).",
+    "The term mula for 'root' has been used in India since at least the first century BCE."
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "power-play",
+   "title": "Power Play",
+   "summary": "This chapter, Power Play, is about exponents and the power of multiplicative (exponential) growth. It shows how repeated doubling quickly produces huge numbers, writes n multiplied by itself a times as n to the power a, and develops the laws of exponents: multiplying powers with the same base adds exponents, dividing subtracts them, a power of a power multiplies them, and any non-zero number to the power 0 is 1. It introduces negative exponents, scientific notation (such as 8.2 × 10⁹ for the 2025 world population), orders of magnitude, counting combinations like 10⁶ possible PIN codes, and huge numbers such as the googol and googolplex.",
+   "facts": [
+    "nᵃ means n multiplied by itself a times; for example 5⁴ = 5 × 5 × 5 × 5 = 625.",
+    "Laws of exponents: nᵃ × nᵇ = nᵃ⁺ᵇ, nᵃ ÷ nᵇ = nᵃ⁻ᵇ, (nᵃ)ᵇ = nᵃᵇ, and n⁰ = 1 for n ≠ 0.",
+    "n⁻ᵃ = 1/nᵃ.",
+    "Scientific notation writes a number as x × 10ʸ with 1 ≤ x < 10; the 2025 world population is about 8.2 × 10⁹.",
+    "A googol is 10¹⁰⁰ and a googolplex is 10 raised to the power googol.",
+    "Repeated multiplication produces exponential growth, which is far faster than growth by repeated addition."
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "a-story-of-numbers",
+   "title": "A Story of Numbers",
+   "summary": "This chapter, A Story of Numbers, traces how humans represented numbers: tally marks on bones such as the Ishango and Lebombo bones, number names built by counting in twos (the Gumulgal of Australia), landmark numbers and the idea of a base, the Egyptian system (around 3000 BCE), Roman numerals, the base-60 Mesopotamian system and its ambiguity, the base-20 Mayan system, Chinese rod numerals, and finally the Hindu (Indian) place value system with ten digits including 0. It covers the Bakhshali manuscript, Aryabhata's use of 0 (499 CE), Brahmagupta's rules for 0 (628 CE), and how al-Khwārizmī and Fibonacci (around 1200) helped spread Indian numerals to the world.",
+   "facts": [
+    "The Ishango bone, 20,000 to 35,000 years old and found in the Democratic Republic of Congo, carries tally-like marks.",
+    "The Egyptians developed a written number system around 3000 BCE using symbols for landmark numbers (powers of 10).",
+    "The Mesopotamian system used base 60, and the Mayan system (3rd–10th century CE) used base 20.",
+    "The first known use of ten digits including 0 (written as a dot) is in the Bakhshali manuscript, around the 3rd century CE.",
+    "Brahmagupta codified 0 as a number with arithmetic rules in his Brāhmasphuṭasiddhānta (628 CE); Aryabhata used the properties of 0 in 499 CE.",
+    "Fibonacci, around 1200, made the case for Europe to adopt the Indian numerals after al-Khwārizmī's work was translated into Latin."
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "quadrilaterals",
+   "title": "Quadrilaterals",
+   "summary": "This chapter, Quadrilaterals, studies rectangles, squares, parallelograms, rhombuses, trapeziums and kites through their sides, angles and diagonals. Using congruent triangles and angle facts it deduces properties: opposite sides of a parallelogram are equal, opposite angles are equal and adjacent angles add up to 180°, and its diagonals bisect each other; a rectangle's diagonals are equal; a rhombus's diagonals bisect each other at right angles; and a square's diagonals are equal and perpendicular bisectors of each other. It examines how these shapes are related (every square is a rectangle and a rhombus), the angle sum of a quadrilateral (360°), and constructions from given diagonals.",
+   "facts": [
+    "The angles of any quadrilateral add up to 360°, since a diagonal splits it into two triangles.",
+    "In a parallelogram, opposite sides are equal, opposite angles are equal, adjacent angles add up to 180°, and the diagonals bisect each other.",
+    "The diagonals of a rectangle are equal and bisect each other.",
+    "The diagonals of a rhombus bisect each other at right angles.",
+    "A square has diagonals that are equal and bisect each other at right angles; every square is both a rectangle and a rhombus.",
+    "A trapezium has at least one pair of parallel sides; a kite has two pairs of equal adjacent sides."
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "number-play",
+   "title": "Number Play",
+   "summary": "This chapter, Number Play (Class 8), uses algebra to explain number tricks and divisibility. It writes even numbers as 2m and odd numbers as 2m + 1, describes numbers by their remainders (for example 3k + 1 leaves remainder 1 when divided by 3), and explores multiples and divisibility using visual arrangements. It explains the divisibility rules for 2, 4, 5, 8, 9 and 11 through place value, including digital roots (the remainder on division by 9 equals the digital root, with 9 for multiples of 9) and the alternating-sum rule for 11. It also solves cryptarithms ('digits in disguise') and pebble puzzles using remainders.",
+   "facts": [
+    "An even number can be written as 2m and an odd number as 2m + 1 for some whole number m.",
+    "Numbers of the form 3k + 1 leave remainder 1 when divided by 3; multiples of 5 leave remainder 0 when divided by 5.",
+    "A number's remainder on division by 9 equals the remainder of the sum of its digits, because 10, 100, 1000, … are each one more than a multiple of 9.",
+    "For 11, 10 is one less and 100 is one more than a multiple of 11, so a number is divisible by 11 if the difference of the sums of alternate digits is a multiple of 11.",
+    "In cryptarithms, each letter stands for a digit, different letters for different digits, and the first digit is never 0.",
+    "If a number is divisible by both 4 and 9, it is divisible by 36."
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "we-distribute-yet-things-multiply",
+   "title": "We Distribute, Yet Things Multiply",
+   "summary": "This chapter, We Distribute, Yet Things Multiply, applies the distributive property to multiply algebraic expressions. It expands products like (a + b)(c + d) term by term and derives identities such as (a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², and (a + b)(a − b) = a² − b², with area models for each. It uses these identities for quick mental calculation (for example 31² = 32 × 30 + 1 and 197² = 200 × 194 + 9), the trick for multiplying any number by 11, patterns in step-by-step figures, and remainders of sums and products.",
+   "facts": [
+    "(a + b)(c + d) = ac + ad + bc + bd: each term of one factor multiplies each term of the other.",
+    "(a + b)² = a² + 2ab + b².",
+    "(a − b)² = a² − 2ab + b².",
+    "(a + b)(a − b) = a² − b², so a² = (a + b)(a − b) + b², which helps square numbers quickly.",
+    "To multiply a number by 11, write the end digits and in between add each pair of neighbouring digits, carrying as needed.",
+    "(6x + 5)² = 36x² + 60x + 25."
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "proportional-reasoning-1",
+   "title": "Proportional Reasoning-1",
+   "summary": "This chapter, Proportional Reasoning-1, develops the idea of ratio and proportion. It compares quantities using ratios a : b, simplifies ratios, and checks whether two ratios are proportional (equal in simplest form), written a : b :: c : d. It applies proportional reasoning to recipes and mixtures, ages, scaling pictures and maps, speeds, prices, sharing profit in a given ratio, unit conversions, and estimating distances such as the Earth's orbit, while noting situations where quantities are not proportional.",
+   "facts": [
+    "A ratio a : b compares two quantities; it is unchanged when both terms are multiplied or divided by the same non-zero number.",
+    "Two ratios are proportional if they are equal in simplest form, written a : b :: c : d.",
+    "3 : 4 and 72 : 96 are proportional since 72 : 96 simplifies to 3 : 4.",
+    "To divide a quantity in the ratio a : b, split it into a + b equal parts and give a parts and b parts.",
+    "Speed relates distance and time: a car covering 90 km in 150 minutes travels 36 km per hour.",
+    "Not every relationship is proportional; for example, the ratio of ages changes as people grow older."
+   ]
+  },
+  {
+   "n": 8,
+   "part": 2,
+   "pn": 1,
+   "slug": "fractions-in-disguise",
+   "title": "Fractions in Disguise",
+   "summary": "This chapter, Fractions in Disguise, is about percentages as fractions with denominator 100. It connects fractions, decimals and percentages (the FDP trio), finds a percentage of a quantity, expresses one quantity as a percentage of another, and computes percentage increase and decrease, profit and loss, discounts, and net profit after expenses. It also introduces growth and decay by repeated multiplication, such as compound interest (₹6000 growing to ₹7986 at 10% compounded for 3 years) and a population decreasing by 10% each decade.",
+   "facts": [
+    "Per cent means 'out of a hundred'; 25% means 25/100 = 0.25.",
+    "To find x% of a quantity, multiply it by x/100; 50% of a value is half of it.",
+    "Percentage change = (change ÷ original value) × 100.",
+    "Profit or loss percentage is calculated on the cost price.",
+    "With compounding, interest is added each period and earns interest itself: ₹6000 at 10% for 3 years becomes ₹6000 × 1.1³ = ₹7986.",
+    "About 99.86% of the Solar System's mass is in the Sun."
+   ]
+  },
+  {
+   "n": 9,
+   "part": 2,
+   "pn": 2,
+   "slug": "the-baudhayana-pythagoras-theorem",
+   "title": "The Baudhayana-Pythagoras Theorem",
+   "summary": "This chapter, The Baudhāyana-Pythagoras Theorem, starts with Baudhāyana's question in his Śulba-Sūtra (around 800 BCE): how to construct a square with double the area of a given square. It shows that the square on the diagonal does this, leading to the theorem that in a right-angled triangle the square on the hypotenuse equals the sum of the squares on the other two sides. It proves the theorem by rearranging areas, uses it to find unknown sides, shows that √2 cannot be written as a fraction (Euclid's proof, around 300 BCE), studies Baudhāyana (Pythagorean) triples and primitive triples, Fermat's Last Theorem and Andrew Wiles, and a lotus problem from Bhāskarāchārya's Līlāvatī.",
+   "facts": [
+    "In a right-angled triangle with legs a and b and hypotenuse c, a² + b² = c².",
+    "Baudhāyana stated this in his Śulba-Sūtra around 800 BCE, a couple of centuries before Pythagoras (around 500 BCE).",
+    "The square on the diagonal of a square has double its area.",
+    "√2 cannot be written as a fraction m/n of counting numbers; this proof is in Euclid's Elements (around 300 BCE).",
+    "(a, b, c) with a² + b² = c² is a Baudhāyana triple; if it has no common factor above 1 it is primitive, e.g. (3, 4, 5), (5, 12, 13).",
+    "Fermat's Last Theorem says aⁿ + bⁿ = cⁿ has no counting-number solutions for n > 2; after over 300 years it was proved by Andrew Wiles."
+   ]
+  },
+  {
+   "n": 10,
+   "part": 2,
+   "pn": 3,
+   "slug": "proportional-reasoning-2",
+   "title": "Proportional Reasoning-2",
+   "summary": "This chapter, Proportional Reasoning-2, extends ratios to scale drawings and maps, ratios with more than two terms, dividing a whole in a given ratio, constructing triangles and pie charts from ratios, and inverse proportion. It shows how map distances convert to real distances, how a spice mix or concrete is made in a three-term ratio, how angles in a pie chart are proportional to the shares, and how in inverse proportion (like workers and days, or speed and time) one quantity increases as the other decreases so that their product stays the same.",
+   "facts": [
+    "A ratio can have more than two terms, e.g. 1 : 1.5 : 3; dividing a whole in ratio a : b : c gives fractions a/(a + b + c), etc.",
+    "In a pie chart, each sector's angle is its share of 360°: 25% corresponds to 90°.",
+    "A triangle with angles in ratio 1 : 3 : 5 has angles 20°, 60° and 100°.",
+    "Two quantities are inversely proportional if their product stays constant; e.g. 80 × 15 = 100 × x gives x = 12.",
+    "At a constant distance, speed and time are inversely proportional.",
+    "A map scale converts map distances to real distances by multiplication."
+   ]
+  },
+  {
+   "n": 11,
+   "part": 2,
+   "pn": 4,
+   "slug": "exploring-some-geometric-themes",
+   "title": "Exploring Some Geometric Themes",
+   "summary": "This chapter, Exploring Some Geometric Themes, covers two ideas. First, fractals: self-similar shapes that repeat their pattern at smaller and smaller scales, such as the fern, the Sierpinski triangle and carpet, the Koch snowflake (described by Helge von Koch in 1904), and the self-similar towers of the Kandariya Mahadev Temple at Khajuraho (around 1025 CE). Second, visualising solids: prisms, pyramids, cylinders and cones, their faces, edges and vertices, nets, front, top and side views (projections) that do not uniquely identify an object, shadows, and isometric drawings on isometric grid paper.",
+   "facts": [
+    "A fractal is a self-similar shape that shows the same pattern at smaller and smaller scales; the fern is a natural example.",
+    "In the Sierpinski triangle, each step removes the middle quarter of every remaining triangle, leaving 3/4 of the area.",
+    "The Koch snowflake was first described by the Swedish mathematician Helge von Koch in 1904; each step multiplies the perimeter by 4/3.",
+    "The Kandariya Mahadev Temple at Khajuraho, completed around 1025 CE, has a structure made of smaller copies of itself.",
+    "A pyramid is named by the shape of its base; a tetrahedron with equilateral-triangle faces is a regular tetrahedron.",
+    "Different solids can give the same projection (view), so a single view does not uniquely determine an object."
+   ]
+  },
+  {
+   "n": 12,
+   "part": 2,
+   "pn": 5,
+   "slug": "tales-by-dots-and-lines",
+   "title": "Tales by Dots and Lines",
+   "summary": "This chapter, Tales by Dots and Lines, deepens data handling. It revisits the mean as a balancing point (the sums of distances of values on either side are equal), finds unknown values from a given mean, studies how adding values above or below the mean changes it, finds the median of larger data sets, and reads and interprets line graphs (such as monthly rainfall in different cities and births over years) by noting the scale, trends and patterns before drawing conclusions. It also notes that spreadsheets can help with large data.",
+   "facts": [
+    "The mean is the balancing point of data: the total distance of values below it equals the total distance of values above it.",
+    "Mean = sum of values ÷ number of values, so sum = mean × number of values.",
+    "Inserting a value greater than the mean increases the mean; inserting a smaller value decreases it.",
+    "The median of sorted data is the middle value (or the average of the two middle values).",
+    "A line graph joins data points in time order to show change over time.",
+    "To interpret a graph, first identify what is given, the scale used and the patterns before drawing conclusions."
+   ]
+  },
+  {
+   "n": 13,
+   "part": 2,
+   "pn": 6,
+   "slug": "algebra-play",
+   "title": "Algebra Play",
+   "summary": "This chapter, Algebra Play, uses algebra to explain mathematical tricks and puzzles. It decodes 'Think of a Number' tricks (for example finding a date someone thought of), number pyramids built with the Virahāṅka-Fibonacci numbers, calendar magic in grids of dates, choosing digits to make the largest product, divisibility tricks such as a two-digit number plus its reverse always being a multiple of 11, and word problems like counting animals from heads and legs or planning sales to make a profit.",
+   "facts": [
+    "Writing the unknown number as a letter and following each step shows why a 'Think of a Number' trick always works.",
+    "A two-digit number 10a + b plus its reverse 10b + a equals 11(a + b), a multiple of 11; e.g. 28 + 82 = 110.",
+    "A two-digit number minus its reverse equals 9(a − b), a multiple of 9.",
+    "In a 2 × 2 block of calendar dates n, n + 1, n + 7, n + 8, the sum is 4n + 16.",
+    "To make the largest product of a two-digit and a one-digit number from three digits, put the largest digit as the single-digit multiplier and the next largest in the tens place.",
+    "Heads-and-legs problems can be solved with an equation: 55 heads and 150 legs of chickens and cows give 20 cows and 35 chickens."
+   ]
+  },
+  {
+   "n": 14,
+   "part": 2,
+   "pn": 7,
+   "slug": "area",
+   "title": "Area",
+   "summary": "This chapter, Area, builds formulas for the areas of triangles, parallelograms, trapeziums and other polygons from the area of a rectangle by cutting and rearranging. It shows that a triangle's area is half the base times the height for any choice of base, that triangles on the same base between the same parallel lines have equal areas, finds the shortest path problems using reflections, computes areas of polygons by splitting them into triangles, mentions the need for exact areas in altar construction in the Śulba-Sūtras, and introduces land units such as the acre (43,560 square feet).",
+   "facts": [
+    "Area of a parallelogram = base × height.",
+    "Area of a triangle = ½ × base × height, for any side taken as the base with its corresponding height.",
+    "Area of a trapezium = ½ × h × (a + b), where a and b are the parallel sides and h the distance between them.",
+    "Triangles on the same base and between the same parallel lines have equal areas.",
+    "Any polygon's area can be found by dividing it into triangles.",
+    "1 acre = 43,560 square feet."
+   ]
+  }
+ ]
+}

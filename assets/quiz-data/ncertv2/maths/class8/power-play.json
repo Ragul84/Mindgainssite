@@ -1,0 +1,432 @@
+{
+ "title": "Class 8 Maths Chapter 2: Power Play",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Power Play",
+ "chapter": 2,
+ "cls": 8,
+ "redis_key": "quiz:ncertv2:maths:class8:ch02-power-play",
+ "source": "MindGains original practice set from the NCERT Class 8 Maths textbook (Ganita Prakash Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_0425b1f62bf6",
+   "question": "The number of zeros in 10⁶ × 10⁴ is:",
+   "options": [
+    "24",
+    "2",
+    "10",
+    "64"
+   ],
+   "answer_index": 2,
+   "explanation": "10¹⁰.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0d734f169495",
+   "question": "Which is larger, 3⁴ or 4³?",
+   "options": [
+    "4 to the power 3",
+    "They are equal",
+    "3 to the power 4",
+    "Cannot be compared"
+   ],
+   "answer_index": 2,
+   "explanation": "81 > 64.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_409a4a1dedaa",
+   "question": "Any non-zero number raised to the power 0 equals:",
+   "options": [
+    "0",
+    "1",
+    "The number itself",
+    "Undefined"
+   ],
+   "answer_index": 1,
+   "explanation": "nᵃ ÷ nᵃ = n⁰ = 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4233304595bd",
+   "question": "(−1)⁵⁵ equals:",
+   "options": [
+    "1",
+    "(−1)",
+    "(−55)",
+    "55"
+   ],
+   "answer_index": 1,
+   "explanation": "An odd power of −1 is −1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5114b271c74f",
+   "question": "3⁷ ÷ 3⁴ equals:",
+   "options": [
+    "3¹¹",
+    "27",
+    "9",
+    "81"
+   ],
+   "answer_index": 1,
+   "explanation": "3³ = 27.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6cbd5c6c1743",
+   "question": "Which is the largest: 2 × 10⁹, 10⁹ + 10⁹, 10¹⁰, or 10¹¹?",
+   "options": [
+    "10¹¹",
+    "10¹⁰",
+    "2 × 10⁹",
+    "10⁹ + 10⁹"
+   ],
+   "answer_index": 0,
+   "explanation": "10¹¹ has the most zeros.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7f75fa500167",
+   "question": "1,40,000 written in scientific notation is:",
+   "options": [
+    "1.4 × 10⁵",
+    "14 × 10⁴",
+    "1.4 × 10⁴",
+    "0.14 × 10⁶"
+   ],
+   "answer_index": 0,
+   "explanation": "Move the point 5 places.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_937f9c0eae8f",
+   "question": "The 2025 world population of about 8.2 billion in scientific notation is:",
+   "options": [
+    "8.2 × 10⁶",
+    "82 × 10⁹",
+    "8.2 × 10⁹",
+    "8.2 × 10¹²"
+   ],
+   "answer_index": 2,
+   "explanation": "1 billion = 10⁹.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_999de868c7dd",
+   "question": "2³ × 2⁵ equals:",
+   "options": [
+    "2 to the power 8",
+    "2 to the power 15",
+    "4 to the power 8",
+    "2 to the power 2"
+   ],
+   "answer_index": 0,
+   "explanation": "Add exponents with the same base.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a6320e8126b6",
+   "question": "(2 × 5)³ equals:",
+   "options": [
+    "30",
+    "1000",
+    "250",
+    "100"
+   ],
+   "answer_index": 1,
+   "explanation": "10³.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_adbd63dedfde",
+   "question": "Which is larger, 2⁵ or 5²?",
+   "options": [
+    "5 to the power 2",
+    "They are equal",
+    "2 to the power 5",
+    "Cannot be compared"
+   ],
+   "answer_index": 2,
+   "explanation": "32 > 25.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bfaa78230435",
+   "question": "Exponential growth means quantities grow by:",
+   "options": [
+    "Repeated addition",
+    "Staying constant",
+    "Repeated subtraction",
+    "Repeated multiplication"
+   ],
+   "answer_index": 3,
+   "explanation": "e.g. doubling each step.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_da7ef9264b4c",
+   "question": "a⁰ + b⁰ + c⁰ (all non-zero) equals:",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "abc"
+   ],
+   "answer_index": 2,
+   "explanation": "Each is 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e59681e2053b",
+   "question": "If 12² = 144, then (1.2)² is:",
+   "options": [
+    "14.4",
+    "0.144",
+    "1.44",
+    "1.2"
+   ],
+   "answer_index": 2,
+   "explanation": "Two decimal places.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fb9affd7edd5",
+   "question": "2¹⁰ equals:",
+   "options": [
+    "20",
+    "100",
+    "2048",
+    "1024"
+   ],
+   "answer_index": 3,
+   "explanation": "Doubling 10 times.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fbf5c511f419",
+   "question": "5⁴ equals:",
+   "options": [
+    "20",
+    "625",
+    "125",
+    "3125"
+   ],
+   "answer_index": 1,
+   "explanation": "5 × 5 × 5 × 5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4a772d55337a",
+   "question": "2⁻³ equals:",
+   "options": [
+    "(−8)",
+    "1/8",
+    "(−6)",
+    "1/6"
+   ],
+   "answer_index": 1,
+   "explanation": "1/2³.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_61b96c7e664c",
+   "question": "10⁹ seconds is roughly of the order of:",
+   "options": [
+    "One day",
+    "One year",
+    "A human lifespan (about 32 years)",
+    "The age of the universe"
+   ],
+   "answer_index": 2,
+   "explanation": "10⁹ s ≈ 31.7 years.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_62602a0ec2ba",
+   "question": "10⁹ + 10⁹ is equal to:",
+   "options": [
+    "10¹⁸",
+    "20⁹",
+    "2 × 10⁹",
+    "10¹⁰"
+   ],
+   "answer_index": 2,
+   "explanation": "Adding equal terms doubles.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6bcd581f21fe",
+   "question": "The distance from the Sun to Saturn is about 1.4335 × 10¹² m. Its order of magnitude in metres is:",
+   "options": [
+    "10⁹",
+    "10¹⁵",
+    "10⁶",
+    "10¹²"
+   ],
+   "answer_index": 3,
+   "explanation": "The power of 10 in scientific notation.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_88253198c400",
+   "question": "n⁴ can also be written as:",
+   "options": [
+    "(n²)²",
+    "n² + n²",
+    "4 × n",
+    "(n²)⁴"
+   ],
+   "answer_index": 0,
+   "explanation": "Power of a power.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8a73d586a41f",
+   "question": "(5²)³ equals:",
+   "options": [
+    "5 to the power 5",
+    "5 to the power 8",
+    "5 to the power 6",
+    "25³ ÷ 5"
+   ],
+   "answer_index": 2,
+   "explanation": "Multiply exponents.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_aa3c80a563e5",
+   "question": "A paper of thickness 0.1 mm folded in half 10 times becomes about:",
+   "options": [
+    "1 mm thick",
+    "102.4 mm thick",
+    "10.24 mm thick",
+    "1024 mm thick"
+   ],
+   "answer_index": 1,
+   "explanation": "0.1 × 2¹⁰.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bb098deb42c7",
+   "question": "The prime factorisation of 3600 in exponential form is:",
+   "options": [
+    "2³ × 3² × 5²",
+    "2⁴ × 3 × 5³",
+    "2² × 3² × 5²",
+    "2⁴ × 3² × 5²"
+   ],
+   "answer_index": 3,
+   "explanation": "16 × 9 × 25 = 3600.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cd5a729bcee9",
+   "question": "If 12² = 144, then (0.012)² is:",
+   "options": [
+    "0.00144",
+    "0.0144",
+    "0.144",
+    "0.000144"
+   ],
+   "answer_index": 3,
+   "explanation": "Six decimal places.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d21a0f38d8ea",
+   "question": "10 raised to the power googol is called a:",
+   "options": [
+    "Googolplex",
+    "Googolbillion",
+    "Megagoogol",
+    "Googolarab"
+   ],
+   "answer_index": 0,
+   "explanation": "An unimaginably large number.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_df2defee3cff",
+   "question": "A googol is:",
+   "options": [
+    "100¹⁰",
+    "10¹⁰",
+    "10¹⁰⁰",
+    "10 × 100"
+   ],
+   "answer_index": 2,
+   "explanation": "1 followed by 100 zeros.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ea82b5497892",
+   "question": "The prime factorisation of 648 in exponential form is:",
+   "options": [
+    "2⁴ × 3³",
+    "2³ × 3⁴",
+    "2² × 3⁵",
+    "2³ × 3³"
+   ],
+   "answer_index": 1,
+   "explanation": "8 × 81 = 648.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ed44b22f6195",
+   "question": "How many different 6-digit PIN codes can be made using digits 0–9?",
+   "options": [
+    "6¹⁰",
+    "60",
+    "10 × 6",
+    "10⁶"
+   ],
+   "answer_index": 3,
+   "explanation": "10 choices for each of 6 places.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d9d2dd0af846",
+   "question": "A number is doubled every day starting from 1. On day 20 it is about:",
+   "options": [
+    "40",
+    "400",
+    "10 lakh (2²⁰ ≈ 1 million)",
+    "1 lakh"
+   ],
+   "answer_index": 2,
+   "explanation": "2²⁰ = 1,048,576.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "title": "Class 8 Maths Chapter 1: A Square and A Cube",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "A Square and A Cube",
+ "chapter": 1,
+ "cls": 8,
+ "redis_key": "quiz:ncertv2:maths:class8:ch01-a-square-and-a-cube",
+ "source": "MindGains original practice set from the NCERT Class 8 Maths textbook (Ganita Prakash Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1099fed9d435",
+   "question": "The square root of 625 is:",
+   "options": [
+    "15",
+    "25",
+    "35",
+    "125"
+   ],
+   "answer_index": 1,
+   "explanation": "25 × 25.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_187769b171a9",
+   "question": "A cube of side 4 cm is made of 1 cm unit cubes. The number of unit cubes is:",
+   "options": [
+    "16",
+    "64",
+    "48",
+    "12"
+   ],
+   "answer_index": 1,
+   "explanation": "4³ = 64.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_45d4d659ba03",
+   "question": "The cube of 5 is:",
+   "options": [
+    "25",
+    "125",
+    "15",
+    "625"
+   ],
+   "answer_index": 1,
+   "explanation": "5 × 5 × 5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9942d234f57f",
+   "question": "The square of an odd number is always:",
+   "options": [
+    "Odd",
+    "Even",
+    "Prime",
+    "A multiple of 4"
+   ],
+   "answer_index": 0,
+   "explanation": "odd × odd = odd.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9fafa4ea9cf5",
+   "question": "The sum of the first n odd numbers is:",
+   "options": [
+    "2 × n",
+    "n cubed",
+    "n squared",
+    "n(n + 1)"
+   ],
+   "answer_index": 2,
+   "explanation": "Each L-shape adds the next odd number.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bb6add2b9d05",
+   "question": "The square of 1.2 is:",
+   "options": [
+    "14.4",
+    "0.144",
+    "2.4",
+    "1.44"
+   ],
+   "answer_index": 3,
+   "explanation": "12² = 144 with two decimal places.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d54ecba6f4a5",
+   "question": "The sum 1 + 3 + 5 + 7 + 9 equals:",
+   "options": [
+    "20",
+    "16",
+    "25",
+    "30"
+   ],
+   "answer_index": 2,
+   "explanation": "Sum of first 5 odd numbers is 5².",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fc163fc103df",
+   "question": "If y = x², then x is called the:",
+   "options": [
+    "Cube root of y",
+    "Square root of y",
+    "Square of y",
+    "Double of y"
+   ],
+   "answer_index": 1,
+   "explanation": "Squaring and square root are inverse.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_022141a14ab8",
+   "question": "The number of factors of a perfect square is always:",
+   "options": [
+    "Even",
+    "Odd",
+    "Prime",
+    "Two"
+   ],
+   "answer_index": 1,
+   "explanation": "Factors pair up except the square root.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_17828f135386",
+   "question": "Using repeated subtraction of odd numbers from 81, you reach 0 after:",
+   "options": [
+    "8 steps",
+    "81 steps",
+    "40 steps",
+    "9 steps"
+   ],
+   "answer_index": 3,
+   "explanation": "81 = 1 + 3 + … + 17, nine odd numbers.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_17ad1202da12",
+   "question": "Is 500 a perfect cube?",
+   "options": [
+    "Yes, it is 5³",
+    "Yes, it is 8³",
+    "No, it is not",
+    "Yes, it is 10³ ÷ 2"
+   ],
+   "answer_index": 2,
+   "explanation": "500 = 2² × 5³; 2 is not in a triple.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_210fd7bf79b6",
+   "question": "Is 1156 a perfect square?",
+   "options": [
+    "No, it is not",
+    "Yes, it is 36²",
+    "Yes, it is 33²",
+    "Yes, it is 34²"
+   ],
+   "answer_index": 3,
+   "explanation": "1156 = 2² × 17².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_466cbdb67f55",
+   "question": "Which number can NOT be a perfect square, judging by its last digit?",
+   "options": [
+    "1156",
+    "2809",
+    "2803",
+    "1024"
+   ],
+   "answer_index": 2,
+   "explanation": "Squares never end in 3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_50a4d16b7e69",
+   "question": "In the locker puzzle, lockers toggled exactly twice are those with:",
+   "options": [
+    "Square numbers",
+    "Even numbers",
+    "Cube numbers",
+    "Prime numbers"
+   ],
+   "answer_index": 3,
+   "explanation": "Primes have exactly two factors.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_51204882d1f5",
+   "question": "Akhil has a square cloth of area 125 cm². Its side is:",
+   "options": [
+    "Exactly 11 cm",
+    "Between 12 cm and 13 cm",
+    "Between 11 cm and 12 cm",
+    "Exactly 12.5 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "11² = 121 < 125 < 144 = 12².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_58f3e8f757be",
+   "question": "Is 2800 a perfect square?",
+   "options": [
+    "Yes, it is 52²",
+    "Yes, it is 53²",
+    "Yes, it is 56²",
+    "No, it is not"
+   ],
+   "answer_index": 3,
+   "explanation": "2800 = 2⁴ × 5² × 7; 7 is unpaired.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_634e40c7f899",
+   "question": "1729 written as a sum of two cubes is:",
+   "options": [
+    "8³ + 11³",
+    "7³ + 12³",
+    "10³ + 11³",
+    "9³ + 10³"
+   ],
+   "answer_index": 3,
+   "explanation": "729 + 1000.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_642d58032b47",
+   "question": "Given 35² = 1225, then 36² equals 1225 plus the 36th odd number, which gives:",
+   "options": [
+    "1261",
+    "1290",
+    "1306",
+    "1296"
+   ],
+   "answer_index": 3,
+   "explanation": "The 36th odd number is 71.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_abfe17576cf0",
+   "question": "The term mula for root has been used in India since at least:",
+   "options": [
+    "The 15th century CE",
+    "The 10th century CE",
+    "The 18th century CE",
+    "The first century BCE"
+   ],
+   "answer_index": 3,
+   "explanation": "Hence 'square root' as varga-mula.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b1dbeba87eb4",
+   "question": "The cube root of 32768 is:",
+   "options": [
+    "32",
+    "28",
+    "34",
+    "38"
+   ],
+   "answer_index": 0,
+   "explanation": "32³ = 32768.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bb4bd366484e",
+   "question": "Which among 64², 108², 105², 36² has last digit 4?",
+   "options": [
+    "64²",
+    "105²",
+    "108²",
+    "36²"
+   ],
+   "answer_index": 2,
+   "explanation": "Only the last digit matters: 8 × 8 = 64 ends in 4, while 4², 5² and 6² end in 6, 5 and 6.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c00bca243d88",
+   "question": "How many non-square numbers lie between 10² and 11²?",
+   "options": [
+    "20",
+    "10",
+    "21",
+    "11"
+   ],
+   "answer_index": 0,
+   "explanation": "2n numbers lie between n² and (n + 1)².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d7dec48aa5af",
+   "question": "1729 is famous because it is the smallest number that is:",
+   "options": [
+    "A perfect square and a cube",
+    "The product of three primes only",
+    "A sum of two cubes in two different ways",
+    "A sum of two squares"
+   ],
+   "answer_index": 2,
+   "explanation": "1729 = 1³ + 12³ = 9³ + 10³.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ddfcef59c5bf",
+   "question": "The cube root of 4913 is:",
+   "options": [
+    "13",
+    "17",
+    "19",
+    "23"
+   ],
+   "answer_index": 1,
+   "explanation": "17³ = 4913.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_edcaf3618182",
+   "question": "Square and cube tables were found on clay tablets from:",
+   "options": [
+    "Ancient Rome",
+    "Ancient Mesopotamia",
+    "The Maya",
+    "Ancient China"
+   ],
+   "answer_index": 1,
+   "explanation": "Used for land and building calculations.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fe94887404e7",
+   "question": "The cube root of 12167 is:",
+   "options": [
+    "23",
+    "27",
+    "21",
+    "33"
+   ],
+   "answer_index": 0,
+   "explanation": "23³ = 12167.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_424e2a377005",
+   "question": "In the locker puzzle with 1000 lockers and people toggling multiples of their number, which lockers stay open?",
+   "options": [
+    "Prime-numbered lockers",
+    "Even-numbered lockers",
+    "Multiples of 10",
+    "Square-numbered lockers"
+   ],
+   "answer_index": 3,
+   "explanation": "Squares have an odd number of factors.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_59528bd606bf",
+   "question": "The smallest number by which 9408 must be multiplied to get a perfect square is:",
+   "options": [
+    "2",
+    "7",
+    "3",
+    "6"
+   ],
+   "answer_index": 2,
+   "explanation": "9408 = 2⁶ × 3 × 7².",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_aa7cb0d2cf25",
+   "question": "The smallest number by which 250 must be multiplied to become a perfect square is:",
+   "options": [
+    "2",
+    "5",
+    "10",
+    "25"
+   ],
+   "answer_index": 2,
+   "explanation": "250 = 2 × 5³; need 2 × 5.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e31a520545cf",
+   "question": "The sum of the ten consecutive odd numbers 91 + 93 + … + 109 equals:",
+   "options": [
+    "900",
+    "1000",
+    "1100",
+    "1210"
+   ],
+   "answer_index": 1,
+   "explanation": "It equals 10³.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

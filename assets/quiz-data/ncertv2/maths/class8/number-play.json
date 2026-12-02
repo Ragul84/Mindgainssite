@@ -1,0 +1,432 @@
+{
+ "title": "Class 8 Maths Chapter 5: Number Play",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Number Play",
+ "chapter": 5,
+ "cls": 8,
+ "redis_key": "quiz:ncertv2:maths:class8:ch05-number-play",
+ "source": "MindGains original practice set from the NCERT Class 8 Maths textbook (Ganita Prakash Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_0ba89ba8e21a",
+   "question": "In a cryptarithm, the first digit of a number:",
+   "options": [
+    "Is never 0",
+    "Must be 1",
+    "Must be odd",
+    "Can be any digit"
+   ],
+   "answer_index": 0,
+   "explanation": "That is one of the rules.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1fdd9fd4e47c",
+   "question": "The product of an even number and any whole number is:",
+   "options": [
+    "Always even",
+    "Always odd",
+    "Sometimes odd",
+    "Always prime"
+   ],
+   "answer_index": 0,
+   "explanation": "It has a factor of 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_39caa38b1b89",
+   "question": "8a + 8b equals:",
+   "options": [
+    "16ab",
+    "8a + b",
+    "8 + a + b",
+    "8(a + b)"
+   ],
+   "answer_index": 3,
+   "explanation": "Distributive property.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_48c99239b9b2",
+   "question": "The digital root of 405 is:",
+   "options": [
+    "0",
+    "9",
+    "4",
+    "5"
+   ],
+   "answer_index": 1,
+   "explanation": "4 + 0 + 5 = 9.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5a15109ff160",
+   "question": "A number is divisible by 4 if:",
+   "options": [
+    "Its last digit is 4",
+    "Its digit sum is a multiple of 4",
+    "It is even",
+    "Its last two digits form a multiple of 4"
+   ],
+   "answer_index": 3,
+   "explanation": "100 is a multiple of 4.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6d7777c2caf8",
+   "question": "Which number leaves remainder 2 when divided by 3?",
+   "options": [
+    "3 × k",
+    "3k + 3",
+    "3k + 2",
+    "6 × k"
+   ],
+   "answer_index": 2,
+   "explanation": "k groups of 3 plus 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7705405bfb63",
+   "question": "An odd number can always be written as:",
+   "options": [
+    "2 × m",
+    "m + 2",
+    "3 × m",
+    "2m + 1"
+   ],
+   "answer_index": 3,
+   "explanation": "One more than an even number.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0170ff985a38",
+   "question": "A number is divisible by 8 if:",
+   "options": [
+    "Its last three digits form a multiple of 8",
+    "Its last digit is 8",
+    "Its digit sum is 8",
+    "It is divisible by 4"
+   ],
+   "answer_index": 0,
+   "explanation": "1000 is a multiple of 8.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_097cd04515a5",
+   "question": "The digital root of 93547 is:",
+   "options": [
+    "28",
+    "1",
+    "10",
+    "9"
+   ],
+   "answer_index": 1,
+   "explanation": "9+3+5+4+7 = 28 → 10 → 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1498c89c2fe2",
+   "question": "Is the statement '3k + 5 is a multiple of 3' always, sometimes or never true?",
+   "options": [
+    "Never true",
+    "Always true",
+    "Sometimes true",
+    "True only for even k"
+   ],
+   "answer_index": 0,
+   "explanation": "It leaves remainder 2.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_31e64451fe80",
+   "question": "The digital root of 8888 is:",
+   "options": [
+    "8",
+    "5",
+    "32",
+    "2"
+   ],
+   "answer_index": 1,
+   "explanation": "8 + 8 + 8 + 8 = 32 → 3 + 2 = 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3ce3ad2a96a8",
+   "question": "1000 is how far from a multiple of 11?",
+   "options": [
+    "1 more than 990",
+    "Exactly a multiple",
+    "1 less than 1001 = 11 × 91",
+    "5 more than 995"
+   ],
+   "answer_index": 2,
+   "explanation": "1001 = 7 × 11 × 13.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_59fad88d2030",
+   "question": "If a number is divided by 9, the remainder equals:",
+   "options": [
+    "Its last digit",
+    "Its digital root (9 counts as 0)",
+    "The number of digits",
+    "Its first digit"
+   ],
+   "answer_index": 1,
+   "explanation": "Each place value is 1 more than a multiple of 9.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6548335efbd9",
+   "question": "Why does the divisibility rule for 3 work?",
+   "options": [
+    "All numbers are odd",
+    "10 is a multiple of 3",
+    "10, 100, 1000 are each 1 more than a multiple of 3",
+    "Digits are always less than 3"
+   ],
+   "answer_index": 2,
+   "explanation": "Same reason as for 9.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7d185b1c916c",
+   "question": "The sum of three consecutive numbers is always divisible by:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "9"
+   ],
+   "answer_index": 0,
+   "explanation": "(n − 1) + n + (n + 1) = 3n.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7eb0e9ca8684",
+   "question": "The numbers 10, 21, 32, 43, 54 have digital roots:",
+   "options": [
+    "1, 2, 3, 4, 5",
+    "10, 21, 32, 43, 54",
+    "1, 3, 5, 7, 9",
+    "2, 4, 6, 8, 10"
+   ],
+   "answer_index": 2,
+   "explanation": "Add the digits.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_83eef44478a1",
+   "question": "The sum of two odd numbers 2m + 1 and 2n + 1 is:",
+   "options": [
+    "2(m + n + 1), which is even",
+    "2m + 2n + 1, which is odd",
+    "m + n, which may be either",
+    "4mn, which is even"
+   ],
+   "answer_index": 0,
+   "explanation": "Algebra shows the parity.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8d563aed1266",
+   "question": "The remainder when 427 is divided by 9 is:",
+   "options": [
+    "7",
+    "4",
+    "2",
+    "0"
+   ],
+   "answer_index": 1,
+   "explanation": "4 + 2 + 7 = 13, and 13 leaves 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a11a3617668a",
+   "question": "A number divisible by both 4 and 9 must be divisible by:",
+   "options": [
+    "13",
+    "18 only",
+    "72",
+    "36"
+   ],
+   "answer_index": 3,
+   "explanation": "4 and 9 are co-prime.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_acb6d85a4d3c",
+   "question": "Which number is divisible by 11?",
+   "options": [
+    "5446",
+    "4955",
+    "5445",
+    "5454"
+   ],
+   "answer_index": 2,
+   "explanation": "(5 + 4) − (4 + 5) = 0.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c675c6ff806b",
+   "question": "A quick way to find 3874 × 11 gives:",
+   "options": [
+    "38740",
+    "42514",
+    "41614",
+    "42614"
+   ],
+   "answer_index": 3,
+   "explanation": "Add neighbouring digits from the right.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ce2882a27ba9",
+   "question": "The remainder when 7309 is divided by 9 is:",
+   "options": [
+    "0",
+    "7",
+    "1",
+    "3"
+   ],
+   "answer_index": 2,
+   "explanation": "7 + 3 + 0 + 9 = 19 → 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ea29b43c4e58",
+   "question": "495 × 11 equals:",
+   "options": [
+    "5445",
+    "4950",
+    "5345",
+    "5455"
+   ],
+   "answer_index": 0,
+   "explanation": "4 | 4+9=13 | 9+5=14 | 5 with carries.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f3b62a4494c3",
+   "question": "Which of these is divisible by 9?",
+   "options": [
+    "405",
+    "8888",
+    "93547",
+    "358095"
+   ],
+   "answer_index": 0,
+   "explanation": "4 + 0 + 5 = 9; the others have digit sums 32, 28 and 30.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_53500a850148",
+   "question": "Pebbles fewer than 100 leave remainder 1 in groups of 2, 3, 5 and 6, and remainder 0 in groups of 7. How many pebbles are there?",
+   "options": [
+    "61",
+    "91",
+    "49",
+    "77"
+   ],
+   "answer_index": 1,
+   "explanation": "91 = 13 × 7 and leaves remainder 1 when divided by 2, 3, 5 and 6.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6e9d5cdde9ec",
+   "question": "Is 3,28,105 divisible by 11?",
+   "options": [
+    "Yes",
+    "No; it is 8 more than a multiple of 11",
+    "No; it is 1 more than a multiple of 11",
+    "No; it is 5 more than a multiple of 11"
+   ],
+   "answer_index": 1,
+   "explanation": "Alternate sums 8 and 11 differ by −3.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_87d71930d2ee",
+   "question": "A number of the form 5k − 3 leaves what remainder when divided by 5?",
+   "options": [
+    "2",
+    "3",
+    "(−3)",
+    "0"
+   ],
+   "answer_index": 0,
+   "explanation": "5(k − 1) + 2.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9de5f1b41415",
+   "question": "Which is a multiple of 36 between 45,000 and 47,000?",
+   "options": [
+    "45,036",
+    "45,030",
+    "45,040",
+    "46,999"
+   ],
+   "answer_index": 0,
+   "explanation": "Divisible by 4 (36) and by 9 (digit sum 18).",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ce169a01a491",
+   "question": "A number of the form 5k − 2 leaves what remainder when divided by 5?",
+   "options": [
+    "2",
+    "3",
+    "(−2)",
+    "0"
+   ],
+   "answer_index": 1,
+   "explanation": "5k − 2 = 5(k − 1) + 3.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f1ac1d89618c",
+   "question": "The square of an odd number leaves what remainder when divided by 8?",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "7"
+   ],
+   "answer_index": 1,
+   "explanation": "(2m + 1)² = 4m(m + 1) + 1, and m(m + 1) is even.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "title": "Class 8 Maths Part 2 Chapter 2: The Baudhayana-Pythagoras Theorem",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "The Baudhayana-Pythagoras Theorem",
+ "chapter": 2,
+ "part": 2,
+ "cls": 8,
+ "redis_key": "quiz:ncertv2:maths:class8:p2-ch02-the-baudhayana-pythagoras-theorem",
+ "source": "MindGains original practice set from the NCERT Class 8 Maths textbook (Ganita Prakash Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_055f96e03cbe",
+   "question": "(9, 12, 15) is:",
+   "options": [
+    "A scaled version of (3, 4, 5)",
+    "A primitive triple",
+    "Not a triple",
+    "A scaled version of (5, 12, 13)"
+   ],
+   "answer_index": 0,
+   "explanation": "Multiply (3, 4, 5) by 3.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1c96a1d4320f",
+   "question": "The diagonal of a square of side 1 has length:",
+   "options": [
+    "√2 units",
+    "2 units",
+    "1 unit",
+    "√3 units"
+   ],
+   "answer_index": 0,
+   "explanation": "1² + 1² = 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2fed26e7aeff",
+   "question": "In a right triangle with legs 3 and 4, the hypotenuse is:",
+   "options": [
+    "7",
+    "6",
+    "12",
+    "5"
+   ],
+   "answer_index": 3,
+   "explanation": "√(9 + 16).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3d55f494fdf0",
+   "question": "The diagonal of a rectangle 8 cm by 6 cm is:",
+   "options": [
+    "10 cm",
+    "14 cm",
+    "12 cm",
+    "9 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "√(64 + 36).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_46c7f4827f59",
+   "question": "Doubling each side of a square makes its area:",
+   "options": [
+    "2 times as large",
+    "8 times as large",
+    "4 times as large",
+    "The same"
+   ],
+   "answer_index": 2,
+   "explanation": "(2s)² = 4s².",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6914700d61b1",
+   "question": "In a right triangle, the longest side is the:",
+   "options": [
+    "Base",
+    "Hypotenuse",
+    "Altitude",
+    "Median"
+   ],
+   "answer_index": 1,
+   "explanation": "Opposite the right angle.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b104bf425b7f",
+   "question": "In a right triangle with legs 5 and 12, the hypotenuse is:",
+   "options": [
+    "17",
+    "15",
+    "13",
+    "11"
+   ],
+   "answer_index": 2,
+   "explanation": "√(25 + 144).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c64d0197500f",
+   "question": "If (a, b, c) is a Baudhāyana triple, then (ka, kb, kc) is:",
+   "options": [
+    "Never a triple",
+    "A triple only for k = 2",
+    "A primitive triple always",
+    "Also a triple"
+   ],
+   "answer_index": 3,
+   "explanation": "(ka)² + (kb)² = (kc)².",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cd910016e7e9",
+   "question": "A right triangle has hypotenuse 10 and one leg 6. The other leg is:",
+   "options": [
+    "4",
+    "16",
+    "8",
+    "7"
+   ],
+   "answer_index": 2,
+   "explanation": "√(100 − 36).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e22d6bb5943a",
+   "question": "The theorem is called the Baudhāyana-Pythagoras theorem because:",
+   "options": [
+    "Pythagoras taught Baudhāyana",
+    "Baudhāyana stated it before Pythagoras studied it",
+    "Both lived in Greece",
+    "It was named in 1904"
+   ],
+   "answer_index": 1,
+   "explanation": "Baudhāyana was centuries earlier.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_05effe70fb36",
+   "question": "Baudhāyana asked how to construct a square with:",
+   "options": [
+    "Double the area of a given square",
+    "Double the side of a given square",
+    "The same perimeter as a circle",
+    "Half the angles"
+   ],
+   "answer_index": 0,
+   "explanation": "In his Śulba-Sūtra.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_11b3a2f1c984",
+   "question": "A ladder 13 m long reaches a window 12 m high. Its foot is from the wall:",
+   "options": [
+    "1 m",
+    "5 m",
+    "25 m",
+    "7 m"
+   ],
+   "answer_index": 1,
+   "explanation": "√(169 − 144).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1417cd13c2b6",
+   "question": "Fermat's Last Theorem says aⁿ + bⁿ = cⁿ has no counting-number solutions when:",
+   "options": [
+    "n equals 2",
+    "n is odd only",
+    "n equals 1",
+    "n is greater than 2"
+   ],
+   "answer_index": 3,
+   "explanation": "For n = 2 there are many triples.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2484cea047b8",
+   "question": "Which is a Baudhāyana triple?",
+   "options": [
+    "(8, 15, 17)",
+    "(4, 5, 6)",
+    "(5, 6, 7)",
+    "(2, 3, 4)"
+   ],
+   "answer_index": 0,
+   "explanation": "64 + 225 = 289.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2bd1387321f4",
+   "question": "Every Baudhāyana triple is either primitive or:",
+   "options": [
+    "Has a zero",
+    "A Fermat triple",
+    "Has equal legs",
+    "A scaled version of a primitive triple"
+   ],
+   "answer_index": 3,
+   "explanation": "Divide out the common factor.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_43a4e18c48ae",
+   "question": "Is a triangle with sides 7, 24, 25 right-angled?",
+   "options": [
+    "Yes, it is",
+    "No, it is not",
+    "Only if isosceles",
+    "Cannot be decided"
+   ],
+   "answer_index": 0,
+   "explanation": "49 + 576 = 625.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5b750b1c6c79",
+   "question": "Baudhāyana's Śulba-Sūtra dates to around:",
+   "options": [
+    "800 BCE",
+    "300 BCE",
+    "500 CE",
+    "1200 CE"
+   ],
+   "answer_index": 0,
+   "explanation": "Before Pythagoras.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_665ad23d7e02",
+   "question": "The proof that √2 cannot be written as a fraction m/n is in Euclid's:",
+   "options": [
+    "Līlāvatī",
+    "Elements",
+    "Śulba-Sūtra",
+    "Āryabhaṭīya"
+   ],
+   "answer_index": 1,
+   "explanation": "Around 300 BCE.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6a7fd41683d0",
+   "question": "Is a triangle with sides 6, 7, 9 right-angled?",
+   "options": [
+    "Yes, it is",
+    "Only approximately",
+    "No, it is not",
+    "Cannot be decided"
+   ],
+   "answer_index": 2,
+   "explanation": "36 + 49 = 85 ≠ 81.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6b58791a675a",
+   "question": "Which proof idea shows a² + b² = c²?",
+   "options": [
+    "Measuring angles only",
+    "Counting vertices",
+    "Rearranging four copies of the triangle inside a big square",
+    "Using a protractor"
+   ],
+   "answer_index": 2,
+   "explanation": "Areas left over must be equal.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7183e698afe0",
+   "question": "The square built on the diagonal of a square of side a has area:",
+   "options": [
+    "2a² square units",
+    "a² square units",
+    "4a² square units",
+    "a√2 square units"
+   ],
+   "answer_index": 0,
+   "explanation": "c² = a² + a².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_82c5ed61c717",
+   "question": "Fermat's Last Theorem was finally proved by:",
+   "options": [
+    "Pierre de Fermat",
+    "Andrew Wiles",
+    "Euclid",
+    "Eric Bell"
+   ],
+   "answer_index": 1,
+   "explanation": "After more than 300 years of failed attempts.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8b53c9139572",
+   "question": "Pythagoras lived around:",
+   "options": [
+    "800 BCE",
+    "300 CE",
+    "100 BCE",
+    "500 BCE"
+   ],
+   "answer_index": 3,
+   "explanation": "A couple of centuries after Baudhāyana.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c623651b3366",
+   "question": "In a right isosceles triangle with legs 7 cm, the hypotenuse squared is:",
+   "options": [
+    "49",
+    "14",
+    "196",
+    "98"
+   ],
+   "answer_index": 3,
+   "explanation": "49 + 49.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e79101917d5e",
+   "question": "Which of these is a primitive Baudhāyana triple?",
+   "options": [
+    "(6, 8, 10)",
+    "(5, 12, 13)",
+    "(9, 12, 15)",
+    "(10, 24, 26)"
+   ],
+   "answer_index": 1,
+   "explanation": "No common factor above 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f2e0685fe054",
+   "question": "The Līlāvatī was written by:",
+   "options": [
+    "Brahmagupta",
+    "Baudhāyana",
+    "Aryabhata",
+    "Bhāskarāchārya (Bhāskara II)"
+   ],
+   "answer_index": 3,
+   "explanation": "A famous Indian mathematics text.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_314ce0269296",
+   "question": "If a square has area 72, a square of side a with diagonal √72 satisfies:",
+   "options": [
+    "a = 72",
+    "a² = 72",
+    "a² = 36, so a = 6",
+    "a = 12"
+   ],
+   "answer_index": 2,
+   "explanation": "c² = 2a² gives 72 = 2a².",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4a6b3c465485",
+   "question": "A square of side 5 cm is doubled in area. The new square's side is:",
+   "options": [
+    "10 cm",
+    "25 cm",
+    "5√2 cm (about 7.07 cm)",
+    "7.5 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "The diagonal of the original square.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5cd06da6b135",
+   "question": "In the Līlāvatī lotus problem, the tip is 1 unit above water and touches the water 3 units away. The depth of the lake is:",
+   "options": [
+    "3 units",
+    "5 units",
+    "4 units",
+    "2 units"
+   ],
+   "answer_index": 2,
+   "explanation": "(x + 1)² = x² + 3² gives x = 4.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a360801d2ffb",
+   "question": "25 is the 13th odd number, so adding it to 12² gives 13². The triple formed is:",
+   "options": [
+    "(3, 4, 5)",
+    "(5, 12, 13)",
+    "(7, 24, 25)",
+    "(12, 13, 25)"
+   ],
+   "answer_index": 1,
+   "explanation": "144 + 25 = 169 = 13².",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}
