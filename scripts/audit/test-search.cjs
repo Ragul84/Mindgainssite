@@ -73,6 +73,8 @@ const cases = [
   ['neem baba class 6 english', { top: ['/ncert/english/class6/neem-baba/'] }],
   ['the day the river spoke', { top: ['/ncert/english/class7/the-day-the-river-spoke/'] }],
   ['three days to see class 7', { top: ['/ncert/english/class7/three-days-to-see/'] }],
+  ['the case of the fifth word', { top: ['/ncert/english/class8/the-case-of-the-fifth-word/'] }],
+  ['feathered friend class 8', { top: ['/ncert/english/class8/feathered-friend/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],
