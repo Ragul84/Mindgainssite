@@ -1,0 +1,44 @@
+/* Thirukkural browse pages (/thirukkural/ hub, adhikaram lists on kural pages): paal sections, centred iyal titles with the
+   liquid glow behind them (assets/mg-liquid.js, same palette and waves as the Daily Dose card), and adhikaram cards that look like buttons.
+   Markup is unchanged apart from a decorative .mg-liquid span added inside each .iyal by scripts/apply-polish.cjs. */
+.tk{--tkd:inset 0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(15,23,42,.05),0 8px 20px -8px rgba(15,23,42,.12),0 20px 40px -24px rgba(0,128,120,.16);--tku:inset 0 1px 0 rgba(255,255,255,.95),0 1px 2px rgba(15,23,42,.06),0 14px 30px -10px rgba(15,23,42,.16),0 28px 52px -24px rgba(0,128,120,.26)}
+
+html body main:has(>.tk .paal){width:min(1040px,calc(100% - 40px))!important;max-width:1040px!important}
+html body .tk:has(.paal){max-width:none}
+/* paal block: calm centred head, generous space between paals */
+html body .tk .paal{margin:72px 0 0!important;padding:0!important;border:0!important;text-align:center}
+html body .tk .paal>.mg-seo-kicker{display:inline-block;margin:0 0 16px;padding:7px 14px;border-radius:99px;background:#e8f8f6;color:#0f766e;font:600 12.5px/1.35 "Noto Sans Tamil",Inter,sans-serif!important;letter-spacing:.02em!important;text-transform:none!important}
+html body .tk .paal-h{margin:0!important;text-align:center;font:700 clamp(28px,5.4vw,40px)/1.2 "Noto Sans Tamil","Inter Tight",Inter,sans-serif!important;letter-spacing:-.01em;color:#0d1b2a}
+html body .tk .paal-h span{display:block;margin-top:8px;font:600 13px/1.3 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#64748b}
+
+/* iyal (section) title: centred, English label and count beneath, glow flowing behind */
+html body .tk .iyal{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;gap:6px;margin:60px 0 26px;padding:22px 12px 4px;text-align:center;font:600 12.5px/1.4 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#64748b}
+html body .tk .paal-h+.iyal{margin-top:44px}
+html body .tk .iyal:after{display:none}
+html body .tk .iyal b{position:relative;z-index:1;font:700 clamp(21px,5vw,27px)/1.3 "Noto Sans Tamil","Inter Tight",Inter,sans-serif;letter-spacing:0;text-transform:none;color:#0d1b2a}
+html body .tk .iyal .mg-liquid{top:0;left:50%;right:auto;width:min(440px,100%);height:70px;transform:translateX(-50%);z-index:-1;border-radius:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%,#000 76%,transparent);mask-image:linear-gradient(90deg,transparent,#000 24%,#000 76%,transparent)}
+html body .tk .iyal .mg-liquid canvas{opacity:.42}
+html body .tk .iyal .mg-liquid:not(.on){opacity:.42}
+
+/* adhikaram cards: raised, teal badge, visible chevron, lift + teal glow on hover, pressed state */
+html body .tk .paal .chg{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:14px;text-align:left}
+@media(min-width:640px){html body .tk .paal .chg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){html body .tk .paal .chg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+html body .tk .paal .chg a{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr) 30px;align-items:center;gap:14px;min-height:72px;padding:14px 16px;border:1px solid rgba(15,23,42,.07);border-radius:18px;background:#fff;box-shadow:var(--tkd);color:#0d1b2a;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;-webkit-tap-highlight-color:transparent}
+html body .tk .paal .chg a:hover{transform:translateY(-3px);border-color:rgba(0,170,155,.5);box-shadow:var(--tku),0 0 0 3px rgba(0,212,199,.14)}
+html body .tk .paal .chg a:active{transform:translateY(0) scale(.99);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.08),0 0 0 3px rgba(0,212,199,.2);transition-duration:.05s}
+html body .tk .paal .chg a:focus-visible{outline:0;border-color:#0f766e;box-shadow:var(--tku),0 0 0 3px rgba(15,118,110,.35)}
+html body .tk .paal .chg a i{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(180deg,#eafbf8,#d4f3ee);box-shadow:inset 0 0 0 1px rgba(15,118,110,.16),inset 0 1px 0 rgba(255,255,255,.8);color:#0f766e;font:800 16px "Inter Tight",Inter,sans-serif;font-style:normal}
+html body .tk .paal .chg a:hover i{background:linear-gradient(180deg,#d9f6f1,#bfece5)}
+html body .tk .paal .chg a b{display:block;font:650 16px/1.35 "Noto Sans Tamil",Inter,sans-serif;overflow-wrap:anywhere}
+html body .tk .paal .chg a small{display:block;margin-top:3px;font:500 12.5px/1.4 Inter,sans-serif;color:#64748b}
+html body .tk .paal .chg a em{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e8f8f6;color:#0f766e;font:600 20px/1 Inter,sans-serif;font-style:normal;padding-bottom:2px;transition:background .18s ease,color .18s ease,transform .18s ease}
+html body .tk .paal .chg a:hover em{background:#0f766e;color:#fff;transform:translateX(2px)}
+@media(max-width:639px){html body .tk .paal .chg a{min-height:68px}html body .tk .paal{margin-top:60px!important}html body .tk .iyal{margin-top:52px}}
+@media(prefers-reduced-motion:reduce){html body .tk .paal .chg a,html body .tk .paal .chg a em{transition:none}html body .tk .paal .chg a:hover,html body .tk .paal .chg a:active{transform:none}}
+
+/* Tamil text in the page hero and crumbs: use Noto Sans Tamil (loaded on these pages) instead of whatever display face the stack falls back to */
+html body .tk .topic-hero :is(h1,p,.eyebrow-chip,.meta span),html body main>.crumbs :is(a,span){font-family:"Noto Sans Tamil",Inter,system-ui,sans-serif!important}
+html body .tk .topic-hero h1{font-weight:700!important}
+html body .tk .topic-hero{width:auto!important;max-width:none!important;margin-left:0!important;margin-right:0!important}
+html body .tk>.search-intent-guide{width:100%;margin:48px 0 0}

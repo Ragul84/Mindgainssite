@@ -7,6 +7,8 @@
 //  4. homepage: the previous-year-papers card (between <!-- pyq-entry:start/end -->) after the exam picker.
 //  5. study guide blocks (<section class="search-intent-guide">): a run of links joined by " · " (or a broken "?" separator) is wrapped
 //     into .gl-chips / .gl-row so the shared CSS can render soft wrapped chips; the separator characters stay in the DOM (hidden), "?" becomes "·".
+//  6. Thirukkural browse pages (class="tk" with .iyal / .chg): links assets/mg-tk.css (paal head, centred section titles, button-style adhikaram cards);
+//     each .iyal gets a decorative .mg-liquid span (the Daily Dose glow, drawn by assets/mg-liquid.js) behind its title.
 // Markup only gains links/wrappers; scripts/audit/verify_page_parity.py proves nothing was lost.
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
@@ -16,6 +18,7 @@ const LV = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'ass
 const CSS_LINK = `<link rel="stylesheet" href="/assets/mg-polish.css?v=${V}">`;
 const TA_FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;600;700&display=swap">';
 const TA = /[\u0B80-\u0BFF]/;
+const TV = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-tk.css'))).digest('hex').slice(0, 8);
 const stats = { files: 0, nav: 0, css: 0, tamil: 0, home: 0 };
 
 function navHh(h) {
@@ -69,6 +72,22 @@ function guideP(m, inner) {
 function guide(h) {
   return h.replace(/(<section class="search-intent-guide"[^>]*>)([\s\S]*?)(<\/section>)/g, (m, a, b, z) => a + b.replace(/<p>([\s\S]*?)<\/p>/g, guideP) + z);
 }
+function tk(h) {
+  if (!/class="tk"/.test(h) || !/class="iyal"/.test(h)) return h;
+  const link = `<link rel="stylesheet" href="/assets/mg-tk.css?v=${TV}">`;
+  if (/<link rel="stylesheet" href="\/assets\/mg-tk\.css[^"]*">/.test(h)) h = h.replace(/<link rel="stylesheet" href="\/assets\/mg-tk\.css[^"]*">/, link);
+  else h = h.replace('</head>', `${link}\n</head>`);
+  // the hub intro (h2 + two paragraphs, one a long link run) gets the same calm guide treatment as the quiz pages
+  h = h.replace(/(<h2>Kural quizzes by adhikaram<\/h2>[\s\S]*?<\/p>\s*(?:<p>[\s\S]*?<\/p>\s*)*?)(?=<section class="paal")/, (m, a, off) =>
+    h.slice(Math.max(0, off - 40), off).includes('search-intent-guide') ? m : `<section class="search-intent-guide">${a.trim()}</section>\n`);
+  if (/class="iyal"/.test(h)) {
+    h = h.replace(/<div class="iyal">(?!<span class="mg-liquid")/g, '<div class="iyal"><span class="mg-liquid" aria-hidden="true"><canvas></canvas></span>');
+    const s = `<script defer src="/assets/mg-liquid.js?v=${LV}"></script>`;
+    if (/<script defer src="\/assets\/mg-liquid\.js[^"]*"><\/script>/.test(h)) h = h.replace(/<script defer src="\/assets\/mg-liquid\.js[^"]*"><\/script>/, s);
+    else h = h.replace('</body>', `${s}\n</body>`);
+  }
+  return h;
+}
 function patch(file) {
   const src = fs.readFileSync(file, 'utf8'); let s = src;
   const rel = path.relative(ROOT, file).replace(/\\/g, '/');
@@ -76,6 +95,7 @@ function patch(file) {
   s = s.replace(/<header class="hh">[\s\S]*?<\/header>/, navHh);
   s = s.replace(/<header class="(?:site-nav|nav)"[^>]*>[\s\S]*?<\/header>/, navPlain);
   if (s !== src) stats.nav++;
+  s = tk(s);
   const hasGuide = s.includes('class="search-intent-guide"');
   if (hasGuide) s = guide(s);
   if (hh || hasGuide || rel === 'quiz/index.html') {
