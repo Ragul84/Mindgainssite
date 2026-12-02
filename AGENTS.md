@@ -104,3 +104,8 @@ One engine for `/quiz/` and every page with `#quiz-search`: `assets/mg-search.js
   A query word expands to its whole group, so `கணிதம்`, `maths`, `quant`, `mathematics` find the same subjects; exam words (upsc/ias, tnpsc, ssc, rrb, ncert, samacheer) and
   `class N` / `std N` / `10th` / `group 4` / `gr4` / a year / a Thirukkural number are facets, not text, so "class 10 maths" never matches "198 questions".
 - Add a ranking case to `scripts/audit/test-search.cjs` for every query that ever misbehaves. Old inline search in `assets/quiz-search.js` was removed (that file is the player only).
+
+## NCERT Class 10 chapter pages (pilot, Dec 2026)
+`node scripts/build-ncert-chapters.cjs` builds `/ncert/{science,maths}/class10/<slug>/` from `assets/quiz-data/ncertv2/**` and
+`scripts/data/ncert-class10-chapters.json`, and refreshes only the `MG_NCERT_CHAPTERS` block on the two Class 10 hubs. It reuses the PYQ v3
+design from `scripts/build-pyq.cjs`. Run hide-app-links and apply-polish after it. Details and planned `quiz:ncertv2:*` keys: `docs/ncert-class10-chapter-pilot.md`.

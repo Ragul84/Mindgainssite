@@ -1,0 +1,572 @@
+{
+ "title": "Class 10 Science Chapter 4: Carbon and its Compounds",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Carbon and its Compounds",
+ "chapter": 4,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch04-carbon-and-its-compounds",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1dfb996af1db",
+   "question": "How many electrons does carbon have in its outermost shell?",
+   "options": [
+    "6",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer_index": 1,
+   "explanation": "Carbon (atomic number 6) has electronic configuration 2, 4. It needs four more electrons to complete its octet.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_6c03c4b2c5db",
+   "question": "Hydrocarbons containing only single bonds between carbon atoms are called:",
+   "options": [
+    "Aromatic acids",
+    "Alkynes",
+    "Alkenes",
+    "Alkanes (saturated)"
+   ],
+   "answer_index": 3,
+   "explanation": "Saturated hydrocarbons such as methane and ethane have only C–C single bonds and are called alkanes.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_70be4ad76a0e",
+   "question": "The functional group present in ethanol is:",
+   "options": [
+    "Aldehyde (–CHO)",
+    "Ketone (>C=O)",
+    "Alcohol (–OH)",
+    "Carboxylic acid (–COOH)"
+   ],
+   "answer_index": 2,
+   "explanation": "Ethanol, C₂H₅OH, contains the hydroxyl group that defines alcohols.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_74220b3fdcb6",
+   "question": "The bonds formed by sharing of electron pairs between two atoms are called:",
+   "options": [
+    "Hydrogen bonds",
+    "Covalent bonds",
+    "Ionic bonds",
+    "Metallic bonds"
+   ],
+   "answer_index": 1,
+   "explanation": "In covalent bonds, atoms share electrons so that each attains a stable outer shell. Carbon forms most of its compounds this way.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_04e6476d4c94",
+   "question": "Saturated hydrocarbons usually burn with a:",
+   "options": [
+    "Red flame with no heat",
+    "Clean blue flame",
+    "Yellow sooty flame",
+    "Green flame"
+   ],
+   "answer_index": 1,
+   "explanation": "With enough oxygen, saturated hydrocarbons burn completely, giving a clear blue flame. Unsaturated ones tend to give a sooty yellow flame.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0c45366f6a40",
+   "question": "Which of the following best defines a heteroatom in the context of carbon compounds?",
+   "options": [
+    "An atom that forms a covalent bond with carbon.",
+    "An atom that is always present in the backbone of a carbon compound.",
+    "An element other than carbon and hydrogen that replaces one or more hydrogen atoms in a hydrocarbon chain, maintaining carbon's valency.",
+    "An atom that can only form single bonds with carbon."
+   ],
+   "answer_index": 2,
+   "explanation": "A heteroatom is a non-carbon, non-hydrogen atom (e.g., O, N, S, halogens) that substitutes for a hydrogen atom in a hydrocarbon. This substitution introduces new chemical properties and functional groups to the molecule, while still ensuring that the carbon atoms maintain their characteristic valency of four.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_18cd17686d0b",
+   "question": "How are saturated and unsaturated carbon compounds primarily differentiated based on their bonding?",
+   "options": [
+    "Saturated compounds have carbon-hydrogen bonds, while unsaturated compounds have carbon-oxygen bonds.",
+    "Saturated compounds contain only single bonds between carbon atoms, while unsaturated compounds have double or triple bonds between carbon atoms.",
+    "Saturated compounds are linear, while unsaturated compounds are branched.",
+    "Saturated compounds are solids, while unsaturated compounds are liquids at room temperature."
+   ],
+   "answer_index": 1,
+   "explanation": "The key distinction lies in the type of carbon-carbon bonds. Saturated compounds have the maximum number of hydrogen atoms possible, meaning all carbon-carbon bonds are single. Unsaturated compounds have fewer hydrogen atoms due to the presence of at least one double or triple bond between carbon atoms.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_1dafd0fd6580",
+   "question": "Compounds with the same molecular formula but different structures are called:",
+   "options": [
+    "Isotopes",
+    "Allotropes",
+    "Structural isomers",
+    "Homologues"
+   ],
+   "answer_index": 2,
+   "explanation": "Butane and isobutane are both C₄H₁₀ but have different arrangements of atoms, so they are isomers.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2490c7cf653f",
+   "question": "How many covalent bonds are there in a molecule of methane (CH₄)?",
+   "options": [
+    "1",
+    "5",
+    "2",
+    "4"
+   ],
+   "answer_index": 3,
+   "explanation": "Carbon shares one electron pair with each of the four hydrogen atoms, forming four single C–H bonds.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2e13a6903261",
+   "question": "The property of carbon atoms to form bonds with other carbon atoms, giving long chains, is called:",
+   "options": [
+    "Allotropy",
+    "Tetravalency",
+    "Catenation",
+    "Isomerism"
+   ],
+   "answer_index": 2,
+   "explanation": "Catenation lets carbon form chains, branches and rings of many atoms. No other element does this as extensively.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_3f0959b9b984",
+   "question": "What is the role of a heteroatom in a carbon compound?",
+   "options": [
+    "It increases the molecular mass of the compound without changing its properties.",
+    "It replaces carbon atoms in the main chain, forming a new compound.",
+    "It is an element other than carbon and hydrogen that replaces one or more hydrogen atoms, satisfying carbon's valency.",
+    "It acts as a catalyst to speed up reactions involving carbon compounds."
+   ],
+   "answer_index": 2,
+   "explanation": "Heteroatoms like oxygen, nitrogen, sulfur, or halogens are crucial in organic chemistry. They replace hydrogen atoms in a hydrocarbon, introducing new functional groups and significantly altering the chemical and physical properties of the compound while ensuring that carbon's valency of four is maintained.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_41a90abc474e",
+   "question": "Soaps do not lather well in hard water because:",
+   "options": [
+    "Soap dissolves too much",
+    "Hard water is acidic",
+    "Hard water has too much oxygen",
+    "They react with calcium and magnesium salts to form insoluble scum"
+   ],
+   "answer_index": 3,
+   "explanation": "Ca²⁺ and Mg²⁺ ions form an insoluble precipitate with soap. Detergents do not form such precipitates.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4e969a01a354",
+   "question": "What are the typical products of the combustion of carbon and its compounds?",
+   "options": [
+    "Carbon monoxide and water",
+    "Carbon dioxide, heat, and light",
+    "Carbon and hydrogen gas",
+    "Only heat and light"
+   ],
+   "answer_index": 1,
+   "explanation": "Combustion is a chemical process where a substance reacts rapidly with oxygen, usually producing heat and light. For carbon and its compounds, complete combustion in sufficient oxygen typically yields carbon dioxide (CO2) along with a significant amount of heat and light energy.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_53ea6f5e702a",
+   "question": "An ester is heated with sodium hydroxide to give back the alcohol and the sodium salt of the acid. This reaction is called:",
+   "options": [
+    "Combustion",
+    "Esterification",
+    "Hydrogenation",
+    "Saponification"
+   ],
+   "answer_index": 3,
+   "explanation": "Alkaline hydrolysis of esters is saponification. It is the reaction used to make soap.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_55c7f55abb9c",
+   "question": "Which statement best describes the structure of a micelle formed when soap is dissolved in water?",
+   "options": [
+    "Hydrophilic ionic ends are oriented towards the interior, while hydrophobic hydrocarbon tails are on the surface.",
+    "Both hydrophobic hydrocarbon tails and hydrophilic ionic ends are randomly distributed throughout the cluster.",
+    "Hydrophobic hydrocarbon tails are oriented towards the interior, and hydrophilic ionic ends are positioned on the surface.",
+    "Soap molecules form a flat layer on the water surface with no specific orientation."
+   ],
+   "answer_index": 2,
+   "explanation": "A micelle is a spherical cluster where the hydrophobic hydrocarbon tails of soap molecules move away from water and orient towards the interior, while the hydrophilic ionic ends face outwards, interacting with the surrounding water. This arrangement allows the micelle to encapsulate oily dirt.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_5dd773fd2583",
+   "question": "How do detergents effectively cleanse in hard water, unlike some soaps?",
+   "options": [
+    "Detergents form insoluble precipitates with calcium and magnesium ions, which aids in cleaning.",
+    "Detergents do not react with the calcium and magnesium ions present in hard water.",
+    "The charged ends of detergents do not form insoluble precipitates with hard water ions, maintaining their effectiveness.",
+    "Detergents increase the solubility of calcium and magnesium ions in water."
+   ],
+   "answer_index": 2,
+   "explanation": "Detergents are effective in hard water because their charged ends do not form insoluble precipitates (scum) with the calcium and magnesium ions found in hard water. This allows them to continue functioning as cleansing agents, unlike some soaps which form scum.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_5ffd1f7519c5",
+   "question": "Which of the following statements correctly differentiates between saturated and unsaturated carbon compounds?",
+   "options": [
+    "Saturated compounds have double or triple bonds, while unsaturated compounds have only single bonds.",
+    "Saturated compounds have only single bonds between carbon atoms, while unsaturated compounds have double or triple bonds.",
+    "Saturated compounds contain only carbon and hydrogen, while unsaturated compounds contain other elements.",
+    "Saturated compounds are always liquids, while unsaturated compounds are always gases."
+   ],
+   "answer_index": 1,
+   "explanation": "Saturated carbon compounds are characterized by having only single bonds between their carbon atoms. In contrast, unsaturated carbon compounds contain at least one double or triple bond between carbon atoms, which makes them 'unsaturated' with respect to hydrogen atoms.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_636ade67e998",
+   "question": "Besides adding poisonous substances, what additional measure is commonly taken to denature alcohol, and why?",
+   "options": [
+    "Adding sugar to make it sweet and unappealing for industrial use.",
+    "Adding dyes to color it blue, making it easily identifiable and preventing misuse for drinking.",
+    "Adding strong acids to make it corrosive and unsafe for consumption.",
+    "Adding perfumes to give it a strong odor, deterring its use as a beverage."
+   ],
+   "answer_index": 1,
+   "explanation": "Denaturing alcohol involves making it unfit for human consumption to prevent its misuse as an alcoholic beverage, especially when it's intended for industrial or laboratory purposes. Adding dyes, typically blue, serves as a visual indicator, making it easily distinguishable from potable alcohol and further discouraging its consumption.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_65df47dcc6e5",
+   "question": "Methane reacts with chlorine in sunlight to give CH₃Cl and HCl. This type of reaction is:",
+   "options": [
+    "Addition",
+    "Oxidation only",
+    "Substitution",
+    "Neutralisation"
+   ],
+   "answer_index": 2,
+   "explanation": "A hydrogen atom of methane is replaced by a chlorine atom, which is a substitution reaction.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_775d267b9aab",
+   "question": "Which of the following statements best describes allotropes of carbon?",
+   "options": [
+    "They are different forms of carbon with similar physical and chemical properties.",
+    "They are different forms of carbon with varying physical properties but identical chemical properties.",
+    "They are compounds of carbon with other elements, having different physical properties.",
+    "They are isotopes of carbon, differing in their atomic mass but having similar properties."
+   ],
+   "answer_index": 1,
+   "explanation": "Allotropes are different structural forms of the same element. For carbon, allotropes like diamond and graphite have vastly different physical properties (e.g., hardness, conductivity) but exhibit the same chemical reactions because they are made of the same element, carbon.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_79217dda9df5",
+   "question": "The IUPAC name of CH₃COOH is:",
+   "options": [
+    "Ethanol",
+    "Methanoic acid",
+    "Propanoic acid",
+    "Ethanoic acid"
+   ],
+   "answer_index": 3,
+   "explanation": "Two carbon atoms with a –COOH group: ethanoic acid. Its common name is acetic acid.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_79c725028348",
+   "question": "Ethyne (C2H2) is a hydrocarbon. To satisfy the valency of each carbon atom in ethyne, what type of bond must exist between the two carbon atoms?",
+   "options": [
+    "A single bond",
+    "A double bond",
+    "A triple bond",
+    "No bond, they are separate atoms"
+   ],
+   "answer_index": 2,
+   "explanation": "Carbon has a valency of 4. In C2H2, each carbon atom is bonded to one hydrogen atom. To complete its valency of 4, each carbon atom needs 3 more bonds. These three bonds are formed with the other carbon atom, resulting in a triple bond between the two carbon atoms.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_7be39c714d86",
+   "question": "What is the primary purpose of adding common salt (sodium chloride) during the preparation of soap?",
+   "options": [
+    "To increase the solubility of soap in water.",
+    "To act as a catalyst for the saponification reaction.",
+    "To 'salt out' the soap, causing it to precipitate from the solution.",
+    "To neutralize any excess alkali present in the mixture."
+   ],
+   "answer_index": 2,
+   "explanation": "Common salt is added to 'salt out' the soap. This process reduces the solubility of the soap in the aqueous solution, causing it to precipitate out as a solid, which makes its separation and collection much easier.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_7e10f7319f1d",
+   "question": "Pure ethanoic acid is called glacial acetic acid because:",
+   "options": [
+    "It freezes in cold climates (melting point 290 K)",
+    "It is made from ice",
+    "It is very cold to touch",
+    "It is found in glaciers"
+   ],
+   "answer_index": 0,
+   "explanation": "Its melting point is about 17 °C (290 K), so it often freezes during winters in cold places.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7e878b0cbe8f",
+   "question": "When soap is dissolved in water, how do soap molecules arrange themselves to form a micelle?",
+   "options": [
+    "Hydrophilic tails point inwards, hydrophobic heads point outwards.",
+    "Hydrophobic tails point inwards, hydrophilic heads point outwards.",
+    "Both hydrophobic tails and hydrophilic heads point outwards.",
+    "Both hydrophobic tails and hydrophilic heads point inwards."
+   ],
+   "answer_index": 1,
+   "explanation": "In a micelle, the hydrophobic hydrocarbon tails of the soap molecules cluster together in the interior, away from water, while the hydrophilic ionic heads are positioned on the surface, interacting with the surrounding water. This arrangement effectively traps oily dirt inside the micelle.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_89c6db1292b9",
+   "question": "Two successive members of a homologous series differ by:",
+   "options": [
+    "–CH₃ (15 u)",
+    "–C₂H₄– (28 u)",
+    "–OH (17 u)",
+    "–CH₂– (14 u)"
+   ],
+   "answer_index": 3,
+   "explanation": "Each member differs from the next by one CH₂ unit, which has a mass of 14 u.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a01671f8accc",
+   "question": "Ethanol reacts with sodium metal to give:",
+   "options": [
+    "Ethene and water",
+    "Carbon dioxide and water",
+    "Oxygen gas and sodium hydroxide",
+    "Hydrogen gas and sodium ethoxide"
+   ],
+   "answer_index": 3,
+   "explanation": "2Na + 2CH₃CH₂OH → 2CH₃CH₂ONa + H₂. The hydrogen gas evolved is a test for alcohol.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b26a375c65df",
+   "question": "Vinegar is a solution of about:",
+   "options": [
+    "5–8% sodium chloride in water",
+    "Pure ethanoic acid",
+    "5–8% ethanoic acid in water",
+    "50% ethanol in water"
+   ],
+   "answer_index": 2,
+   "explanation": "Dilute ethanoic acid (5–8%) is vinegar, used as a preservative in pickles.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b900ea251bb4",
+   "question": "As the molecular mass increases within a homologous series, what general trend is observed in its physical properties?",
+   "options": [
+    "Melting and boiling points decrease, and solubility increases.",
+    "Melting and boiling points increase, and solubility decreases.",
+    "Melting and boiling points increase, and other physical properties show a similar gradation.",
+    "Melting and boiling points remain constant, but solubility changes randomly."
+   ],
+   "answer_index": 2,
+   "explanation": "In a homologous series, as the molecular mass increases, the intermolecular forces of attraction (like Van der Waals forces) become stronger. This requires more energy to overcome, leading to an increase in melting and boiling points. Other physical properties, such as density and solubility in a particular solvent, also show a gradual change or gradation.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_b93ed85c89ca",
+   "question": "Diamond is very hard while graphite is soft and slippery. This is because:",
+   "options": [
+    "They are made of different elements",
+    "Graphite contains hydrogen",
+    "Diamond contains metal atoms",
+    "Their carbon atoms are bonded in different arrangements"
+   ],
+   "answer_index": 3,
+   "explanation": "Diamond has a rigid 3-D network with each carbon bonded to four others. Graphite has layers that slide over each other.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_bdfaf499b109",
+   "question": "In a molecule of nitrogen (N₂), the two atoms are joined by:",
+   "options": [
+    "A double bond",
+    "An ionic bond",
+    "A single bond",
+    "A triple bond"
+   ],
+   "answer_index": 3,
+   "explanation": "Each nitrogen atom needs three electrons, so the two atoms share three pairs, forming N≡N.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d0c1373c8e4c",
+   "question": "Which of these is an alkyne?",
+   "options": [
+    "C₂H₆",
+    "C₂H₂",
+    "C₃H₈",
+    "C₂H₄"
+   ],
+   "answer_index": 1,
+   "explanation": "Alkynes have a C≡C triple bond with formula CₙH₂ₙ₋₂; ethyne is C₂H₂.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d33b9890a7e4",
+   "question": "Which of the following best describes the chemical composition of soap molecules?",
+   "options": [
+    "Esters of long-chain fatty acids",
+    "Sodium or potassium salts of long-chain carboxylic acids",
+    "Glycerol and fatty acids",
+    "Sulphonic acids of long-chain hydrocarbons"
+   ],
+   "answer_index": 1,
+   "explanation": "Soap molecules are chemically defined as sodium or potassium salts of long-chain carboxylic acids. This structure allows them to have both a hydrophilic (water-loving) head and a hydrophobic (water-hating) tail, essential for their cleansing action.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_dc8340ef94f8",
+   "question": "Carbon does not form C⁴⁺ or C⁴⁻ ions easily because:",
+   "options": [
+    "Carbon is a metal",
+    "Carbon has no electrons to lose",
+    "Carbon is a noble gas",
+    "Losing or gaining four electrons needs too much energy"
+   ],
+   "answer_index": 3,
+   "explanation": "Removing four electrons or holding four extra electrons is energetically very difficult, so carbon shares electrons instead.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_f5758a192147",
+   "question": "The general formula of alkenes is:",
+   "options": [
+    "CₙHₙ",
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ"
+   ],
+   "answer_index": 3,
+   "explanation": "Alkenes have one C=C double bond: ethene C₂H₄, propene C₃H₆, all fit CₙH₂ₙ.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_fdaa6dd40e9a",
+   "question": "Detergents are effective cleansing agents even in hard water because:",
+   "options": [
+    "They form insoluble precipitates with calcium and magnesium ions.",
+    "Their charged ends do not form insoluble precipitates with calcium and magnesium ions.",
+    "They are uncharged molecules and do not react with hard water ions.",
+    "They contain enzymes that break down hard water minerals."
+   ],
+   "answer_index": 1,
+   "explanation": "Detergents are superior to soaps in hard water because their charged ends do not react with calcium and magnesium ions (present in hard water) to form insoluble precipitates (scum). This allows them to maintain their cleansing efficiency.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_09f746dbe5b8",
+   "question": "Alkaline potassium permanganate converts ethanol into:",
+   "options": [
+    "Ethane",
+    "Methanol",
+    "Ethanoic acid",
+    "Ethene"
+   ],
+   "answer_index": 2,
+   "explanation": "Alkaline KMnO₄ (or acidified K₂Cr₂O₇) adds oxygen to ethanol and oxidises it to ethanoic acid.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_6c938dee916e",
+   "question": "Hydrogenation of vegetable oils using a nickel catalyst produces:",
+   "options": [
+    "Ethanol",
+    "Saturated fats (vanaspati)",
+    "Soaps",
+    "Alkynes"
+   ],
+   "answer_index": 1,
+   "explanation": "Hydrogen adds across C=C double bonds in the presence of Ni or Pd, converting unsaturated oils into saturated fats.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_70ed79a71da6",
+   "question": "Heating ethanol with excess concentrated sulphuric acid at 443 K gives:",
+   "options": [
+    "Methane",
+    "Ethene",
+    "Ethanoic acid",
+    "Ethyl ethanoate"
+   ],
+   "answer_index": 1,
+   "explanation": "Concentrated H₂SO₄ removes water from ethanol (dehydration), forming ethene.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a1d71dc806e5",
+   "question": "Ethanoic acid reacts with ethanol in the presence of an acid catalyst to form:",
+   "options": [
+    "Ethene",
+    "Soap",
+    "Methane",
+    "An ester with a sweet smell"
+   ],
+   "answer_index": 3,
+   "explanation": "Esterification: CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O. Esters smell sweet and are used in perfumes.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "title": "Class 10 Science Chapter 9: Light – Reflection and Refraction",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Light – Reflection and Refraction",
+ "chapter": 9,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch09-light-reflection-and-refraction",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_0d73bee5b526",
+   "question": "A lens that is thicker at the middle than at the edges is a:",
+   "options": [
+    "Convex (converging) lens",
+    "Concave (diverging) lens",
+    "Cylindrical mirror",
+    "Plane lens"
+   ],
+   "answer_index": 0,
+   "explanation": "A convex lens bends parallel rays to meet at its principal focus.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2b6aa3155e67",
+   "question": "According to the laws of reflection, the angle of incidence is:",
+   "options": [
+    "Twice the angle of reflection",
+    "Equal to the angle of reflection",
+    "Half the angle of reflection",
+    "Always 90°"
+   ],
+   "answer_index": 1,
+   "explanation": "The angle of incidence equals the angle of reflection, and the incident ray, normal and reflected ray lie in one plane.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_60e508a4cdcf",
+   "question": "A spherical mirror whose reflecting surface curves inwards is a:",
+   "options": [
+    "Convex mirror",
+    "Cylindrical mirror",
+    "Plane mirror",
+    "Concave mirror"
+   ],
+   "answer_index": 3,
+   "explanation": "A concave mirror's reflecting surface faces the centre of the sphere; it converges light.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_c41f73a18d01",
+   "question": "The image formed by a plane mirror is:",
+   "options": [
+    "Virtual, erect and of the same size",
+    "Virtual and magnified",
+    "Real and inverted",
+    "Real and diminished"
+   ],
+   "answer_index": 0,
+   "explanation": "A plane mirror forms a virtual, erect, laterally inverted image as far behind the mirror as the object is in front.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0002e24810e5",
+   "question": "A concave lens always forms an image that is:",
+   "options": [
+    "Real and inverted",
+    "Real and enlarged",
+    "Virtual, erect and diminished",
+    "Virtual and enlarged"
+   ],
+   "answer_index": 2,
+   "explanation": "Whatever the object position, a concave lens gives a virtual, erect, diminished image on the same side as the object.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_09fa12068b6b",
+   "question": "For spherical mirrors of small apertures, what is the correct relationship between the radius of curvature (R) and the focal length (f), and what does it imply?",
+   "options": [
+    "R = f; The principal focus is at the pole.",
+    "R = 2f; The principal focus lies midway between the pole and the centre of curvature.",
+    "f = 2R; The principal focus is beyond the centre of curvature.",
+    "R = f/2; The principal focus is between the pole and the centre of curvature."
+   ],
+   "answer_index": 1,
+   "explanation": "For spherical mirrors with small apertures, the focal length (f) is half of the radius of curvature (R), meaning R = 2f. This relationship implies that the principal focus (F) is located exactly midway between the pole (P) and the centre of curvature (C) of the mirror.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_1fba07507469",
+   "question": "An object is placed between the centre of curvature (C) and the principal focus (F) of a concave mirror. What are the characteristics of the image formed?",
+   "options": [
+    "Formed at F, real, inverted, diminished.",
+    "Formed beyond C, real, inverted, enlarged.",
+    "Formed between P and F, virtual, erect, enlarged.",
+    "Formed at C, real, inverted, same size."
+   ],
+   "answer_index": 1,
+   "explanation": "When an object is placed between C and F of a concave mirror, the image formed is located beyond C, is real, inverted, and enlarged. This is a standard case in ray diagrams for concave mirrors.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_245d9dd1aee4",
+   "question": "Which mirror is used as a rear-view mirror in vehicles, and why?",
+   "options": [
+    "Concave, because it magnifies",
+    "Concave, because it forms real images",
+    "Plane, because it gives a real image",
+    "Convex, because it gives an erect image and a wider field of view"
+   ],
+   "answer_index": 3,
+   "explanation": "A convex mirror always gives an erect, diminished image and lets the driver see a large area behind.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2b17c2d08def",
+   "question": "Dentists use concave mirrors because they:",
+   "options": [
+    "Spread light everywhere",
+    "Form only real images",
+    "Form enlarged images of teeth when held close",
+    "Form diminished images"
+   ],
+   "answer_index": 2,
+   "explanation": "With the tooth between the pole and focus, a concave mirror forms a virtual, erect, enlarged image.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2cb7119d7bd8",
+   "question": "The power of a convex lens of focal length 50 cm is:",
+   "options": [
+    "+0.5 D",
+    "+2 D",
+    "−2 D",
+    "+50 D"
+   ],
+   "answer_index": 1,
+   "explanation": "P = 1/f (in metres) = 1/0.5 = +2 dioptres. Convex lenses have positive power.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4f22a7f03d9b",
+   "question": "Which of the following best defines the principal focus (F) of a convex mirror?",
+   "options": [
+    "The point on the principal axis where rays parallel to the principal axis converge after reflection.",
+    "The point on the principal axis from which rays parallel to the principal axis appear to diverge after reflection.",
+    "The point on the principal axis through which all reflected rays pass.",
+    "The midpoint between the pole and the centre of curvature."
+   ],
+   "answer_index": 1,
+   "explanation": "For a convex mirror, parallel rays of light, after reflection, appear to originate from a point on the principal axis. This point is defined as the principal focus (F).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_5b66ec6ff02c",
+   "question": "Where should an object be placed in front of a concave mirror to get a real image of the same size?",
+   "options": [
+    "At the focus (F)",
+    "At the centre of curvature (C)",
+    "Between F and the pole",
+    "At infinity"
+   ],
+   "answer_index": 1,
+   "explanation": "An object at C gives a real, inverted image at C of the same size.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5c8a91a3a890",
+   "question": "Which of the following observations is a direct demonstration of the phenomenon of refraction of light?",
+   "options": [
+    "The formation of shadows.",
+    "The twinkling of stars.",
+    "A pencil appearing bent when partly immersed in water.",
+    "The reflection of light from a polished surface."
+   ],
+   "answer_index": 2,
+   "explanation": "Refraction is the bending of light as it passes from one medium to another. A pencil appearing bent in water is a classic example of this, as light rays from the submerged part of the pencil bend when they travel from water to air, making the pencil appear displaced.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_6f8559e01578",
+   "question": "When a light ray passes through a rectangular glass slab, what is the characteristic of the emergent ray relative to the incident ray?",
+   "options": [
+    "The emergent ray is perpendicular to the incident ray.",
+    "The emergent ray is parallel to the incident ray but shifted sideward.",
+    "The emergent ray is deviated towards the normal.",
+    "The emergent ray is deviated away from the normal."
+   ],
+   "answer_index": 1,
+   "explanation": "Due to refraction at two parallel surfaces (air-glass and glass-air), the emergent ray from a rectangular glass slab is parallel to the incident ray but experiences a lateral displacement (sideward shift).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_72496d98c071",
+   "question": "The refractive index of glass is 1.5. This means the speed of light in glass is:",
+   "options": [
+    "3 × 10⁸ m/s",
+    "2 × 10⁸ m/s",
+    "4.5 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s"
+   ],
+   "answer_index": 1,
+   "explanation": "n = c/v, so v = 3 × 10⁸ / 1.5 = 2 × 10⁸ m/s.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7c0514683a79",
+   "question": "A lens has power −2.5 D. It is a:",
+   "options": [
+    "Concave lens of focal length 40 cm",
+    "Concave lens of focal length 25 cm",
+    "Convex lens of focal length 2.5 m",
+    "Convex lens of focal length 40 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "f = 1/P = 1/(−2.5) = −0.4 m = −40 cm. Negative power means a diverging (concave) lens.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7d62abf53c4c",
+   "question": "Under the New Cartesian sign convention, the focal length of a convex mirror is taken as:",
+   "options": [
+    "Infinite",
+    "Positive",
+    "Zero",
+    "Negative"
+   ],
+   "answer_index": 1,
+   "explanation": "The focus of a convex mirror lies behind it, along the direction of incident light, so f is positive.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_85542a239605",
+   "question": "After reflection from a concave mirror, a ray of light parallel to the principal axis will:",
+   "options": [
+    "Pass through the centre of curvature (C).",
+    "Pass through the principal focus (F).",
+    "Appear to diverge from the principal focus (F).",
+    "Retrace its path."
+   ],
+   "answer_index": 1,
+   "explanation": "According to the rules for ray tracing in concave mirrors, any ray of light that is parallel to the principal axis will, after reflection, converge and pass through the principal focus (F) of the mirror.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_959c0bbc46a5",
+   "question": "To get a parallel beam of light from a torch, the bulb is placed in front of a concave reflector:",
+   "options": [
+    "Very close to the pole only",
+    "At its focus",
+    "Beyond its centre of curvature",
+    "At its centre of curvature"
+   ],
+   "answer_index": 1,
+   "explanation": "Rays from a source at F become parallel to the principal axis after reflection from a concave mirror.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a4f09aab4f09",
+   "question": "When light travels obliquely from air into glass, it:",
+   "options": [
+    "Does not bend",
+    "Bends towards the normal",
+    "Bends away from the normal",
+    "Is totally reflected back"
+   ],
+   "answer_index": 1,
+   "explanation": "Glass is optically denser than air, so light slows down and bends towards the normal.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ad990ab4ad15",
+   "question": "A ray of light passing through the optical centre of a thin lens:",
+   "options": [
+    "Bends towards the principal axis",
+    "Goes straight without deviation",
+    "Is reflected back",
+    "Becomes parallel to the axis"
+   ],
+   "answer_index": 1,
+   "explanation": "Rays through the optical centre pass undeviated for a thin lens.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_cda918354cdc",
+   "question": "The focal length of a spherical mirror with radius of curvature 30 cm is:",
+   "options": [
+    "15 cm",
+    "30 cm",
+    "7.5 cm",
+    "60 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "For mirrors of small aperture f = R/2 = 30/2 = 15 cm.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d2f9ecd31c4b",
+   "question": "What is the nature of the image formed by a plane mirror?",
+   "options": [
+    "Real and inverted",
+    "Virtual and inverted",
+    "Real and erect",
+    "Virtual and erect"
+   ],
+   "answer_index": 3,
+   "explanation": "A plane mirror always forms an image that is virtual (cannot be projected onto a screen) and erect (upright, not inverted).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_e7ba692faefc",
+   "question": "What does a negative sign in the value of magnification (m) indicate about the nature of the image formed by a mirror or lens?",
+   "options": [
+    "The image is virtual and erect.",
+    "The image is real and inverted.",
+    "The image is diminished.",
+    "The image is enlarged."
+   ],
+   "answer_index": 1,
+   "explanation": "In optics, a negative sign for magnification (m) convention signifies that the image is inverted with respect to the object. An inverted image is always real.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_f9aabd283e88",
+   "question": "Which of these has the highest optical density (refractive index) among the following?",
+   "options": [
+    "Kerosene (1.44)",
+    "Diamond (2.42)",
+    "Crown glass (1.52)",
+    "Water (1.33)"
+   ],
+   "answer_index": 1,
+   "explanation": "Diamond has the highest refractive index of these; light travels slowest in it.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4328f5860235",
+   "question": "A convex mirror has focal length +20 cm. An object is at 20 cm in front of it. The magnification is:",
+   "options": [
+    "m = +2",
+    "m = −0.5",
+    "m = +0.5",
+    "m = −2"
+   ],
+   "answer_index": 2,
+   "explanation": "1/v = 1/f − 1/u = 1/20 + 1/20 = 1/10, so v = +10 cm; m = −v/u = −10/(−20) = +0.5. The image is erect and half the size.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_79e1e2c1743c",
+   "question": "An object is placed 30 cm from a convex lens of focal length 15 cm. The image is formed at:",
+   "options": [
+    "15 cm on the same side",
+    "60 cm on the other side, enlarged",
+    "30 cm on the other side, same size",
+    "Infinity"
+   ],
+   "answer_index": 2,
+   "explanation": "1/v − 1/u = 1/f: 1/v = 1/15 − 1/30 = 1/30, v = +30 cm. Object at 2F gives a real, inverted, same-size image at 2F.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_abf6661e597f",
+   "question": "An object is placed 20 cm in front of a concave mirror of focal length 15 cm. The image distance is:",
+   "options": [
+    "−12 cm",
+    "+60 cm",
+    "−8.6 cm",
+    "−60 cm"
+   ],
+   "answer_index": 3,
+   "explanation": "1/v + 1/u = 1/f with u = −20, f = −15: 1/v = −1/15 + 1/20 = −1/60, so v = −60 cm (real image in front of the mirror).",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b5856c8debfb",
+   "question": "A pencil partly dipped in water looks bent at the surface because:",
+   "options": [
+    "The pencil actually bends",
+    "Light from the dipped part bends when it passes from water into air",
+    "Water magnifies the pencil",
+    "Light is reflected from the water surface only"
+   ],
+   "answer_index": 1,
+   "explanation": "Refraction at the water–air boundary changes the direction of rays, so the dipped part appears raised and the pencil looks bent.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b5bdcba9a2b4",
+   "question": "Two thin lenses of power +3.5 D and −2.0 D are placed in contact. The power of the combination is:",
+   "options": [
+    "−5.5 D",
+    "+5.5 D",
+    "+1.5 D",
+    "−1.5 D"
+   ],
+   "answer_index": 2,
+   "explanation": "Powers of thin lenses in contact add: 3.5 + (−2.0) = +1.5 D.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

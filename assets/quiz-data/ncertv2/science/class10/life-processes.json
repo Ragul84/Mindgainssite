@@ -1,0 +1,880 @@
+{
+ "title": "Class 10 Science Chapter 5: Life Processes",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Life Processes",
+ "chapter": 5,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch05-life-processes",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_00c67bbc2e6c",
+   "question": "What is the term for the movement of water from the ground to the atmosphere through plants?",
+   "options": [
+    "Evaporation",
+    "Transpiration",
+    "Condensation",
+    "Infiltration"
+   ],
+   "answer_index": 1,
+   "explanation": "Transpiration is the process by which water is transported through a plant, from the roots to the atmosphere.",
+   "difficulty": "easy",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_1ec43496b01e",
+   "question": "What is the byproduct of anaerobic respiration in muscles?",
+   "options": [
+    "Lactic acid",
+    "Ethanol",
+    "Carbon dioxide",
+    "ATP"
+   ],
+   "answer_index": 0,
+   "explanation": "Lactic acid is produced in muscles during anaerobic respiration when oxygen is not available.",
+   "difficulty": "easy",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_3e2e7663b9a7",
+   "question": "The respiratory pigment that carries oxygen in human blood is:",
+   "options": [
+    "Haemoglobin",
+    "Melanin",
+    "Chlorophyll",
+    "Insulin"
+   ],
+   "answer_index": 0,
+   "explanation": "Haemoglobin in red blood cells has high affinity for oxygen and carries it to tissues.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_58246fef2a25",
+   "question": "The breakdown of glucose to pyruvate, the first step of respiration, takes place in the:",
+   "options": [
+    "Mitochondria",
+    "Cytoplasm",
+    "Nucleus",
+    "Chloroplast"
+   ],
+   "answer_index": 1,
+   "explanation": "Glucose to pyruvate happens in the cytoplasm. Further breakdown in the presence of oxygen occurs in mitochondria.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5d4435e6847f",
+   "question": "Tiny pores on the surface of leaves through which gases are exchanged are called:",
+   "options": [
+    "Villi",
+    "Stomata",
+    "Lenticels",
+    "Alveoli"
+   ],
+   "answer_index": 1,
+   "explanation": "Stomata, controlled by guard cells, allow CO₂ to enter and O₂ and water vapour to leave.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_6c08dff06034",
+   "question": "Which raw materials do green plants use in photosynthesis?",
+   "options": [
+    "Carbon dioxide and water",
+    "Oxygen and glucose",
+    "Nitrogen and oxygen",
+    "Starch and water"
+   ],
+   "answer_index": 0,
+   "explanation": "Using sunlight and chlorophyll, plants convert CO₂ and H₂O into glucose and release oxygen.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_72842326d743",
+   "question": "The basic filtration unit of the kidney is the:",
+   "options": [
+    "Neuron",
+    "Villus",
+    "Nephron",
+    "Alveolus"
+   ],
+   "answer_index": 2,
+   "explanation": "Each kidney has many nephrons. A nephron filters blood in Bowman's capsule and reabsorbs useful substances in its tubule.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_85d1e786202d",
+   "question": "Organisms like Cuscuta (amarbel) that take nutrition from a living host are:",
+   "options": [
+    "Producers",
+    "Saprotrophs",
+    "Autotrophs",
+    "Parasites"
+   ],
+   "answer_index": 3,
+   "explanation": "Parasites obtain food from a living host and harm it. Saprotrophs feed on dead and decaying matter.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0a5297cabe4d",
+   "question": "The expulsion of unabsorbed waste material from the human body is regulated by which of the following structures?",
+   "options": [
+    "Diaphragm",
+    "Pyloric sphincter",
+    "Anal sphincter",
+    "Cardiac sphincter"
+   ],
+   "answer_index": 2,
+   "explanation": "The anal sphincter is a ring of muscle that controls the opening and closing of the anus, thereby regulating the expulsion of unabsorbed waste material (faeces) from the body.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_0f693b5c91c2",
+   "question": "What is the essential function of the rings of cartilage found in the human throat?",
+   "options": [
+    "To produce sound during speech",
+    "To prevent food from entering the windpipe",
+    "To ensure the air-passage does not collapse",
+    "To filter dust particles from inhaled air"
+   ],
+   "answer_index": 2,
+   "explanation": "The rings of cartilage in the trachea (windpipe) provide structural support, preventing the air-passage from collapsing even when there is less air pressure, thus ensuring a continuous and open pathway for air to reach the lungs.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_12795fc79f53",
+   "question": "In the starch test on a variegated leaf, the parts that turn blue-black with iodine are the:",
+   "options": [
+    "Veins only",
+    "Green parts that had chlorophyll",
+    "White parts without chlorophyll",
+    "Whole leaf equally"
+   ],
+   "answer_index": 1,
+   "explanation": "Only the green regions carried out photosynthesis and made starch, which turns blue-black with iodine.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_15a2c1b005e2",
+   "question": "Which of the following statements correctly describes the heart and blood flow in fishes compared to humans?",
+   "options": [
+    "Fishes have a four-chambered heart with complete separation of blood, similar to humans.",
+    "Fishes have a three-chambered heart, allowing some mixing of oxygenated and de-oxygenated blood.",
+    "Fishes have a two-chambered heart where blood is oxygenated in the gills and then directly supplied to the body, passing through the heart only once per cycle.",
+    "Fishes have a two-chambered heart, but blood passes through it twice per cycle for oxygenation."
+   ],
+   "answer_index": 2,
+   "explanation": "Fishes possess a two-chambered heart. Blood is pumped from the heart to the gills for oxygenation, and then directly distributed to the rest of the body. This means blood passes through the heart only once in a complete cycle, unlike the double circulation seen in humans (four-chambered heart) or the incomplete double circulation in amphibians/reptiles (three-chambered heart).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_1d74e0268cc6",
+   "question": "During respiration, glucose is broken down to release energy. Which of the following is the correct sequence of events in aerobic respiration?",
+   "options": [
+    "Glycolysis → Krebs cycle → Electron transport chain",
+    "Krebs cycle → Glycolysis → Electron transport chain",
+    "Electron transport chain → Glycolysis → Krebs cycle",
+    "Glycolysis → Electron transport chain → Krebs cycle"
+   ],
+   "answer_index": 0,
+   "explanation": "Aerobic respiration begins with glycolysis, which occurs in the cytoplasm and breaks down glucose into pyruvate. Pyruvate then enters the mitochondria, where it is converted to acetyl-CoA, which enters the Krebs cycle. Finally, the electron transport chain, also in the mitochondria, produces the majority of ATP.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_2126530ef201",
+   "question": "A student sets up an experiment to study the process of photosynthesis. Which of the following conditions is essential for the successful completion of this process?",
+   "options": [
+    "Absence of carbon dioxide and presence of light.",
+    "Presence of oxygen and absence of light.",
+    "Presence of carbon dioxide and presence of light.",
+    "Absence of water and presence of light."
+   ],
+   "answer_index": 2,
+   "explanation": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with the help of carbon dioxide and water. Therefore, both carbon dioxide and light are essential requirements for photosynthesis to occur. Oxygen is a product, not a reactant, and water is a crucial reactant.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_25ed0d326c2d",
+   "question": "During respiration, glucose is broken down to release energy. This process primarily occurs in which cellular organelle?",
+   "options": [
+    "Nucleus",
+    "Chloroplast",
+    "Mitochondria",
+    "Ribosome"
+   ],
+   "answer_index": 2,
+   "explanation": "Mitochondria are often referred to as the 'powerhouses' of the cell because they are the primary sites for cellular respiration, where glucose is oxidized to produce ATP (adenosine triphosphate), the main energy currency of the cell.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_2b98987ecb59",
+   "question": "Which blood vessels carry blood away from the heart and have thick elastic walls?",
+   "options": [
+    "Lymph vessels",
+    "Veins",
+    "Arteries",
+    "Capillaries"
+   ],
+   "answer_index": 2,
+   "explanation": "Blood leaves the heart under high pressure, so arteries have thick elastic walls. Veins have valves and thinner walls.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_508d06d50b7e",
+   "question": "Which of the following is reabsorbed from the initial filtrate in the kidney tubules?",
+   "options": [
+    "Only nitrogenous wastes",
+    "Urea only",
+    "Blood cells",
+    "Glucose, amino acids, salts and much of the water"
+   ],
+   "answer_index": 3,
+   "explanation": "Useful substances are taken back. What remains, mainly urea and excess water and salts, becomes urine.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_50b2db934ac2",
+   "question": "Platelets in blood help to:",
+   "options": [
+    "Fight infections by making antibodies",
+    "Carry oxygen",
+    "Stop bleeding by forming clots",
+    "Carry digested fat"
+   ],
+   "answer_index": 2,
+   "explanation": "Platelets plug leaks at injured sites, so blood clots and loss is prevented.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5274621aeecf",
+   "question": "Which of the following statements accurately describes the process of photosynthesis?",
+   "options": [
+    "It is an anabolic process where light energy is converted into chemical energy.",
+    "It is a catabolic process where chemical energy is converted into light energy.",
+    "It is an anabolic process where chemical energy is converted into mechanical energy.",
+    "It is a catabolic process where mechanical energy is converted into chemical energy."
+   ],
+   "answer_index": 0,
+   "explanation": "Photosynthesis is an anabolic process because it involves the synthesis of complex organic molecules (glucose) from simpler inorganic molecules (carbon dioxide and water). This synthesis requires an input of energy, which is provided by light, thus converting light energy into chemical energy stored in the bonds of glucose.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_538d715bffe4",
+   "question": "Amoeba takes in food using temporary finger-like extensions called:",
+   "options": [
+    "Pseudopodia",
+    "Villi",
+    "Cilia",
+    "Tentacles"
+   ],
+   "answer_index": 0,
+   "explanation": "Pseudopodia surround the food particle and form a food vacuole in which digestion takes place.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_57ca611302c0",
+   "question": "Desert plants open their stomata at night and fix CO₂ into an intermediate. This helps them to:",
+   "options": [
+    "Absorb more oxygen",
+    "Stop photosynthesis completely",
+    "Reduce water loss during the hot day",
+    "Make starch at night without light"
+   ],
+   "answer_index": 2,
+   "explanation": "Keeping stomata closed in the day saves water. The stored CO₂ is used for photosynthesis in daylight.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_59ad634e950b",
+   "question": "Guard cells close the stomatal pore when:",
+   "options": [
+    "They swell with water",
+    "CO₂ is needed by the leaf",
+    "They lose water and become flaccid",
+    "Light falls on them"
+   ],
+   "answer_index": 2,
+   "explanation": "Swollen guard cells open the pore; when they lose water they shrink and the pore closes, cutting water loss.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5bb5e2b5cdc4",
+   "question": "What is the process by which water moves through a plant, from the roots to the leaves, and is then released into the air?",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Transpiration",
+    "Evaporation"
+   ],
+   "answer_index": 2,
+   "explanation": "Transpiration is the process by which water is transported through a plant, from the roots to the leaves, and is then released into the air as water vapor. This process occurs mainly through the stomata on the surface of the leaves.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_64b32721de4e",
+   "question": "In Activity 5.2, why is the bottom of the bell-jars sealed with vaseline?",
+   "options": [
+    "To prevent the bell-jars from breaking.",
+    "To ensure the setup is air-tight and prevent external air exchange.",
+    "To absorb excess moisture from the air.",
+    "To provide a smooth surface for observation."
+   ],
+   "answer_index": 1,
+   "explanation": "Sealing the bottom of the bell-jars with vaseline ensures that the setup is air-tight. This is crucial for maintaining controlled experimental conditions by preventing any external air, especially carbon dioxide, from entering or leaving the bell-jars.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_6f15eaa7d495",
+   "question": "Besides providing energy, what other vital requirements do organisms fulfill by obtaining materials from external sources?",
+   "options": [
+    "Only for respiration and circulation.",
+    "For growth, development, and synthesis of complex substances.",
+    "Exclusively for waste removal and detoxification.",
+    "Only for maintaining internal pressure."
+   ],
+   "answer_index": 1,
+   "explanation": "Apart from energy, organisms obtain materials from external sources for essential processes such as growth, development, the synthesis of proteins, and other complex substances necessary for the body's structure and function.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_72cfd1e3157c",
+   "question": "Organisms obtain raw materials from external sources primarily for which of the following purposes?",
+   "options": [
+    "Only for energy production.",
+    "For growth, development, and synthesis of essential substances.",
+    "Solely for maintaining body temperature.",
+    "To excrete waste products."
+   ],
+   "answer_index": 1,
+   "explanation": "Organisms utilize raw materials from external sources not just for energy, but also for crucial processes like growth, development, synthesizing proteins, and creating other complex substances vital for the body's proper functioning and structure.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_76dc63f03852",
+   "question": "The human heart has four chambers. Their main advantage is that:",
+   "options": [
+    "Blood flows faster in one direction only through the lungs",
+    "The heart becomes lighter",
+    "Oxygenated and deoxygenated blood do not mix",
+    "Blood can be stored for longer"
+   ],
+   "answer_index": 2,
+   "explanation": "Separation gives a highly efficient oxygen supply, needed by warm-blooded animals that use a lot of energy.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7ee90a918d08",
+   "question": "The loss of water vapour from the aerial parts of a plant, which also creates a suction that pulls water up from the roots, is called:",
+   "options": [
+    "Transpiration",
+    "Respiration",
+    "Photosynthesis",
+    "Translocation"
+   ],
+   "answer_index": 0,
+   "explanation": "Transpiration is evaporation of water from leaves (mainly through stomata). It creates a suction pull that helps move water upward through xylem; the upward movement itself is transport in xylem (ascent of sap).",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_89e658a547cf",
+   "question": "Which of the following statements accurately describes the function of the small intestine in the human digestive system?",
+   "options": [
+    "It is the primary site for the complete digestion and absorption of carbohydrates, proteins, and fats.",
+    "It is mainly involved in the absorption of water and some minerals.",
+    "It secretes bile and stores it for fat emulsification.",
+    "It initiates the digestion of proteins through the action of pepsin."
+   ],
+   "answer_index": 0,
+   "explanation": "The small intestine is a crucial organ where the final stages of digestion occur, and almost all nutrient absorption takes place. Enzymes from the pancreas and intestinal wall, along with bile from the liver, work together to break down carbohydrates, proteins, and fats into their simplest forms, which are then absorbed into the bloodstream.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_8b011d6bcc89",
+   "question": "Aquatic animals breathe faster than land animals because:",
+   "options": [
+    "The amount of dissolved oxygen in water is much lower than in air",
+    "They need less energy",
+    "They have no lungs",
+    "Water has more oxygen"
+   ],
+   "answer_index": 0,
+   "explanation": "Oxygen dissolved in water is far less than in air, so aquatic organisms breathe faster to get enough.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_8b7525bfa1f9",
+   "question": "Which of the following is the primary site for the absorption of water and minerals in most terrestrial plants?",
+   "options": [
+    "Root hairs",
+    "Stomata",
+    "Lenticels",
+    "Guard cells"
+   ],
+   "answer_index": 0,
+   "explanation": "Root hairs are microscopic extensions of epidermal cells of the root. They significantly increase the surface area of the root, allowing for efficient absorption of water and dissolved mineral salts from the soil. Stomata are involved in gas exchange, lenticels in gas exchange in woody stems, and guard cells regulate stomatal opening.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_92c20f8262f2",
+   "question": "Plants get rid of some waste products by:",
+   "options": [
+    "Sweating through roots only",
+    "Storing them in old leaves or bark that fall off",
+    "Excreting urine",
+    "Exhaling urea"
+   ],
+   "answer_index": 1,
+   "explanation": "Wastes may be stored in vacuoles, dead xylem, leaves that fall, or as resins and gums.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_92c98c1bde35",
+   "question": "How is lymph (tissue fluid) formed?",
+   "options": [
+    "It is directly secreted by the lymphatic glands.",
+    "It is formed when plasma, proteins, and blood cells escape through pores in capillary walls into intercellular spaces.",
+    "It is a direct product of kidney filtration.",
+    "It is produced by the breakdown of red blood cells."
+   ],
+   "answer_index": 1,
+   "explanation": "Lymph, or tissue fluid, is formed when some components of blood plasma, along with some proteins and blood cells, leak out through the tiny pores present in the walls of the capillaries. This fluid then collects in the intercellular spaces of the tissues.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9ad47564a6f0",
+   "question": "Which of the following statements best describes the function of xylem in plants?",
+   "options": [
+    "Transport of water and dissolved minerals from roots to leaves.",
+    "Transport of prepared food from leaves to other parts of the plant.",
+    "Storage of food and water in the stem.",
+    "Exchange of gases between the plant and the atmosphere."
+   ],
+   "answer_index": 0,
+   "explanation": "Xylem is a complex tissue responsible for the unidirectional transport of water and dissolved mineral nutrients from the roots upwards to all aerial parts of the plant. Phloem, on the other hand, transports prepared food. Storage and gas exchange are functions of other tissues.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9ad515062223",
+   "question": "How does an artificial kidney (dialysis machine) function to remove waste products from the blood?",
+   "options": [
+    "It uses strong magnetic fields to separate waste particles from blood.",
+    "It filters blood by passing it through tubes with a semi-permeable lining, allowing waste products to diffuse into a dialysing fluid.",
+    "It chemically neutralizes waste products directly within the bloodstream.",
+    "It stimulates the patient's own kidneys to resume normal function."
+   ],
+   "answer_index": 1,
+   "explanation": "An artificial kidney, or dialysis machine, works on the principle of diffusion. The patient's blood is passed through a series of tubes made of a semi-permeable membrane. These tubes are immersed in a dialysing fluid that has a composition similar to blood plasma but lacks nitrogenous wastes. Waste products from the blood diffuse across the semi-permeable membrane into the dialysing fluid, effectively cleaning the blood.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9b1b73cf5f04",
+   "question": "Which of the following correctly lists the main components of the human excretory system?",
+   "options": [
+    "Kidneys, liver, pancreas, and large intestine.",
+    "Kidneys, ureters, urinary bladder, and urethra.",
+    "Lungs, heart, kidneys, and skin.",
+    "Stomach, small intestine, kidneys, and anus."
+   ],
+   "answer_index": 1,
+   "explanation": "The human excretory system, responsible for removing nitrogenous wastes from the body, consists of a pair of kidneys (which filter blood), a pair of ureters (tubes carrying urine from kidneys to bladder), a urinary bladder (which stores urine), and a urethra (which expels urine from the body).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9baa7af5dc82",
+   "question": "What is the primary role of valves in the human heart?",
+   "options": [
+    "To increase the pressure of blood flow.",
+    "To prevent the backflow of blood.",
+    "To regulate the heart rate.",
+    "To oxygenate the blood."
+   ],
+   "answer_index": 1,
+   "explanation": "The primary function of the valves in the human heart (e.g., tricuspid, bicuspid, pulmonary, aortic valves) is to ensure unidirectional blood flow. They open to allow blood to move forward and close to prevent it from flowing backward into the chambers it just left, especially during contraction.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9bae9b8e0dda",
+   "question": "Saliva contains an enzyme that breaks down:",
+   "options": [
+    "Proteins into amino acids",
+    "Starch into sugar",
+    "Glucose into carbon dioxide",
+    "Fats into fatty acids"
+   ],
+   "answer_index": 1,
+   "explanation": "Salivary amylase begins the digestion of starch in the mouth.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_9d26d53b3e86",
+   "question": "A student observes that a plant kept in a dark room for several days has yellowed leaves. Which of the following pigments is most likely deficient in this plant?",
+   "options": [
+    "Chlorophyll",
+    "Carotenoids",
+    "Anthocyanins",
+    "Xanthophylls"
+   ],
+   "answer_index": 0,
+   "explanation": "Chlorophyll is the primary green pigment responsible for absorbing light energy during photosynthesis. In the absence of light, plants cannot synthesize chlorophyll, leading to its degradation and the unmasking of other pigments like carotenoids, which give a yellowish appearance to the leaves. This phenomenon is known as etiolation.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9f6ff237bf72",
+   "question": "In plants, food made in the leaves is transported to other parts through:",
+   "options": [
+    "Root hairs",
+    "Xylem, without energy",
+    "Stomata",
+    "Phloem, using energy from ATP"
+   ],
+   "answer_index": 3,
+   "explanation": "Translocation of sugars in phloem uses ATP to raise osmotic pressure, so material moves to where it is needed.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a002fcce1151",
+   "question": "The tiny balloon-like structures in the lungs where gases are exchanged are:",
+   "options": [
+    "Villi",
+    "Alveoli",
+    "Bronchi",
+    "Nephrons"
+   ],
+   "answer_index": 1,
+   "explanation": "Alveoli give a very large surface area, surrounded by blood capillaries, for exchanging O₂ and CO₂.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a151719f4a89",
+   "question": "Why is diffusion alone insufficient for transporting oxygen throughout the entire human body?",
+   "options": [
+    "Diffusion requires too much energy.",
+    "The human body is too large for diffusion to be efficient over long distances.",
+    "Oxygen molecules are too large to diffuse quickly.",
+    "Diffusion only works in gaseous mediums."
+   ],
+   "answer_index": 1,
+   "explanation": "Diffusion is a slow process, especially over long distances. For a large and complex organism like the human body, relying solely on diffusion for oxygen transport from the lungs to distant cells (like the toes) would take an extremely long time, making it an inefficient and impractical method for survival.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_af6d9eb11128",
+   "question": "Blood goes through the heart twice during each cycle in mammals. This is called:",
+   "options": [
+    "Open circulation",
+    "Double circulation",
+    "Single circulation",
+    "Pulmonary breathing"
+   ],
+   "answer_index": 1,
+   "explanation": "One circuit goes to the lungs and back; the other goes to the rest of the body and back.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ba15af7eece5",
+   "question": "An artificial kidney functions by removing nitrogenous waste products from the blood using a process called:",
+   "options": [
+    "Osmosis",
+    "Dialysis",
+    "Filtration",
+    "Absorption"
+   ],
+   "answer_index": 1,
+   "explanation": "An artificial kidney, also known as a dialyzer, removes nitrogenous waste products from the blood through the process of dialysis. This involves the diffusion of waste products from the patient's blood into a dialysing fluid across a semi-permeable membrane.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_c9b0581f2fba",
+   "question": "In what primary forms do plants absorb nitrogen from the soil?",
+   "options": [
+    "Elemental nitrogen gas (N2)",
+    "Inorganic nitrates/nitrites (via bacteria)",
+    "Ammonia (NH3) directly",
+    "Complex proteins"
+   ],
+   "answer_index": 1,
+   "explanation": "Plants cannot directly utilize atmospheric nitrogen gas. They primarily absorb nitrogen from the soil in the form of inorganic nitrates (NO3-) or nitrites (NO2-), which are formed by nitrogen-fixing bacteria, or as organic compounds synthesized by these bacteria from atmospheric nitrogen.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_cd17cb500172",
+   "question": "Hydrochloric acid in the stomach:",
+   "options": [
+    "Neutralises bile",
+    "Absorbs water",
+    "Creates an acidic medium that helps the enzyme pepsin act",
+    "Digests fats directly"
+   ],
+   "answer_index": 2,
+   "explanation": "HCl makes the medium acidic, which pepsin needs to digest proteins. Mucus protects the stomach lining from the acid.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d99c12513fc5",
+   "question": "Cramps in leg muscles after a sudden heavy exercise are caused by build-up of:",
+   "options": [
+    "Urea",
+    "Carbon dioxide",
+    "Ethanol",
+    "Lactic acid"
+   ],
+   "answer_index": 3,
+   "explanation": "When oxygen is short, pyruvate is converted into lactic acid in muscle cells, causing cramps.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_dc5637fbfeaf",
+   "question": "The energy currency of the cell is:",
+   "options": [
+    "DNA",
+    "Haemoglobin",
+    "Glucose",
+    "ATP"
+   ],
+   "answer_index": 3,
+   "explanation": "Energy released during respiration is stored as ATP and used to fuel activities in the cell.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_e9c5ec6d1162",
+   "question": "The finger-like projections in the small intestine that increase the surface area for absorption are:",
+   "options": [
+    "Alveoli",
+    "Stomata",
+    "Nephrons",
+    "Villi"
+   ],
+   "answer_index": 3,
+   "explanation": "Villi are richly supplied with blood vessels and take digested food into the blood.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_eca37e1c8d1f",
+   "question": "In the absence of oxygen in yeast, pyruvate is converted into:",
+   "options": [
+    "Lactic acid only",
+    "Carbon dioxide and water",
+    "Ethanol and carbon dioxide",
+    "Glucose"
+   ],
+   "answer_index": 2,
+   "explanation": "This is anaerobic respiration (fermentation). Muscle cells under oxygen shortage form lactic acid instead.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ee75189d689f",
+   "question": "Where are the kidneys located in the human body, and what is their main function regarding urine formation?",
+   "options": [
+    "In the chest cavity; to produce digestive enzymes.",
+    "In the abdomen, one on either side of the backbone; to filter waste products from the blood.",
+    "In the pelvic region; to store excess water.",
+    "Near the heart; to regulate blood pressure."
+   ],
+   "answer_index": 1,
+   "explanation": "The kidneys are a pair of bean-shaped organs located in the abdomen, one on each side of the backbone. Their primary function is to filter the blood, removing metabolic waste products, particularly nitrogenous wastes like urea and uric acid, and forming urine to excrete them from the body.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_f2f92c38caae",
+   "question": "Herbivores eating grass have a longer small intestine than carnivores because:",
+   "options": [
+    "They have no teeth",
+    "They eat less food",
+    "Meat is harder to digest",
+    "Cellulose takes longer to digest"
+   ],
+   "answer_index": 3,
+   "explanation": "Cellulose needs more time to break down, so a longer small intestine helps herbivores digest it.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_f75336246f7e",
+   "question": "Which of the following is NOT a main component of the human excretory system?",
+   "options": [
+    "Kidneys",
+    "Ureters",
+    "Urinary bladder",
+    "Pancreas"
+   ],
+   "answer_index": 3,
+   "explanation": "The human excretory system consists of a pair of kidneys, a pair of ureters, a urinary bladder, and a urethra. The pancreas is part of the digestive and endocrine systems, not the excretory system.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_f9c9e45f45f4",
+   "question": "A student observes that a plant kept in a dark room for several days has pale yellow leaves. Which essential component for photosynthesis is most likely missing?",
+   "options": [
+    "Carbon dioxide",
+    "Water",
+    "Chlorophyll",
+    "Sunlight"
+   ],
+   "answer_index": 3,
+   "explanation": "Sunlight is crucial for photosynthesis as it provides the energy required to convert carbon dioxide and water into glucose and oxygen. In the absence of sunlight, chlorophyll cannot perform its function, leading to the degradation of chlorophyll and the appearance of pale yellow leaves (chlorosis).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_fd0a3d9677c0",
+   "question": "Bile from the liver helps digestion by:",
+   "options": [
+    "Absorbing glucose",
+    "Digesting starch",
+    "Digesting proteins",
+    "Breaking large fat globules into smaller ones and making the medium alkaline"
+   ],
+   "answer_index": 3,
+   "explanation": "Bile salts emulsify fats so that lipase can act. Bile also makes the food coming from the stomach alkaline.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1c708e3bf825",
+   "question": "What is the process by which plants release water vapour into the atmosphere?",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Transpiration",
+    "Evaporation"
+   ],
+   "answer_index": 2,
+   "explanation": "Transpiration is the process of water movement through a plant and its evaporation from aerial parts, like leaves, stems and flowers. Water is necessary for plants but the only a small amount of it is used in the process of photosynthesis.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_804907965de1",
+   "question": "What is the term for the 'raw materials' that an organism needs to survive and grow?",
+   "options": [
+    "Nutrients",
+    "Minerals",
+    "Vitamins",
+    "Hormones"
+   ],
+   "answer_index": 0,
+   "explanation": "Nutrients are the 'raw materials' that an organism needs to survive and grow. They include carbohydrates, proteins, and fats.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_83ead1588a1d",
+   "question": "What is the byproduct of anaerobic respiration in yeast?",
+   "options": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Ethanol",
+    "Glucose"
+   ],
+   "answer_index": 2,
+   "explanation": "Ethanol is the byproduct of anaerobic respiration in yeast. It occurs in the absence of oxygen.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_af13258d5be0",
+   "question": "What is the process of conversion of light energy into chemical energy?",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Decomposition",
+    "Fermentation"
+   ],
+   "answer_index": 1,
+   "explanation": "Photosynthesis is the process of conversion of light energy into chemical energy. It occurs in plants.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_ba74ec1a6439",
+   "question": "Which statement about upward movement of water in a tall tree is correct?",
+   "options": [
+    "Water moves through xylem, pulled mainly by transpiration from leaves during the day",
+    "Water rises only at night by evaporation from roots",
+    "Water is pumped by a heart-like organ in the stem",
+    "Water moves through phloem using ATP"
+   ],
+   "answer_index": 0,
+   "explanation": "Xylem vessels form a continuous channel. Evaporation from leaves creates a suction pull, the main driving force by day; root pressure helps at night.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ee3d4c12bfcf",
+   "question": "What is the term for the 'raw materials' that cells use to make proteins?",
+   "options": [
+    "Carbohydrates",
+    "Proteins",
+    "Amino acids",
+    "Nucleotides"
+   ],
+   "answer_index": 2,
+   "explanation": "Amino acids are the 'raw materials' that cells use to make proteins.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_fe2806394f70",
+   "question": "What is the term for the movement of water from the roots to the leaves of a plant through the xylem?",
+   "options": [
+    "Osmosis",
+    "Transpiration",
+    "Respiration",
+    "Ascent of sap"
+   ],
+   "answer_index": 3,
+   "explanation": "Ascent of sap refers to the movement of water from the roots to the leaves of a plant through the xylem. It occurs due to transpiration pull and cohesion.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  }
+ ]
+}

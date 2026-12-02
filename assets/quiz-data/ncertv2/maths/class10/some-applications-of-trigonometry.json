@@ -1,0 +1,404 @@
+{
+ "title": "Class 10 Maths Chapter 9: Some Applications of Trigonometry",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Some Applications of Trigonometry",
+ "chapter": 9,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch09-some-applications-of-trigonometry",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_39bcf29c9d4a",
+   "question": "From a point 30 m from the foot of a tower, the angle of elevation of its top is 45°. The tower's height is:",
+   "options": [
+    "15 m",
+    "30√3 m",
+    "30 m",
+    "10√3 m"
+   ],
+   "answer_index": 2,
+   "explanation": "tan 45° = h/30 = 1, so h = 30 m.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9297768bf53e",
+   "question": "In height-and-distance problems, the line of sight is the line drawn from the:",
+   "options": [
+    "Foot of the object to its top",
+    "Observer's feet to the object's foot",
+    "Eye of the observer to the point on the object being viewed",
+    "Sun to the object"
+   ],
+   "answer_index": 2,
+   "explanation": "The angle between the line of sight and the horizontal gives the angle of elevation or depression.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_97d77260e1cd",
+   "question": "The angle of elevation of an object viewed is the angle formed by the line of sight with the horizontal when the object is:",
+   "options": [
+    "Below the horizontal level",
+    "Behind the observer",
+    "Above the horizontal level",
+    "On the horizontal level"
+   ],
+   "answer_index": 2,
+   "explanation": "When the object is below eye level, the angle is called the angle of depression.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_0652c3b63498",
+   "question": "From the top of a 50 m high cliff, the angle of depression of a boat is 30°. The distance of the boat from the foot of the cliff is:",
+   "options": [
+    "50√2 m",
+    "100 m",
+    "50√3/3 m",
+    "50√3 m"
+   ],
+   "answer_index": 3,
+   "explanation": "The angle of elevation of the cliff top from the boat is also 30°. tan 30° = 50/d, so d = 50/tan 30° = 50√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_16ba1ba55901",
+   "question": "From the top of a 60 m high cliff, the angle of depression of a boat is 60°. The distance of the boat from the foot of the cliff is:",
+   "options": [
+    "120 m",
+    "60√2 m",
+    "20√3 m",
+    "60√3 m"
+   ],
+   "answer_index": 2,
+   "explanation": "The angle of elevation of the cliff top from the boat is also 60°. tan 60° = 60/d, so d = 60/tan 60° = 20√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1e080aeaed25",
+   "question": "The shadow of a tower is √3 times its height. The angle of elevation of the sun is:",
+   "options": [
+    "60°",
+    "30°",
+    "45°",
+    "90°"
+   ],
+   "answer_index": 1,
+   "explanation": "tan θ = height/shadow = 1/√3, so θ = 30°.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_282d7bef7ea0",
+   "question": "A tower stands on level ground. From a point 30 m from its foot, the angle of elevation of the top is 30°. The height of the tower is:",
+   "options": [
+    "30√3 m",
+    "10√3 m",
+    "60 m",
+    "15 m"
+   ],
+   "answer_index": 1,
+   "explanation": "tan 30° = height/30, so height = 30 × tan 30° = 10√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3543bc6f772d",
+   "question": "A tower stands on level ground. From a point 12 m from its foot, the angle of elevation of the top is 60°. The height of the tower is:",
+   "options": [
+    "24 m",
+    "6√3 m",
+    "12√3 m",
+    "4√3 m"
+   ],
+   "answer_index": 2,
+   "explanation": "tan 60° = height/12, so height = 12 × tan 60° = 12√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3ba3940c5ed3",
+   "question": "The angle of depression of a boat from a cliff top is equal to:",
+   "options": [
+    "Half the angle of elevation",
+    "Twice the angle of elevation",
+    "The angle of elevation of the cliff top from the boat",
+    "90° minus the angle of elevation"
+   ],
+   "answer_index": 2,
+   "explanation": "The horizontal at the cliff top is parallel to the ground, so the two angles are alternate angles and equal.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_3c3677ee8ee7",
+   "question": "If the angle of elevation of the top of a pole from a point increases, the point has moved:",
+   "options": [
+    "Farther from the pole",
+    "Closer to the pole",
+    "Higher than the pole",
+    "Neither, the angle is fixed"
+   ],
+   "answer_index": 1,
+   "explanation": "For a fixed height, tan θ = height/distance, so a larger angle means a smaller distance.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_40246d44bc12",
+   "question": "A 10 m long rope is tied tightly from the top of a vertical pole to the ground, making an angle of 45° with the ground. The height of the pole is:",
+   "options": [
+    "10 m",
+    "10√3 m",
+    "5√2 m",
+    "20 m"
+   ],
+   "answer_index": 2,
+   "explanation": "sin 45° = height/10, so height = 10 sin 45° = 5√2 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_40c6f1cb76cb",
+   "question": "A ladder makes an angle of 60° with the ground and reaches 9 m up a wall. The length of the ladder is:",
+   "options": [
+    "18 m",
+    "6√3 m",
+    "9√3 m",
+    "3√3 m"
+   ],
+   "answer_index": 1,
+   "explanation": "sin 60° = 9/L gives L = 18/√3 = 6√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_4bcd9977bc91",
+   "question": "A 20 m long rope is tied tightly from the top of a vertical pole to the ground, making an angle of 30° with the ground. The height of the pole is:",
+   "options": [
+    "20√3/3 m",
+    "10√3 m",
+    "10 m",
+    "40 m"
+   ],
+   "answer_index": 2,
+   "explanation": "sin 30° = height/20, so height = 20 sin 30° = 10 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_8b48209f6634",
+   "question": "A tower stands on level ground. From a point 10 m from its foot, the angle of elevation of the top is 45°. The height of the tower is:",
+   "options": [
+    "10√3 m",
+    "5√2 m",
+    "10 m",
+    "20 m"
+   ],
+   "answer_index": 2,
+   "explanation": "tan 45° = height/10, so height = 10 × tan 45° = 10 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_ab43e8963661",
+   "question": "A 12 m long rope is tied tightly from the top of a vertical pole to the ground, making an angle of 60° with the ground. The height of the pole is:",
+   "options": [
+    "6 m",
+    "12√3 m",
+    "24 m",
+    "6√3 m"
+   ],
+   "answer_index": 3,
+   "explanation": "sin 60° = height/12, so height = 12 sin 60° = 6√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_ac41952640ae",
+   "question": "From the top of a 100 m high cliff, the angle of depression of a boat is 45°. The distance of the boat from the foot of the cliff is:",
+   "options": [
+    "100 m",
+    "100√2 m",
+    "200 m",
+    "50 m"
+   ],
+   "answer_index": 0,
+   "explanation": "The angle of elevation of the cliff top from the boat is also 45°. tan 45° = 100/d, so d = 100/tan 45° = 100 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b4be6803105f",
+   "question": "A tower stands on level ground. From a point 15 m from its foot, the angle of elevation of the top is 60°. The height of the tower is:",
+   "options": [
+    "15√3 m",
+    "30 m",
+    "15√3/2 m",
+    "5√3 m"
+   ],
+   "answer_index": 0,
+   "explanation": "tan 60° = height/15, so height = 15 × tan 60° = 15√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_bd5e931b7174",
+   "question": "A kite flies at a height of 60 m. Its string makes an angle of 60° with the ground. Assuming no slack, the length of the string is:",
+   "options": [
+    "30√3 m",
+    "60√3 m",
+    "120 m",
+    "40√3 m"
+   ],
+   "answer_index": 3,
+   "explanation": "sin 60° = 60/L, so L = 60 ÷ (√3/2) = 120/√3 = 40√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c18f65a77998",
+   "question": "From the top of a 20 m high cliff, the angle of depression of a boat is 30°. The distance of the boat from the foot of the cliff is:",
+   "options": [
+    "20√2 m",
+    "40 m",
+    "20√3/3 m",
+    "20√3 m"
+   ],
+   "answer_index": 3,
+   "explanation": "The angle of elevation of the cliff top from the boat is also 30°. tan 30° = 20/d, so d = 20/tan 30° = 20√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cbe9581b7536",
+   "question": "A tower stands on level ground. From a point 45 m from its foot, the angle of elevation of the top is 30°. The height of the tower is:",
+   "options": [
+    "15√3 m",
+    "45/2 m",
+    "90 m",
+    "45√3 m"
+   ],
+   "answer_index": 0,
+   "explanation": "tan 30° = height/45, so height = 45 × tan 30° = 15√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cfaa6e2c5d65",
+   "question": "From the top of a 75 m high cliff, the angle of depression of a boat is 60°. The distance of the boat from the foot of the cliff is:",
+   "options": [
+    "150 m",
+    "25√3 m",
+    "75√2 m",
+    "75√3 m"
+   ],
+   "answer_index": 1,
+   "explanation": "The angle of elevation of the cliff top from the boat is also 60°. tan 60° = 75/d, so d = 75/tan 60° = 25√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d9649d970199",
+   "question": "A tower stands on level ground. From a point 20 m from its foot, the angle of elevation of the top is 60°. The height of the tower is:",
+   "options": [
+    "20√3 m",
+    "20√3/3 m",
+    "10√3 m",
+    "40 m"
+   ],
+   "answer_index": 0,
+   "explanation": "tan 60° = height/20, so height = 20 × tan 60° = 20√3 m.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_0a342258fd30",
+   "question": "A tree breaks due to a storm and its top touches the ground 8 m from the foot, making an angle of 30° with the ground. The original height of the tree is:",
+   "options": [
+    "8√3 m",
+    "16√3 m",
+    "16 m",
+    "8 m"
+   ],
+   "answer_index": 0,
+   "explanation": "Standing part = 8 tan 30° = 8/√3; broken part = 8/cos 30° = 16/√3. Total = 24/√3 = 8√3 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_777e606e4c63",
+   "question": "From a point on a bridge, the angles of depression of the two banks on opposite sides are 30° and 45°. If the bridge is 3 m high, the width of the river is:",
+   "options": [
+    "3√3 m",
+    "3(1 + √3) m",
+    "6 m",
+    "3(√3 − 1) m"
+   ],
+   "answer_index": 1,
+   "explanation": "Distances to the banks are 3/tan 30° = 3√3 and 3/tan 45° = 3. Width = 3 + 3√3 = 3(1 + √3) m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_99efd70b4949",
+   "question": "The angles of elevation of the top of a tower from two points 4 m and 9 m from its base, on the same side and in a line, are complementary. The height of the tower is:",
+   "options": [
+    "13 m",
+    "5 m",
+    "36 m",
+    "6 m"
+   ],
+   "answer_index": 3,
+   "explanation": "tan θ = h/4 and tan(90° − θ) = cot θ = h/9. Multiplying: 1 = h²/36, so h = 6 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9bd6362368a7",
+   "question": "The shadow of a tower is 40 m longer when the sun's altitude is 30° than when it is 60°. The height of the tower is:",
+   "options": [
+    "20 m",
+    "40 m",
+    "20√3 m",
+    "40√3 m"
+   ],
+   "answer_index": 2,
+   "explanation": "h/tan30° − h/tan60° = 40 gives h(√3 − 1/√3) = 40, so h·2/√3 = 40 and h = 20√3 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b2ba6044966e",
+   "question": "A 1.5 m tall boy stands some distance from a 30 m building. Walking towards it, the angle of elevation of the top changes from 30° to 60°. The distance he walked is:",
+   "options": [
+    "28.5 m",
+    "9.5√3 m",
+    "19√3 m",
+    "57 m"
+   ],
+   "answer_index": 2,
+   "explanation": "Height above eye level = 28.5 m. Distance = 28.5/tan 30° − 28.5/tan 60° = 28.5√3 − 28.5/√3 = 19√3 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_f68098a52507",
+   "question": "From the top of a 7 m building, the angle of elevation of the top of a tower is 60° and the angle of depression of its foot is 45°. The tower's height is:",
+   "options": [
+    "7(√3 − 1) m",
+    "7(√3 + 1) m",
+    "14 m",
+    "7√3 m"
+   ],
+   "answer_index": 1,
+   "explanation": "Depression 45° means the distance between them is 7 m. The extra height above the building is 7 tan 60° = 7√3. Total = 7 + 7√3 = 7(√3 + 1) m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

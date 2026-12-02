@@ -1,0 +1,530 @@
+{
+ "title": "Class 10 Science Chapter 1: Chemical Reactions and Equations",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Chemical Reactions and Equations",
+ "chapter": 1,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch01-chemical-reactions-and-equations",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_5bf97e719bb8",
+   "question": "Calcium oxide reacts vigorously with water to form slaked lime. This reaction is:",
+   "options": [
+    "A displacement reaction",
+    "A combination reaction that releases heat",
+    "A double displacement reaction",
+    "A decomposition reaction that absorbs heat"
+   ],
+   "answer_index": 1,
+   "explanation": "CaO + H₂O → Ca(OH)₂ + heat. Two substances join to form one product and a large amount of heat is given out, so it is an exothermic combination reaction.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_6020876d9976",
+   "question": "Writing the physical states in an equation, which symbol represents a substance dissolved in water?",
+   "options": [
+    "(aq)",
+    "(s)",
+    "(l)",
+    "(g)"
+   ],
+   "answer_index": 0,
+   "explanation": "(aq) stands for aqueous, meaning the substance is present as a solution in water. (l) is liquid, (s) solid and (g) gas.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_70a52f6df034",
+   "question": "Respiration is considered an exothermic process because:",
+   "options": [
+    "Energy is absorbed from sunlight",
+    "Glucose is formed from carbon dioxide",
+    "Heat is absorbed from the surroundings",
+    "Energy is released when glucose combines with oxygen in cells"
+   ],
+   "answer_index": 3,
+   "explanation": "Glucose is oxidised in cells to carbon dioxide and water, releasing energy that the body uses.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_83cf32624752",
+   "question": "The slow eating away of iron by moist air, forming a reddish-brown flaky substance, is called:",
+   "options": [
+    "Rancidity",
+    "Calcination",
+    "Sublimation",
+    "Corrosion (rusting)"
+   ],
+   "answer_index": 3,
+   "explanation": "Rusting is corrosion of iron by oxygen and water. It weakens iron structures and costs a lot to repair.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_89d2d54560d5",
+   "question": "Silver chloride kept in sunlight turns grey. This is a:",
+   "options": [
+    "Displacement reaction",
+    "Decomposition reaction caused by light",
+    "Neutralisation reaction",
+    "Combination reaction with oxygen"
+   ],
+   "answer_index": 1,
+   "explanation": "2AgCl → 2Ag + Cl₂ in sunlight. The grey colour is metallic silver. Such reactions are used in black-and-white photography.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b1ca2c2887ae",
+   "question": "Which observation alone is enough to tell that a chemical change has taken place when two solutions are mixed?",
+   "options": [
+    "A solid that does not dissolve separates out",
+    "The mixture becomes slightly warmer than the room by stirring",
+    "The mixture is poured into a larger beaker",
+    "The volume of the mixture increases"
+   ],
+   "answer_index": 0,
+   "explanation": "Formation of an insoluble solid (a precipitate) shows that new substances have formed. Changes in volume or container are physical, and a tiny warming from stirring is not evidence of a reaction.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_dc81a292808d",
+   "question": "Why is magnesium ribbon rubbed with sandpaper before it is burnt?",
+   "options": [
+    "To make the ribbon thinner so it burns faster",
+    "To add carbon to the ribbon",
+    "To make the ribbon magnetic",
+    "To remove the layer of oxide on its surface"
+   ],
+   "answer_index": 3,
+   "explanation": "Magnesium slowly forms a coating of magnesium oxide in air. Rubbing it off exposes clean metal, which catches fire easily.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_f5a39de868bd",
+   "question": "When a magnesium ribbon burns in air, the white powder left behind is:",
+   "options": [
+    "Magnesium oxide",
+    "Magnesium chloride",
+    "Magnesium carbonate",
+    "Magnesium hydroxide"
+   ],
+   "answer_index": 0,
+   "explanation": "Magnesium combines with oxygen of air on burning: 2Mg + O₂ → 2MgO. The dazzling white flame leaves a white ash of magnesium oxide.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_f64112595b78",
+   "question": "Chips packets are often flushed with nitrogen gas. The main reason is:",
+   "options": [
+    "To add flavour to the chips",
+    "To make the packet look bigger only",
+    "To kill insects by heat",
+    "To prevent the oils in the chips from getting oxidised"
+   ],
+   "answer_index": 3,
+   "explanation": "Oxidation of fats and oils makes food rancid (bad smell and taste). Nitrogen is unreactive and keeps oxygen away.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_10373b708a30",
+   "question": "The formation of water from hydrogen and oxygen (2H₂(g) + O₂(g) → 2H₂O(l)) is an example of a combination reaction because:",
+   "options": [
+    "It involves the release of heat.",
+    "Two reactants combine to form a single product.",
+    "Water is formed as a liquid.",
+    "Hydrogen and oxygen are gases."
+   ],
+   "answer_index": 1,
+   "explanation": "A combination reaction is defined as a reaction in which two or more reactants combine to form a single product. In this case, hydrogen and oxygen combine to form only water.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_1e36ae8a23bd",
+   "question": "Na₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2NaCl(aq) is classified as:",
+   "options": [
+    "A double displacement (precipitation) reaction",
+    "A combination reaction",
+    "A decomposition reaction",
+    "A redox reaction in which oxygen is added"
+   ],
+   "answer_index": 0,
+   "explanation": "Ions are exchanged between two compounds and insoluble white barium sulphate precipitates out.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_224e61534e55",
+   "question": "An iron nail left in copper sulphate solution for about 20 minutes shows:",
+   "options": [
+    "Bubbles of oxygen on the nail",
+    "A brownish coat on the nail and a fading blue solution",
+    "No change because iron is less reactive than copper",
+    "A silvery coat and a darker blue solution"
+   ],
+   "answer_index": 1,
+   "explanation": "Iron is more reactive than copper, so Fe + CuSO₄ → FeSO₄ + Cu. Copper deposits on the nail and the blue colour fades as pale green ferrous sulphate forms.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_361194976a4a",
+   "question": "What observation is made when an iron nail is placed in a copper sulphate solution?",
+   "options": [
+    "The solution turns colourless and the nail dissolves.",
+    "The solution remains blue, and the nail becomes shiny.",
+    "The blue colour of the solution fades, and a reddish-brown coating forms on the nail.",
+    "The solution turns green, and the nail rusts quickly."
+   ],
+   "answer_index": 2,
+   "explanation": "Iron is more reactive than copper. When an iron nail is placed in copper sulphate solution, iron displaces copper from the solution. This results in the fading of the blue colour (due to the formation of iron sulphate) and the deposition of reddish-brown copper metal on the iron nail.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_45fac37f15f2",
+   "question": "What is a 'precipitate' and what defines a 'precipitation reaction'?",
+   "options": [
+    "A precipitate is a soluble substance formed, and a precipitation reaction produces a gas.",
+    "A precipitate is an insoluble substance formed, and a precipitation reaction produces such an insoluble substance.",
+    "A precipitate is a liquid product, and a precipitation reaction involves heat release.",
+    "A precipitate is a solid reactant, and a precipitation reaction consumes a solid."
+   ],
+   "answer_index": 1,
+   "explanation": "A precipitate is a solid that forms out of a liquid solution during a chemical reaction and is insoluble in that solution. A precipitation reaction is any chemical reaction that results in the formation of such an insoluble solid.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_4ed6854f3f47",
+   "question": "Heating lead nitrate in a test tube gives off brown fumes. The brown gas is:",
+   "options": [
+    "Nitrogen dioxide",
+    "Hydrogen",
+    "Oxygen",
+    "Nitrogen"
+   ],
+   "answer_index": 0,
+   "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂. The brown fumes are nitrogen dioxide; oxygen is colourless.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_509af13cf2da",
+   "question": "Before immersing iron nails in copper sulphate solution (Activity 1.9), why is it crucial to clean them by rubbing with sandpaper?",
+   "options": [
+    "To make the nails shiny and aesthetically pleasing.",
+    "To increase the surface area of the nails for faster reaction.",
+    "To remove any rust or impurities, ensuring direct contact for the reaction.",
+    "To prevent the copper sulphate solution from evaporating quickly."
+   ],
+   "answer_index": 2,
+   "explanation": "Cleaning the iron nails with sandpaper removes any pre-existing layers of rust (iron oxides) or other impurities. This ensures that the fresh, clean iron metal surface is directly exposed to the copper sulphate solution, allowing the displacement reaction (iron displacing copper) to occur effectively and enabling accurate observation of the chemical changes.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_548ca129207b",
+   "question": "The method of balancing chemical equations by making trials with the smallest whole number coefficients is known as the:",
+   "options": [
+    "Stoichiometric method",
+    "Algebraic method",
+    "Hit-and-trial method",
+    "Conservation of mass method"
+   ],
+   "answer_index": 2,
+   "explanation": "The 'hit-and-trial method' is a common approach for balancing chemical equations, especially for simpler reactions. It involves systematically adjusting the coefficients in front of the chemical formulas until the number of atoms of each element is equal on both sides of the equation.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_5583a829c546",
+   "question": "When ferrous sulphate crystals are heated, their colour changes from:",
+   "options": [
+    "Black to green",
+    "White to yellow",
+    "Green to brown-red solid",
+    "Blue to white"
+   ],
+   "answer_index": 2,
+   "explanation": "Green ferrous sulphate first loses water, then decomposes into ferric oxide (reddish-brown), SO₂ and SO₃, with a smell of burning sulphur.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_616f39e80532",
+   "question": "Which type of product is characteristic of a precipitation reaction?",
+   "options": [
+    "Gaseous products",
+    "Soluble salts",
+    "Insoluble salts",
+    "Liquid products"
+   ],
+   "answer_index": 2,
+   "explanation": "Precipitation reactions are defined by the formation of an insoluble solid, which is typically an insoluble salt. This insoluble salt separates from the solution as a precipitate.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_8cb30b177279",
+   "question": "In the equation Zn + H₂SO₄ → ZnSO₄ + H₂, which gas is released?",
+   "options": [
+    "Hydrogen",
+    "Sulphur dioxide",
+    "Carbon dioxide",
+    "Oxygen"
+   ],
+   "answer_index": 0,
+   "explanation": "Zinc displaces hydrogen from dilute sulphuric acid, forming zinc sulphate and hydrogen gas, which burns with a pop sound.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_8f24bd764723",
+   "question": "What is a 'precipitate' and what type of reaction is characterized by its formation?",
+   "options": [
+    "A soluble substance formed during a reaction; a dissolution reaction.",
+    "An insoluble substance formed during a reaction; a precipitation reaction.",
+    "A gas evolved during a reaction; an effervescence reaction.",
+    "A liquid formed during a reaction; a condensation reaction."
+   ],
+   "answer_index": 1,
+   "explanation": "A precipitate is defined as an insoluble solid that forms and separates from a solution during a chemical reaction. Any reaction that results in the formation of such an insoluble substance is known as a precipitation reaction.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9234e28a78db",
+   "question": "A solution of slaked lime is used for whitewashing walls. The shiny white finish that appears after two or three days is due to:",
+   "options": [
+    "Calcium carbonate formed by reaction with carbon dioxide in air",
+    "Calcium chloride formed from moisture",
+    "Calcium oxide formed by drying",
+    "Calcium sulphate formed from sunlight"
+   ],
+   "answer_index": 0,
+   "explanation": "Calcium hydroxide slowly reacts with carbon dioxide in air: Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. The thin layer of calcium carbonate gives the shine.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_9fbb6ee1d5e1",
+   "question": "Which of the following statements best describes the fundamental change that occurs to a substance during a chemical reaction?",
+   "options": [
+    "Its physical state changes from solid to liquid or gas.",
+    "Its mass increases or decreases significantly.",
+    "Its nature and identity are transformed into new substances.",
+    "Its temperature always rises due to energy release."
+   ],
+   "answer_index": 2,
+   "explanation": "A chemical reaction involves the breaking and formation of chemical bonds, leading to the transformation of the initial substance(s) into new substances with different chemical properties and identities. Changes in physical state or temperature are often accompanying phenomena but not the fundamental change itself.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_a624d4c40e54",
+   "question": "Which law makes it necessary to balance a chemical equation?",
+   "options": [
+    "Law of constant proportions",
+    "Avogadro's law",
+    "Law of conservation of mass",
+    "Law of multiple proportions"
+   ],
+   "answer_index": 2,
+   "explanation": "Mass is neither created nor destroyed in a reaction, so the number of atoms of each element must be the same on both sides of the equation.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a69c47cc4a43",
+   "question": "Heating calcium carbonate to form quicklime and carbon dioxide is an example of:",
+   "options": [
+    "Thermal decomposition",
+    "Electrolytic decomposition",
+    "Combination",
+    "Photolytic decomposition"
+   ],
+   "answer_index": 0,
+   "explanation": "CaCO₃ → CaO + CO₂ on heating. Breaking a single compound into simpler substances using heat is thermal decomposition. Quicklime is used in making cement.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b301dfd7367f",
+   "question": "Which of the following does NOT help slow down rancidity of food?",
+   "options": [
+    "Keeping it in an open plate near a window",
+    "Refrigerating it",
+    "Adding antioxidants",
+    "Storing it in an airtight container"
+   ],
+   "answer_index": 0,
+   "explanation": "Exposure to air and warmth speeds up oxidation. Airtight storage, antioxidants and low temperature all slow it down.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b7eb845c4af7",
+   "question": "A chemical equation is considered balanced when:",
+   "options": [
+    "The number of molecules on the LHS equals the number of molecules on the RHS.",
+    "The total mass of reactants equals the total mass of products.",
+    "The number of atoms of each element is the same on both the LHS and RHS.",
+    "The coefficients of the reactants and products are all whole numbers."
+   ],
+   "answer_index": 2,
+   "explanation": "Balancing a chemical equation ensures that the Law of Conservation of Mass is upheld. This law states that matter cannot be created or destroyed in a chemical reaction, meaning the number of atoms of each element must remain constant on both sides of the equation.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_c5a7eaa4df16",
+   "question": "Balance: Fe + H₂O → Fe₃O₄ + H₂. The correct coefficients (in order) are:",
+   "options": [
+    "3, 4, 1, 4",
+    "2, 3, 1, 3",
+    "1, 1, 1, 1",
+    "3, 2, 1, 2"
+   ],
+   "answer_index": 0,
+   "explanation": "3Fe + 4H₂O → Fe₃O₄ + 4H₂. Check: Fe 3 = 3, O 4 = 4, H 8 = 8.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d4e8e5359544",
+   "question": "Which of the following is an example of a displacement reaction?",
+   "options": [
+    "2H₂O(l) → 2H₂(g) + O₂(g)",
+    "AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq)",
+    "Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s)",
+    "CaO(s) + H₂O(l) → Ca(OH)₂(aq)"
+   ],
+   "answer_index": 2,
+   "explanation": "A displacement reaction is one where a more reactive element displaces a less reactive element from its compound. In the reaction Fe(s) + CuSO₄(aq) → FeSO₄(aq) + Cu(s), iron (Fe) is more reactive than copper (Cu), so it displaces copper from copper sulphate solution. The other options represent decomposition, double displacement, and combination reactions, respectively.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_d9b29debb014",
+   "question": "When ferrous sulphate (FeSO₄) is heated, it undergoes a decomposition reaction. Which of the following correctly identifies the solid and gaseous products formed?",
+   "options": [
+    "Solid: Iron (Fe); Gaseous: Sulfur dioxide (SO₂)",
+    "Solid: Ferric oxide (Fe₂O₃); Gaseous: Sulfur dioxide (SO₂) and Sulfur trioxide (SO₃)",
+    "Solid: Iron sulfide (FeS); Gaseous: Oxygen (O₂)",
+    "Solid: Iron oxide (FeO); Gaseous: Sulfur (S)"
+   ],
+   "answer_index": 1,
+   "explanation": "Upon heating, ferrous sulphate decomposes into ferric oxide (Fe₂O₃) as a reddish-brown solid residue, and two pungent-smelling gases, sulfur dioxide (SO₂) and sulfur trioxide (SO₃), are evolved. This is a classic example of a thermal decomposition reaction.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_dbeefe04576a",
+   "question": "During electrolysis of water, the gas collected at the cathode compared with the anode is:",
+   "options": [
+    "Oxygen, about twice the volume of hydrogen",
+    "Hydrogen, about twice the volume of oxygen",
+    "Chlorine, half the volume of hydrogen",
+    "Hydrogen, equal in volume to oxygen"
+   ],
+   "answer_index": 1,
+   "explanation": "Water (H₂O) decomposes to hydrogen and oxygen in a 2 : 1 ratio by volume, and hydrogen collects at the negative electrode (cathode).",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ee3608b3e6db",
+   "question": "Which of the following statements best describes a precipitation reaction?",
+   "options": [
+    "A reaction where two gases combine to form a liquid.",
+    "A reaction where an insoluble solid is formed when two soluble solutions are mixed.",
+    "A reaction where a solid dissolves completely in a liquid.",
+    "A reaction where a liquid turns into a gas upon heating."
+   ],
+   "answer_index": 1,
+   "explanation": "A precipitation reaction is characterized by the formation of an insoluble solid, called a precipitate, when two soluble ionic compounds in an aqueous solution react. For example, when barium chloride solution reacts with sodium sulphate solution, an insoluble white precipitate of barium sulphate is formed: BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄(s)↓ + 2NaCl(aq).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_f0bb0b14601b",
+   "question": "Which of these is an endothermic reaction?",
+   "options": [
+    "Respiration",
+    "Reaction of quicklime with water",
+    "Burning of natural gas",
+    "Decomposition of calcium carbonate on heating"
+   ],
+   "answer_index": 3,
+   "explanation": "Decomposing CaCO₃ needs a continuous supply of heat, so energy is absorbed. The other three reactions release energy.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_491b03e75535",
+   "question": "In ZnO + C → Zn + CO, the substance that acts as the reducing agent is:",
+   "options": [
+    "Zinc oxide",
+    "Carbon",
+    "Carbon monoxide",
+    "Zinc"
+   ],
+   "answer_index": 1,
+   "explanation": "Carbon removes oxygen from zinc oxide (it is itself oxidised to CO), so carbon is the reducing agent.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_78426576546a",
+   "question": "Which equation is correctly balanced?",
+   "options": [
+    "2H₂ + 2O₂ → 2H₂O",
+    "H₂ + O₂ → 2H₂O",
+    "H₂ + O₂ → H₂O",
+    "2H₂ + O₂ → 2H₂O"
+   ],
+   "answer_index": 3,
+   "explanation": "In 2H₂ + O₂ → 2H₂O there are 4 H and 2 O atoms on each side. The others leave the O or H count unequal.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_e277bf132ac0",
+   "question": "A reaction X: BaCl₂ + H₂SO₄ → BaSO₄ + 2HCl. Which pair correctly describes it?",
+   "options": [
+    "Combination; a gas is released",
+    "Displacement; a metal is deposited",
+    "Double displacement; a white precipitate forms",
+    "Decomposition; heat is absorbed"
+   ],
+   "answer_index": 2,
+   "explanation": "Barium and hydrogen exchange partners, and barium sulphate is an insoluble white solid.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_e56c211e14c8",
+   "question": "In CuO + H₂ → Cu + H₂O (on heating), which substance is oxidised?",
+   "options": [
+    "Hydrogen",
+    "Copper oxide",
+    "Copper",
+    "Water"
+   ],
+   "answer_index": 0,
+   "explanation": "Hydrogen gains oxygen to form water, so it is oxidised. Copper oxide loses oxygen and is reduced. The reaction is a redox reaction.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

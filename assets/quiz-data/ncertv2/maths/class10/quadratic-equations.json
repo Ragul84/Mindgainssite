@@ -1,0 +1,362 @@
+{
+ "title": "Class 10 Maths Chapter 4: Quadratic Equations",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Quadratic Equations",
+ "chapter": 4,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch04-quadratic-equations",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_d35d76841826",
+   "question": "The standard form of a quadratic equation in x is:",
+   "options": [
+    "ax² + bx + c = 0, with a = 0",
+    "ax³ + bx² + c = 0",
+    "ax + b = 0",
+    "ax² + bx + c = 0, with a ≠ 0"
+   ],
+   "answer_index": 3,
+   "explanation": "A quadratic equation has degree 2, so the coefficient of x² must not be zero.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_df8813fb316e",
+   "question": "Which of these is a quadratic equation?",
+   "options": [
+    "(x + 1)² = x² + 2x + 1",
+    "x² − 2x = (−2)(3 − x)",
+    "x² + 3x + 1 = (x − 2)² + 4",
+    "x(x + 1) + 8 = (x + 2)(x − 2)"
+   ],
+   "answer_index": 1,
+   "explanation": "x² − 2x = −6 + 2x simplifies to x² − 4x + 6 = 0, which has degree 2. The second is an identity (0 = 0), the third reduces to x + 12 = 0 and the fourth to 7x − 7 = 0, both linear.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_084c5ea5222f",
+   "question": "The roots of the quadratic equation 2x² − 5x + 3 = 0 are:",
+   "options": [
+    "−1, 3/2",
+    "1, 3/2",
+    "−1, −3/2",
+    "1, −3/2"
+   ],
+   "answer_index": 1,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are 1, 3/2; check: sum = 5/2 = −b/a, product = 3/2 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_133e358f87af",
+   "question": "The roots of the quadratic equation 3x² − 1x − 2 = 0 are:",
+   "options": [
+    "−2/3, −1",
+    "−2/3, 1",
+    "2/3, 1",
+    "2/3, −1"
+   ],
+   "answer_index": 1,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are −2/3, 1; check: sum = 1/3 = −b/a, product = −2/3 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1d89c8485bde",
+   "question": "A quadratic equation can have at most how many roots?",
+   "options": [
+    "1",
+    "Infinitely many",
+    "3",
+    "2"
+   ],
+   "answer_index": 3,
+   "explanation": "A quadratic equation has degree 2, so it has at most two roots.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_2a860d1c9d32",
+   "question": "The roots of the quadratic equation 6x² − 1x − 2 = 0 are:",
+   "options": [
+    "1/2, −2/3",
+    "−1/2, 2/3",
+    "−1/2, −2/3",
+    "1/2, 2/3"
+   ],
+   "answer_index": 1,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are −1/2, 2/3; check: sum = 1/6 = −b/a, product = −1/3 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_2a89308244c0",
+   "question": "The nature of the roots of 9x² − 12x + 4 = 0 is:",
+   "options": [
+    "Two distinct real roots",
+    "Exactly one root that is not real",
+    "No real roots",
+    "Two equal real roots"
+   ],
+   "answer_index": 3,
+   "explanation": "Discriminant D = b² − 4ac = (−12)² − 4(9)(4) = 0. D = 0 gives two equal real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3f5be92e938b",
+   "question": "The nature of the roots of 2x² − 3x + 5 = 0 is:",
+   "options": [
+    "Two equal real roots",
+    "No real roots",
+    "Two distinct real roots",
+    "Exactly one root that is not real"
+   ],
+   "answer_index": 1,
+   "explanation": "Discriminant D = b² − 4ac = (−3)² − 4(2)(5) = −31. D < 0 gives no real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_6b9878b2eb89",
+   "question": "The nature of the roots of 2x² − 6x + 3 = 0 is:",
+   "options": [
+    "Two distinct real roots",
+    "No real roots",
+    "Two equal real roots",
+    "Exactly one root that is not real"
+   ],
+   "answer_index": 0,
+   "explanation": "Discriminant D = b² − 4ac = (−6)² − 4(2)(3) = 12. D > 0 gives two distinct real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_796bd0ebfb5e",
+   "question": "The roots of the quadratic equation x² − 3x − 10 = 0 are:",
+   "options": [
+    "2, 5",
+    "−2, 5",
+    "−2, −5",
+    "2, −5"
+   ],
+   "answer_index": 1,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are −2, 5; check: sum = 3 = −b/a, product = −10 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_806dcc400264",
+   "question": "The nature of the roots of 3x² − 4x = 0 is:",
+   "options": [
+    "Two distinct real roots",
+    "Two equal real roots",
+    "Exactly one root that is not real",
+    "No real roots"
+   ],
+   "answer_index": 0,
+   "explanation": "Discriminant D = b² − 4ac = (−4)² − 4(3)(0) = 16. D > 0 gives two distinct real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_820e363f28b4",
+   "question": "The roots of the quadratic equation x² − 49 = 0 are:",
+   "options": [
+    "−8, 8",
+    "7 only",
+    "−7, 7",
+    "−14, 14"
+   ],
+   "answer_index": 2,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are −7, 7; check: sum = 0 = −b/a, product = −49 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_878f14e89e75",
+   "question": "The nature of the roots of 4x² + 12x + 9 = 0 is:",
+   "options": [
+    "Two distinct real roots",
+    "No real roots",
+    "Exactly one root that is not real",
+    "Two equal real roots"
+   ],
+   "answer_index": 3,
+   "explanation": "Discriminant D = b² − 4ac = (12)² − 4(4)(9) = 0. D = 0 gives two equal real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_87fa0cc123c6",
+   "question": "The discriminant of 3x² − 2x + 1/3 = 0 is:",
+   "options": [
+    "D = −4",
+    "D = 8",
+    "D = 4",
+    "D = 0"
+   ],
+   "answer_index": 3,
+   "explanation": "D = (−2)² − 4(3)(1/3) = 4 − 4 = 0, so the roots are equal (both 1/3).",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_885588ae46c8",
+   "question": "The roots of the quadratic equation x² + 5x + 6 = 0 are:",
+   "options": [
+    "3, −2",
+    "−3, 2",
+    "−3, −2",
+    "3, 2"
+   ],
+   "answer_index": 2,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are −3, −2; check: sum = −5 = −b/a, product = 6 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c2a8adc77bd0",
+   "question": "The roots of the quadratic equation 2x² + 1x − 6 = 0 are:",
+   "options": [
+    "2, −3/2",
+    "−2, 3/2",
+    "−2, −3/2",
+    "2, 3/2"
+   ],
+   "answer_index": 1,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are −2, 3/2; check: sum = −1/2 = −b/a, product = −3 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c793887b687e",
+   "question": "The nature of the roots of x² − 4x + 4 = 0 is:",
+   "options": [
+    "Exactly one root that is not real",
+    "Two distinct real roots",
+    "Two equal real roots",
+    "No real roots"
+   ],
+   "answer_index": 2,
+   "explanation": "Discriminant D = b² − 4ac = (−4)² − 4(1)(4) = 0. D = 0 gives two equal real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d33e8ca8c215",
+   "question": "The roots of the quadratic equation x² − 11x + 28 = 0 are:",
+   "options": [
+    "−4, −7",
+    "−4, 7",
+    "4, 7",
+    "4, −7"
+   ],
+   "answer_index": 2,
+   "explanation": "Factorise by splitting the middle term (or use the quadratic formula). The roots are 4, 7; check: sum = 11 = −b/a, product = 28 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_db04906bafca",
+   "question": "The nature of the roots of x² + 1x + 1 = 0 is:",
+   "options": [
+    "No real roots",
+    "Two distinct real roots",
+    "Exactly one root that is not real",
+    "Two equal real roots"
+   ],
+   "answer_index": 0,
+   "explanation": "Discriminant D = b² − 4ac = (1)² − 4(1)(1) = −3. D < 0 gives no real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_db6ac33e06a1",
+   "question": "The nature of the roots of 3x² + 2x − 1 = 0 is:",
+   "options": [
+    "Exactly one root that is not real",
+    "Two distinct real roots",
+    "No real roots",
+    "Two equal real roots"
+   ],
+   "answer_index": 1,
+   "explanation": "Discriminant D = b² − 4ac = (2)² − 4(3)(−1) = 16. D > 0 gives two distinct real roots.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_2351585dbb51",
+   "question": "The product of two consecutive positive integers is 306. The smaller integer is:",
+   "options": [
+    "18",
+    "16",
+    "15",
+    "17"
+   ],
+   "answer_index": 3,
+   "explanation": "x(x + 1) = 306 gives x² + x − 306 = 0 = (x + 18)(x − 17). Positive root x = 17.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_351d38fe653a",
+   "question": "The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, the base is:",
+   "options": [
+    "7 cm",
+    "12 cm",
+    "5 cm",
+    "13 cm"
+   ],
+   "answer_index": 1,
+   "explanation": "x² + (x − 7)² = 169 gives x² − 7x − 60 = 0 = (x − 12)(x + 5). Base = 12 cm, altitude = 5 cm.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_835351c5f323",
+   "question": "A rectangular park has perimeter 80 m and area 400 m². Its length is:",
+   "options": [
+    "40 m",
+    "20 m",
+    "16 m",
+    "10 m"
+   ],
+   "answer_index": 1,
+   "explanation": "l + b = 40 and lb = 400, so l² − 40l + 400 = 0 = (l − 20)². l = 20 m, so the park is a square.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_931009be9b64",
+   "question": "Find k so that kx(x − 2) + 6 = 0 has two equal roots.",
+   "options": [
+    "3",
+    "12",
+    "6",
+    "0"
+   ],
+   "answer_index": 2,
+   "explanation": "kx² − 2kx + 6 = 0. D = 4k² − 24k = 0, so k = 0 or 6. k = 0 does not give a quadratic, so k = 6.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_f64339ba11e1",
+   "question": "For what positive value of k does 2x² + kx + 3 = 0 have two equal roots?",
+   "options": [
+    "k = 24",
+    "k = 6",
+    "k = √6",
+    "k = 2√6"
+   ],
+   "answer_index": 3,
+   "explanation": "Equal roots need D = k² − 4(2)(3) = 0, so k² = 24 and k = 2√6 (taking the positive value).",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

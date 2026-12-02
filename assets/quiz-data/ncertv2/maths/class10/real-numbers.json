@@ -1,0 +1,432 @@
+{
+ "title": "Class 10 Maths Chapter 1: Real Numbers",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Real Numbers",
+ "chapter": 1,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch01-real-numbers",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1a5715144ed0",
+   "question": "The prime factorisation of 3825 is:",
+   "options": [
+    "3^2 × 5^2 × 17",
+    "3^2 × 5^2 × 19",
+    "3^3 × 5^2 × 17",
+    "3 × 5 × 17"
+   ],
+   "answer_index": 0,
+   "explanation": "Dividing repeatedly by primes gives 3825 = 3^2 × 5^2 × 17.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_2fefa4fb4496",
+   "question": "The prime factorisation of 140 is:",
+   "options": [
+    "2^3 × 5 × 7",
+    "2^2 × 5 × 7",
+    "2^2 × 5 × 11",
+    "2 × 5 × 7"
+   ],
+   "answer_index": 1,
+   "explanation": "Dividing repeatedly by primes gives 140 = 2^2 × 5 × 7.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5b33491b6a8e",
+   "question": "Which of these numbers is irrational?",
+   "options": [
+    "√16",
+    "√15",
+    "22/7",
+    "0.25"
+   ],
+   "answer_index": 1,
+   "explanation": "√15 cannot be written as p/q with integers p, q and q ≠ 0. √16 = 4, 0.25 = 1/4 and 22/7 are rational.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_a9deba070477",
+   "question": "The prime factorisation of 7429 is:",
+   "options": [
+    "17 × 19 × 23",
+    "17^2 × 19 × 23",
+    "17^2 × 19^2 × 23^2",
+    "17 × 19 × 29"
+   ],
+   "answer_index": 0,
+   "explanation": "Dividing repeatedly by primes gives 7429 = 17 × 19 × 23.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_aa1d1ff12fde",
+   "question": "The Fundamental Theorem of Arithmetic states that every composite number can be expressed as a product of primes:",
+   "options": [
+    "Only if it is less than 1000",
+    "Uniquely, apart from the order of the factors",
+    "In exactly two different ways",
+    "Only if it is even"
+   ],
+   "answer_index": 1,
+   "explanation": "The prime factorisation of a composite number is unique except for the order in which the primes appear.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_dbab9b61e6ea",
+   "question": "The prime factorisation of 156 is:",
+   "options": [
+    "2 × 3 × 13",
+    "2^3 × 3 × 13",
+    "2^2 × 3 × 13",
+    "2^2 × 3 × 17"
+   ],
+   "answer_index": 2,
+   "explanation": "Dividing repeatedly by primes gives 156 = 2^2 × 3 × 13.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_e8fba5b1e597",
+   "question": "The prime factorisation of 5005 is:",
+   "options": [
+    "5 × 7 × 11 × 13",
+    "5 × 7 × 11 × 17",
+    "5^2 × 7^2 × 11^2 × 13^2",
+    "5^2 × 7 × 11 × 13"
+   ],
+   "answer_index": 0,
+   "explanation": "Dividing repeatedly by primes gives 5005 = 5 × 7 × 11 × 13.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_05c9b4a41f3b",
+   "question": "The LCM of 6, 72 and 120 is:",
+   "options": [
+    "360",
+    "51840",
+    "720",
+    "180"
+   ],
+   "answer_index": 0,
+   "explanation": "Multiply the highest power of every prime that appears in 6, 72 and 120: LCM = 360.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_309447eaf9a8",
+   "question": "The LCM of 156 and 208 is:",
+   "options": [
+    "1248",
+    "32448",
+    "312",
+    "624"
+   ],
+   "answer_index": 3,
+   "explanation": "Take the greatest power of each prime factor. LCM(156, 208) = 624. Check: HCF × LCM = 52 × 624 = 32448 = 156 × 208.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3202c83de853",
+   "question": "The HCF of two numbers is 27 and their LCM is 162. If one of the numbers is 54, what is the other number?",
+   "options": [
+    "81",
+    "36",
+    "27",
+    "18"
+   ],
+   "answer_index": 0,
+   "explanation": "We know that for any two positive integers 'a' and 'b', HCF(a, b) × LCM(a, b) = a × b.\nGiven HCF = 27, LCM = 162, and one number (a) = 54.\nLet the other number be 'b'.\nSo, 27 × 162 = 54 × b\nb = (27 × 162) / 54\nb = (27 × 162) / (2 × 27)\nb = 162 / 2\nb = 81.\nThus, the other number is 81.",
+   "difficulty": "medium",
+   "qa": "explanation_consistent"
+  },
+  {
+   "id": "ncq_362bd7ca1ccd",
+   "question": "If p is a prime and p divides a², then:",
+   "options": [
+    "a divides p",
+    "p² divides a always for all p and a",
+    "p divides a only if a is even",
+    "p divides a"
+   ],
+   "answer_index": 3,
+   "explanation": "This result from the Fundamental Theorem of Arithmetic is used to prove that √p is irrational.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_5c8ca74f19d4",
+   "question": "Using prime factorisation, the HCF of 96 and 404 is:",
+   "options": [
+    "8",
+    "4",
+    "2",
+    "12"
+   ],
+   "answer_index": 1,
+   "explanation": "HCF is the product of the smallest power of each common prime factor. HCF(96, 404) = 4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_61a579ffded9",
+   "question": "Using prime factorisation, the HCF of 26 and 91 is:",
+   "options": [
+    "26",
+    "39",
+    "13",
+    "1"
+   ],
+   "answer_index": 2,
+   "explanation": "HCF is the product of the smallest power of each common prime factor. HCF(26, 91) = 13.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_673f564fbae8",
+   "question": "The LCM of 84 and 120 is:",
+   "options": [
+    "1680",
+    "420",
+    "10080",
+    "840"
+   ],
+   "answer_index": 3,
+   "explanation": "Take the greatest power of each prime factor. LCM(84, 120) = 840. Check: HCF × LCM = 12 × 840 = 10080 = 84 × 120.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_77a7f15914c9",
+   "question": "The LCM of 72 and 108 is:",
+   "options": [
+    "432",
+    "108",
+    "7776",
+    "216"
+   ],
+   "answer_index": 3,
+   "explanation": "Take the greatest power of each prime factor. LCM(72, 108) = 216. Check: HCF × LCM = 36 × 216 = 7776 = 72 × 108.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_810eb4a2b476",
+   "question": "The LCM of 144 and 180 is:",
+   "options": [
+    "360",
+    "1440",
+    "25920",
+    "720"
+   ],
+   "answer_index": 3,
+   "explanation": "Take the greatest power of each prime factor. LCM(144, 180) = 720. Check: HCF × LCM = 36 × 720 = 25920 = 144 × 180.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_851be6c441e4",
+   "question": "Can 6ⁿ end with the digit 0 for any natural number n?",
+   "options": [
+    "No, because 6ⁿ has no factor 5",
+    "Yes, when n = 5",
+    "Yes, for every n ≥ 10",
+    "Yes, when n is even"
+   ],
+   "answer_index": 0,
+   "explanation": "A number ends in 0 only if it has both 2 and 5 as prime factors. 6ⁿ = 2ⁿ × 3ⁿ has no 5.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_854c98a7b779",
+   "question": "The LCM of 12, 15 and 21 is:",
+   "options": [
+    "840",
+    "420",
+    "3780",
+    "210"
+   ],
+   "answer_index": 1,
+   "explanation": "Multiply the highest power of every prime that appears in 12, 15 and 21: LCM = 420.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_8cf8a205a269",
+   "question": "Using prime factorisation, the HCF of 510 and 92 is:",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "1"
+   ],
+   "answer_index": 2,
+   "explanation": "HCF is the product of the smallest power of each common prime factor. HCF(510, 92) = 2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b43dc290e069",
+   "question": "The LCM of 8, 9 and 25 is:",
+   "options": [
+    "5400",
+    "1800",
+    "900",
+    "3600"
+   ],
+   "answer_index": 1,
+   "explanation": "Multiply the highest power of every prime that appears in 8, 9 and 25: LCM = 1800.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cec537026ec2",
+   "question": "Using prime factorisation, the HCF of 336 and 54 is:",
+   "options": [
+    "18",
+    "6",
+    "12",
+    "3"
+   ],
+   "answer_index": 1,
+   "explanation": "HCF is the product of the smallest power of each common prime factor. HCF(336, 54) = 6.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d9bee84ff1cd",
+   "question": "The HCF of two numbers is 23 and their LCM is 1449. If one of the numbers is 161, find the other number.",
+   "options": [
+    "207",
+    "217",
+    "227",
+    "237"
+   ],
+   "answer_index": 0,
+   "explanation": "We know that for any two positive integers 'a' and 'b', HCF(a, b) × LCM(a, b) = a × b.\nGiven: HCF = 23, LCM = 1449, one number (a) = 161.\nLet the other number be 'b'.\nSo, 23 × 1449 = 161 × b\nb = (23 × 1449) / 161\nb = (23 × 1449) / (7 × 23)\nb = 1449 / 7\nb = 207.\nThus, the other number is 207.",
+   "difficulty": "medium",
+   "qa": "explanation_consistent"
+  },
+  {
+   "id": "ncq_db75be9ef972",
+   "question": "The LCM of 17, 23 and 29 is:",
+   "options": [
+    "22678",
+    "34017",
+    "11339",
+    "11340"
+   ],
+   "answer_index": 2,
+   "explanation": "Multiply the highest power of every prime that appears in 17, 23 and 29: LCM = 11339.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_e3535c337bd5",
+   "question": "If the HCF of 65 and 117 is expressible in the form 65m - 117, then the value of m is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer_index": 1,
+   "explanation": "First, we find the HCF of 65 and 117 using the Euclidean Algorithm:\n117 = 65 × 1 + 52\n65 = 52 × 1 + 13\n52 = 13 × 4 + 0\nThe HCF of 65 and 117 is 13.\nGiven that the HCF is expressible in the form 65m - 117.\nSo, 65m - 117 = 13\n65m = 13 + 117\n65m = 130\nm = 130 / 65\nm = 2\nThus, the value of m is 2.",
+   "difficulty": "medium",
+   "qa": "explanation_consistent"
+  },
+  {
+   "id": "ncq_f999fa24dd7d",
+   "question": "Which of these is irrational?",
+   "options": [
+    "2/3",
+    "0.125",
+    "√49",
+    "3 + 2√5"
+   ],
+   "answer_index": 3,
+   "explanation": "If 3 + 2√5 were rational, then √5 = (that number − 3)/2 would be rational, a contradiction. The others are rational.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_2ac1fb6440bc",
+   "question": "What is the largest number that divides 70 and 125, leaving remainders 5 and 8 respectively?",
+   "options": [
+    "39",
+    "65",
+    "5",
+    "13"
+   ],
+   "answer_index": 3,
+   "explanation": "The number divides 70 − 5 = 65 and 125 − 8 = 117 exactly. HCF(65, 117) = 13.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3a9fe88695fa",
+   "question": "The HCF of 117 and 221 is 13. Their LCM is:",
+   "options": [
+    "1989",
+    "663",
+    "3978",
+    "25857"
+   ],
+   "answer_index": 0,
+   "explanation": "For two numbers, HCF × LCM = product of the numbers. LCM = (117 × 221) ÷ 13 = 1989.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_7b8e177c7c24",
+   "question": "Two bells ring at intervals of 18 minutes and 12 minutes. If they ring together at 9:00 a.m., after how many minutes will they next ring together?",
+   "options": [
+    "36",
+    "72",
+    "30",
+    "18"
+   ],
+   "answer_index": 0,
+   "explanation": "The required time is LCM(18, 12) = 36 minutes.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d9d17ac5f231",
+   "question": "The HCF of 306 and 657 is 9. Their LCM is:",
+   "options": [
+    "7446",
+    "201042",
+    "22338",
+    "44676"
+   ],
+   "answer_index": 2,
+   "explanation": "For two numbers, HCF × LCM = product of the numbers. LCM = (306 × 657) ÷ 9 = 22338.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_df16eafdce5f",
+   "question": "The HCF of 162 and 189 is 27. Their LCM is:",
+   "options": [
+    "2268",
+    "1134",
+    "378",
+    "30618"
+   ],
+   "answer_index": 1,
+   "explanation": "For two numbers, HCF × LCM = product of the numbers. LCM = (162 × 189) ÷ 27 = 1134.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

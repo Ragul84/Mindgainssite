@@ -1,0 +1,432 @@
+{
+ "title": "Class 10 Maths Chapter 2: Polynomials",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Polynomials",
+ "chapter": 2,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch02-polynomials",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1c83531f66dd",
+   "question": "The degree of the polynomial 4x³ − 2x + 7 is:",
+   "options": [
+    "1",
+    "4",
+    "7",
+    "3"
+   ],
+   "answer_index": 3,
+   "explanation": "The degree is the highest power of x with a non-zero coefficient.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_49a3dbb67e21",
+   "question": "Which polynomial has zeroes -1 and -6?",
+   "options": [
+    "x² − 6x − 7",
+    "x² + 7x + 6",
+    "x² − 7x + 6",
+    "x² + 7x − 6"
+   ],
+   "answer_index": 1,
+   "explanation": "A quadratic with zeroes α, β is x² − (α + β)x + αβ = x² − (-7)x + (6).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5b5b49ec83c6",
+   "question": "Which polynomial has zeroes 2 and 5?",
+   "options": [
+    "x² − 7x − 10",
+    "x² + 7x + 10",
+    "x² − 7x + 10",
+    "x² − 10x + 7"
+   ],
+   "answer_index": 2,
+   "explanation": "A quadratic with zeroes α, β is x² − (α + β)x + αβ = x² − (7)x + (10).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_6159585e8b61",
+   "question": "Which polynomial has zeroes -3 and 4?",
+   "options": [
+    "x² + 12x + 1",
+    "x² + 1x − 12",
+    "x² − 1x + 12",
+    "x² − 1x − 12"
+   ],
+   "answer_index": 3,
+   "explanation": "A quadratic with zeroes α, β is x² − (α + β)x + αβ = x² − (1)x + (-12).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a75c6386e66d",
+   "question": "The graph of y = p(x) cuts the x-axis at 3 points. The number of zeroes of p(x) is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Cannot have any zero"
+   ],
+   "answer_index": 2,
+   "explanation": "Zeroes of p(x) are the x-coordinates where its graph meets the x-axis.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_af4a70bd1887",
+   "question": "Which polynomial has zeroes 7 and -2?",
+   "options": [
+    "x² + 5x − 14",
+    "x² − 5x + 14",
+    "x² − 5x − 14",
+    "x² + 14x + 5"
+   ],
+   "answer_index": 2,
+   "explanation": "A quadratic with zeroes α, β is x² − (α + β)x + αβ = x² − (5)x + (-14).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b6d7f656e81a",
+   "question": "The maximum number of zeroes a quadratic polynomial can have is:",
+   "options": [
+    "Infinitely many",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer_index": 3,
+   "explanation": "A polynomial of degree n has at most n zeroes, so a quadratic has at most 2.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_16b3f5f21f32",
+   "question": "The sum of the zeroes of the polynomial 3x² + 5x − 2 is:",
+   "options": [
+    "1/3",
+    "−2/3",
+    "5/3",
+    "−5/3"
+   ],
+   "answer_index": 3,
+   "explanation": "For ax² + bx + c, sum of zeroes = −b/a = −5/3.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1a1c0336859f",
+   "question": "The product of the zeroes of 6x² − 7x − 3 is:",
+   "options": [
+    "3/2",
+    "−1/2",
+    "7/6",
+    "1/2"
+   ],
+   "answer_index": 1,
+   "explanation": "Product of zeroes = c/a = −1/2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3883409fca96",
+   "question": "The zeroes of x² − 1x − 6 are:",
+   "options": [
+    "−2 and −3",
+    "2 and 3",
+    "2 and −3",
+    "−2 and 3"
+   ],
+   "answer_index": 3,
+   "explanation": "Factorise and set each factor to zero: the zeroes are −2 and 3. Check: sum = 1 = −b/a and product = −6 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_3b6b789c7d9f",
+   "question": "The zeroes of 2x² + 1x − 6 are:",
+   "options": [
+    "2 and −3/2",
+    "−2 and −3/2",
+    "2 and 3/2",
+    "−2 and 3/2"
+   ],
+   "answer_index": 3,
+   "explanation": "Factorise and set each factor to zero: the zeroes are −2 and 3/2. Check: sum = −1/2 = −b/a and product = −3 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_6154daf3de76",
+   "question": "A quadratic polynomial whose zeroes have sum −3 and product 2 is:",
+   "options": [
+    "x² − 2x + 3",
+    "x² + 2x − 3",
+    "x² + 3x + 2",
+    "x² − 3x + 2"
+   ],
+   "answer_index": 2,
+   "explanation": "x² − (sum)x + product = x² − (−3)x + 2 = x² + 3x + 2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_61557e59b82f",
+   "question": "The zeroes of x² − 7x + 12 are:",
+   "options": [
+    "−3 and 4",
+    "3 and −4",
+    "−3 and −4",
+    "3 and 4"
+   ],
+   "answer_index": 3,
+   "explanation": "Factorise and set each factor to zero: the zeroes are 3 and 4. Check: sum = 7 = −b/a and product = 12 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_648768d2a7ec",
+   "question": "The zeroes of x² + 2x − 15 are:",
+   "options": [
+    "5 and −3",
+    "−5 and −3",
+    "−5 and 3",
+    "5 and 3"
+   ],
+   "answer_index": 2,
+   "explanation": "Factorise and set each factor to zero: the zeroes are −5 and 3. Check: sum = −2 = −b/a and product = −15 = c/a.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_73d65924c372",
+   "question": "If α and β are the zeroes of x² − 5x + 4, then 1/α + 1/β equals:",
+   "options": [
+    "5",
+    "1/4",
+    "4/5",
+    "5/4"
+   ],
+   "answer_index": 3,
+   "explanation": "1/α + 1/β = (α + β)/αβ = 5/4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_91d35121b971",
+   "question": "The product of the zeroes of x² + 6x + 8 is:",
+   "options": [
+    "Product = −6",
+    "Product = 8",
+    "Product = −8",
+    "Product = 9"
+   ],
+   "answer_index": 1,
+   "explanation": "Product of zeroes = c/a = 8.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a031f7bfa753",
+   "question": "The product of the zeroes of 2x² − 3x − 5 is:",
+   "options": [
+    "3/2",
+    "5/2",
+    "−3/2",
+    "−5/2"
+   ],
+   "answer_index": 3,
+   "explanation": "Product of zeroes = c/a = −5/2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b97401907abf",
+   "question": "The sum of the zeroes of the polynomial x² − 2x − 8 is:",
+   "options": [
+    "Sum = −8",
+    "Sum = 3",
+    "Sum = −2",
+    "Sum = 2"
+   ],
+   "answer_index": 3,
+   "explanation": "For ax² + bx + c, sum of zeroes = −b/a = 2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c8972a0ef065",
+   "question": "The sum of the zeroes of the polynomial 4x² − 4x + 1 is:",
+   "options": [
+    "Sum = 2",
+    "Sum = −1",
+    "Sum = 1/4",
+    "Sum = 1"
+   ],
+   "answer_index": 3,
+   "explanation": "For ax² + bx + c, sum of zeroes = −b/a = 1.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d6350ab5ccf9",
+   "question": "The graph of a quadratic polynomial ax² + bx + c with a > 0 is a parabola that:",
+   "options": [
+    "Is a circle",
+    "Opens downwards",
+    "Opens upwards",
+    "Is a straight line"
+   ],
+   "answer_index": 2,
+   "explanation": "When a > 0 the parabola opens upwards; when a < 0 it opens downwards.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_d8cb0a90f9bf",
+   "question": "If α and β are the zeroes of the quadratic polynomial p(x) = x² - 5x + k such that α - β = 1, then the value of k is:",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "answer_index": 1,
+   "explanation": "For the quadratic polynomial p(x) = x² - 5x + k, we have a=1, b=-5, c=k.\nSum of zeroes: α + β = -b/a = -(-5)/1 = 5  (Equation 1)\nProduct of zeroes: αβ = c/a = k/1 = k  (Equation 2)\nWe are given α - β = 1 (Equation 3)\nAdding Equation 1 and Equation 3:\n(α + β) + (α - β) = 5 + 1\n2α = 6\nα = 3\nSubstitute α = 3 into Equation 1:\n3 + β = 5\nβ = 5 - 3\nβ = 2\nNow, substitute the values of α and β into Equation 2:\nk = αβ = 3 × 2 = 6.\nTherefore, the value of k is 6.",
+   "difficulty": "medium",
+   "qa": "explanation_consistent"
+  },
+  {
+   "id": "ncq_e66b75eeac7b",
+   "question": "The sum of the zeroes of the polynomial 2x² − 7x + 3 is:",
+   "options": [
+    "3/2",
+    "9/2",
+    "7/2",
+    "−7/2"
+   ],
+   "answer_index": 2,
+   "explanation": "For ax² + bx + c, sum of zeroes = −b/a = 7/2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_e9324f1d7fec",
+   "question": "The sum of the zeroes of the polynomial x² + 7x + 10 is:",
+   "options": [
+    "Sum = −7",
+    "Sum = 7",
+    "Sum = −6",
+    "Sum = 10"
+   ],
+   "answer_index": 0,
+   "explanation": "For ax² + bx + c, sum of zeroes = −b/a = −7.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_ec3a05015a1f",
+   "question": "The product of the zeroes of x² − 3x − 10 is:",
+   "options": [
+    "Product = 3",
+    "Product = −10",
+    "Product = −9",
+    "Product = 10"
+   ],
+   "answer_index": 1,
+   "explanation": "Product of zeroes = c/a = −10.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_eed004d02932",
+   "question": "The sum of the zeroes of the polynomial x² − 5x + 6 is:",
+   "options": [
+    "Sum = 6",
+    "Sum = −5",
+    "Sum = 7",
+    "Sum = 5"
+   ],
+   "answer_index": 3,
+   "explanation": "For ax² + bx + c, sum of zeroes = −b/a = 5.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_09ed55bb2e75",
+   "question": "For the cubic polynomial x³ − 6x² + 11x − 6, the product of its zeroes is:",
+   "options": [
+    "Product = 6",
+    "Product = −6",
+    "Product = 1",
+    "Product = 11"
+   ],
+   "answer_index": 0,
+   "explanation": "Product of zeroes = −d/a = 6. Indeed the zeroes are 1, 2 and 3.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5c3b7cf4845a",
+   "question": "If the zeroes of x² + px + 12 are in the ratio 1 : 3 and both are positive, p equals:",
+   "options": [
+    "p = −6",
+    "p = 8",
+    "p = −8",
+    "p = 6"
+   ],
+   "answer_index": 2,
+   "explanation": "Let the zeroes be a and 3a. Product 3a² = 12 gives a = 2, so zeroes are 2 and 6. Sum = 8 = −p, so p = −8.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_72170b9202dc",
+   "question": "If one zero of x² − 6x + k is 2, the value of k is:",
+   "options": [
+    "k = 8",
+    "k = 4",
+    "k = −8",
+    "k = 12"
+   ],
+   "answer_index": 0,
+   "explanation": "Put x = 2: 4 − 12 + k = 0, so k = 8. The other zero is 4 (sum = 6).",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a2f9410070ea",
+   "question": "For the cubic polynomial 2x³ − 5x² − 14x + 8, the sum of its zeroes is:",
+   "options": [
+    "Sum = −5/2",
+    "Sum = 5/2",
+    "Sum = 4",
+    "Sum = −7"
+   ],
+   "answer_index": 1,
+   "explanation": "For ax³ + bx² + cx + d, sum of zeroes = −b/a = 5/2.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d47dff5e8ecb",
+   "question": "If α and β are the zeroes of x² − 7x + 10, then α² + β² equals:",
+   "options": [
+    "29",
+    "39",
+    "20",
+    "49"
+   ],
+   "answer_index": 0,
+   "explanation": "α² + β² = (α + β)² − 2αβ = 49 − 20 = 29.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

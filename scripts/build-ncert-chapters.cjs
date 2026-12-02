@@ -1,0 +1,136 @@
+// Builds the NCERT Class 10 chapter practice pages (pilot, Dec 2026):
+//   /ncert/science/class10/<slug>/  and  /ncert/maths/class10/<slug>/
+// and adds a chapter list (between MG_NCERT_CHAPTERS markers) to the two Class 10 hub pages without touching anything else on them.
+// Questions: assets/quiz-data/ncertv2/<subject>/class10/<slug>.json (MindGains practice set, not PYQ). Chapter copy: scripts/data/ncert-class10-chapters.json.
+// Look: the PYQ v3 design (CSS, JS, hero, sections, focus-mode question cards) is taken from scripts/build-pyq.cjs so the two stay in sync.
+// After running: node scripts/hide-app-links.cjs && node scripts/apply-polish.cjs
+const fs = require('fs'), path = require('path');
+const ROOT = path.join(__dirname, '..');
+const MGX = require('../assets/mg-explain.js');
+const { exampleReady } = require('../worker/practice-eligibility.cjs');
+
+// --- shared PYQ design: evaluate the template/helper part of build-pyq.cjs (no data, no writes) ---
+const src = fs.readFileSync(path.join(__dirname, 'build-pyq.cjs'), 'utf8');
+const cut = (a, b) => { const i = src.indexOf(a), j = src.indexOf(b, i); if (i < 0 || j < 0) throw new Error('build-pyq.cjs changed: cannot find ' + a); return src.slice(i, j); };
+const shared = cut('const tpl =', 'const L = ') + cut('const CSS = `', '// meta strings') + cut('// meta strings', 'const okSet');
+const D = new Function('require', 'fs', 'path', 'ROOT', `${shared}; return { page, hero, btn, sec, I, esc, SITE };`)(require, fs, path, ROOT);
+const { hero, btn, sec, I, esc, SITE } = D;
+
+const META = require('./data/ncert-class10-chapters.json');
+const SUBJ = { science: { name: 'Science', hub: '/ncert/science/class10/', up: '/ncert/science/' }, maths: { name: 'Maths', hub: '/ncert/maths/class10/', up: '/ncert/maths/' } };
+const L = 'ABCD';
+const SHOW = 10; // representative questions on the page (DESIGN.md: 5-10); the full chapter set is in the shuffled round
+const bankPath = (s, slug) => `/assets/quiz-data/ncertv2/${s}/class10/${slug}.json`;
+const bank = (s, slug) => JSON.parse(fs.readFileSync(path.join(ROOT, bankPath(s, slug)), 'utf8'));
+const hubHtml = (s) => fs.readFileSync(path.join(ROOT, SUBJ[s].hub, 'index.html'), 'utf8');
+const QS_TAG = (hubHtml('science').match(/<script src="\/assets\/quiz-search\.js[^"]*" defer><\/script>/) || ['<script src="/assets/quiz-search.js" defer></script>'])[0];
+
+const EXTRA_CSS = `<style>
+/* NCERT chapter pages: reuse PYQ v3; only the bits it does not have */
+.py .prose{max-width:66ch;color:var(--ink);font:400 16.5px/1.75 Inter,sans-serif}
+.py .facts{display:grid;gap:10px;max-width:70ch;margin:0;padding:0;list-style:none}
+.py .facts li{position:relative;padding:14px 18px 14px 44px;border:var(--edge);border-radius:14px;background:#fff;box-shadow:var(--raise);font:400 15.5px/1.6 Inter,sans-serif;color:var(--ink)}
+.py .facts li:before{content:"";position:absolute;left:18px;top:21px;width:10px;height:10px;border-radius:50%;background:linear-gradient(180deg,#1de0d4,var(--t));box-shadow:0 0 0 4px #e8f8f6}
+.py .pq .ex .ans{margin:0 0 12px;font:600 16px/1.5 Inter,sans-serif;color:var(--td)}
+.py .pq .ex .mg-x{margin:0}
+.py .pq .qt span.lv{color:var(--td)}
+.py .pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.py .pn a{display:block;padding:14px 18px;border:var(--edge);border-radius:14px;background:#fff;box-shadow:var(--raise);text-decoration:none;color:var(--ink)}
+.py .pn a small{display:block;color:var(--mu);font:500 12.5px/1.4 Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.py .pn a b{display:block;margin-top:4px;font:600 15.5px/1.4 Inter,sans-serif}.py .pn a:hover b{color:var(--td)}
+.py .pn a.nx{text-align:right;grid-column:2}
+.py .round{margin:56px 0 0}
+body.inner-v2 .py .quiz-player{margin:24px 0 0}
+@media(max-width:600px){.py .pn{grid-template-columns:1fr}.py .pn a.nx{grid-column:auto;text-align:left}}
+</style>`;
+
+function qcard(q, i, lvl) {
+  const ok = q.answer_index;
+  return `<article class="pq mg-seo-question" id="q-${i}"><div class="qt" aria-hidden="true"><span class="tp">${esc(lvl)}</span><span class="yt">Practice question</span></div>` +
+    `<h3><span><span class="qn">${i}.</span> ${esc(q.question)}</span></h3>` +
+    `<div class="o">${q.options.map((o, k) => `<button type="button"${k === ok ? ' data-c="1"' : ''}><b>${L[k]}</b><span>${esc(o)}</span></button>`).join('')}</div>` +
+    `<div class="ex" role="status"><p class="ans">Answer: ${L[ok]}. ${esc(q.options[ok])}</p>${q.explanation ? MGX.html(q.explanation) : ''}</div></article>`;
+}
+// a spread of difficulty for the on-page sample: easy first, then medium, then hard
+function sample(qs) {
+  const by = (d) => qs.filter((q) => q.difficulty === d);
+  const e = by('easy'), m = by('medium'), h = by('hard');
+  const pick = [...e.slice(0, 3), ...m.slice(0, 4), ...h.slice(0, 3)];
+  for (const q of qs) { if (pick.length >= SHOW) break; if (!pick.includes(q)) pick.push(q); }
+  const order = { easy: 0, medium: 1, hard: 2 };
+  return pick.slice(0, SHOW).sort((a, b) => order[a.difficulty] - order[b.difficulty]);
+}
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+function chapterPage(s, c, i, list) {
+  const S = SUBJ[s], url = `${S.hub}${c.slug}/`, b = bank(s, c.slug), all = b.questions.filter(exampleReady), shown = sample(all);
+  const n = all.length, lv = { easy: 0, medium: 0, hard: 0 }; all.forEach((q) => lv[q.difficulty]++);
+  const title = `${c.title} Class 10 MCQs with Answers (Chapter ${c.n}) | NCERT ${S.name} | MindGains`;
+  const desc = `Practise ${n} Class 10 ${S.name} Chapter ${c.n} ${c.title} MCQs with answers and short explanations, based on the latest NCERT syllabus. Free, one question at a time.`;
+  const crumbs = [['Home', '/'], ['NCERT', '/ncert/'], [S.name, S.up], ['Class 10', S.hub], [`Ch ${c.n}: ${c.title}`, url]];
+  const prev = list[i - 1], next = list[i + 1];
+  const ld = [{
+    '@context': 'https://schema.org', '@type': ['LearningResource', 'Quiz'], name: `${c.title}: Class 10 ${S.name} MCQs`, url: SITE + url,
+    description: desc, inLanguage: 'en-IN', educationalLevel: 'Class 10', learningResourceType: 'Practice questions', isAccessibleForFree: true,
+    teaches: `NCERT Class 10 ${S.name} Chapter ${c.n}: ${c.title}`, about: { '@type': 'Thing', name: c.title },
+    isPartOf: { '@type': 'CollectionPage', name: `Class 10 ${S.name} MCQs`, url: SITE + S.hub },
+    provider: { '@type': 'Organization', name: 'MindGains', url: SITE }, numberOfItems: n,
+    hasPart: shown.map((q) => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: q.options[q.answer_index] } })),
+  }];
+  const cta = btn('#q-1', 'Start practising') + btn('#round', 'Shuffled 20-question round', 'layers', 's');
+  const body =
+    hero(`NCERT Class 10 ${S.name} · Chapter ${c.n}`, `${c.title}: Class 10 MCQs`,
+      `Practise ${esc(c.title)} one question at a time. Tap an option to check it, then read why the answer is right.`,
+      [`${n} practice questions`, `${lv.easy} easy · ${lv.medium} medium · ${lv.hard} hard`, 'Latest NCERT syllabus'], cta, s === 'science' ? 'atom' : 'chart') +
+    sec('about', 'book', 'About this chapter', `<p class="prose">${esc(c.summary)}</p>`) +
+    sec('points', 'check', 'Key points to remember', `<ul class="facts">${c.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`) +
+    sec('practice', 'target', `${c.title} MCQs with answers`,
+      `<div class="pwrap"><aside class="pbar" aria-label="Your progress"><div class="row"><span class="cnt" data-cnt aria-live="polite">0/${shown.length} answered · 0 correct</span><button type="button" class="rv" data-reveal aria-pressed="false">${I('eye')}<span>Show answers</span></button></div><div class="trk"><span class="pfill"></span></div></aside>` +
+      `<div class="qlist">${shown.map((q, k) => qcard(q, k + 1, cap(q.difficulty))).join('')}</div></div>`,
+      `${shown.length} of ${n} questions from this chapter. The shuffled round below draws from all ${n}.`) +
+    `<section class="sec round" id="round"><h2>Practise all ${n} in a shuffled round</h2><p class="sec-n">20 questions at a time, in a new order each attempt. Explanations appear after you answer.</p>` +
+    `<div class="cta">${`<button class="btn btn-p" type="button" data-start-quiz>${I('play')}<span>Start a 20-question round</span></button>`}</div>` +
+    `<section class="quiz-player" id="quiz-player" data-quiz-src="${bankPath(s, c.slug)}" hidden><div class="quiz-shell"><div class="quiz-status"><span data-progress>Question 1 / 20</span><span data-score>Score 0</span></div><div class="quiz-meter"><span data-meter></span></div><h2 data-question></h2><div class="quiz-options" data-options></div><div class="quiz-feedback" data-feedback hidden></div><div class="quiz-actions"><button type="button" data-next disabled>Next</button></div></div></section></section>` +
+    sec('chapters', 'layers', `Class 10 ${S.name} chapters`,
+      `<nav class="pn" aria-label="Previous and next chapter">${prev ? `<a href="${S.hub}${prev.slug}/"><small>Previous · Chapter ${prev.n}</small><b>${esc(prev.title)}</b></a>` : ''}${next ? `<a class="nx" href="${S.hub}${next.slug}/"><small>Next · Chapter ${next.n}</small><b>${esc(next.title)}</b></a>` : ''}</nav>` +
+      `<div class="yr big" style="margin-top:24px">${list.map((x) => `<a href="${S.hub}${x.slug}/"${x.slug === c.slug ? ' aria-current="page"' : ''}><span class="pi">${I('book')}</span><span class="tx"><b>${x.n}. ${esc(x.title)}</b><small>${x === c ? 'You are here' : 'Chapter MCQs'}</small></span>${I('arrow', 'go')}</a>`).join('')}</div>` +
+      `<p class="note"><a href="${S.hub}">All Class 10 ${S.name} MCQs</a> · <a href="${S.up}">NCERT ${S.name}</a></p>`) +
+    `<p class="note" id="src">These are practice questions written by MindGains for the current NCERT Class 10 ${S.name} syllabus. They are not previous year board questions. Spot a mistake? Write to <a href="mailto:contact@mindgains.ai">contact@mindgains.ai</a>.</p>`;
+  let html = D.page({ url, title, desc, crumbs, body, ld });
+  html = html.replace('</head>', `${EXTRA_CSS}\n</head>`).replace('</body>', `${QS_TAG}\n</body>`);
+  const f = path.join(ROOT, url, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html);
+  return { url, n };
+}
+
+// --- hub teaser: chapter list inserted right after the hub hero; nothing else on the hub changes ---
+const HUB_START = '<!-- MG_NCERT_CHAPTERS_START -->', HUB_END = '<!-- MG_NCERT_CHAPTERS_END -->';
+function hubBlock(s, rows) {
+  const S = SUBJ[s];
+  return `${HUB_START}<section class="mg-ch" aria-labelledby="mg-ch-title"><style>.mg-ch{margin:28px 0 8px}.mg-ch h2{margin:0 0 6px!important;font:600 clamp(22px,5vw,28px)/1.25 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.018em}.mg-ch>p{margin:0 0 18px;color:#5b6b7c;font:400 15px/1.6 Inter,sans-serif}.mg-ch ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:0;padding:0;list-style:none}.mg-ch li{display:flex}.mg-ch li a{flex:1;display:flex;align-items:center;gap:14px;min-height:60px;padding:13px 16px;border:1px solid rgba(15,23,42,.06);border-radius:14px;background:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 6px 14px -6px rgba(15,23,42,.12);color:#0d1b2a;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}.mg-ch li a:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06),0 10px 20px -8px rgba(15,23,42,.16),0 18px 32px -20px rgba(0,128,120,.2)}.mg-ch .n{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;background:#e8f8f6;color:#0a6f68;font:700 14px/1 Inter,sans-serif}.mg-ch .t{flex:1;min-width:0}.mg-ch .t b{display:block;font:600 15.5px/1.35 Inter,sans-serif}.mg-ch .t small{display:block;margin-top:2px;color:#5b6b7c;font:400 13.5px/1.4 Inter,sans-serif}</style>` +
+    `<h2 id="mg-ch-title">Chapter-wise Class 10 ${S.name} MCQs</h2><p>Practise one NCERT chapter at a time, with an explanation for every answer.</p>` +
+    `<ol>${rows.map((r) => `<li><a href="${S.hub}${r.c.slug}/"><span class="n">${r.c.n}</span><span class="t"><b>${esc(r.c.title)}</b><small>${r.n} practice questions</small></span></a></li>`).join('')}</ol></section>${HUB_END}`;
+}
+function addHub(s, rows) {
+  const f = path.join(ROOT, SUBJ[s].hub, 'index.html');
+  let html = fs.readFileSync(f, 'utf8');
+  const block = hubBlock(s, rows);
+  const a = html.indexOf(HUB_START), b = html.indexOf(HUB_END);
+  if (a >= 0 && b > a) html = html.slice(0, a) + block + html.slice(b + HUB_END.length);
+  else {
+    const at = html.indexOf('<!-- MG_STATIC_PREVIEW_START -->');
+    if (at < 0) throw new Error('hub anchor not found: ' + f);
+    html = html.slice(0, at) + block + html.slice(at);
+  }
+  fs.writeFileSync(f, html);
+}
+
+const urls = [];
+for (const s of Object.keys(SUBJ)) {
+  const list = META[s];
+  const rows = list.map((c, i) => ({ c, ...chapterPage(s, c, i, list) }));
+  addHub(s, rows);
+  urls.push(...rows.map((r) => r.url));
+  console.log(s, rows.map((r) => `${r.c.n}:${r.n}`).join(' '));
+}
+fs.writeFileSync(path.join(__dirname, 'data', 'ncert-class10-chapter-urls.json'), JSON.stringify(urls, null, 1) + '\n');
+console.log('pages', urls.length);

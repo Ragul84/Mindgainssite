@@ -1,0 +1,404 @@
+{
+ "title": "Class 10 Science Chapter 8: Heredity",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Heredity",
+ "chapter": 8,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch08-heredity",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_332f193448e1",
+   "question": "Human beings have how many pairs of chromosomes?",
+   "options": [
+    "46",
+    "22",
+    "44",
+    "23"
+   ],
+   "answer_index": 3,
+   "explanation": "Humans have 23 pairs (46 chromosomes): 22 pairs of autosomes and one pair of sex chromosomes.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b5915f1b8ee2",
+   "question": "The transmission of characters from parents to offspring is called:",
+   "options": [
+    "Heredity",
+    "Evolution",
+    "Mutation",
+    "Variation"
+   ],
+   "answer_index": 0,
+   "explanation": "Heredity ensures traits pass on reliably; small differences between offspring are variations.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_fb92aaca9fd8",
+   "question": "Mendel carried out his experiments on:",
+   "options": [
+    "Mice",
+    "Fruit flies",
+    "Garden pea plants",
+    "Maize"
+   ],
+   "answer_index": 2,
+   "explanation": "Mendel studied contrasting traits of garden peas, such as tall/short plants and round/wrinkled seeds.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1156cf30f782",
+   "question": "In Mendel's cross of pure tall and pure short pea plants, the F1 generation was:",
+   "options": [
+    "All tall",
+    "All short",
+    "Half tall and half short",
+    "Medium height"
+   ],
+   "answer_index": 0,
+   "explanation": "Tallness is dominant, so all F1 plants (Tt) were tall.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1a3bd7e68e93",
+   "question": "A trait that is expressed even when only one copy of its gene is present is called:",
+   "options": [
+    "Dominant",
+    "Recessive",
+    "Lethal",
+    "Acquired"
+   ],
+   "answer_index": 0,
+   "explanation": "A recessive trait shows only when both copies are recessive (tt).",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1ad9c9095689",
+   "question": "In the F2 generation of a monohybrid cross Tt × Tt, the genotypic ratio is:",
+   "options": [
+    "3 TT : 1 tt",
+    "2 TT : 1 Tt : 1 tt",
+    "1 TT : 1 tt",
+    "1 TT : 2 Tt : 1 tt"
+   ],
+   "answer_index": 3,
+   "explanation": "Each parent gives T or t with equal chance. Combinations give 1 TT : 2 Tt : 1 tt.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2233d54b6870",
+   "question": "Which of the following best defines 'Heredity'?",
+   "options": [
+    "The process of an organism adapting to its environment over time.",
+    "The transmission of traits and characteristics from parents to offspring.",
+    "The development of an individual from a single cell to a complex organism.",
+    "The study of how genes are expressed in different tissues."
+   ],
+   "answer_index": 1,
+   "explanation": "Heredity is defined as the process by which traits and characteristics are reliably passed down from one generation to the next, ensuring similarities in the fundamental design and features among individuals within a species.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_2db6e3b1c4b7",
+   "question": "When F1 tall pea plants (Tt) were self-pollinated, the ratio of tall to short plants in F2 was:",
+   "options": [
+    "9 : 3 : 3 : 1",
+    "1 : 1",
+    "1 : 2 : 1 by appearance",
+    "3 : 1"
+   ],
+   "answer_index": 3,
+   "explanation": "TT, Tt, Tt and tt appear in 1:2:1, but TT and Tt both look tall, giving 3 tall : 1 short.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_46d642b4d532",
+   "question": "A woman has the sex chromosomes:",
+   "options": [
+    "Chromosomes XY",
+    "Chromosomes XX",
+    "Chromosomes XO",
+    "Chromosomes YY"
+   ],
+   "answer_index": 1,
+   "explanation": "Females have a perfect pair of X chromosomes; males have one X and one shorter Y.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_568cf51159eb",
+   "question": "Which of these is NOT inherited?",
+   "options": [
+    "Eye colour",
+    "Blood group",
+    "Free or attached earlobes",
+    "A scar from a childhood injury"
+   ],
+   "answer_index": 3,
+   "explanation": "Changes acquired during an individual's lifetime, such as a scar, do not change germ-cell DNA, so they are not inherited.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_58e0e081ec29",
+   "question": "The sex of a child in humans is determined by:",
+   "options": [
+    "The diet of the mother",
+    "The sex chromosome inherited from the mother",
+    "The age of the mother",
+    "The sex chromosome inherited from the father"
+   ],
+   "answer_index": 3,
+   "explanation": "All eggs carry an X chromosome; a sperm carries X or Y. An X sperm gives a girl (XX) and a Y sperm gives a boy (XY).",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_6896a28f308d",
+   "question": "A gene is a section of:",
+   "options": [
+    "Cell membrane",
+    "Protein that carries a trait",
+    "Ribosome",
+    "DNA that carries information for a protein"
+   ],
+   "answer_index": 3,
+   "explanation": "Genes control traits by coding for proteins, such as an enzyme or a hormone.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_90d0af087ebf",
+   "question": "Which scientist is credited with the discovery of the principle of inheritance?",
+   "options": [
+    "Gregor Mendel",
+    "Charles Darwin",
+    "James Watson",
+    "Francis Crick"
+   ],
+   "answer_index": 0,
+   "explanation": "Gregor Mendel is credited with the discovery of the principle of inheritance, as he discovered the fundamental laws of inheritance.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_9541b2042259",
+   "question": "Mendel's experiments with pea plants demonstrated that the 'shortness' trait, though not expressed in the F1 generation, was still inherited. How did he conclude this?",
+   "options": [
+    "By observing that all F1 plants were short.",
+    "By crossing F1 tall plants with short plants and observing the F2 generation.",
+    "By self-pollinating F1 tall plants, which produced both tall and short plants in F2.",
+    "By analyzing the DNA of the F1 plants for the shortness gene."
+   ],
+   "answer_index": 2,
+   "explanation": "Mendel self-pollinated the F1 tall plants. When he observed the F2 generation, he found that approximately one-quarter of the plants were short. This indicated that the 'shortness' trait was present and inherited in the F1 generation, even though it was masked by the dominant 'tallness' trait.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_99eae48e5fc6",
+   "question": "Variations that arise during sexual reproduction are:",
+   "options": [
+    "Inherited and can be passed to the next generation",
+    "Present only in plants",
+    "Never passed on",
+    "Only due to the environment"
+   ],
+   "answer_index": 0,
+   "explanation": "Variations from new gene combinations are in the DNA, so they can be inherited.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a95fa6b5dd64",
+   "question": "In humans, the sex of a child is determined by:",
+   "options": [
+    "The mother's diet",
+    "Whether the father's sperm carries an X or a Y chromosome",
+    "The mother's egg, which can carry X or Y",
+    "The temperature at which the baby develops"
+   ],
+   "answer_index": 1,
+   "explanation": "All eggs carry X. A sperm carrying X gives a girl (XX); one carrying Y gives a boy (XY).",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b3674b5dcc2c",
+   "question": "Which statement accurately reflects whether sex determination relies solely on genetic factors across all species?",
+   "options": [
+    "Yes, sex is always determined by specific sex chromosomes (e.g., XX/XY).",
+    "No, some species like certain reptiles use environmental cues such as temperature.",
+    "Yes, all animals have fixed sex chromosomes that dictate gender.",
+    "No, only plants show environmental sex determination, not animals."
+   ],
+   "answer_index": 1,
+   "explanation": "Sex determination is not solely genetic across all species. While many species use genetic factors (like XX/XY chromosomes), others, such as certain reptiles, determine sex based on environmental factors like the temperature during egg incubation. Some animals, like snails, can even change sex.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_b5bf55f0da96",
+   "question": "In the context of heredity, what is the functional definition of a 'gene'?",
+   "options": [
+    "A complete chromosome containing all genetic information.",
+    "A specific section of DNA that codes for a particular protein.",
+    "Any segment of DNA that can be replicated.",
+    "The entire genetic makeup of an organism."
+   ],
+   "answer_index": 1,
+   "explanation": "A gene is functionally defined as a specific segment of DNA that carries the instructions or information necessary for the synthesis of one particular protein. These proteins then carry out various functions in the cell and organism.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_b734df345873",
+   "question": "Which genotype does a pure-breeding short pea plant have?",
+   "options": [
+    "Two recessive alleles (tt)",
+    "One dominant and one recessive allele (Tt)",
+    "Two dominant alleles (TT)",
+    "A single dominant allele only"
+   ],
+   "answer_index": 0,
+   "explanation": "Shortness is recessive, so it shows only when both copies are recessive, tt. Such a plant always breeds true for shortness.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ba4295efb43a",
+   "question": "In some reptiles, the sex of the offspring is determined by:",
+   "options": [
+    "The diet of the mother",
+    "The X chromosome only",
+    "The temperature at which fertilised eggs are kept",
+    "The number of eggs laid"
+   ],
+   "answer_index": 2,
+   "explanation": "In some reptiles, such as turtles, incubation temperature decides whether offspring become male or female.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_137409a3dfd3",
+   "question": "In Mendel's cross of a tall pea plant (TT) with a short plant (tt), the F1 plants were:",
+   "options": [
+    "Medium in height",
+    "All short",
+    "All tall",
+    "Half tall, half short"
+   ],
+   "answer_index": 2,
+   "explanation": "All F1 plants are Tt. Tallness is dominant, so all of them are tall.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_145203abf25f",
+   "question": "How can a gene control the height of a plant?",
+   "options": [
+    "By changing the soil",
+    "By changing the number of leaves only",
+    "By making the plant absorb more sunlight directly",
+    "By coding for an enzyme that controls the amount of a growth hormone"
+   ],
+   "answer_index": 3,
+   "explanation": "If the gene makes an efficient enzyme, more hormone is formed and the plant grows tall; a less efficient enzyme gives less hormone and a short plant.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2ee1021dc940",
+   "question": "A tall pea plant crossed with a short plant gives about half tall and half short offspring. The tall parent must be:",
+   "options": [
+    "Homozygous recessive (tt)",
+    "Either TT or tt",
+    "Heterozygous (Tt)",
+    "Homozygous dominant (TT)"
+   ],
+   "answer_index": 2,
+   "explanation": "Tt × tt gives 1 Tt (tall) : 1 tt (short). A TT parent would give only tall plants.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4935e1e3439b",
+   "question": "Why is a child said to inherit half its genes from each parent?",
+   "options": [
+    "Genes come from the environment",
+    "The mother gives all the genes",
+    "Each gamete carries one copy of each chromosome pair",
+    "The father gives all the genes"
+   ],
+   "answer_index": 2,
+   "explanation": "Each parent contributes one set of chromosomes through a gamete, so each pair has one maternal and one paternal chromosome.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4d06c332f8ee",
+   "question": "A dihybrid cross between round-yellow (RRYY) and wrinkled-green (rryy) peas gives F2 phenotypes in the ratio:",
+   "options": [
+    "3 : 1",
+    "1 : 2 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 1 : 1 : 1"
+   ],
+   "answer_index": 2,
+   "explanation": "The two traits are inherited independently. In F2 there are 9 round-yellow, 3 round-green, 3 wrinkled-yellow and 1 wrinkled-green.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_98a8feb840ca",
+   "question": "The appearance of new combinations such as round-green and wrinkled-yellow seeds in F2 shows that:",
+   "options": [
+    "Traits are inherited independently of each other",
+    "Only dominant traits are inherited",
+    "Traits always stay together",
+    "The environment decides seed shape"
+   ],
+   "answer_index": 0,
+   "explanation": "Seed shape and seed colour were inherited separately, producing new combinations.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_c340f619b8c9",
+   "question": "When F1 tall plants (Tt) are self-pollinated, the ratio of tall to short plants in the F2 generation is about:",
+   "options": [
+    "1 : 2 : 1",
+    "9 : 3 : 3 : 1",
+    "3 : 1",
+    "1 : 1"
+   ],
+   "answer_index": 2,
+   "explanation": "TT, Tt and tT are tall and tt is short, giving 3 tall : 1 short.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_f975fc1d33eb",
+   "question": "Mendel chose clearly contrasting traits such as round versus wrinkled seeds because:",
+   "options": [
+    "They were affected by soil",
+    "They were the only traits in peas",
+    "They had no genetic basis",
+    "Each could be tracked easily across generations"
+   ],
+   "answer_index": 3,
+   "explanation": "Clear-cut traits made it simple to count offspring of each type and work out patterns of inheritance.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

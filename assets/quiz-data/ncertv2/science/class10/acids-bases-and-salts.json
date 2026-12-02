@@ -1,0 +1,516 @@
+{
+ "title": "Class 10 Science Chapter 2: Acids, Bases and Salts",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Acids, Bases and Salts",
+ "chapter": 2,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch02-acids-bases-and-salts",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1d6820f540ef",
+   "question": "Washing soda is used for:",
+   "options": [
+    "Making cakes fluffy",
+    "Making plaster casts for fractures",
+    "Removing permanent hardness of water",
+    "Disinfecting drinking water"
+   ],
+   "answer_index": 2,
+   "explanation": "Sodium carbonate removes permanent hardness and is used in glass, soap and paper industries.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_303739e47f14",
+   "question": "A solution has pH 3. It is:",
+   "options": [
+    "Strongly basic",
+    "Neutral",
+    "Acidic",
+    "Weakly basic"
+   ],
+   "answer_index": 2,
+   "explanation": "pH below 7 means acidic. pH 7 is neutral and above 7 is basic.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_57c6a0ed39b4",
+   "question": "An olfactory indicator is a substance whose:",
+   "options": [
+    "Taste changes with temperature",
+    "Colour changes only in sunlight",
+    "Mass changes in water",
+    "Smell changes in acidic or basic medium"
+   ],
+   "answer_index": 3,
+   "explanation": "Onion, vanilla extract and clove oil are olfactory indicators. For example, the smell of vanilla is not detected in a basic solution.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_73ba02ca7f23",
+   "question": "The reaction between an acid and a base to form salt and water is called:",
+   "options": [
+    "Precipitation",
+    "Corrosion",
+    "Neutralisation",
+    "Hydrolysis"
+   ],
+   "answer_index": 2,
+   "explanation": "Acid + Base → Salt + Water. The acidic and basic properties cancel each other.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_851847c9a0b8",
+   "question": "Which of these turns blue litmus red?",
+   "options": [
+    "Lime water",
+    "Baking soda solution",
+    "Lemon juice",
+    "Soap solution"
+   ],
+   "answer_index": 2,
+   "explanation": "Lemon juice contains citric acid. Acids turn blue litmus red; the other three are basic.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a3325125d092",
+   "question": "While diluting a concentrated acid, one should always:",
+   "options": [
+    "Add water quickly to the acid",
+    "Add the acid slowly to water with constant stirring",
+    "Add the acid and water at once in equal volumes",
+    "Heat the acid first"
+   ],
+   "answer_index": 1,
+   "explanation": "Mixing is highly exothermic. Adding water to concentrated acid can make the mixture boil and splash; adding acid to water keeps the heat spread out.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ffb1c4ffc938",
+   "question": "The common name of sodium hydrogencarbonate is:",
+   "options": [
+    "Baking soda",
+    "Bleaching powder",
+    "Plaster of Paris",
+    "Washing soda"
+   ],
+   "answer_index": 0,
+   "explanation": "NaHCO₃ is baking soda. Washing soda is Na₂CO₃·10H₂O and bleaching powder is CaOCl₂.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_08ec98685f54",
+   "question": "Which pH value shows the highest concentration of hydrogen ions?",
+   "options": [
+    "12",
+    "1",
+    "7",
+    "4"
+   ],
+   "answer_index": 1,
+   "explanation": "Lower pH means more H⁺ ions. pH 1 is strongly acidic.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_13b59a8f20b2",
+   "question": "Why can't hydrogen ions (H+) exist alone in an aqueous solution, and how are they typically represented?",
+   "options": [
+    "They are highly unstable and decompose into hydrogen atoms; represented as H(aq).",
+    "They readily combine with water molecules; represented as H₃O⁺ or H⁺(aq).",
+    "They are too small to exist independently; represented as H₂⁺.",
+    "They immediately react with dissolved oxygen; represented as HO⁺."
+   ],
+   "answer_index": 1,
+   "explanation": "Hydrogen ions (H+) are highly reactive and cannot exist independently in an aqueous solution. They readily combine with water molecules (H₂O) to form hydronium ions (H₃O⁺). Therefore, they are represented as H⁺(aq) or H₃O⁺ to reflect this association with water.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_15ae3dcde535",
+   "question": "Which of these is a strong base that is also soluble in water (an alkali)?",
+   "options": [
+    "Copper(II) hydroxide",
+    "Sodium hydroxide",
+    "Aluminium hydroxide",
+    "Iron(III) hydroxide"
+   ],
+   "answer_index": 1,
+   "explanation": "Bases that dissolve in water are alkalis. NaOH is soluble and strong; the other hydroxides are insoluble in water.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_176cb3f240d0",
+   "question": "Sodium carbonate reacts with dilute HCl. When the gas produced is passed through lime water, the lime water:",
+   "options": [
+    "Catches fire",
+    "Remains clear and turns blue",
+    "Turns milky",
+    "Turns pink"
+   ],
+   "answer_index": 2,
+   "explanation": "The gas is carbon dioxide. CO₂ + Ca(OH)₂ → CaCO₃ + H₂O; the insoluble calcium carbonate makes lime water milky.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1d8ee32291b3",
+   "question": "Metal oxides react with acids to give salt and water. Hence metal oxides are generally:",
+   "options": [
+    "Neutral in nature",
+    "Acidic in nature",
+    "Amphoteric always",
+    "Basic in nature"
+   ],
+   "answer_index": 3,
+   "explanation": "Since they neutralise acids in the same way as bases do, metallic oxides are called basic oxides.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1eb27f51aad3",
+   "question": "Why do acids not exhibit acidic behaviour in the absence of water?",
+   "options": [
+    "Acids become basic in the absence of water.",
+    "Water acts as a catalyst for acidic reactions.",
+    "Acids require water to dissociate and produce hydrogen ions (H⁺).",
+    "The absence of water makes acids less concentrated."
+   ],
+   "answer_index": 2,
+   "explanation": "Acids show acidic behaviour because they dissociate in water to produce hydrogen ions (H⁺) or hydronium ions (H₃O⁺). In the absence of water, acids remain in their molecular form and cannot release these ions, hence they do not exhibit acidic properties.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_2262be0c040a",
+   "question": "Which ions are primarily responsible for the acidic nature of a substance when dissolved in water?",
+   "options": [
+    "OH⁻(aq) ions",
+    "Cl⁻(aq) ions",
+    "H⁺(aq) ions",
+    "Na⁺(aq) ions"
+   ],
+   "answer_index": 2,
+   "explanation": "The presence and formation of H⁺(aq) ions (or H₃O⁺ ions) in an aqueous solution are characteristic of acidic substances. These ions are responsible for the acidic properties like sour taste and reaction with bases.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_2f4f46d43d19",
+   "question": "Dilute hydrochloric acid is added to zinc granules. The gas released burns with:",
+   "options": [
+    "No flame, but turns lime water milky",
+    "A green flame",
+    "A pop sound",
+    "A bright white flame and leaves ash"
+   ],
+   "answer_index": 2,
+   "explanation": "Zn + 2HCl → ZnCl₂ + H₂. Hydrogen burns with a pop sound when a burning splinter is brought near.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_308548988a0b",
+   "question": "What is 'water of crystallisation'?",
+   "options": [
+    "Water absorbed by a substance from the atmosphere.",
+    "Water molecules trapped within the crystal lattice of a salt in a fixed number.",
+    "Water formed during a chemical reaction.",
+    "Water used to dissolve a salt."
+   ],
+   "answer_index": 1,
+   "explanation": "Water of crystallisation refers to the fixed number of water molecules that are chemically combined with one formula unit of a salt in its crystalline state. For example, in CuSO4.5H2O, there are five water molecules of crystallisation.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_4d66dee58789",
+   "question": "Why does a dry HCl gas not change the colour of dry blue litmus paper?",
+   "options": [
+    "Dry litmus contains no dye",
+    "HCl gas is basic",
+    "Hydrogen ions are not formed without water",
+    "HCl gas is a neutral gas"
+   ],
+   "answer_index": 2,
+   "explanation": "Acids show acidic behaviour only when they release H⁺ ions, which needs water. Moist litmus turns red.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5555e1ad206d",
+   "question": "A person with acidity is often given milk of magnesia because it is:",
+   "options": [
+    "An indicator",
+    "A strong acid",
+    "A salt that adds more acid",
+    "A mild base that neutralises excess stomach acid"
+   ],
+   "answer_index": 3,
+   "explanation": "Magnesium hydroxide is a mild base. It neutralises the extra hydrochloric acid in the stomach and gives relief.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_575f9839b6ba",
+   "question": "Turmeric stain on a white cloth turns reddish-brown when washed with soap. This is because soap solution is:",
+   "options": [
+    "Neutral",
+    "Saline",
+    "Acidic",
+    "Basic"
+   ],
+   "answer_index": 3,
+   "explanation": "Turmeric acts as a natural indicator and turns reddish-brown in basic solutions. It returns to yellow when the base is washed away.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_73355c29f2e9",
+   "question": "How many molecules of water of crystallisation are present in one formula unit of copper sulphate crystals?",
+   "options": [
+    "2",
+    "10",
+    "1/2",
+    "5"
+   ],
+   "answer_index": 3,
+   "explanation": "Blue copper sulphate crystals are CuSO₄·5H₂O. On heating they lose this water and become white.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7be3a65e9dc4",
+   "question": "The pH of a salt formed from a strong acid and a weak base, such as ammonium chloride, is:",
+   "options": [
+    "More than 7",
+    "Always 14",
+    "Less than 7",
+    "Exactly 7"
+   ],
+   "answer_index": 2,
+   "explanation": "Salts of strong acids and weak bases are acidic, so their solutions have pH less than 7.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7ec5279ae5b2",
+   "question": "Which acid causes the burning pain from stinging nettle leaves, and what is a traditional remedy for it?",
+   "options": [
+    "Citric acid; rubbing with lemon juice.",
+    "Acetic acid; applying vinegar.",
+    "Methanoic acid; rubbing with dock plant leaf.",
+    "Lactic acid; washing with milk."
+   ],
+   "answer_index": 2,
+   "explanation": "The stinging hairs of nettle leaves inject methanoic acid (also known as formic acid), which causes the burning pain. A traditional and effective remedy is to rub the affected area with the leaf of a dock plant, which often grows near nettles and contains basic compounds that neutralize the acid.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_83bdcf3f08cc",
+   "question": "Which of the following sets correctly lists three different forms of calcium carbonate?",
+   "options": [
+    "Gypsum, Plaster of Paris, Quicklime",
+    "Limestone, Chalk, Marble",
+    "Baking soda, Washing soda, Bleaching powder",
+    "Quartz, Feldspar, Mica"
+   ],
+   "answer_index": 1,
+   "explanation": "As per the textbook, limestone, chalk, and marble are all different naturally occurring forms of calcium carbonate (CaCO₃).",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_89c7e67095b6",
+   "question": "What are the common products formed when an acid reacts with a base, and when a metallic oxide reacts with an acid?",
+   "options": [
+    "Hydrogen gas and oxygen gas",
+    "Salt and water",
+    "Carbon dioxide and water",
+    "Metal and hydrogen gas"
+   ],
+   "answer_index": 1,
+   "explanation": "Both neutralization reactions (acid + base) and reactions between metallic oxides (which are basic in nature) and acids produce salt and water as the common products. For example, HCl + NaOH → NaCl + H₂O and CuO + 2HCl → CuCl₂ + H₂O.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_96639c47d761",
+   "question": "Tooth decay starts when the pH of the mouth falls below about:",
+   "options": [
+    "7.5",
+    "12.0",
+    "5.5",
+    "9.0"
+   ],
+   "answer_index": 2,
+   "explanation": "Bacteria break down sugar into acids. Below pH 5.5, tooth enamel (calcium hydroxyapatite) starts to corrode. Basic toothpastes neutralise the acid.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a2f5d455d24f",
+   "question": "Bleaching powder is produced by the action of chlorine on:",
+   "options": [
+    "Dry slaked lime",
+    "Common salt solution",
+    "Washing soda",
+    "Gypsum"
+   ],
+   "answer_index": 0,
+   "explanation": "Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O. Chlorine itself comes from the electrolysis of brine.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a4b4ee6e48d1",
+   "question": "Carbon dioxide reacts with calcium hydroxide to give salt and water. This shows that non-metallic oxides are:",
+   "options": [
+    "Basic in nature",
+    "Reducing agents",
+    "Neutral salts",
+    "Acidic in nature"
+   ],
+   "answer_index": 3,
+   "explanation": "Reacting with a base to form salt and water is a property of acids, so non-metallic oxides such as CO₂ are acidic.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a74e8a2dab4e",
+   "question": "How does a universal indicator help in determining the strength of an acid or base?",
+   "options": [
+    "It changes colour only in strong acids and strong bases.",
+    "It shows a single colour for all acidic solutions and another for all basic solutions.",
+    "It shows different colours at different concentrations of hydrogen ions, indicating strength.",
+    "It measures the exact pH value using a digital display."
+   ],
+   "answer_index": 2,
+   "explanation": "A universal indicator is a mixture of several indicators that exhibits a range of colour changes depending on the concentration of hydrogen ions (pH) in a solution. This allows for a more precise determination of the acidic or basic nature and strength of a solution compared to single indicators.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_cd1dbf5d40fa",
+   "question": "What colour changes are observed when methyl orange indicator is added to an acidic solution and a basic solution, respectively?",
+   "options": [
+    "Yellow in acidic, Red in basic",
+    "Red in acidic, Yellow in basic",
+    "Blue in acidic, Red in basic",
+    "Colourless in acidic, Pink in basic"
+   ],
+   "answer_index": 1,
+   "explanation": "Methyl orange is an acid-base indicator. In an acidic solution, it turns red or orange-red. In contrast, when added to a basic solution, it turns yellow.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_cf283c5c3f96",
+   "question": "A student observes that when a small amount of dilute hydrochloric acid is added to a test tube containing zinc granules, a gas is produced. Which of the following tests would confirm the identity of this gas?",
+   "options": [
+    "Bringing a glowing splint near the mouth of the test tube, which then reignites.",
+    "Passing the gas through limewater, which turns milky.",
+    "Bringing a burning splint near the mouth of the test tube, which extinguishes with a 'pop' sound.",
+    "Testing the gas with moist blue litmus paper, which turns red."
+   ],
+   "answer_index": 2,
+   "explanation": "When dilute hydrochloric acid reacts with zinc granules, hydrogen gas is produced. Hydrogen gas is known to burn with a 'pop' sound when a burning splint is brought near it. This is a characteristic test for hydrogen gas. A glowing splint reigniting indicates oxygen, limewater turning milky indicates carbon dioxide, and moist blue litmus turning red indicates an acidic gas.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_d601eeab8d92",
+   "question": "What is the optimal pH range for the proper functioning of the human body?",
+   "options": [
+    "5.0 to 6.5",
+    "7.0 to 7.8",
+    "8.0 to 9.5",
+    "6.0 to 7.0"
+   ],
+   "answer_index": 1,
+   "explanation": "The human body maintains a very narrow pH range for its various physiological processes to function optimally. This range is typically between 7.0 and 7.8. Any significant deviation from this range can be detrimental to health.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_dfd93f1f4e7e",
+   "question": "A bee sting injects an acid. A suitable home remedy is to apply:",
+   "options": [
+    "Vinegar",
+    "Baking soda",
+    "Lemon juice",
+    "Tamarind paste"
+   ],
+   "answer_index": 1,
+   "explanation": "Baking soda (sodium hydrogencarbonate) is mildly basic and neutralises the acid. The others are acidic.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ffe323ad2391",
+   "question": "On heating, baking soda gives sodium carbonate, water and:",
+   "options": [
+    "Hydrogen",
+    "Carbon dioxide",
+    "Oxygen",
+    "Chlorine"
+   ],
+   "answer_index": 1,
+   "explanation": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. The CO₂ makes bread and cakes rise and become soft and spongy.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_83d38d02433e",
+   "question": "Plaster of Paris must be stored in a moisture-proof container because:",
+   "options": [
+    "It sets into a hard mass of gypsum when it absorbs water",
+    "It releases chlorine",
+    "It turns into bleaching powder",
+    "It catches fire in moist air"
+   ],
+   "answer_index": 0,
+   "explanation": "CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O. Absorbing water turns it into hard gypsum, so it becomes useless.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a3ac8a6b36da",
+   "question": "If excess carbon dioxide is passed through lime water that has turned milky, the milkiness:",
+   "options": [
+    "Becomes darker",
+    "Changes into a gas",
+    "Disappears due to formation of soluble calcium hydrogencarbonate",
+    "Turns green"
+   ],
+   "answer_index": 2,
+   "explanation": "CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂, which dissolves in water, so the solution clears.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_c05b5d414ad5",
+   "question": "In the chlor-alkali process, the products formed at the anode, cathode and near the cathode respectively are:",
+   "options": [
+    "Oxygen gas, chlorine gas, sodium hydroxide",
+    "Chlorine gas, oxygen gas, hydrochloric acid",
+    "Hydrogen gas, chlorine gas, sodium chloride",
+    "Chlorine gas, hydrogen gas, sodium hydroxide"
+   ],
+   "answer_index": 3,
+   "explanation": "Electrolysis of brine gives Cl₂ at the anode, H₂ at the cathode and NaOH solution near the cathode, hence the name chlor-alkali.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

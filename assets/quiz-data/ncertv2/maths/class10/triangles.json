@@ -1,0 +1,404 @@
+{
+ "title": "Class 10 Maths Chapter 6: Triangles",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Triangles",
+ "chapter": 6,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch06-triangles",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_4ad6960452f7",
+   "question": "Two polygons with the same number of sides are similar if their corresponding angles are equal and their corresponding sides are:",
+   "options": [
+    "In the same ratio",
+    "Parallel",
+    "Perpendicular",
+    "Equal"
+   ],
+   "answer_index": 0,
+   "explanation": "Both conditions are needed for polygons. For triangles, equal angles alone are enough.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_ba34c0a8af58",
+   "question": "Two figures having the same shape but not necessarily the same size are called:",
+   "options": [
+    "Equal figures",
+    "Similar figures",
+    "Symmetric figures",
+    "Congruent figures"
+   ],
+   "answer_index": 1,
+   "explanation": "Congruent figures have the same shape and size; similar figures need only the same shape.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_f37dd853dc5a",
+   "question": "All circles are:",
+   "options": [
+    "Similar only if they have equal radii",
+    "Congruent",
+    "Neither similar nor congruent",
+    "Similar"
+   ],
+   "answer_index": 3,
+   "explanation": "Every circle has the same shape, so all circles are similar. They are congruent only if their radii are equal.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_0626fa927103",
+   "question": "In △ABC, DE ∥ BC. If AD/DB = 3/5, then AE/AC is:",
+   "options": [
+    "0.375",
+    "0.625",
+    "0.6",
+    "0.4"
+   ],
+   "answer_index": 0,
+   "explanation": "AE/EC = AD/DB = 3/5, so AE : AC = 3 : (3 + 5) = 3/8.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_0f540aaa614b",
+   "question": "If a line divides two sides of a triangle in the same ratio, then the line is:",
+   "options": [
+    "Parallel to the third side",
+    "A median of the triangle",
+    "Perpendicular to the third side",
+    "Equal to the third side"
+   ],
+   "answer_index": 0,
+   "explanation": "This is the converse of the Basic Proportionality Theorem.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_3ab204cb2cf5",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 2 cm, DB = 3 cm and AE = 4 cm, then EC is:",
+   "options": [
+    "8/3 cm",
+    "7 cm",
+    "5 cm",
+    "6 cm"
+   ],
+   "answer_index": 3,
+   "explanation": "By the Basic Proportionality Theorem, AD/DB = AE/EC, so EC = AE × DB/AD = 4 × 3/2 = 6 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_514620e445ce",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 5 cm, DB = 2 cm and AE = 7.5 cm, then EC is:",
+   "options": [
+    "18.75 cm",
+    "3 cm",
+    "4 cm",
+    "4.5 cm"
+   ],
+   "answer_index": 1,
+   "explanation": "By the Basic Proportionality Theorem, AD/DB = AE/EC, so EC = AE × DB/AD = 7.5 × 2/5 = 3 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5733faae587a",
+   "question": "△ABC ∼ △PQR. If AB = 6 cm, PQ = 8 cm and BC = 15 cm, then QR is:",
+   "options": [
+    "22 cm",
+    "20 cm",
+    "11.25 cm",
+    "17 cm"
+   ],
+   "answer_index": 1,
+   "explanation": "Corresponding sides of similar triangles are proportional: QR/BC = PQ/AB, so QR = 15 × 8/6 = 20 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5a02dd47fa65",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 2.4 cm, AE = 3 cm and EC = 5 cm, then DB is:",
+   "options": [
+    "6.25 cm",
+    "4.4 cm",
+    "4 cm",
+    "5 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "By BPT, AD/DB = AE/EC, so DB = AD × EC/AE = 2.4 × 5/3 = 4 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5cb316761ed7",
+   "question": "If △ABC ∼ △DEF with ∠A = 47° and ∠E = 83°, then ∠C is:",
+   "options": [
+    "47°",
+    "83°",
+    "50°",
+    "40°"
+   ],
+   "answer_index": 2,
+   "explanation": "Similar triangles have equal corresponding angles: ∠B = ∠E = 83°. So ∠C = 180° − 47° − 83° = 50°.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_62464e9f2193",
+   "question": "The Basic Proportionality Theorem states that a line drawn parallel to one side of a triangle, cutting the other two sides at distinct points, divides those sides:",
+   "options": [
+    "Perpendicularly",
+    "In the ratio 1 : 2 always",
+    "Into equal halves",
+    "In the same ratio"
+   ],
+   "answer_index": 3,
+   "explanation": "This theorem, also called Thales theorem, gives AD/DB = AE/EC when DE ∥ BC.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_652c2a36c693",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 5 cm, AE = 7.5 cm and EC = 6 cm, then DB is:",
+   "options": [
+    "3.5 cm",
+    "9 cm",
+    "5 cm",
+    "4 cm"
+   ],
+   "answer_index": 3,
+   "explanation": "By BPT, AD/DB = AE/EC, so DB = AD × EC/AE = 5 × 6/7.5 = 4 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_69be68f8c302",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 3 cm, DB = 4 cm and AE = 6 cm, then EC is:",
+   "options": [
+    "9 cm",
+    "7 cm",
+    "8 cm",
+    "4.5 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "By the Basic Proportionality Theorem, AD/DB = AE/EC, so EC = AE × DB/AD = 6 × 4/3 = 8 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_74f9760e803a",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 4 cm, AE = 6 cm and EC = 9 cm, then DB is:",
+   "options": [
+    "12 cm",
+    "13.5 cm",
+    "6 cm",
+    "7 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "By BPT, AD/DB = AE/EC, so DB = AD × EC/AE = 4 × 9/6 = 6 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a48b243dd9f4",
+   "question": "If the three sides of one triangle are proportional to the three sides of another, the triangles are similar by the:",
+   "options": [
+    "RHS congruence rule",
+    "AAA similarity criterion",
+    "SSS similarity criterion",
+    "SAS similarity criterion"
+   ],
+   "answer_index": 2,
+   "explanation": "When all three pairs of corresponding sides are in the same ratio, the triangles are similar (SSS criterion).",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_a5531bdc5d37",
+   "question": "△ABC ∼ △PQR. If AB = 3 cm, PQ = 5 cm and BC = 12 cm, then QR is:",
+   "options": [
+    "20 cm",
+    "22 cm",
+    "14 cm",
+    "7.2 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "Corresponding sides of similar triangles are proportional: QR/BC = PQ/AB, so QR = 12 × 5/3 = 20 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b73772172e47",
+   "question": "In △ABC, D and E lie on AB and AC with AD/DB = AE/EC = 2/3. If BC = 10 cm, then DE is:",
+   "options": [
+    "4 cm",
+    "6 cm",
+    "5 cm",
+    "2 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "By the converse of BPT, DE ∥ BC, so △ADE ∼ △ABC with AD/AB = 2/5. DE = (2/5) × 10 = 4 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c41d184dbf30",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 1.5 cm, DB = 3 cm and AE = 1 cm, then EC is:",
+   "options": [
+    "2 cm",
+    "0.5 cm",
+    "2.5 cm",
+    "3 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "By the Basic Proportionality Theorem, AD/DB = AE/EC, so EC = AE × DB/AD = 1 × 3/1.5 = 2 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c4a6692d38eb",
+   "question": "A square and a rhombus with equal sides are:",
+   "options": [
+    "Similar only if the rhombus is larger",
+    "Not always similar, since their angles may differ",
+    "Always similar",
+    "Always congruent"
+   ],
+   "answer_index": 1,
+   "explanation": "Similar polygons need equal corresponding angles. A rhombus may have angles other than 90°.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_c4f34a19cd1f",
+   "question": "△ABC ∼ △PQR. If AB = 2.5 cm, PQ = 5 cm and BC = 7 cm, then QR is:",
+   "options": [
+    "9.5 cm",
+    "3.5 cm",
+    "16 cm",
+    "14 cm"
+   ],
+   "answer_index": 3,
+   "explanation": "Corresponding sides of similar triangles are proportional: QR/BC = PQ/AB, so QR = 7 × 5/2.5 = 14 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_ee6ef0e1cba3",
+   "question": "If in two triangles the corresponding angles are equal, the triangles are similar. This is the:",
+   "options": [
+    "SAS congruence rule",
+    "AAA similarity criterion",
+    "RHS congruence rule",
+    "SSS congruence rule"
+   ],
+   "answer_index": 1,
+   "explanation": "Equiangular triangles are similar. Two pairs of equal angles (AA) are enough, since the third angles then match.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_ef7dc7916e97",
+   "question": "△ABC ∼ △PQR. If AB = 4 cm, PQ = 6 cm and BC = 9 cm, then QR is:",
+   "options": [
+    "13.5 cm",
+    "6 cm",
+    "15.5 cm",
+    "11 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "Corresponding sides of similar triangles are proportional: QR/BC = PQ/AB, so QR = 9 × 6/4 = 13.5 cm.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_026c6cd12ce6",
+   "question": "In △PQR, ∠P = 70° and ∠Q = 50°. In △XYZ, ∠X = 70° and ∠Z = 60°. Then:",
+   "options": [
+    "△PQR ∼ △XYZ",
+    "△PQR ∼ △XZY",
+    "The triangles are not similar",
+    "△PQR ≅ △XYZ"
+   ],
+   "answer_index": 0,
+   "explanation": "∠R = 60° and ∠Y = 50°. So P↔X (70°), Q↔Y (50°), R↔Z (60°), and by AA, △PQR ∼ △XYZ.",
+   "difficulty": "hard",
+   "qa": "new_manual_checked"
+  },
+  {
+   "id": "ncq_28b36e2199d1",
+   "question": "A 1.5 m tall boy stands 6 m from a 4.5 m high lamp-post. The length of his shadow is:",
+   "options": [
+    "3 m",
+    "4.5 m",
+    "6 m",
+    "2 m"
+   ],
+   "answer_index": 0,
+   "explanation": "Boy and post make similar triangles with the tip of the shadow. 4.5/(6 + s) = 1.5/s gives 4.5s = 9 + 1.5s, so s = 3 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_2ad7fed154dc",
+   "question": "In △ABC, DE ∥ BC with D on AB and E on AC. If AD = x, DB = x + 1, AE = x + 3 and EC = x + 5 (all in cm), then x is:",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer_index": 0,
+   "explanation": "By BPT, x/(x + 1) = (x + 3)/(x + 5). Cross-multiplying: x² + 5x = x² + 4x + 3, so x = 3.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_75baf9abd801",
+   "question": "A vertical pole 6 m long casts a shadow 4 m long. At the same time a tower casts a shadow 28 m long. The height of the tower is:",
+   "options": [
+    "24 m",
+    "42 m",
+    "38 m",
+    "18.67 m"
+   ],
+   "answer_index": 1,
+   "explanation": "The triangles formed by the objects and their shadows are similar (AA). Height/28 = 6/4, so height = 42 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cfc31b57cea5",
+   "question": "In △ABC and △DEF, AB/DE = AC/DF and ∠A = ∠D. Then:",
+   "options": [
+    "△ABC ≅ △DEF always",
+    "The triangles cannot be similar",
+    "△ABC ∼ △EFD",
+    "△ABC ∼ △DEF by SAS similarity"
+   ],
+   "answer_index": 3,
+   "explanation": "One equal angle with the including sides proportional gives similarity by the SAS criterion.",
+   "difficulty": "hard",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_dbf1df74d4e3",
+   "question": "A girl 90 cm tall walks away from a lamp-post 3.6 m high at 1.2 m/s. Her shadow length after 4 s is:",
+   "options": [
+    "4.8 m",
+    "2.4 m",
+    "1.6 m",
+    "1.2 m"
+   ],
+   "answer_index": 2,
+   "explanation": "After 4 s she is 4.8 m from the post. With shadow s, 3.6/(4.8 + s) = 0.9/s, so 3.6s = 4.32 + 0.9s, s = 1.6 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "title": "Class 10 Maths Chapter 13: Statistics",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Statistics",
+ "chapter": 13,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch13-statistics",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_8a0fb2117ba8",
+   "question": "Which measure of central tendency is most suitable when the data has a few extreme values?",
+   "options": [
+    "Sum",
+    "Median",
+    "Mean",
+    "Range"
+   ],
+   "answer_index": 1,
+   "explanation": "Extreme values pull the mean a lot but hardly affect the median.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_deb7abae5feb",
+   "question": "The class mark of the class 20–30 is:",
+   "options": [
+    "30",
+    "20",
+    "10",
+    "25"
+   ],
+   "answer_index": 3,
+   "explanation": "Class mark = (upper limit + lower limit)/2 = (20 + 30)/2 = 25.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_0375253ab452",
+   "question": "Find the mean of the data, given as class mark (frequency): 5 (4); 15 (6); 25 (10); 35 (6); 45 (4).",
+   "options": [
+    "27",
+    "25",
+    "23",
+    "30"
+   ],
+   "answer_index": 1,
+   "explanation": "Mean = Σfx/Σf = 750/30 = 25.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1a311e65df63",
+   "question": "For a distribution, mode = 24 and mean = 30. Using the empirical relation, the median is:",
+   "options": [
+    "27",
+    "32",
+    "28",
+    "26"
+   ],
+   "answer_index": 2,
+   "explanation": "3 Median = Mode + 2 Mean = 24 + 60 = 84, so median = 28.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_21dc4ad22fc8",
+   "question": "Using class marks, the mean of the grouped data (class: frequency) 0–20: 6, 20–40: 4, 40–60: 7, 60–80: 3 is:",
+   "options": [
+    "42",
+    "39.5",
+    "37",
+    "34.5"
+   ],
+   "answer_index": 2,
+   "explanation": "Mean = Σfᵢxᵢ/Σfᵢ with xᵢ the class marks = 740/20 = 37.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_2c0ecccd19ea",
+   "question": "Using class marks, the mean of the grouped data (class: frequency) 0–10: 5, 10–20: 8, 20–30: 12, 30–40: 10, 40–50: 5 is:",
+   "options": [
+    "28",
+    "23",
+    "30.5",
+    "25.5"
+   ],
+   "answer_index": 3,
+   "explanation": "Mean = Σfᵢxᵢ/Σfᵢ with xᵢ the class marks = 1020/40 = 25.5.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_7076c916ff2a",
+   "question": "Find the mean of the data, given as class mark (frequency): 2 (3); 6 (5); 10 (9); 14 (5); 18 (3).",
+   "options": [
+    "12",
+    "8",
+    "15",
+    "10"
+   ],
+   "answer_index": 3,
+   "explanation": "Mean = Σfx/Σf = 250/25 = 10.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_7e2719e21a1d",
+   "question": "The mode of grouped data is found from the:",
+   "options": [
+    "Class containing the median",
+    "First class always",
+    "Class with the lowest frequency",
+    "Modal class, the class with the highest frequency"
+   ],
+   "answer_index": 3,
+   "explanation": "The modal class has the maximum frequency; the formula then locates the mode inside it.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_bd5a86cd2634",
+   "question": "The mean of 9 numbers is 15, what is their sum?",
+   "options": [
+    "135",
+    "120",
+    "145",
+    "150"
+   ],
+   "answer_index": 0,
+   "explanation": "Sum = mean × number of values = 15 × 9 = 135.",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_c080f0bedaa1",
+   "question": "Find the mean of the data, given as class mark (frequency): 10 (7); 30 (8); 50 (12); 70 (13); 90 (10).",
+   "options": [
+    "54.4",
+    "50",
+    "56.4",
+    "52.4"
+   ],
+   "answer_index": 0,
+   "explanation": "Mean = Σfx/Σf = 2720/50 = 54.4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c54754cde136",
+   "question": "If the mean is 30 and the median is 32 for a distribution, the mode is approximately:",
+   "options": [
+    "34",
+    "28",
+    "31",
+    "36"
+   ],
+   "answer_index": 3,
+   "explanation": "Mode = 3 Median − 2 Mean = 96 − 60 = 36.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d234f69ec177",
+   "question": "Find the mean of the data, given as class mark (frequency): 25 (6); 35 (10); 45 (8); 55 (6).",
+   "options": [
+    "119/3",
+    "40",
+    "113/3",
+    "125/3"
+   ],
+   "answer_index": 0,
+   "explanation": "Mean = Σfx/Σf = 1190/30 = 119/3.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_e51fa1b0b0dd",
+   "question": "The empirical relationship between the three measures of central tendency is:",
+   "options": [
+    "3 Median = Mode + 2 Mean",
+    "Mode = Mean + Median",
+    "2 Median = Mode + 3 Mean",
+    "3 Mean = Mode + 2 Median"
+   ],
+   "answer_index": 0,
+   "explanation": "This approximate relation is used to find one measure when the other two are known.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_ea9622d4946b",
+   "question": "Using class marks, the mean of the grouped data (class: frequency) 10–20: 2, 20–30: 3, 30–40: 4, 40–50: 1 is:",
+   "options": [
+    "31.5",
+    "29",
+    "34",
+    "26.5"
+   ],
+   "answer_index": 1,
+   "explanation": "Mean = Σfᵢxᵢ/Σfᵢ with xᵢ the class marks = 290/10 = 29.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_0382bb3dfbe8",
+   "question": "For grouped data, the modal class is 40–50 with frequency 9. The preceding class has frequency 5 and the succeeding class 7. The mode is:",
+   "options": [
+    "140/3",
+    "146/3",
+    "400/9",
+    "45"
+   ],
+   "answer_index": 0,
+   "explanation": "Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h = 40 + [4/6] × 10 = 140/3.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_0c11b202f815",
+   "question": "For grouped data with n = 100, the median class is 60–80 with frequency 20, and the cumulative frequency before it is 42. The median is:",
+   "options": [
+    "118",
+    "68",
+    "70",
+    "66"
+   ],
+   "answer_index": 1,
+   "explanation": "Median = l + [(n/2 − cf)/f] × h = 60 + [(50 − 42)/20] × 20 = 68.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_130a4b1b4b7d",
+   "question": "For the grouped data 0–10: 5; 10–20: 8; 20–30: 20; 30–40: 15; 40–50: 7, the median is:",
+   "options": [
+    "20",
+    "32.25",
+    "27.25",
+    "25"
+   ],
+   "answer_index": 2,
+   "explanation": "n = 55, n/2 = 27.5. Median class 20–30, cf before it = 13, f = 20. Median = l + [(n/2 − cf)/f] × h = 27.25.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1b7e6ee2b478",
+   "question": "The mean of the numbers 10, 20, 30, 40, 50 is",
+   "options": [
+    "20",
+    "25",
+    "30",
+    "35"
+   ],
+   "answer_index": 2,
+   "explanation": "To find the mean, add the numbers and divide by the total count, so mean = (10 + 20 + 30 + 40 + 50) / 5 = 150 / 5 = 30.",
+   "difficulty": "hard",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_472d83ee73ef",
+   "question": "For the grouped data 10–20: 4; 20–30: 6; 30–40: 8; 40–50: 2, the median is:",
+   "options": [
+    "20",
+    "25",
+    "35",
+    "30"
+   ],
+   "answer_index": 3,
+   "explanation": "n = 20, n/2 = 10. Median class 20–30, cf before it = 4, f = 6. Median = l + [(n/2 − cf)/f] × h = 30.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_58a831ec08c1",
+   "question": "For the grouped data 10–20: 3; 20–30: 8; 30–40: 9; 40–50: 10; 50–60: 3, the mode is:",
+   "options": [
+    "45",
+    "41.25",
+    "40",
+    "46.25"
+   ],
+   "answer_index": 1,
+   "explanation": "Modal class 40–50. Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h = 40 + [(10 − 9)/(20 − 9 − 3)] × 10 = 41.25.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_68889583ac63",
+   "question": "For the grouped data 0–20: 7; 20–40: 13; 40–60: 20; 60–80: 8; 80–100: 2, the median is:",
+   "options": [
+    "40",
+    "60",
+    "50",
+    "45"
+   ],
+   "answer_index": 3,
+   "explanation": "n = 50, n/2 = 25. Median class 40–60, cf before it = 20, f = 20. Median = l + [(n/2 − cf)/f] × h = 45.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_76ea143d4d8e",
+   "question": "For grouped data, the modal class is 20–30 with frequency 12. The preceding class has frequency 8 and the succeeding class 6. The mode is:",
+   "options": [
+    "24",
+    "70/3",
+    "25",
+    "26"
+   ],
+   "answer_index": 0,
+   "explanation": "Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h = 20 + [4/10] × 10 = 24.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9be34ce1067a",
+   "question": "For grouped data, the modal class is 10–15 with frequency 7. The preceding class has frequency 3 and the succeeding class 5. The mode is:",
+   "options": [
+    "46/3",
+    "40/3",
+    "90/7",
+    "12.5"
+   ],
+   "answer_index": 1,
+   "explanation": "Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h = 10 + [4/6] × 5 = 40/3.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b4f26f6bf9f9",
+   "question": "For grouped data with n = 50, the median class is 30–40 with frequency 12, and the cumulative frequency before it is 18. The median is:",
+   "options": [
+    "35",
+    "170/3",
+    "215/6",
+    "227/6"
+   ],
+   "answer_index": 2,
+   "explanation": "Median = l + [(n/2 − cf)/f] × h = 30 + [(25 − 18)/12] × 10 = 215/6.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c39cf0202a68",
+   "question": "For the grouped data 0–20: 10; 20–40: 35; 40–60: 52; 60–80: 61, the mode is:",
+   "options": [
+    "438/7",
+    "473/7",
+    "70",
+    "60"
+   ],
+   "answer_index": 0,
+   "explanation": "Modal class 60–80. Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h = 60 + [(61 − 52)/(122 − 52 − 0)] × 20 = 438/7.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_ebbe5ca3a52f",
+   "question": "For grouped data with n = 40, the median class is 20–30 with frequency 10, and the cumulative frequency before it is 14. The median is:",
+   "options": [
+    "46",
+    "26",
+    "28",
+    "25"
+   ],
+   "answer_index": 1,
+   "explanation": "Median = l + [(n/2 − cf)/f] × h = 20 + [(20 − 14)/10] × 10 = 26.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_f2c51855eb7e",
+   "question": "For the grouped data 0–10: 5; 10–20: 8; 20–30: 12; 30–40: 6; 40–50: 4, the mode is:",
+   "options": [
+    "20",
+    "29",
+    "25",
+    "24"
+   ],
+   "answer_index": 3,
+   "explanation": "Modal class 20–30. Mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h = 20 + [(12 − 8)/(24 − 8 − 6)] × 10 = 24.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

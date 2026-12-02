@@ -1,0 +1,418 @@
+{
+ "title": "Class 10 Maths Chapter 12: Surface Areas and Volumes",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Surface Areas and Volumes",
+ "chapter": 12,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch12-surface-areas-and-volumes",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_06fa3e380d1c",
+   "question": "The volume of a sphere of radius 3 cm is:",
+   "options": [
+    "36π cm³",
+    "18π cm³",
+    "108π cm³",
+    "12π cm³"
+   ],
+   "answer_index": 0,
+   "explanation": "V = (4/3)πr³ = (4/3)π × 27 = 36π cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1c74526306b9",
+   "question": "The volume of a sphere of radius 6 cm is:",
+   "options": [
+    "144π cm³",
+    "288π cm³",
+    "864π cm³",
+    "48π cm³"
+   ],
+   "answer_index": 1,
+   "explanation": "V = (4/3)πr³ = (4/3)π × 216 = 288π cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_4700cbacd125",
+   "question": "The volume of a sphere of radius 7 cm is:",
+   "options": [
+    "686π/3 cm³",
+    "1372π/3 cm³",
+    "1372π cm³",
+    "196π/3 cm³"
+   ],
+   "answer_index": 1,
+   "explanation": "V = (4/3)πr³ = (4/3)π × 343 = 1372π/3 cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_4e8ee6192fa0",
+   "question": "The volume of a cylinder of radius 5 cm and height 12 cm is:",
+   "options": [
+    "720π cm³",
+    "100π cm³",
+    "300π cm³",
+    "120π cm³"
+   ],
+   "answer_index": 2,
+   "explanation": "V = πr²h = π × 25 × 12 = 300π cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_c03daf88a632",
+   "question": "The total surface area of a solid hemisphere of radius r is:",
+   "options": [
+    "πr²",
+    "4πr²",
+    "3πr²",
+    "2πr²"
+   ],
+   "answer_index": 2,
+   "explanation": "Curved surface 2πr² plus the flat circular base πr² = 3πr².",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_c56f8255924f",
+   "question": "The volume of a cylinder of radius 3 cm and height 8 cm is:",
+   "options": [
+    "72π cm³",
+    "24π cm³",
+    "48π cm³",
+    "192π cm³"
+   ],
+   "answer_index": 0,
+   "explanation": "V = πr²h = π × 9 × 8 = 72π cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_dd9447216777",
+   "question": "The volume of a cylinder of radius 7 cm and height 10 cm is:",
+   "options": [
+    "700π cm³",
+    "490π/3 cm³",
+    "490π cm³",
+    "140π cm³"
+   ],
+   "answer_index": 2,
+   "explanation": "V = πr²h = π × 49 × 10 = 490π cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_fc6d077123de",
+   "question": "The volume of a cylinder of radius 14 cm and height 20 cm is:",
+   "options": [
+    "560π cm³",
+    "3920π/3 cm³",
+    "3920π cm³",
+    "5600π cm³"
+   ],
+   "answer_index": 2,
+   "explanation": "V = πr²h = π × 196 × 20 = 3920π cm³.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_098a3ffc9365",
+   "question": "A cylinder has a radius of 5 cm and a height of 8 cm. What is its volume?",
+   "options": [
+    "150π",
+    "200π",
+    "250π",
+    "2000π"
+   ],
+   "answer_index": 1,
+   "explanation": "The formula for the volume of a cylinder is V = πr^2h.",
+   "difficulty": "medium",
+   "qa": "solver_fixed"
+  },
+  {
+   "id": "ncq_2ad779727a6d",
+   "question": "A cylinder has a radius of 5 cm and a height of 8 cm, what is its volume in cubic cm?",
+   "options": [
+    "200π cm³",
+    "40π cm³",
+    "80π cm³",
+    "400π cm³"
+   ],
+   "answer_index": 0,
+   "explanation": "V = πr²h = π × 25 × 8 = 200π cm³.",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_53987af34081",
+   "question": "The curved surface area of a cone with base radius 6 cm and height 8 cm is:",
+   "options": [
+    "48π cm²",
+    "120π cm²",
+    "96π cm²",
+    "60π cm²"
+   ],
+   "answer_index": 3,
+   "explanation": "Slant height l = √(6² + 8²) = 10 cm. CSA = πrl = π × 6 × 10 = 60π cm².",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_54c2544a64db",
+   "question": "A cylinder has a height of 15 cm and a radius of 3 cm. What is its volume?",
+   "options": [
+    "135π",
+    "150π",
+    "180π",
+    "225π"
+   ],
+   "answer_index": 0,
+   "explanation": "The volume of a cylinder is given by V = πr^2h, so V = π(3)^2(15) = 135π.",
+   "difficulty": "medium",
+   "qa": "solver_fixed"
+  },
+  {
+   "id": "ncq_85720491a82d",
+   "question": "A cylinder has a radius of 6 cm and height of 8 cm, what is its volume?",
+   "options": [
+    "240π",
+    "288π",
+    "320π",
+    "360π"
+   ],
+   "answer_index": 1,
+   "explanation": "The volume of a cylinder is given by the formula V = πr^2h.",
+   "difficulty": "medium",
+   "qa": "solver_verified"
+  },
+  {
+   "id": "ncq_8aacfb80ae57",
+   "question": "A capsule is a cylinder with two hemispheres at its ends. Its total length is 14 mm and its diameter is 5 mm. Its surface area is (π = 22/7):",
+   "options": [
+    "275 mm²",
+    "110 mm²",
+    "55 mm²",
+    "220 mm²"
+   ],
+   "answer_index": 3,
+   "explanation": "Cylinder length = 14 − 5 = 9 mm. Surface = 2πrh + 4πr² = 2(22/7)(2.5)(9) + 4(22/7)(6.25) = 141.43 + 78.57 = 220 mm².",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9b809081758f",
+   "question": "The curved surface area of a cone with base radius 3 cm and height 4 cm is:",
+   "options": [
+    "30π cm²",
+    "24π cm²",
+    "12π cm²",
+    "15π cm²"
+   ],
+   "answer_index": 3,
+   "explanation": "Slant height l = √(3² + 4²) = 5 cm. CSA = πrl = π × 3 × 5 = 15π cm².",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9c9ec7b66f8d",
+   "question": "A cylinder has a radius of 3 cm and a height of 9 cm, what is its volume in cubic cm?",
+   "options": [
+    "81π cm³",
+    "27π cm³",
+    "54π cm³",
+    "243π cm³"
+   ],
+   "answer_index": 0,
+   "explanation": "V = πr²h = π × 9 × 9 = 81π cm³.",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_a22a457e2be4",
+   "question": "A cylinder has a radius of 9 cm and a height of 12 cm. What is its volume?",
+   "options": [
+    "972π cm³",
+    "324π cm³",
+    "1944π cm³",
+    "486π cm³"
+   ],
+   "answer_index": 0,
+   "explanation": "V = πr²h = π × 81 × 12 = 972π cm³ (about 3053.6 cm³).",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_b941b8b0389e",
+   "question": "A cylinder has a radius of 6 cm and a height of 10 cm. What is its volume?",
+   "options": [
+    "300π",
+    "350π",
+    "360π",
+    "400π"
+   ],
+   "answer_index": 2,
+   "explanation": "The volume of a cylinder can be calculated using the formula V = πr^2h.",
+   "difficulty": "medium",
+   "qa": "solver_verified"
+  },
+  {
+   "id": "ncq_c007916b7110",
+   "question": "Two cubes each of volume 64 cm³ are joined end to end. The surface area of the resulting cuboid is:",
+   "options": [
+    "192 cm²",
+    "160 cm²",
+    "96 cm²",
+    "128 cm²"
+   ],
+   "answer_index": 1,
+   "explanation": "Each edge is 4 cm. The cuboid is 8 × 4 × 4: SA = 2(32 + 16 + 32) = 160 cm².",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cc9545bba41d",
+   "question": "A cylinder has a radius of 10 cm and height of 15 cm, what is its volume?",
+   "options": [
+    "1200π",
+    "1300π",
+    "1400π",
+    "1500π"
+   ],
+   "answer_index": 3,
+   "explanation": "Volume = πr²h = π × 10² × 15= 1500.0π. Correct answer: 1500π.",
+   "difficulty": "medium",
+   "qa": "solver_verified"
+  },
+  {
+   "id": "ncq_d2e168ed27a0",
+   "question": "A cylinder has a radius of 9 cm and a height of 6 cm, what is its volume in cubic cm?",
+   "options": [
+    "486π cm³",
+    "162π cm³",
+    "54π cm³",
+    "972π cm³"
+   ],
+   "answer_index": 0,
+   "explanation": "V = πr²h = π × 81 × 6 = 486π cm³.",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_ebc6967f4de6",
+   "question": "The curved surface area of a cone with base radius 5 cm and height 12 cm is:",
+   "options": [
+    "65π cm²",
+    "130π cm²",
+    "60π cm²",
+    "90π cm²"
+   ],
+   "answer_index": 0,
+   "explanation": "Slant height l = √(5² + 12²) = 13 cm. CSA = πrl = π × 5 × 13 = 65π cm².",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_eef424275e07",
+   "question": "A cylinder has a radius of 8 cm and height of 12 cm, what is its volume?",
+   "options": [
+    "600π",
+    "640π",
+    "720π",
+    "768π"
+   ],
+   "answer_index": 3,
+   "explanation": "Volume = πr²h = π × 8² × 12= 768.0π. Correct answer: 768π.",
+   "difficulty": "medium",
+   "qa": "solver_verified"
+  },
+  {
+   "id": "ncq_062c190bb92d",
+   "question": "A vessel is a hemisphere of radius 7 cm surmounted by a hollow cylinder of the same radius and height 6 cm (open at the top). Its inner surface area is (π = 22/7):",
+   "options": [
+    "264 cm²",
+    "308 cm²",
+    "616 cm²",
+    "572 cm²"
+   ],
+   "answer_index": 3,
+   "explanation": "Hemisphere 2πr² = 2 × (22/7) × 49 = 308 cm². Cylinder 2πrh = 2 × (22/7) × 7 × 6 = 264 cm². Total = 572 cm².",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5050b17f0607",
+   "question": "A solid is a hemisphere of radius 1 cm with a cone of the same radius and height 1 cm on top. Its volume, in terms of π, is:",
+   "options": [
+    "4π/3 cm³",
+    "π/3 cm³",
+    "π cm³",
+    "2π cm³"
+   ],
+   "answer_index": 2,
+   "explanation": "Hemisphere (2/3)π(1)³ + cone (1/3)π(1)²(1) = 2π/3 + π/3 = π cm³.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5d4502ae83de",
+   "question": "A cylinder has a radius of 4 cm and height of 6 cm. What is the volume of the cylinder?",
+   "options": [
+    "96 pi cm^3",
+    "100 pi cm^3",
+    "400 pi cm^3",
+    "600 pi cm^3"
+   ],
+   "answer_index": 0,
+   "explanation": "The volume of a cylinder is given by V = pi * r^2 * h, where r is the radius and h is the height. So, V = pi * 4^2 * 6 = 96 pi cm^3.",
+   "difficulty": "hard",
+   "qa": "solver_verified"
+  },
+  {
+   "id": "ncq_69d640252ce3",
+   "question": "A cube of side 7 cm is surmounted by a hemisphere of diameter 7 cm. The total surface area of the solid is (π = 22/7):",
+   "options": [
+    "38.5 cm²",
+    "332.5 cm²",
+    "294 cm²",
+    "371 cm²"
+   ],
+   "answer_index": 1,
+   "explanation": "Cube surface 6 × 49 = 294. Hemisphere adds its curved surface 2πr² and removes the circle πr² covered: net +πr² = (22/7)(12.25) = 38.5. Total = 332.5 cm².",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_df13b608dae6",
+   "question": "A cylinder has a radius of 3 cm and height of 12 cm. What is the volume of the cylinder?",
+   "options": [
+    "108 pi cm^3",
+    "100 pi cm^3",
+    "400 pi cm^3",
+    "600 pi cm^3"
+   ],
+   "answer_index": 0,
+   "explanation": "The volume of a cylinder is given by V = pi * r^2 * h, where r is the radius and h is the height. So, V = pi * 3^2 * 12 = 108 pi cm^3.",
+   "difficulty": "hard",
+   "qa": "solver_verified"
+  },
+  {
+   "id": "ncq_dfc7a55e4d9e",
+   "question": "A toy is a cone of radius 3.5 cm on a hemisphere of the same radius. The total height is 15.5 cm. Its total surface area is (π = 22/7):",
+   "options": [
+    "253 cm²",
+    "214.5 cm²",
+    "77 cm²",
+    "176 cm²"
+   ],
+   "answer_index": 1,
+   "explanation": "Cone height = 15.5 − 3.5 = 12 cm, slant = √(12² + 3.5²) = 12.5 cm. CSA cone = (22/7)(3.5)(12.5) = 137.5; hemisphere 2πr² = 77. Total = 214.5 cm².",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "title": "Class 10 Maths Chapter 3: Pair of Linear Equations in Two Variables",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Pair of Linear Equations in Two Variables",
+ "chapter": 3,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch03-pair-of-linear-equations-in-two-variables",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_7552390bd09b",
+   "question": "Graphically, a pair of linear equations that has no solution is represented by:",
+   "options": [
+    "Two parallel lines",
+    "Two perpendicular lines only",
+    "Two coincident lines",
+    "Two intersecting lines"
+   ],
+   "answer_index": 0,
+   "explanation": "Parallel lines never meet, so no point satisfies both equations.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_9534bd5b930b",
+   "question": "A pair of linear equations that has at least one solution is called:",
+   "options": [
+    "Consistent",
+    "Dependent only when lines intersect",
+    "Parallel",
+    "Inconsistent"
+   ],
+   "answer_index": 0,
+   "explanation": "Equations with a unique solution or infinitely many solutions are consistent; with no solution, inconsistent.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_cfd80742a9ac",
+   "question": "The graph of every linear equation in two variables is a:",
+   "options": [
+    "Straight line",
+    "Point",
+    "Circle",
+    "Parabola"
+   ],
+   "answer_index": 0,
+   "explanation": "Solutions of ax + by + c = 0 lie on a straight line.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_18104410df80",
+   "question": "The pair of equations x + y = 5 and 2x + 2y = 10 has:",
+   "options": [
+    "Infinitely many solutions (coincident lines)",
+    "No solution (parallel lines)",
+    "A unique solution (intersecting lines)",
+    "Exactly two solutions"
+   ],
+   "answer_index": 0,
+   "explanation": "a₁/a₂ = b₁/b₂ = c₁/c₂ = 1/2, so the lines coincide.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1aa197f63d55",
+   "question": "Solve the pair of equations x + 2y = 7 and 3x − y = −7.",
+   "options": [
+    "x = −1, y = 4",
+    "x = 4, y = −1",
+    "x = −1, y = −4",
+    "x = 1, y = 4"
+   ],
+   "answer_index": 0,
+   "explanation": "Eliminate one variable and substitute back: x = −1, y = 4. Check in both equations: 1(−1) + (2)(4) = 7 and 3(−1) + (−1)(4) = −7.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_2fe69502567f",
+   "question": "The solution of 2x + y = 8 and x − y = 7 is:",
+   "options": [
+    "x = 5, y = −2",
+    "x = −5, y = 2",
+    "x = −2, y = 5",
+    "x = 5, y = 2"
+   ],
+   "answer_index": 0,
+   "explanation": "Solving by elimination gives x = 5 and y = −2; both equations are satisfied.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_37f1d20c119c",
+   "question": "The solution of 3x + 4y = 6 and 2x − y = −7 is:",
+   "options": [
+    "x = −2, y = −3",
+    "x = 3, y = −2",
+    "x = 2, y = −3",
+    "x = −2, y = 3"
+   ],
+   "answer_index": 3,
+   "explanation": "Solving by elimination gives x = −2 and y = 3; both equations are satisfied.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_396abdd1a3e7",
+   "question": "The pair of equations 2x − 3y = 8 and 4x − 6y = 9 has:",
+   "options": [
+    "Infinitely many solutions (coincident lines)",
+    "A unique solution (intersecting lines)",
+    "Exactly two solutions",
+    "No solution (parallel lines)"
+   ],
+   "answer_index": 3,
+   "explanation": "a₁/a₂ = b₁/b₂ = 1/2 but c₁/c₂ = 8/9 is different, so the lines are parallel.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_4d934bf81572",
+   "question": "The pair of equations x + 2y = 3 and 2x + 4y = 6 has:",
+   "options": [
+    "Exactly two solutions",
+    "Infinitely many solutions (coincident lines)",
+    "No solution (parallel lines)",
+    "A unique solution (intersecting lines)"
+   ],
+   "answer_index": 1,
+   "explanation": "a₁/a₂ = b₁/b₂ = c₁/c₂ = 1/2, so the lines coincide.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_672f04fe6e9d",
+   "question": "The pair of equations 3x + 2y = 5 and 2x − 3y = 7 has:",
+   "options": [
+    "A unique solution (intersecting lines)",
+    "No solution (parallel lines)",
+    "Exactly two solutions",
+    "Infinitely many solutions (coincident lines)"
+   ],
+   "answer_index": 0,
+   "explanation": "a₁/a₂ = 3/2 ≠ b₁/b₂ = 2/−3, so the lines intersect at one point.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_734d1cf3485c",
+   "question": "Solve the pair of equations x + y = 10 and x − y = 4.",
+   "options": [
+    "x = 3, y = 7",
+    "x = 7, y = −3",
+    "x = 7, y = 3",
+    "x = −7, y = 3"
+   ],
+   "answer_index": 2,
+   "explanation": "Eliminate one variable and substitute back: x = 7, y = 3. Check in both equations: 1(7) + (1)(3) = 10 and 1(7) + (−1)(3) = 4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_89964de89658",
+   "question": "The pair of equations 5x − 4y = 8 and 7x + 6y = 9 has:",
+   "options": [
+    "A unique solution (intersecting lines)",
+    "No solution (parallel lines)",
+    "Exactly two solutions",
+    "Infinitely many solutions (coincident lines)"
+   ],
+   "answer_index": 0,
+   "explanation": "a₁/a₂ = 5/7 ≠ b₁/b₂ = −4/6, so the lines intersect at one point.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_98246ebaef35",
+   "question": "Solve the pair of equations x − 3y = 3 and 2x + 5y = 17.",
+   "options": [
+    "x = 6, y = −1",
+    "x = −6, y = 1",
+    "x = 1, y = 6",
+    "x = 6, y = 1"
+   ],
+   "answer_index": 3,
+   "explanation": "Eliminate one variable and substitute back: x = 6, y = 1. Check in both equations: 1(6) + (−3)(1) = 3 and 2(6) + (5)(1) = 17.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9919ed746683",
+   "question": "The sum of two numbers is 50 and their difference is 14. The larger number is:",
+   "options": [
+    "18",
+    "25",
+    "32",
+    "36"
+   ],
+   "answer_index": 2,
+   "explanation": "x + y = 50, x − y = 14. Adding: 2x = 64, x = 32 (and y = 18).",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9e49196d8bbb",
+   "question": "The pair of equations 4x − 2y = 6 and 2x − y = 5 has:",
+   "options": [
+    "Exactly two solutions",
+    "A unique solution (intersecting lines)",
+    "No solution (parallel lines)",
+    "Infinitely many solutions (coincident lines)"
+   ],
+   "answer_index": 2,
+   "explanation": "a₁/a₂ = b₁/b₂ = 2 but c₁/c₂ = 6/5 is different, so the lines are parallel.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a11277179133",
+   "question": "Solve the pair of equations 4x − 3y = 6 and 2x + y = 8.",
+   "options": [
+    "x = 3, y = 2",
+    "x = 2, y = 3",
+    "x = −3, y = 2",
+    "x = 3, y = −2"
+   ],
+   "answer_index": 0,
+   "explanation": "Eliminate one variable and substitute back: x = 3, y = 2. Check in both equations: 4(3) + (−3)(2) = 6 and 2(3) + (1)(2) = 8.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a2230daaecbe",
+   "question": "Solve the pair of equations 3x − 2y = −4 and x + y = 7.",
+   "options": [
+    "x = 2, y = 5",
+    "x = −2, y = 5",
+    "x = 2, y = −5",
+    "x = 5, y = 2"
+   ],
+   "answer_index": 0,
+   "explanation": "Eliminate one variable and substitute back: x = 2, y = 5. Check in both equations: 3(2) + (−2)(5) = −4 and 1(2) + (1)(5) = 7.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a51f6cca07c9",
+   "question": "5 pencils and 7 pens together cost ₹50, while 7 pencils and 5 pens together cost ₹46. The cost of one pen is:",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer_index": 2,
+   "explanation": "Adding: 12(pencil + pen) = 96, so pencil + pen = 8. Subtracting: 2(pen − pencil) = 4, so pen − pencil = 2. Pen = ₹5, pencil = ₹3.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a97520ce9ad0",
+   "question": "The solution of x + y = 15 and 3x + 2y = 39 is:",
+   "options": [
+    "x = 9, y = 6",
+    "x = 6, y = 9",
+    "x = −9, y = −6",
+    "x = 9, y = −6"
+   ],
+   "answer_index": 0,
+   "explanation": "Solving by elimination gives x = 9 and y = 6; both equations are satisfied.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b085151a6422",
+   "question": "The pair of equations 9x + 3y = 12 and 18x + 6y = 24 has:",
+   "options": [
+    "No solution (parallel lines)",
+    "Exactly two solutions",
+    "A unique solution (intersecting lines)",
+    "Infinitely many solutions (coincident lines)"
+   ],
+   "answer_index": 3,
+   "explanation": "a₁/a₂ = b₁/b₂ = c₁/c₂ = 1/2, so the lines coincide.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_b1913ff15863",
+   "question": "Solve the pair of equations 2x + 3y = 11 and x − y = 3.",
+   "options": [
+    "x = −4, y = 1",
+    "x = 4, y = 1",
+    "x = 4, y = −1",
+    "x = 1, y = 4"
+   ],
+   "answer_index": 1,
+   "explanation": "Eliminate one variable and substitute back: x = 4, y = 1. Check in both equations: 2(4) + (3)(1) = 11 and 1(4) + (−1)(1) = 3.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_bddc8290318a",
+   "question": "In a two-digit number, the sum of the digits is 9, and the number is 27 more than the number with digits reversed. The number is:",
+   "options": [
+    "36",
+    "72",
+    "54",
+    "63"
+   ],
+   "answer_index": 3,
+   "explanation": "10x + y with x + y = 9 and (10x + y) − (10y + x) = 27, so x − y = 3. Hence x = 6, y = 3 and the number is 63.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cf5de4803b01",
+   "question": "The cost of 2 kg of apples and 1 kg of grapes is ₹160. The cost of 4 kg of apples and 2 kg of grapes is ₹300. The pair of equations is:",
+   "options": [
+    "Consistent with infinitely many solutions",
+    "Dependent",
+    "Consistent with a unique solution",
+    "Inconsistent (no solution)"
+   ],
+   "answer_index": 3,
+   "explanation": "2x + y = 160 and 4x + 2y = 300. Ratios: 2/4 = 1/2 = 1/2 but 160/300 ≠ 1/2, so the lines are parallel and there is no solution.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d0ebd50c1aeb",
+   "question": "The pair of equations x − y = 8 and 3x − 3y = 16 has:",
+   "options": [
+    "A unique solution (intersecting lines)",
+    "Infinitely many solutions (coincident lines)",
+    "No solution (parallel lines)",
+    "Exactly two solutions"
+   ],
+   "answer_index": 2,
+   "explanation": "a₁/a₂ = b₁/b₂ = 1/3 but c₁/c₂ = 1/2 is different, so the lines are parallel.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_dcb9ed982cc9",
+   "question": "Solve the pair of equations 5x + y = 3 and 2x + 3y = −4.",
+   "options": [
+    "x = −2, y = 1",
+    "x = 1, y = −2",
+    "x = −1, y = −2",
+    "x = 1, y = 2"
+   ],
+   "answer_index": 1,
+   "explanation": "Eliminate one variable and substitute back: x = 1, y = −2. Check in both equations: 5(1) + (1)(−2) = 3 and 2(1) + (3)(−2) = −4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_dcff63c414c2",
+   "question": "For the pair a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 to have a unique solution, the condition is:",
+   "options": [
+    "a₁/a₂ ≠ b₁/b₂",
+    "b₁/b₂ = c₁/c₂ only",
+    "a₁/a₂ = b₁/b₂ = c₁/c₂",
+    "a₁/a₂ = b₁/b₂ ≠ c₁/c₂"
+   ],
+   "answer_index": 0,
+   "explanation": "Unequal ratios of the x and y coefficients mean the lines are not parallel, so they intersect at exactly one point.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_3317b1886942",
+   "question": "A fraction becomes 9/11 if 2 is added to both numerator and denominator, and 5/6 if 3 is added to both. The fraction is:",
+   "options": [
+    "5/7",
+    "2/3",
+    "7/9",
+    "9/11"
+   ],
+   "answer_index": 2,
+   "explanation": "(x + 2)/(y + 2) = 9/11 gives 11x − 9y = −4; (x + 3)/(y + 3) = 5/6 gives 6x − 5y = −3. Solving: x = 7, y = 9.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9f943496241e",
+   "question": "For what value of k does the pair kx + 3y = k − 3 and 12x + ky = k have no solution?",
+   "options": [
+    "k = −6",
+    "k = 3",
+    "k = −3",
+    "k = 6"
+   ],
+   "answer_index": 0,
+   "explanation": "No solution needs k/12 = 3/k ≠ (k − 3)/k. k² = 36 gives k = ±6. For k = 6, the third ratio (6 − 3)/6 = 1/2 also equals 3/6, so the lines coincide; hence k = −6.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a2eaeb890499",
+   "question": "Half the perimeter of a rectangular garden is 36 m, and its length is 4 m more than its width. The width is:",
+   "options": [
+    "14 m",
+    "16 m",
+    "18 m",
+    "20 m"
+   ],
+   "answer_index": 1,
+   "explanation": "l + w = 36 and l − w = 4. Adding: 2l = 40, l = 20, so w = 16 m.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_bb1274cc75f7",
+   "question": "Five years hence, a father's age will be three times his son's age. Five years ago, the father was seven times as old as the son. The father's present age is:",
+   "options": [
+    "45",
+    "10",
+    "40",
+    "35"
+   ],
+   "answer_index": 2,
+   "explanation": "Let father = x, son = y. x + 5 = 3(y + 5) and x − 5 = 7(y − 5). So x − 3y = 10 and x − 7y = −30, giving y = 10, x = 40.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d67787db8559",
+   "question": "For which value of k will 2x + 3y = 7 and (k − 1)x + (k + 2)y = 3k have infinitely many solutions?",
+   "options": [
+    "k = 3",
+    "k = 1",
+    "k = 7",
+    "k = −7"
+   ],
+   "answer_index": 2,
+   "explanation": "Need 2/(k − 1) = 3/(k + 2) = 7/(3k). From the first two, 2k + 4 = 3k − 3, so k = 7; check 3/9 = 7/21 = 1/3.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_dfb476fe9a18",
+   "question": "A boat goes 30 km upstream and 44 km downstream in 10 hours, and 40 km upstream and 55 km downstream in 13 hours. The speed of the stream is:",
+   "options": [
+    "11 km/h",
+    "5 km/h",
+    "3 km/h",
+    "8 km/h"
+   ],
+   "answer_index": 2,
+   "explanation": "Let 1/(u) = p and 1/(d) = q for upstream and downstream speeds. 30p + 44q = 10 and 40p + 55q = 13 give p = 1/5, q = 1/11, so upstream 5 km/h, downstream 11 km/h. Stream = (11 − 5)/2 = 3 km/h.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}

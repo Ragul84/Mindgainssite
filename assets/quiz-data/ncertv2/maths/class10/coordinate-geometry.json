@@ -1,0 +1,376 @@
+{
+ "title": "Class 10 Maths Chapter 7: Coordinate Geometry",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Coordinate Geometry",
+ "chapter": 7,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch07-coordinate-geometry",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1d1ab3b2a401",
+   "question": "The distance between the points (−6, 7) and (−1, −5) is:",
+   "options": [
+    "17",
+    "√29",
+    "√193",
+    "13"
+   ],
+   "answer_index": 3,
+   "explanation": "d = √[(x₂ − x₁)² + (y₂ − y₁)²] = √[(5)² + (−12)²] = √169 = 13.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_775f82720d4a",
+   "question": "The midpoint of the segment joining (−4, 7) and (8, −1) is:",
+   "options": [
+    "(6, −4)",
+    "(2, 3)",
+    "(3, 2)",
+    "(4, 6)"
+   ],
+   "answer_index": 1,
+   "explanation": "Mid-point = ((x₁ + x₂)/2, (y₁ + y₂)/2) = (2, 3).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_95387630f071",
+   "question": "The distance between the points (1, −1) and (4, 3) is:",
+   "options": [
+    "√41",
+    "√13",
+    "5",
+    "7"
+   ],
+   "answer_index": 2,
+   "explanation": "d = √[(x₂ − x₁)² + (y₂ − y₁)²] = √[(3)² + (4)²] = √25 = 5.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_99fad34c92b4",
+   "question": "The distance between the points (0, 0) and (36, 15) is:",
+   "options": [
+    "51",
+    "39",
+    "1521",
+    "42"
+   ],
+   "answer_index": 1,
+   "explanation": "d = √[(x₂ − x₁)² + (y₂ − y₁)²] = √[(36)² + (15)²] = √1521 = 39.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9b0ad9df88c0",
+   "question": "The distance between the points (3, −4) and (0, 0) is:",
+   "options": [
+    "7",
+    "5",
+    "25",
+    "8"
+   ],
+   "answer_index": 1,
+   "explanation": "d = √[(x₂ − x₁)² + (y₂ − y₁)²] = √[(−3)² + (4)²] = √25 = 5.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d92d82b14ec4",
+   "question": "The distance between the points (2, −3) and (10, 3) is:",
+   "options": [
+    "10",
+    "12",
+    "8",
+    "14"
+   ],
+   "answer_index": 0,
+   "explanation": "d = √[(10 − (2))² + (3 − (−3))²] = √100 = 10 units.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_e8541e22b8d2",
+   "question": "The midpoint of the segment joining (0, 6) and (10, 0) is:",
+   "options": [
+    "(5, −3)",
+    "(3, 5)",
+    "(5, 3)",
+    "(10, 6)"
+   ],
+   "answer_index": 2,
+   "explanation": "Mid-point = ((x₁ + x₂)/2, (y₁ + y₂)/2) = (5, 3).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_fa2d98d693cd",
+   "question": "The midpoint of the segment joining (2, −3) and (6, 7) is:",
+   "options": [
+    "(2, 5)",
+    "(4, 2)",
+    "(8, 4)",
+    "(2, 4)"
+   ],
+   "answer_index": 1,
+   "explanation": "Mid-point = ((x₁ + x₂)/2, (y₁ + y₂)/2) = (4, 2).",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_641f72130677",
+   "question": "The distance between the points (2, 3) and (4, 1) is:",
+   "options": [
+    "2√10",
+    "2√2",
+    "4",
+    "2√5"
+   ],
+   "answer_index": 1,
+   "explanation": "d = √[(x₂ − x₁)² + (y₂ − y₁)²] = √[(2)² + (−2)²] = √8 = 2√2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_739b437b74df",
+   "question": "The distance between the points (−5, 7) and (−1, 3) is:",
+   "options": [
+    "2√13",
+    "8",
+    "2√29",
+    "4√2"
+   ],
+   "answer_index": 3,
+   "explanation": "d = √[(x₂ − x₁)² + (y₂ − y₁)²] = √[(4)² + (−4)²] = √32 = 4√2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_8e914222591c",
+   "question": "The distance between the points (−6, −2) and (6, 3) is:",
+   "options": [
+    "17",
+    "13",
+    "15",
+    "11"
+   ],
+   "answer_index": 1,
+   "explanation": "d = √[(6 − (−6))² + (3 − (−2))²] = √169 = 13 units.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_aa631ee378be",
+   "question": "The distance of the point (−6, 8) from the origin is:",
+   "options": [
+    "2",
+    "28",
+    "14",
+    "10"
+   ],
+   "answer_index": 3,
+   "explanation": "√[(−6)² + 8²] = √100 = 10.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_aaa9ffe7cd15",
+   "question": "If the distance between (4, p) and (1, 0) is 5 units, a possible positive value of p is:",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer_index": 1,
+   "explanation": "(4 − 1)² + p² = 25 gives p² = 16, so p = ±4. The positive value is 4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_abcb57d97abb",
+   "question": "The coordinates of the point dividing the join of A(−1, 7) and B(4, −3) internally in the ratio 2 : 3 are:",
+   "options": [
+    "(2, 1)",
+    "(3/2, 2)",
+    "(1, 3)",
+    "(3, 1)"
+   ],
+   "answer_index": 2,
+   "explanation": "Section formula: ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n)) = (1, 3).",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_bf56297d4f0d",
+   "question": "The coordinates of the point dividing the join of A(4, −3) and B(8, 5) internally in the ratio 3 : 1 are:",
+   "options": [
+    "(7, 3)",
+    "(3, 7)",
+    "(6, 1)",
+    "(5, −1)"
+   ],
+   "answer_index": 0,
+   "explanation": "Section formula: ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n)) = (7, 3).",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d24a48c5d5c0",
+   "question": "The distance of the point P(2, 3) from the x-axis is:",
+   "options": [
+    "2 units",
+    "3 units",
+    "5 units",
+    "√13 units"
+   ],
+   "answer_index": 1,
+   "explanation": "The distance of a point (x, y) from the x-axis is given by the absolute value of its y-coordinate, which is |y|.\nFor the point P(2, 3), the x-coordinate is 2 and the y-coordinate is 3.\nDistance from the x-axis = |3| = 3 units.\n(Similarly, the distance from the y-axis would be |2| = 2 units).",
+   "difficulty": "medium",
+   "qa": "fixed_keep"
+  },
+  {
+   "id": "ncq_dfbb7769f0b1",
+   "question": "The coordinates of the point dividing the join of A(−3, 5) and B(9, −7) internally in the ratio 1 : 3 are:",
+   "options": [
+    "(3, −1)",
+    "(6, −4)",
+    "(2, 0)",
+    "(0, 2)"
+   ],
+   "answer_index": 3,
+   "explanation": "Section formula: ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n)) = (0, 2).",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_f4c6f5b061da",
+   "question": "The coordinates of the point dividing the join of A(1, −2) and B(7, 4) internally in the ratio 1 : 2 are:",
+   "options": [
+    "(4, 1)",
+    "(3, 0)",
+    "(0, 3)",
+    "(5, 2)"
+   ],
+   "answer_index": 1,
+   "explanation": "Section formula: ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n)) = (3, 0).",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_f745fd2cbf58",
+   "question": "The distance of the point P(3, -4) from the origin is:",
+   "options": [
+    "3 units",
+    "4 units",
+    "5 units",
+    "7 units"
+   ],
+   "answer_index": 2,
+   "explanation": "The distance of a point (x, y) from the origin (0, 0) is given by the distance formula: d = √((x₂ - x₁)² + (y₂ - y₁)²).\nHere, (x₁, y₁) = (0, 0) and (x₂, y₂) = (3, -4).\nd = √((3 - 0)² + (-4 - 0)²)\nd = √(3² + (-4)²)\nd = √(9 + 16)\nd = √25\nd = 5 units.\nTherefore, the distance of the point P(3, -4) from the origin is 5 units.",
+   "difficulty": "medium",
+   "qa": "explanation_consistent"
+  },
+  {
+   "id": "ncq_076921f423cb",
+   "question": "If the points A(6, 1), B(8, 2), C(9, 4) and D(p, 3) are vertices of a parallelogram taken in order, p is:",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "6"
+   ],
+   "answer_index": 1,
+   "explanation": "Diagonals of a parallelogram bisect each other: mid-point of AC = (15/2, 5/2) = mid-point of BD = ((8 + p)/2, 5/2). So p = 7.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1544188395e4",
+   "question": "Find the ratio in which the y-axis divides the join of (5, −6) and (−1, −4).",
+   "options": [
+    "5 : 1",
+    "1 : 5",
+    "1 : 6",
+    "6 : 1"
+   ],
+   "answer_index": 0,
+   "explanation": "A point on the y-axis has x = 0. With ratio k : 1, (−k + 5)/(k + 1) = 0 gives k = 5, so the ratio is 5 : 1.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_47fdfeca9bb9",
+   "question": "If the point (x, y) is equidistant from (3, 6) and (−3, 4), the relation between x and y is:",
+   "options": [
+    "x − 3y = 5",
+    "3x + y = 5",
+    "x + 3y = 5",
+    "3x − y = 5"
+   ],
+   "answer_index": 1,
+   "explanation": "(x − 3)² + (y − 6)² = (x + 3)² + (y − 4)². Expanding: −6x − 12y + 45 = 6x − 8y + 25, so 12x + 4y = 20, i.e. 3x + y = 5.",
+   "difficulty": "hard",
+   "qa": "new_manual_checked"
+  },
+  {
+   "id": "ncq_4d9feb3f0784",
+   "question": "The point on the x-axis equidistant from (2, −5) and (−2, 9) is (a, 0), where a is:",
+   "options": [
+    "a = −5",
+    "a = 5",
+    "a = 7",
+    "a = −7"
+   ],
+   "answer_index": 3,
+   "explanation": "Equate squared distances: (a − 2)² + 25 = (a + 2)² + 81, that is a² − 4a + 29 = a² + 4a + 85, so −8a = 56 and a = −7.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5781c26aae65",
+   "question": "The x-axis divides the line segment joining (1, −5) and (−4, 5) in the ratio:",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 1",
+    "2 : 3"
+   ],
+   "answer_index": 0,
+   "explanation": "Let the ratio be k : 1. On the x-axis y = 0: (5k − 5)/(k + 1) = 0, so k = 1. The ratio is 1 : 1 (it is the midpoint).",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_f3dbf5e3aaee",
+   "question": "The point on the x-axis equidistant from (2, −5) and (−2, 9) is:",
+   "options": [
+    "(0, −7)",
+    "(−7, 0)",
+    "(7, 0)",
+    "(−7, 2)"
+   ],
+   "answer_index": 1,
+   "explanation": "Let it be (x, 0). (x − 2)² + 25 = (x + 2)² + 81 gives −8x = 56, x = −7.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_fbb3ea1c6747",
+   "question": "A line segment has endpoints (0,0) and (3,4), the length of the line segment is",
+   "options": [
+    "4.1",
+    "4.5",
+    "5",
+    "5.1"
+   ],
+   "answer_index": 2,
+   "explanation": "To find the length of the line segment, use the distance formula: sqrt((x2-x1)^2 + (y2-y1)^2) = sqrt((3-0)^2 + (4-0)^2) = sqrt(3^2 + 4^2) = sqrt(25) = 5.",
+   "difficulty": "hard",
+   "qa": "explanation_consistent"
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "title": "Class 10 Science Chapter 12: Magnetic Effects of Electric Current",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Magnetic Effects of Electric Current",
+ "chapter": 12,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch12-magnetic-effects-of-electric-current",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_113f1552ae3a",
+   "question": "A compass needle gets deflected when placed near a current-carrying wire. This shows that:",
+   "options": [
+    "An electric current produces a magnetic field",
+    "The wire is made of iron",
+    "The needle is charged",
+    "Electric current produces heat only"
+   ],
+   "answer_index": 0,
+   "explanation": "Oersted observed this in 1820, showing that electricity and magnetism are linked.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1aeab1e81440",
+   "question": "Magnetic field lines outside a bar magnet go from:",
+   "options": [
+    "The middle to both ends",
+    "North pole to south pole",
+    "South pole to north pole",
+    "Nowhere, they are closed only inside"
+   ],
+   "answer_index": 1,
+   "explanation": "Outside the magnet, field lines emerge from the north pole and merge at the south pole; inside they go from south to north.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_41fe1ed15d42",
+   "question": "A magnetic field line is always:",
+   "options": [
+    "An open curve starting at the south pole",
+    "Crossing other field lines",
+    "A straight line",
+    "A closed curve"
+   ],
+   "answer_index": 3,
+   "explanation": "Field lines emerge from the north pole and merge at the south pole, and inside the magnet they go from south to north, forming closed loops.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_91a09bfddece",
+   "question": "The insulation colours of live, neutral and earth wires in older Indian convention are:",
+   "options": [
+    "Red, black and green",
+    "Red, green and black",
+    "Black, red and green",
+    "Green, red and black"
+   ],
+   "answer_index": 0,
+   "explanation": "Live is red, neutral is black and earth is green. Newer international colours are brown, blue and green-yellow.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0692776eb607",
+   "question": "The direction of the magnetic field at the centre of a current-carrying circular loop is:",
+   "options": [
+    "Along the wire",
+    "Zero",
+    "Radially outward",
+    "Perpendicular to the plane of the loop"
+   ],
+   "answer_index": 3,
+   "explanation": "Near the centre, the circles from each part of the loop become nearly straight lines perpendicular to the loop.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0c2a741a6495",
+   "question": "The force on a current-carrying conductor in a magnetic field is greatest when the current is:",
+   "options": [
+    "At 30° to the field",
+    "Zero",
+    "Perpendicular to the magnetic field",
+    "Parallel to the magnetic field"
+   ],
+   "answer_index": 2,
+   "explanation": "The force is maximum when current and field are at right angles and zero when they are parallel.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0d4d691439aa",
+   "question": "The earth wire in an appliance with a metallic body:",
+   "options": [
+    "Gives a low-resistance path for leaking current so the user does not get a shock",
+    "Increases the voltage",
+    "Carries the main current",
+    "Makes the appliance work faster"
+   ],
+   "answer_index": 0,
+   "explanation": "If live wire touches the metal body, current flows to the earth instead of through the user.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1335938f599f",
+   "question": "If both the direction of current and the direction of the magnetic field are reversed, the force on the conductor:",
+   "options": [
+    "Reverses",
+    "Doubles",
+    "Becomes zero",
+    "Stays in the same direction"
+   ],
+   "answer_index": 3,
+   "explanation": "Reversing one reverses the force; reversing both restores the original direction.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_16fe3bab7e1e",
+   "question": "The magnetic field lines around a straight current-carrying wire are:",
+   "options": [
+    "Straight lines parallel to the wire",
+    "Concentric circles around the wire",
+    "Absent",
+    "Straight lines from the wire outwards"
+   ],
+   "answer_index": 1,
+   "explanation": "The field forms circles centred on the wire, in planes perpendicular to it.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_34a4aa19ef34",
+   "question": "Two magnetic field lines never cross each other because:",
+   "options": [
+    "They only exist inside the magnet",
+    "They are made of iron filings",
+    "They repel only at poles",
+    "The compass needle would point in two directions at that point, which is impossible"
+   ],
+   "answer_index": 3,
+   "explanation": "At any point the field has only one direction, so lines cannot intersect.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_38403ebfcbee",
+   "question": "A soft iron core placed inside a current-carrying solenoid becomes:",
+   "options": [
+    "Charged positively",
+    "Non-magnetic",
+    "A permanent magnet always",
+    "An electromagnet"
+   ],
+   "answer_index": 3,
+   "explanation": "The strong field inside magnetises the soft iron. It loses most magnetism when the current stops.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_47951e0da445",
+   "question": "The direction of the magnetic field around a straight current-carrying wire is given by the:",
+   "options": [
+    "Fleming's left-hand rule",
+    "Right-hand thumb rule",
+    "Ohm's law",
+    "Joule's law"
+   ],
+   "answer_index": 1,
+   "explanation": "Hold the wire in the right hand with the thumb along the current; the curled fingers give the direction of the field lines.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_681826ae5d03",
+   "question": "In domestic circuits in India, the AC supply voltage and frequency are:",
+   "options": [
+    "220 V and 60 Hz",
+    "220 V and 50 Hz",
+    "110 V and 60 Hz",
+    "440 V and 50 Hz"
+   ],
+   "answer_index": 1,
+   "explanation": "Household supply in India is 220 V at 50 Hz between the live and neutral wires.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7307d4123001",
+   "question": "A positively charged particle (alpha particle) moving through a magnetic field at right angles experiences:",
+   "options": [
+    "No force",
+    "A force along its motion",
+    "A force at right angles to both its motion and the field",
+    "A force only along the field"
+   ],
+   "answer_index": 2,
+   "explanation": "Moving charges form a current, so they feel a force given by Fleming's left-hand rule.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7ced99875f25",
+   "question": "The direction of the magnetic field around a current-carrying straight conductor is given by:",
+   "options": [
+    "The right-hand thumb rule",
+    "Ohm's law",
+    "The left-hand thumb rule",
+    "Fleming's left-hand rule"
+   ],
+   "answer_index": 0,
+   "explanation": "Hold the wire in the right hand with the thumb along the current; the curled fingers show the field direction.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7d691f06003f",
+   "question": "Where field lines are closer together, the magnetic field is:",
+   "options": [
+    "Stronger",
+    "Weaker",
+    "Zero",
+    "Reversed"
+   ],
+   "answer_index": 0,
+   "explanation": "The relative closeness of field lines shows the strength of the field; near the poles they are crowded.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_86d44320742d",
+   "question": "If the current in a straight wire increases, the magnetic field at a given point:",
+   "options": [
+    "Reverses",
+    "Increases",
+    "Decreases",
+    "Stays the same"
+   ],
+   "answer_index": 1,
+   "explanation": "The field produced is directly proportional to the current.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a38e9cc1a6b0",
+   "question": "Fleming's left-hand rule gives the direction of the:",
+   "options": [
+    "Electric field",
+    "Magnetic field around a wire",
+    "Force on a current-carrying conductor in a magnetic field",
+    "Induced current"
+   ],
+   "answer_index": 2,
+   "explanation": "Forefinger: field, middle finger: current, thumb: motion (force), all mutually perpendicular.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_aa9f856c33d8",
+   "question": "The magnetic field inside a long current-carrying solenoid is:",
+   "options": [
+    "Strongest at the ends only",
+    "Zero",
+    "Circular",
+    "Nearly uniform"
+   ],
+   "answer_index": 3,
+   "explanation": "Inside a solenoid the field lines are parallel straight lines, showing a uniform field.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b43021465d69",
+   "question": "A current-carrying conductor placed in a magnetic field experiences a force. The force is largest when the current is:",
+   "options": [
+    "Parallel to the magnetic field",
+    "Perpendicular to the magnetic field",
+    "At 30° to the field only",
+    "Zero"
+   ],
+   "answer_index": 1,
+   "explanation": "The displacement (force) is greatest at right angles and zero when the current is along the field.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_cd900d465751",
+   "question": "Which of these devices uses the force on a current-carrying conductor in a magnetic field?",
+   "options": [
+    "Electric fuse",
+    "Bulb filament",
+    "Electric motor",
+    "Electric heater"
+   ],
+   "answer_index": 2,
+   "explanation": "Motors, loudspeakers and similar devices use this force to produce motion.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d1c679013c3d",
+   "question": "The magnetic field produced by a straight wire at a point becomes weaker when:",
+   "options": [
+    "The point is moved closer",
+    "The wire is made thicker",
+    "The current is increased",
+    "The point is moved farther from the wire"
+   ],
+   "answer_index": 3,
+   "explanation": "The field strength falls as the distance from the wire increases.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d32076cc0e53",
+   "question": "Overloading in a domestic circuit happens when:",
+   "options": [
+    "Appliances are switched off",
+    "Too many appliances are connected to a single socket",
+    "The fuse is of correct rating",
+    "The earth wire is connected"
+   ],
+   "answer_index": 1,
+   "explanation": "Drawing too much current heats the wires. A fuse or MCB cuts off the supply to prevent damage.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_50b2e28bcb2d",
+   "question": "The field pattern of a current-carrying solenoid resembles that of:",
+   "options": [
+    "A bar magnet",
+    "A horseshoe magnet with no poles",
+    "A circular loop only with no ends",
+    "A straight wire"
+   ],
+   "answer_index": 0,
+   "explanation": "One end of the solenoid acts like a north pole and the other like a south pole.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_99525b3b8511",
+   "question": "A strong magnetic field inside a solenoid can be used to make a piece of soft iron into an:",
+   "options": [
+    "Electric fuse",
+    "Electromagnet",
+    "Permanent bar magnet only",
+    "Electric generator"
+   ],
+   "answer_index": 1,
+   "explanation": "The soft iron core becomes strongly magnetised while current flows; this arrangement is an electromagnet.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a62f90dab1ae",
+   "question": "An electric fuse is always connected in:",
+   "options": [
+    "Parallel with the appliance",
+    "Series with the earth wire",
+    "Series with the neutral wire only",
+    "Series with the live wire"
+   ],
+   "answer_index": 3,
+   "explanation": "A fuse in the live wire breaks the circuit when excess current flows, cutting the appliance off from the high-voltage side.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_c2fee9ed92b4",
+   "question": "The magnetic field produced by a circular coil of n turns, compared with a single turn carrying the same current, is:",
+   "options": [
+    "n² times larger",
+    "n times larger",
+    "n times smaller",
+    "The same"
+   ],
+   "answer_index": 1,
+   "explanation": "Fields from each turn add up because the current flows the same way in every turn.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ce5ecce12545",
+   "question": "A short circuit occurs when:",
+   "options": [
+    "The voltage drops to zero",
+    "The fuse melts",
+    "The earth wire is connected properly",
+    "The live and neutral wires come in direct contact"
+   ],
+   "answer_index": 3,
+   "explanation": "Resistance becomes almost zero, so a huge current flows. The fuse protects against fire.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

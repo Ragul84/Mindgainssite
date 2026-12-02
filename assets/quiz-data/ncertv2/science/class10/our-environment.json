@@ -1,0 +1,404 @@
+{
+ "title": "Class 10 Science Chapter 13: Our Environment",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Our Environment",
+ "chapter": 13,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch13-our-environment",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_03b026c98a0b",
+   "question": "An ecosystem consists of:",
+   "options": [
+    "Only the animals of an area",
+    "Only the non-living components",
+    "Only plants and soil",
+    "All living organisms and the physical factors of an area together"
+   ],
+   "answer_index": 3,
+   "explanation": "Biotic components (organisms) and abiotic components (temperature, rainfall, soil, etc.) interact in an ecosystem.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1b7fa237eb87",
+   "question": "Organisms that break down dead plants and animals are:",
+   "options": [
+    "Herbivores",
+    "Producers",
+    "Carnivores",
+    "Decomposers"
+   ],
+   "answer_index": 3,
+   "explanation": "Bacteria and fungi decompose complex organic matter into simple substances that return to the soil.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1c1df5119549",
+   "question": "Organisms that make their own food from simple inorganic substances using sunlight are called:",
+   "options": [
+    "Consumers",
+    "Producers",
+    "Parasites",
+    "Decomposers"
+   ],
+   "answer_index": 1,
+   "explanation": "Green plants and some bacteria are producers; they form the first trophic level.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_312f786ba05e",
+   "question": "Which of these is non-biodegradable?",
+   "options": [
+    "Plastic bag",
+    "Vegetable peels",
+    "Paper",
+    "Cotton cloth"
+   ],
+   "answer_index": 0,
+   "explanation": "Plastics are not broken down by microbes in a reasonable time.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d15087c7b313",
+   "question": "Substances that can be broken down by bacteria and other decomposers are called:",
+   "options": [
+    "Synthetic",
+    "Non-biodegradable",
+    "Biodegradable",
+    "Inert"
+   ],
+   "answer_index": 2,
+   "explanation": "Peels, paper and leaves are biodegradable. Plastics and many chemicals are not and may persist in the environment.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_da878f62429f",
+   "question": "Green plants are called producers because they:",
+   "options": [
+    "Produce only oxygen",
+    "Decompose dead matter",
+    "Make food from simple inorganic substances using sunlight",
+    "Eat other organisms"
+   ],
+   "answer_index": 2,
+   "explanation": "Producers make sugar and starch by photosynthesis; all other organisms depend on them directly or indirectly.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_01d163a095f6",
+   "question": "Which of these is a correct food chain?",
+   "options": [
+    "Grass → frog → grasshopper → snake",
+    "Eagle → snake → frog → grass",
+    "Grass → grasshopper → frog → snake → eagle",
+    "Snake → frog → grasshopper → grass"
+   ],
+   "answer_index": 2,
+   "explanation": "The chain starts with the producer and each organism is eaten by the next one.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_050a8a7c0861",
+   "question": "Interconnected food chains in an ecosystem form a:",
+   "options": [
+    "Trophic level",
+    "Population",
+    "Biome",
+    "Food web"
+   ],
+   "answer_index": 3,
+   "explanation": "Since one organism may be eaten by many others, food chains branch and connect to form a web.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_06da516751f9",
+   "question": "Which of the following statements is true regarding the flow of energy in an ecosystem?",
+   "options": [
+    "Energy flows unidirectionally from producers to consumers and is recycled back to producers.",
+    "Energy flows bidirectionally between producers and consumers, with some loss at each trophic level.",
+    "Energy flows unidirectionally from producers to consumers, and a significant portion is lost as heat at each trophic level.",
+    "Energy is created by producers and completely consumed by decomposers."
+   ],
+   "answer_index": 2,
+   "explanation": "Energy flow in an ecosystem is unidirectional, meaning it moves from producers (autotrophs) to consumers (heterotrophs) and eventually to decomposers. At each transfer from one trophic level to the next, a significant amount of energy (typically around 90%) is lost as heat to the environment, following the second law of thermodynamics. Energy is not recycled back to producers in the same way matter is.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_165df831fc5e",
+   "question": "Ozone (O₃) at higher levels of the atmosphere is formed when:",
+   "options": [
+    "Plants release ozone",
+    "CO₂ splits in sunlight",
+    "Lightning burns nitrogen",
+    "UV radiation splits oxygen molecules and the free atoms combine with O₂"
+   ],
+   "answer_index": 3,
+   "explanation": "O₂ → O + O under UV, then O + O₂ → O₃.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2d6cb1127454",
+   "question": "Which practice helps reduce the problem of waste disposal?",
+   "options": [
+    "Separating biodegradable and non-biodegradable waste",
+    "Throwing all waste in water bodies",
+    "Using more disposable cups",
+    "Burning plastic in the open"
+   ],
+   "answer_index": 0,
+   "explanation": "Segregation allows composting of biodegradable waste and recycling of plastics, metal and glass.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2e8ab72dc534",
+   "question": "The flow of energy in an ecosystem is:",
+   "options": [
+    "Cyclic",
+    "Random",
+    "Bidirectional",
+    "Unidirectional"
+   ],
+   "answer_index": 3,
+   "explanation": "Energy captured by producers does not revert to the sun, and energy passed to herbivores does not return to plants.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5b3d025ce16e",
+   "question": "Decomposers are important in an ecosystem because they:",
+   "options": [
+    "Eat only living animals",
+    "Increase pollution",
+    "Return nutrients to the soil for reuse by plants",
+    "Produce food by photosynthesis"
+   ],
+   "answer_index": 2,
+   "explanation": "Without decomposers, dead matter would pile up and nutrients would not be recycled.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_78014e48935f",
+   "question": "If a lion eats a deer that ate grass, the lion is a:",
+   "options": [
+    "Producer",
+    "Decomposer",
+    "Secondary consumer",
+    "Primary consumer"
+   ],
+   "answer_index": 2,
+   "explanation": "Grass is the producer, the deer is the primary consumer (herbivore) and the lion is the secondary consumer.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_7ac875c3e5c7",
+   "question": "A garden or a crop field made by humans is an example of a:",
+   "options": [
+    "Natural ecosystem",
+    "Biome",
+    "Food web only",
+    "Man-made (artificial) ecosystem"
+   ],
+   "answer_index": 3,
+   "explanation": "Gardens, crop fields and aquaria are artificial ecosystems; forests, ponds and lakes are natural.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_811a6f326f6f",
+   "question": "About what percentage of the food energy at one trophic level is available to the next level?",
+   "options": [
+    "About 50%",
+    "About 1%",
+    "About 10%",
+    "About 90%"
+   ],
+   "answer_index": 2,
+   "explanation": "Most energy is used for life processes or lost as heat. This is the 10 per cent law.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_9f63397d6a8c",
+   "question": "Food chains usually have only three or four trophic levels because:",
+   "options": [
+    "There are not enough plants",
+    "Energy decreases so much at each level that too little is left for higher levels",
+    "Decomposers stop the chain",
+    "Animals do not eat more than one food"
+   ],
+   "answer_index": 1,
+   "explanation": "With only about 10% transferred each time, energy at the fifth level would be too small to support a population.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a5aef7d668f2",
+   "question": "In the food chain grass → deer → lion, the deer is a:",
+   "options": [
+    "Decomposer",
+    "Secondary consumer",
+    "Primary consumer (herbivore)",
+    "Producer"
+   ],
+   "answer_index": 2,
+   "explanation": "Deer feeds directly on grass, the producer, so it occupies the second trophic level.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ac527226fb80",
+   "question": "The ozone layer in the upper atmosphere protects living beings by:",
+   "options": [
+    "Blocking visible light",
+    "Trapping heat at night",
+    "Producing oxygen for breathing",
+    "Absorbing harmful ultraviolet radiation from the sun"
+   ],
+   "answer_index": 3,
+   "explanation": "UV radiation can cause skin cancer. Ozone (O₃) absorbs most of it.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ba2d038e9fcd",
+   "question": "Ozone at higher levels of the atmosphere is important because it:",
+   "options": [
+    "Traps all heat from the Sun",
+    "Causes acid rain",
+    "Produces oxygen for breathing",
+    "Shields the Earth from ultraviolet radiation of the Sun"
+   ],
+   "answer_index": 3,
+   "explanation": "The ozone layer absorbs harmful UV radiation that could cause skin cancer.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d498f04e6303",
+   "question": "Which of these is a man-made (artificial) ecosystem?",
+   "options": [
+    "Crop field",
+    "Forest",
+    "Pond",
+    "Lake"
+   ],
+   "answer_index": 0,
+   "explanation": "Gardens and crop fields are created and maintained by humans; forests, ponds and lakes are natural ecosystems.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_edee18cff6f3",
+   "question": "The decline in the ozone layer since the 1980s has been linked mainly to:",
+   "options": [
+    "Oxygen from plants",
+    "Chlorofluorocarbons (CFCs) used in refrigerants and fire extinguishers",
+    "Carbon dioxide from respiration",
+    "Water vapour"
+   ],
+   "answer_index": 1,
+   "explanation": "CFCs damage ozone. In 1987 UNEP brought an agreement to freeze CFC production.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_fb1944dd048b",
+   "question": "Each step in a food chain is called a:",
+   "options": [
+    "Niche",
+    "Biome",
+    "Trophic level",
+    "Habitat"
+   ],
+   "answer_index": 2,
+   "explanation": "Producers form the first trophic level, herbivores the second, carnivores the third and so on.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1ed0c3790d5a",
+   "question": "Who is likely to have the highest concentration of a pesticide in the food chain: plants → insects → frogs → snakes?",
+   "options": [
+    "Frogs",
+    "Plants",
+    "Insects",
+    "Snakes"
+   ],
+   "answer_index": 3,
+   "explanation": "Biological magnification makes the chemical most concentrated at the highest trophic level.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_22e41c129872",
+   "question": "If 10,000 J of energy is stored in producers, the energy available to secondary consumers is about:",
+   "options": [
+    "100 J",
+    "5,000 J",
+    "10 J",
+    "1,000 J"
+   ],
+   "answer_index": 0,
+   "explanation": "10% passes to primary consumers (1,000 J), and 10% of that to secondary consumers (100 J).",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_35234357dbaf",
+   "question": "The concentration of harmful non-biodegradable chemicals increasing at each higher trophic level is called:",
+   "options": [
+    "Decomposition",
+    "Biological magnification",
+    "Photosynthesis",
+    "Eutrophication"
+   ],
+   "answer_index": 1,
+   "explanation": "Pesticides absorbed by plants accumulate as they pass up the food chain; humans at the top can get the highest amounts.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_9104df4c59a2",
+   "question": "Replacing disposable plastic cups with kulhads (clay cups) on a very large scale might cause problems because:",
+   "options": [
+    "They cannot be broken",
+    "Making them uses a lot of fertile topsoil",
+    "They release CFCs",
+    "They are non-biodegradable"
+   ],
+   "answer_index": 1,
+   "explanation": "Though kulhads are biodegradable, using them in huge numbers would remove large amounts of fertile top soil.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a5be8c36dda7",
+   "question": "Chemicals mainly blamed for the depletion of the ozone layer are:",
+   "options": [
+    "Nitrogen and oxygen",
+    "Common salt and sugar",
+    "Chlorofluorocarbons (CFCs)",
+    "Carbon dioxide and water"
+   ],
+   "answer_index": 2,
+   "explanation": "CFCs used as refrigerants and in fire extinguishers break down ozone in the upper atmosphere.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

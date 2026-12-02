@@ -1,0 +1,376 @@
+{
+ "title": "Class 10 Science Chapter 11: Electricity",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Electricity",
+ "chapter": 11,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch11-electricity",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1000c7c0d03c",
+   "question": "Ohm's law states that, at constant temperature, the current through a conductor is:",
+   "options": [
+    "Directly proportional to the potential difference across it",
+    "Proportional to the square of potential difference",
+    "Independent of potential difference",
+    "Inversely proportional to the potential difference"
+   ],
+   "answer_index": 0,
+   "explanation": "V = IR, with R constant at a given temperature. A V–I graph is a straight line through the origin.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_16d04d4dcb89",
+   "question": "The potential difference between two points is measured with a:",
+   "options": [
+    "Rheostat",
+    "Voltmeter connected in parallel",
+    "Ammeter connected in series",
+    "Galvanometer in series only"
+   ],
+   "answer_index": 1,
+   "explanation": "A voltmeter is connected across the two points between which the potential difference is to be measured.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1fb59bf0f995",
+   "question": "An ammeter is always connected in a circuit:",
+   "options": [
+    "In series",
+    "In parallel",
+    "Without any wire",
+    "Across the battery only"
+   ],
+   "answer_index": 0,
+   "explanation": "An ammeter must carry the whole current it measures, so it is placed in series. A voltmeter goes in parallel.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_51e6c567adb8",
+   "question": "The SI unit of electric charge is the:",
+   "options": [
+    "Ohm",
+    "Volt",
+    "Coulomb",
+    "Ampere"
+   ],
+   "answer_index": 2,
+   "explanation": "Charge is measured in coulombs (C). One coulomb is the charge of about 6 × 10¹⁸ electrons.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_6e5573db54f4",
+   "question": "Electric current is defined as the:",
+   "options": [
+    "Rate of flow of electric charge",
+    "Resistance per unit length",
+    "Total charge in a wire",
+    "Energy per unit charge"
+   ],
+   "answer_index": 0,
+   "explanation": "I = Q/t. One ampere is one coulomb of charge flowing per second.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_01525c8d7fb3",
+   "question": "If the length of a wire is doubled (same material and thickness), its resistance:",
+   "options": [
+    "Doubles",
+    "Halves",
+    "Stays the same",
+    "Becomes four times"
+   ],
+   "answer_index": 0,
+   "explanation": "R is directly proportional to length, so doubling l doubles R.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_143985dbcb2a",
+   "question": "If 24 J of work is done in moving 2 C of charge between two points, the potential difference is:",
+   "options": [
+    "48 V",
+    "22 V",
+    "26 V",
+    "12 V"
+   ],
+   "answer_index": 3,
+   "explanation": "V = W/Q = 24 J / 2 C = 12 V.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_18c0f2dd41df",
+   "question": "Household appliances are connected in parallel rather than in series because:",
+   "options": [
+    "Each appliance gets the full voltage and can be switched on or off independently",
+    "It makes all appliances work together",
+    "It saves wire only",
+    "It increases the total resistance"
+   ],
+   "answer_index": 0,
+   "explanation": "In series, one failure breaks the circuit and the voltage is shared. Parallel wiring avoids both problems.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_193cc8d92344",
+   "question": "Two resistors of 6 Ω each are connected in parallel. The equivalent resistance is:",
+   "options": [
+    "3 Ω",
+    "36 Ω",
+    "12 Ω",
+    "6 Ω"
+   ],
+   "answer_index": 0,
+   "explanation": "1/Rp = 1/6 + 1/6 = 1/3, so Rp = 3 Ω.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_319501914e84",
+   "question": "A current of 0.5 A flows through a lamp for 10 minutes. The charge that passes is:",
+   "options": [
+    "3000 C",
+    "50 C",
+    "5 C",
+    "300 C"
+   ],
+   "answer_index": 3,
+   "explanation": "Q = I × t = 0.5 A × 600 s = 300 C.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_36e55c812855",
+   "question": "In a series circuit, which quantity is the same through every resistor?",
+   "options": [
+    "Potential difference",
+    "Power",
+    "Heat produced",
+    "Current"
+   ],
+   "answer_index": 3,
+   "explanation": "In series, the same current flows through each part; the potential difference divides among the resistors.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_3b1aac11eebb",
+   "question": "An electric bulb is rated 220 V, 100 W. The current it draws at 220 V is about:",
+   "options": [
+    "2.2 A",
+    "0.45 A",
+    "0.045 A",
+    "22 A"
+   ],
+   "answer_index": 1,
+   "explanation": "P = VI, so I = P/V = 100/220 ≈ 0.45 A.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_48afe3d94ee7",
+   "question": "Which material is used for the heating element of an electric iron?",
+   "options": [
+    "Silver, the best conductor",
+    "Copper, a good conductor",
+    "Aluminium foil",
+    "Nichrome, an alloy with high resistivity"
+   ],
+   "answer_index": 3,
+   "explanation": "Alloys like nichrome have high resistivity and do not oxidise readily at high temperatures.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4fafbe6e3827",
+   "question": "An electric fuse works on the principle of:",
+   "options": [
+    "Magnetic effect of current",
+    "Electromagnetic induction",
+    "Heating effect of current",
+    "Chemical effect of current"
+   ],
+   "answer_index": 2,
+   "explanation": "When the current is too large, the fuse wire heats up, melts and breaks the circuit.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_636ae72a7fd5",
+   "question": "Power of an electrical device can also be written as:",
+   "options": [
+    "P = R/V",
+    "P = I/R",
+    "P = VR",
+    "P = V²/R"
+   ],
+   "answer_index": 3,
+   "explanation": "P = VI and V = IR, so P = I²R = V²/R.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a2e556423949",
+   "question": "The resistance of a conductor depends on its length l and area of cross-section A as:",
+   "options": [
+    "R ∝ l × A",
+    "R ∝ l/A",
+    "R ∝ A/l",
+    "R ∝ 1/(l × A)"
+   ],
+   "answer_index": 1,
+   "explanation": "Resistance increases with length and decreases with area of cross-section: R = ρl/A.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_a558a0094818",
+   "question": "Which graph shape shows that a conductor obeys Ohm's law?",
+   "options": [
+    "A curve that rises steeply",
+    "A circle",
+    "A straight line through the origin on a V–I graph",
+    "A horizontal line"
+   ],
+   "answer_index": 2,
+   "explanation": "V proportional to I gives a straight line through the origin; its slope equals the resistance.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_c11ffbbc638e",
+   "question": "Three resistors of 2 Ω, 3 Ω and 5 Ω are connected in series. The equivalent resistance is:",
+   "options": [
+    "10 Ω",
+    "30 Ω",
+    "5 Ω",
+    "0.97 Ω"
+   ],
+   "answer_index": 0,
+   "explanation": "In series, Rs = R₁ + R₂ + R₃ = 2 + 3 + 5 = 10 Ω.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_cd416e129f0d",
+   "question": "A potential difference of 6 V across a resistor gives a current of 0.3 A. Its resistance is:",
+   "options": [
+    "20 Ω",
+    "0.05 Ω",
+    "18 Ω",
+    "1.8 Ω"
+   ],
+   "answer_index": 0,
+   "explanation": "R = V/I = 6 / 0.3 = 20 Ω.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_e65113dfc1c6",
+   "question": "According to Joule's law of heating, the heat produced in a resistor is:",
+   "options": [
+    "H = I/R²t",
+    "H = I²Rt",
+    "H = V/Rt",
+    "H = IR/t"
+   ],
+   "answer_index": 1,
+   "explanation": "Heat is proportional to the square of the current, the resistance and the time for which current flows.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_eb8b2c5b1dd6",
+   "question": "One kilowatt hour (kWh) is equal to:",
+   "options": [
+    "1000 J",
+    "3.6 × 10⁶ J",
+    "3.6 × 10³ kJ per second",
+    "3600 J"
+   ],
+   "answer_index": 1,
+   "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. It is the 'unit' on electricity bills.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_0e2c5b3cf57a",
+   "question": "Resistors of 4 Ω and 12 Ω are connected in parallel to a 6 V battery. The total current drawn is:",
+   "options": [
+    "1.5 A",
+    "0.375 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "answer_index": 3,
+   "explanation": "Rp = (4 × 12)/(4 + 12) = 3 Ω. I = V/R = 6/3 = 2 A.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_2f6e48d74279",
+   "question": "A 4 Ω resistor carries a current of 2 A for 5 s. The heat produced is:",
+   "options": [
+    "160 J",
+    "40 J",
+    "20 J",
+    "80 J"
+   ],
+   "answer_index": 3,
+   "explanation": "H = I²Rt = 2² × 4 × 5 = 80 J.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4b7b71a1b6c0",
+   "question": "The filament of an electric bulb is made of tungsten mainly because tungsten:",
+   "options": [
+    "Has very low resistance",
+    "Is magnetic",
+    "Is cheap and soft",
+    "Has a very high melting point and stays hot without melting"
+   ],
+   "answer_index": 3,
+   "explanation": "Tungsten melts at about 3380 °C, so it can glow white-hot. Bulbs are filled with inert gas to protect it.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_d62d5c995d26",
+   "question": "A 1500 W heater is used for 2 hours daily. Electrical energy used in 30 days is:",
+   "options": [
+    "900 kWh",
+    "45 kWh",
+    "90 kWh",
+    "3 kWh"
+   ],
+   "answer_index": 2,
+   "explanation": "Energy = 1.5 kW × 2 h × 30 = 90 kWh.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ff7ce61666cf",
+   "question": "A wire is stretched to double its length, its volume staying the same. Its new resistance is:",
+   "options": [
+    "Half the original",
+    "2 times the original",
+    "The same as before",
+    "4 times the original"
+   ],
+   "answer_index": 3,
+   "explanation": "Doubling the length halves the area (same volume). R = ρl/A becomes ρ(2l)/(A/2) = 4R.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

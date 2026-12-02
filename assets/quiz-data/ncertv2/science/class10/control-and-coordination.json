@@ -1,0 +1,516 @@
+{
+ "title": "Class 10 Science Chapter 6: Control and Coordination",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Control and Coordination",
+ "chapter": 6,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:science:class10:ch06-control-and-coordination",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_45e3c1b50a8d",
+   "question": "Iodine is needed in our diet for the thyroid gland to make:",
+   "options": [
+    "Thyroxin",
+    "Growth hormone",
+    "Adrenaline",
+    "Insulin"
+   ],
+   "answer_index": 0,
+   "explanation": "Thyroxin regulates metabolism. Lack of iodine can cause goitre, a swollen neck.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_49ed5a9ba274",
+   "question": "Which part of the human brain controls movement and balance?",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla",
+    "Brainstem"
+   ],
+   "answer_index": 1,
+   "explanation": "The cerebellum is responsible for controlling movement and balance. It coordinates muscle movements and maintains posture.",
+   "difficulty": "easy",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_62026b348cdd",
+   "question": "In a neuron, information is picked up first by the:",
+   "options": [
+    "Nerve ending",
+    "Axon",
+    "Myelin sheath",
+    "Dendrites"
+   ],
+   "answer_index": 3,
+   "explanation": "Dendrites receive information; the impulse travels through the cell body and along the axon to its end.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_9d7c5fb2a5e7",
+   "question": "The gap between the axon ending of one neuron and the dendrite of the next is called a:",
+   "options": [
+    "Sinus",
+    "Ganglion",
+    "Nephron",
+    "Synapse"
+   ],
+   "answer_index": 3,
+   "explanation": "At the synapse, the electrical impulse triggers chemicals that cross the gap and start an impulse in the next neuron.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b60cbfb3c1b1",
+   "question": "Growth of a shoot towards light is called:",
+   "options": [
+    "Hydrotropism",
+    "Chemotropism",
+    "Geotropism",
+    "Phototropism"
+   ],
+   "answer_index": 3,
+   "explanation": "Shoots are positively phototropic (bend towards light). Roots generally bend away from light.",
+   "difficulty": "easy",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_fb4b4abdf058",
+   "question": "Which part of the human brain controls voluntary actions?",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla",
+    "Brainstem"
+   ],
+   "answer_index": 0,
+   "explanation": "The cerebrum is the part of the brain that controls voluntary actions. It is the largest part of the brain.",
+   "difficulty": "easy",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_0006c4474113",
+   "question": "What is geotropism?",
+   "options": [
+    "Growth of plants towards light",
+    "Growth of plants in response to water",
+    "Growth of shoots upwards and roots downwards in response to gravity",
+    "Growth of plants towards chemicals"
+   ],
+   "answer_index": 2,
+   "explanation": "Geotropism is the directional growth of plant parts in response to gravity. Roots exhibit positive geotropism by growing downwards, while shoots exhibit negative geotropism by growing upwards, away from the Earth's pull.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_139ce407daa9",
+   "question": "Which part of the hind-brain is responsible for controlling involuntary actions such as blood pressure, salivation, and vomiting?",
+   "options": [
+    "Cerebellum",
+    "Pons",
+    "Medulla",
+    "Hypothalamus"
+   ],
+   "answer_index": 2,
+   "explanation": "The medulla, located in the hind-brain, is responsible for regulating various involuntary actions including blood pressure, heart rate, salivation, and vomiting. The cerebellum coordinates voluntary movements and balance, while the pons relays signals between the cerebrum and cerebellum.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_141808f88b89",
+   "question": "Diabetes may occur when the pancreas does not produce enough:",
+   "options": [
+    "Insulin",
+    "Oestrogen",
+    "Thyroxin",
+    "Adrenaline"
+   ],
+   "answer_index": 0,
+   "explanation": "Insulin helps regulate blood sugar. Too little insulin causes high blood sugar levels.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1baf8f0fad29",
+   "question": "The pathway of a reflex action is called a:",
+   "options": [
+    "Reflex arc",
+    "Synapse chain",
+    "Neural tube",
+    "Feedback loop"
+   ],
+   "answer_index": 0,
+   "explanation": "Receptor → sensory neuron → relay in the spinal cord → motor neuron → effector (muscle or gland).",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_1e67c13af01e",
+   "question": "What is the initial event that triggers an electrical impulse at the dendritic tip of a nerve cell?",
+   "options": [
+    "Physical pressure",
+    "Light stimulation",
+    "A chemical reaction",
+    "Magnetic field"
+   ],
+   "answer_index": 2,
+   "explanation": "At the dendritic tip of a nerve cell, specialized receptors acquire information. This information then sets off a chemical reaction, which in turn generates the electrical impulse that travels along the nerve cell.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_2798696bbac7",
+   "question": "The leaves of the touch-me-not plant (Mimosa) fold when touched. This movement:",
+   "options": [
+    "Is a hormonal response to gravity",
+    "Is independent of growth and happens by changes in water content of cells",
+    "Is caused by the nervous system of the plant",
+    "Is caused by growth towards light"
+   ],
+   "answer_index": 1,
+   "explanation": "Plants have no nerves. Cells pass electrical-chemical signals and change shape by altering water content.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_36031f5f8ff6",
+   "question": "How do plant hormones typically exert their effects in the plant body?",
+   "options": [
+    "They are synthesized and act immediately at the same location.",
+    "They are transported through the xylem and phloem to specific target cells.",
+    "They are synthesized at one location and then diffuse to their area of action.",
+    "They are released into the atmosphere and absorbed by other plant parts."
+   ],
+   "answer_index": 2,
+   "explanation": "Plant hormones are synthesized in specific parts of the plant, often away from where their effects are needed. Once synthesized, they move through diffusion to their target areas, where they then trigger specific physiological responses.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_3dff55a57b3f",
+   "question": "How do plant cells achieve movement in response to stimuli, especially when no growth is involved?",
+   "options": [
+    "By contracting specialized muscle-like proteins",
+    "By rapidly dividing and expanding",
+    "By altering the amount of water within them",
+    "By secreting hormones that cause bending"
+   ],
+   "answer_index": 2,
+   "explanation": "Unlike animal cells that use muscle proteins, plant cells achieve movement by changing their shape. This change in shape is primarily due to altering the amount of water present in them, leading to swelling or shrinking of the cells and subsequent movement.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_423c3d98d7c7",
+   "question": "The brain is protected by:",
+   "options": [
+    "Muscles and skin only",
+    "A layer of cartilage only",
+    "Fat tissue only",
+    "A bony skull and a fluid-filled balloon (cerebrospinal fluid)"
+   ],
+   "answer_index": 3,
+   "explanation": "The skull and the fluid that surrounds the brain absorb shocks. The spinal cord is protected by the vertebral column.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4a142dca6052",
+   "question": "Roots growing downwards in response to the pull of the earth show:",
+   "options": [
+    "Thigmotropism only",
+    "Positive phototropism",
+    "Negative geotropism",
+    "Positive geotropism"
+   ],
+   "answer_index": 3,
+   "explanation": "Roots grow towards gravity (positively geotropic); shoots grow away from it (negatively geotropic).",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_5ff7d280db00",
+   "question": "How do animal hormones primarily contribute to maintaining the body's specific design during growth?",
+   "options": [
+    "By accelerating overall growth uniformly across the body.",
+    "By ensuring growth occurs in controlled locations and maintaining the body's structure.",
+    "By initiating rapid cell division in all tissues simultaneously.",
+    "By preventing any form of growth after a certain age."
+   ],
+   "answer_index": 1,
+   "explanation": "Animal hormones play a crucial role in regulating growth. They ensure that growth is not random but occurs in specific, controlled areas, thereby maintaining the characteristic design and structure of the body throughout development, even during childhood. This prevents uncontrolled or misplaced growth.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_67c14490375d",
+   "question": "Which of the following is an example of chemotropism?",
+   "options": [
+    "Roots growing towards water",
+    "Shoots growing towards light",
+    "Pollen tubes growing towards ovules",
+    "Tendrils coiling around a support"
+   ],
+   "answer_index": 2,
+   "explanation": "Chemotropism is directional growth in response to chemicals. The growth of pollen tubes towards ovules is a classic example, as the ovules release chemical signals that guide the pollen tube's growth. Roots growing towards water is hydrotropism, and shoots growing towards light is phototropism.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_696216198365",
+   "question": "Which plant hormone promotes cell division?",
+   "options": [
+    "Ethylene only",
+    "Cytokinin",
+    "Abscisic acid",
+    "Auxin only in roots"
+   ],
+   "answer_index": 1,
+   "explanation": "Cytokinins promote cell division and are high in fruits and seeds. Gibberellins help stem growth.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_74477441cfe9",
+   "question": "Which part of the brain controls involuntary actions such as blood pressure, salivation and vomiting?",
+   "options": [
+    "Mid-brain",
+    "Cerebrum in the fore-brain",
+    "Olfactory lobe",
+    "Medulla in the hind-brain"
+   ],
+   "answer_index": 3,
+   "explanation": "The medulla of the hind-brain controls such involuntary actions.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_9576bdbf0be3",
+   "question": "Pollen tubes growing towards the ovules is an example of:",
+   "options": [
+    "Hydrotropism",
+    "Geotropism",
+    "Chemotropism",
+    "Phototropism"
+   ],
+   "answer_index": 2,
+   "explanation": "The pollen tube grows in response to chemicals from the ovule.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_ae89f1dc0e29",
+   "question": "A person with very short height due to a hormone deficiency in childhood is likely to have low:",
+   "options": [
+    "Testosterone only",
+    "Insulin from the pancreas",
+    "Growth hormone from the pituitary",
+    "Adrenaline"
+   ],
+   "answer_index": 2,
+   "explanation": "Growth hormone from the pituitary regulates growth; its deficiency in childhood leads to dwarfism.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b0a34f8dadb5",
+   "question": "The main thinking part of the brain, which also receives sensory information, is the:",
+   "options": [
+    "Spinal cord",
+    "Fore-brain (cerebrum)",
+    "Pons",
+    "Mid-brain"
+   ],
+   "answer_index": 1,
+   "explanation": "The cerebrum has areas for receiving sensations, for association (thinking) and for voluntary muscle movement.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b13abb49eadf",
+   "question": "Which plant hormone inhibits growth and causes wilting of leaves?",
+   "options": [
+    "Cytokinin",
+    "Gibberellin",
+    "Auxin",
+    "Abscisic acid"
+   ],
+   "answer_index": 3,
+   "explanation": "Abscisic acid is a growth inhibitor; its effects include wilting of leaves.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b4faa5cc08dc",
+   "question": "Which part of the brain is responsible for the precision of voluntary actions such as walking in a straight line or picking up a pencil?",
+   "options": [
+    "Cerebellum",
+    "Cerebrum",
+    "Medulla",
+    "Hypothalamus"
+   ],
+   "answer_index": 0,
+   "explanation": "The cerebellum coordinates voluntary actions so they are precise and keeps the body balanced. The decision to act starts in the cerebrum.",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_b69db174ad2d",
+   "question": "During an emergency, the adrenal glands release:",
+   "options": [
+    "Insulin, which lowers blood sugar",
+    "Thyroxin, which slows metabolism",
+    "Adrenaline, which speeds up the heartbeat",
+    "Growth hormone, which builds bones"
+   ],
+   "answer_index": 2,
+   "explanation": "Adrenaline prepares the body for action: faster heartbeat and breathing and more blood to skeletal muscles.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_b8fefd3df1c8",
+   "question": "Pulling a hand back immediately from a hot object is an example of:",
+   "options": [
+    "Hormonal action",
+    "Voluntary action",
+    "Reflex action",
+    "Tropic movement"
+   ],
+   "answer_index": 2,
+   "explanation": "A reflex is a quick automatic response. The connection is made in the spinal cord, without waiting for the brain to think.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_c5fb1dc27782",
+   "question": "Changes such as growth of facial hair and voice change in boys during puberty are due to:",
+   "options": [
+    "Insulin",
+    "Oestrogen",
+    "Testosterone",
+    "Thyroxin"
+   ],
+   "answer_index": 2,
+   "explanation": "Testosterone released by the testes brings about these changes in boys. Oestrogen from ovaries does so in girls.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_cbd9ab5613e7",
+   "question": "What is a direct consequence if insulin is not secreted in adequate amounts?",
+   "options": [
+    "A decrease in blood sugar levels, leading to hypoglycemia.",
+    "An increase in blood sugar levels, potentially causing harmful effects.",
+    "An overproduction of digestive enzymes in the stomach.",
+    "A reduction in the body's ability to absorb water."
+   ],
+   "answer_index": 1,
+   "explanation": "Insulin is a hormone crucial for regulating blood sugar levels. If it is not secreted in proper amounts, the body's cells cannot absorb glucose effectively, leading to an increase in blood sugar levels, which can have various detrimental health consequences.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_cbf3c8713325",
+   "question": "Besides mediating reflex actions, what is another crucial function of the spinal cord in the human body?",
+   "options": [
+    "Carrying messages between the brain and the rest of the body",
+    "Regulating body temperature",
+    "Controlling the secretion of all hormones",
+    "Storing memories and learned behaviour"
+   ],
+   "answer_index": 0,
+   "explanation": "Besides reflex actions, nerves from all over the body meet in a bundle in the spinal cord on their way to the brain, so it carries information to and from the brain. Thinking and memory are functions of the brain.",
+   "difficulty": "medium",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_d34d9cc836ae",
+   "question": "What is geotropism, and how do plant parts typically demonstrate it?",
+   "options": [
+    "Growth towards light; shoots grow towards light and roots grow away from light.",
+    "Growth in response to water; roots grow towards water and shoots grow away from water.",
+    "Growth in response to gravity; roots grow downwards and shoots grow upwards.",
+    "Growth in response to touch; tendrils coil around support structures."
+   ],
+   "answer_index": 2,
+   "explanation": "Geotropism is the directional growth of plant parts in response to gravity. Roots exhibit positive geotropism by growing downwards towards the Earth's pull, while shoots exhibit negative geotropism by growing upwards, away from gravity.",
+   "difficulty": "medium",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_faa28043f682",
+   "question": "Auxin, synthesised at the shoot tip, makes the shoot bend towards light because it:",
+   "options": [
+    "Kills cells on the lit side",
+    "Moves into the roots",
+    "Stops growth on the shaded side",
+    "Collects on the shaded side and makes cells there grow longer"
+   ],
+   "answer_index": 3,
+   "explanation": "Auxin diffuses to the side away from light, where it stimulates cell elongation, so the shoot curves towards light.",
+   "difficulty": "medium",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_4e8c901056ef",
+   "question": "Which part of the hind-brain is responsible for maintaining posture and balance of the body?",
+   "options": [
+    "Cerebellum",
+    "Cerebrum",
+    "Medulla",
+    "Pons"
+   ],
+   "answer_index": 0,
+   "explanation": "The cerebellum in the hind-brain maintains posture and balance and makes voluntary actions precise.",
+   "difficulty": "hard",
+   "qa": "fixed_fix"
+  },
+  {
+   "id": "ncq_5277c85d47ca",
+   "question": "Why is chemical (hormonal) communication useful in addition to nervous communication in animals?",
+   "options": [
+    "It works only in plants",
+    "It never needs blood",
+    "It can reach every cell of the body, though more slowly",
+    "It is always faster than nerve impulses"
+   ],
+   "answer_index": 2,
+   "explanation": "Nerve impulses reach only cells connected to nerves and cannot be produced continuously; hormones travel in blood to all cells.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  },
+  {
+   "id": "ncq_cb5c8fd76b5e",
+   "question": "Which part of the human brain acts as the coordinating center for all activities?",
+   "options": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla",
+    "Spinal Cord"
+   ],
+   "answer_index": 0,
+   "explanation": "Cerebrum acts as the coordinating center for all activities. It is the largest part of the brain.",
+   "difficulty": "hard",
+   "qa": "existing_heuristic_pass"
+  },
+  {
+   "id": "ncq_cdb5b9e8f05d",
+   "question": "The timing and amount of hormones released are regulated mainly by:",
+   "options": [
+    "Only the nervous system",
+    "Feedback mechanisms",
+    "The amount of water we drink",
+    "Random release"
+   ],
+   "answer_index": 1,
+   "explanation": "For example, a rise in blood sugar is detected by pancreas cells, which then release more insulin; as sugar falls, insulin secretion drops.",
+   "difficulty": "hard",
+   "qa": "new_science_2pass"
+  }
+ ]
+}

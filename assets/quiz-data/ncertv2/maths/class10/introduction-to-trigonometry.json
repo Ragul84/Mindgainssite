@@ -1,0 +1,446 @@
+{
+ "title": "Class 10 Maths Chapter 8: Introduction to Trigonometry",
+ "exam": "NCERT",
+ "subject": "Mathematics",
+ "topic": "Introduction to Trigonometry",
+ "chapter": 8,
+ "cls": 10,
+ "redis_key": "quiz:ncertv2:maths:class10:ch08-introduction-to-trigonometry",
+ "source": "MindGains original practice set from the NCERT Class 10 syllabus (rationalised). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_34cc7cb61d7f",
+   "question": "The value of tan 30° is:",
+   "options": [
+    "√3/2",
+    "1/√2",
+    "1/√3",
+    "1/2"
+   ],
+   "answer_index": 2,
+   "explanation": "From the table of standard values, tan 30° = 1/√3.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_8bca72ac7013",
+   "question": "The value of sin 60° is:",
+   "options": [
+    "sin 60° = 1/√2",
+    "sin 60° = √3",
+    "sin 60° = 1/2",
+    "sin 60° = √3/2"
+   ],
+   "answer_index": 3,
+   "explanation": "From the table of standard values, sin 60° = √3/2.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_afcfbdf1ace4",
+   "question": "The value of sin A or cos A for an acute angle A is always:",
+   "options": [
+    "Greater than 1",
+    "Equal to 1",
+    "Less than 1",
+    "More than 2"
+   ],
+   "answer_index": 2,
+   "explanation": "In a right triangle the hypotenuse is the longest side, so opposite/hypotenuse and adjacent/hypotenuse are less than 1 for acute angles.",
+   "difficulty": "easy",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_b8fb40ac3be5",
+   "question": "The value of cos 60° is:",
+   "options": [
+    "cos 60° = 1/2",
+    "cos 60° = √3",
+    "cos 60° = 1/√2",
+    "cos 60° = √3/2"
+   ],
+   "answer_index": 0,
+   "explanation": "From the table of standard values, cos 60° = 1/2.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_cb0e0b2c380e",
+   "question": "The value of tan 60° is:",
+   "options": [
+    "tan 60° = 1/√2",
+    "tan 60° = √3",
+    "tan 60° = 1/2",
+    "tan 60° = √3/2"
+   ],
+   "answer_index": 1,
+   "explanation": "From the table of standard values, tan 60° = √3.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_d2704cfaa0da",
+   "question": "The value of cos 30° is:",
+   "options": [
+    "cos 30° = √3/2",
+    "cos 30° = 1/2",
+    "cos 30° = √3",
+    "cos 30° = 1/√2"
+   ],
+   "answer_index": 0,
+   "explanation": "From the table of standard values, cos 30° = √3/2.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_fc2b2afc635f",
+   "question": "The value of sin 45° is:",
+   "options": [
+    "sin 45° = 1/2",
+    "sin 45° = √3",
+    "sin 45° = 1/√2",
+    "sin 45° = √3/2"
+   ],
+   "answer_index": 2,
+   "explanation": "From the table of standard values, sin 45° = 1/√2.",
+   "difficulty": "easy",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_057cd99489c8",
+   "question": "If cos A = 15/17 (A acute), then tan A is:",
+   "options": [
+    "15/8",
+    "8/17",
+    "17/8",
+    "8/15"
+   ],
+   "answer_index": 3,
+   "explanation": "Adjacent = 15, hypotenuse = 17, so opposite = 8. tan A = 8/15.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_0782b9da4d6b",
+   "question": "If tan A = 1 (A acute), then 2 sin A cos A equals:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "1/2"
+   ],
+   "answer_index": 1,
+   "explanation": "A = 45°: 2 × (1/√2) × (1/√2) = 1.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_117368fabdb4",
+   "question": "The value of 2 sin 30° cos 30° is:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "√3/2"
+   ],
+   "answer_index": 3,
+   "explanation": "2 × 1/2 × √3/2 = √3/2, which equals sin 60°.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1729a6d72145",
+   "question": "As A increases from 0° to 90°, the value of sin A:",
+   "options": [
+    "Stays constant",
+    "Decreases from 1 to 0",
+    "Increases from 1 to 2",
+    "Increases from 0 to 1"
+   ],
+   "answer_index": 3,
+   "explanation": "sin 0° = 0 and sin 90° = 1, and sin A increases in between.",
+   "difficulty": "medium",
+   "qa": "new_concept_reviewed"
+  },
+  {
+   "id": "ncq_1c2eb9470232",
+   "question": "If sin A = 7/25 (A acute), then cos A is:",
+   "options": [
+    "24/25",
+    "25/24",
+    "7/24",
+    "24/7"
+   ],
+   "answer_index": 0,
+   "explanation": "Take opposite = 7, hypotenuse = 25. Adjacent = √(25² − 7²) = 24. cos A = 24/25.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_1ef5a40b9fb8",
+   "question": "If sin A = 5/13 (A acute), then cos A is:",
+   "options": [
+    "12/5",
+    "13/12",
+    "5/12",
+    "12/13"
+   ],
+   "answer_index": 3,
+   "explanation": "Take opposite = 5, hypotenuse = 13. Adjacent = √(13² − 5²) = 12. cos A = 12/13.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_22f44374413f",
+   "question": "If sin A = 20/29 (A acute), then cos A is:",
+   "options": [
+    "20/21",
+    "21/20",
+    "21/29",
+    "29/21"
+   ],
+   "answer_index": 2,
+   "explanation": "Take opposite = 20, hypotenuse = 29. Adjacent = √(29² − 20²) = 21. cos A = 21/29.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_42cdf97bb450",
+   "question": "If cos A = 4/5 (A acute), then tan A is:",
+   "options": [
+    "3/4",
+    "5/3",
+    "4/3",
+    "3/5"
+   ],
+   "answer_index": 0,
+   "explanation": "Adjacent = 4, hypotenuse = 5, so opposite = 3. tan A = 3/4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_46b39f831d6d",
+   "question": "(1 + tan² A) equals:",
+   "options": [
+    "cosec² A",
+    "sec² A",
+    "sin² A",
+    "cot² A"
+   ],
+   "answer_index": 1,
+   "explanation": "Dividing sin²A + cos²A = 1 by cos²A gives tan²A + 1 = sec²A.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_4ab7ae563ca8",
+   "question": "If 3 cot A = 4 (A acute), then sec A is:",
+   "options": [
+    "5/3",
+    "3/5",
+    "5/4",
+    "4/3"
+   ],
+   "answer_index": 2,
+   "explanation": "cot A = 4/3: adjacent 4, opposite 3, hypotenuse 5. sec A = 5/4.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_5395776142ea",
+   "question": "The value of sin² 30° + cos² 30° is:",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "√3/2"
+   ],
+   "answer_index": 1,
+   "explanation": "1/4 + 3/4 = 1, as expected from sin²A + cos²A = 1.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_6f3dec4efa83",
+   "question": "If cos A = 24/25 (A acute), then tan A is:",
+   "options": [
+    "7/25",
+    "7/24",
+    "24/7",
+    "25/7"
+   ],
+   "answer_index": 1,
+   "explanation": "Adjacent = 24, hypotenuse = 25, so opposite = 7. tan A = 7/24.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_728c26ac6f65",
+   "question": "If cos A = 12/13 (A acute), then tan A is:",
+   "options": [
+    "5/12",
+    "5/13",
+    "12/5",
+    "13/5"
+   ],
+   "answer_index": 0,
+   "explanation": "Adjacent = 12, hypotenuse = 13, so opposite = 5. tan A = 5/12.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_7604151de271",
+   "question": "The value of (1 − tan² 45°)/(1 + tan² 45°) is:",
+   "options": [
+    "1",
+    "√3/2",
+    "2",
+    "0"
+   ],
+   "answer_index": 3,
+   "explanation": "tan 45° = 1, so (1 − 1)/(1 + 1) = 0.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_77c04b1ac2c2",
+   "question": "(sec A + tan A)(1 − sin A) equals:",
+   "options": [
+    "1",
+    "cos A",
+    "sin A",
+    "sec A"
+   ],
+   "answer_index": 1,
+   "explanation": "(1/cos A + sin A/cos A)(1 − sin A) = (1 + sin A)(1 − sin A)/cos A = cos²A/cos A = cos A.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_854446657ec8",
+   "question": "If sin A = 3/5 (A acute), then cos A is:",
+   "options": [
+    "4/5",
+    "4/3",
+    "5/4",
+    "3/4"
+   ],
+   "answer_index": 0,
+   "explanation": "Take opposite = 3, hypotenuse = 5. Adjacent = √(5² − 3²) = 4. cos A = 4/5.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_9f76016ed737",
+   "question": "The value of 2 tan² 45° + cos² 30° − sin² 60° is:",
+   "options": [
+    "√3/2",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer_index": 2,
+   "explanation": "2(1) + 3/4 − 3/4 = 2.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_a1677f852ee8",
+   "question": "The value of cos 45°/(sec 30° + cosec 30°) is:",
+   "options": [
+    "0",
+    "1",
+    "(3√2 − √6)/8",
+    "2"
+   ],
+   "answer_index": 2,
+   "explanation": "(1/√2) ÷ (2/√3 + 2) = √3/(2√2(1 + √3)); rationalising gives (3√2 − √6)/8.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_ad6c69d3107c",
+   "question": "If sin A = 8/17 (A acute), then cos A is:",
+   "options": [
+    "15/17",
+    "8/15",
+    "15/8",
+    "17/15"
+   ],
+   "answer_index": 0,
+   "explanation": "Take opposite = 8, hypotenuse = 17. Adjacent = √(17² − 8²) = 15. cos A = 15/17.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_af4385b016dd",
+   "question": "The value of sin 60° cos 30° + sin 30° cos 60° is:",
+   "options": [
+    "2",
+    "0",
+    "√3/2",
+    "1"
+   ],
+   "answer_index": 3,
+   "explanation": "(√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_e647f4b54cc1",
+   "question": "If cos A = 21/29 (A acute), then tan A is:",
+   "options": [
+    "21/20",
+    "20/21",
+    "20/29",
+    "29/20"
+   ],
+   "answer_index": 1,
+   "explanation": "Adjacent = 21, hypotenuse = 29, so opposite = 20. tan A = 20/21.",
+   "difficulty": "medium",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_61d49402cc7a",
+   "question": "(1 + tan² A)/(1 + cot² A) equals:",
+   "options": [
+    "tan² A",
+    "1",
+    "sec² A",
+    "cot² A"
+   ],
+   "answer_index": 0,
+   "explanation": "sec²A/cosec²A = (1/cos²A)(sin²A) = tan²A.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_73383176bafb",
+   "question": "If sin(A − B) = 1/2 and cos(A + B) = 1/2, with 0° < A + B ≤ 90°, then A is:",
+   "options": [
+    "60°",
+    "15°",
+    "45°",
+    "30°"
+   ],
+   "answer_index": 2,
+   "explanation": "A − B = 30° and A + B = 60°, so A = 45° and B = 15°.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  },
+  {
+   "id": "ncq_dc2c6e9478cd",
+   "question": "9 sec² A − 9 tan² A equals:",
+   "options": [
+    "1",
+    "9",
+    "0",
+    "18"
+   ],
+   "answer_index": 1,
+   "explanation": "sec²A − tan²A = 1, so the value is 9 × 1 = 9.",
+   "difficulty": "hard",
+   "qa": "new_solver_verified"
+  }
+ ]
+}
