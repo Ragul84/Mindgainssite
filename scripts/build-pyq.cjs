@@ -102,11 +102,18 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .qg:first-child{margin-top:0}
 body.inner-v2 .py .pq{position:relative;margin:0 0 20px!important;padding:26px 22px!important;border:var(--edge)!important;border-radius:18px!important;background:#fff!important;box-shadow:var(--depth)!important;transition:box-shadow .2s ease;scroll-margin-top:calc(var(--hh) + 20px)}
 body.inner-v2 .py .pq:not(.d):hover{box-shadow:var(--depth-up)!important}
-.py .pq .qt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0 0 12px}
+.py .pq .qt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 14px}
 .py .pq .qt span{padding:0;background:none;font:600 12px/1.4 Inter,sans-serif;color:#8494a5;letter-spacing:.03em}
 .py .pq .qt span.yt{color:#8494a5}
-body.inner-v2 .py .pq h3{margin:0!important;font:500 18px/1.65 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif!important;letter-spacing:0!important;color:var(--ink)!important;white-space:pre-line;overflow-wrap:anywhere}
+.py .pq .qt span.tp{display:inline-flex;align-items:center;padding:6px 12px;border-radius:99px;background:#e8f8f6;color:var(--td);font:700 12px/1 Inter,sans-serif;letter-spacing:.01em}
+body.inner-v2 .py .pq h3{display:flex;flex-direction:column;max-width:32em;margin:0!important;font:500 18.5px/1.42 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif!important;letter-spacing:-.005em!important;color:var(--ink)!important;white-space:pre-line;overflow-wrap:anywhere}
 body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
+.py .pq .qb{order:1;display:block}.py .pq .qa{order:3;display:block;margin-top:12px;font-weight:600}.py .pq .fb{order:2}
+.py .pq .qb.f{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.py .pq .fb{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:36px;margin-top:6px;padding:0;border:0;background:none;color:var(--td);font:600 14.5px Inter,sans-serif;cursor:pointer;white-space:normal}
+.py .pq .fb:hover span{text-decoration:underline;text-underline-offset:4px}
+.py .pq .fb .ic{width:16px;height:16px;transition:transform .2s}.py .pq .fb[aria-expanded="true"] .ic{transform:rotate(180deg)}
+.py .pq mark.kw{background:rgba(0,212,199,.16);color:inherit;padding:0 3px;margin:0 -1px;border-radius:5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .py .pq h3 .qn{color:var(--td);font-weight:600;margin-right:2px}
 .py .pq .o{display:grid;gap:10px;margin:22px 0 0}
 .py .pq .o button{display:flex;gap:14px;align-items:flex-start;width:100%;min-height:52px;padding:14px 16px;border-radius:14px;border:var(--edge);background:#fff;box-shadow:var(--raise);color:var(--ink);font:400 16px/1.6 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif;text-align:left;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,border-color .15s,background .15s}
@@ -121,6 +128,9 @@ body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq .o button.no{border-color:#eab3c4;background:#fef6f8;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 1px 2px rgba(180,35,90,.08),0 6px 14px -8px rgba(180,35,90,.25)}
 .py .pq .o button.no b{color:#b4235a}
 .py .pq .ex{display:none;margin-top:20px}.py .pq.d .ex,.py .qlist.reveal .pq .ex{display:block}
+/* mg-explain.css forces every .mg-x open with !important; a practice question keeps its answer key closed until the option is tapped or Show answers is on */
+html body .py .qlist:not(.reveal) .pq:not(.d) .ex.mg-x{display:none!important}
+html body .py .pq.d .ex.mg-x,html body .py .qlist.reveal .pq .ex.mg-x{display:block!important}
 .py .pq.d .ex{animation:pyin .22s ease-out}
 @keyframes pyin{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!important}
@@ -177,6 +187,7 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
 const JS = `<script>(function(){document.querySelectorAll('.py .yr,.py .tf-topics,.py .tf-years').forEach(function(l){var n=l.children.length;if(n<9)return;l.classList.add('fold');var b=document.createElement('button');b.type='button';b.className='more';b.setAttribute('aria-expanded','false');b.textContent='Show all '+n;b.onclick=function(){var f=l.classList.toggle('fold');b.setAttribute('aria-expanded',f?'false':'true');b.textContent=f?'Show all '+n:'Show fewer'};l.parentNode.insertBefore(b,l.nextSibling)})})();(function(){var L=document.querySelector('.qlist');var bar=document.querySelector('.pbar');var h=document.querySelector('.hh');var py=document.querySelector('.py');if(h&&py)py.style.setProperty('--hh',h.offsetHeight+'px');
 var qs=document.querySelectorAll('.pq'),N=qs.length,a=0,c=0,cnt=bar&&bar.querySelector('[data-cnt]'),fill=bar&&bar.querySelector('.pfill');
 function upd(){if(cnt)cnt.textContent=a+'/'+N+' answered \\u00b7 '+c+' correct';if(fill)fill.style.width=(N?a/N*100:0)+'%'}
+document.querySelectorAll('.pq .qb[data-f]').forEach(function(b){b.classList.add('f');if(b.scrollHeight<=b.clientHeight+2){b.classList.remove('f');return}var x=document.createElement('button');x.type='button';x.className='fb';x.setAttribute('aria-expanded','false');x.innerHTML='<span>Read full question</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';x.onclick=function(){var f=b.classList.toggle('f');x.setAttribute('aria-expanded',f?'false':'true');x.firstChild.textContent=f?'Read full question':'Show less'};b.parentNode.appendChild(x)});
 qs.forEach(function(q){q.querySelectorAll('.o button').forEach(function(b){b.onclick=function(){if(q.classList.contains('d'))return;q.classList.add('d');a++;b.setAttribute('aria-pressed','true');if(b.dataset.c){b.classList.add('ok');c++}else{b.classList.add('no');q.querySelectorAll('[data-c]').forEach(function(x){x.classList.add('ok')})}upd()}})});
 var t=document.querySelector('[data-reveal]');if(t&&L)t.onclick=function(){var on=L.classList.toggle('reveal');t.setAttribute('aria-pressed',on?'true':'false');t.querySelector('span').textContent=on?'Hide answers':'Show answers'};upd()})()</script>`;
 const ICONS = {
@@ -248,13 +259,15 @@ const btn = (href, label, icon = 'play', kind = 'p') => `<a class="btn btn-${kin
 const sec = (id, icon, h, body, sub = '') => `<section class="sec" id="${id}"><h2><span class="ico">${I(icon)}</span>${h}</h2>${sub ? `<p class="sec-n">${sub}</p>` : ''}${body}</section>`;
 const okSet = (q) => q.acc || [q.a];
 const TA = /[\u0B80-\u0BFF]/;
+const FOCUS = require('./pyq-focus.cjs');
 const qcard = (q, i, tag) => {
   const ok = okSet(q), grace = q.acc && q.acc.length === 4;
   const ans = grace ? `${q.exam.toUpperCase()} dropped this question and gave every candidate a grace mark, so all options count.`
     : q.acc && q.src === 'mg' ? `More than one option is correct: ${ok.map((k) => L[k] + '. ' + esc(q.opts[k])).join(' / ')}` : q.acc ? `${q.exam.toUpperCase()} accepted more than one answer: ${ok.map((k) => L[k] + '. ' + esc(q.opts[k])).join(' / ')}`
     : `Answer: ${L[q.a]}. ${esc(q.opts[q.a])}`;
   const ta = TA.test(q.q + q.opts.join(''));
-  return `<article class="pq mg-seo-question${ta ? ' ta' : ''}" id="q-${q.n || i}"${ta ? ' lang="ta"' : ''}><div class="qt" aria-hidden="true"><span class="yt">${esc(tag)}</span>${q.src === 'mg' ? '<span>Unofficial answer</span>' : ''}</div><h3><span class="qn">${q.n || i}.</span> ${esc(q.q)}${q.src === "mg" && q.part ? ` <small class="uo" title="Unofficial answer">${warn('⚠')}</small>` : ""}</h3>${q.img ? `<img class="fig" src="/pyq/img/${q.img}" alt="Figure for question ${q.n || i}" loading="lazy">` : ""}<div class="o">${q.opts.map((o, k) => `<button type="button"${ok.includes(k) ? ' data-c="1"' : ''}><b>${L[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div class="ex mg-x" role="status"><div class="mg-x-head">${I('key', 'mg-x-ico')}<span class="mg-x-label">Answer key</span></div><p class="mg-x-key"><b>${ans}</b></p></div></article>`;
+  const chip = FOCUS.topicChip(q);
+  return `<article class="pq mg-seo-question${ta ? ' ta' : ''}" id="q-${q.n || i}"${ta ? ' lang="ta"' : ''}><div class="qt" aria-hidden="true">${chip ? `<span class="tp">${esc(chip.label)}</span>` : ''}<span class="yt">${esc(tag)}</span>${q.src === 'mg' ? '<span>Unofficial answer</span>' : ''}</div><h3>${FOCUS.stemHtml(q, `<span class="qn">${q.n || i}.</span> `, q.src === "mg" && q.part ? ` <small class="uo" title="Unofficial answer">${warn('⚠')}</small>` : "").html}</h3>${q.img ? `<img class="fig" src="/pyq/img/${q.img}" alt="Figure for question ${q.n || i}" loading="lazy">` : ""}<div class="o">${q.opts.map((o, k) => `<button type="button"${ok.includes(k) ? ' data-c="1"' : ''}><b>${L[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div class="ex mg-x" role="status"><div class="mg-x-head">${I('key', 'mg-x-ico')}<span class="mg-x-label">Answer key</span></div><p class="mg-x-key"><b>${ans}</b></p></div></article>`;
 };
 const out = (rel, html) => { const f = path.join(ROOT, rel, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 const runCta = (exam) => `<aside class="runcta"><span class="ri">${I('trophy')}</span><div><b>Turn this paper into a 3-minute race</b><span>Practise verified ${exam.toUpperCase()} questions, review mistakes, and climb the all-India board.</span></div></aside>`;
