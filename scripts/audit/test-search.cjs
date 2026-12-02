@@ -47,6 +47,8 @@ const cases = [
   ['real numbers class 10', { top: ['/ncert/maths/class10/real-numbers/'] }],
   ['oceans and continents class 6', { top: ['/ncert/social-science/class6/oceans-and-continents/'] }],
   ['class 6 india that is bharat', { top: ['/ncert/social-science/class6/india-that-is-bharat/'] }],
+  ['class 7 the story of indian farming', { top: ['/ncert/social-science/class7/the-story-of-indian-farming/'] }],
+  ['banks and the magic of finance class 7', { top: ['/ncert/social-science/class7/banks-and-the-magic-of-finance/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],

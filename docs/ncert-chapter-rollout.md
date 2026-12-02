@@ -14,3 +14,18 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | Batch | Scope | Chapters | Questions |
 |---|---|---|---|
 | 1 | Class 6 Social Science (Exploring Society: India and Beyond, fees1) | 14 | 387 |
+| 2 | Class 7 Social Science (Exploring Society: India and Beyond Part 1 gees1 ch 1–12, Part 2 gees2 ch 1–8) | 20 | 607 |
+
+## Part II books (verified 2 Dec 2026)
+
+Part II textbooks restart chapter numbering at 1. Verified from the chapter headers of the source text:
+gees2 (Class 7 SS Part 2) prints "CHAPTER … 1" to "8"; hees2 (Class 8 SS Part 2) prints 1 to 8.
+The chapter table keeps a running number (13–20, 8–15) for ordering; pages, titles and bank metadata use
+`part` + `pn` (the number printed in the book), e.g. "Part 2, Chapter 1". URLs are slug-based and unaffected.
+
+## Search index budget
+
+Chapter pages are stored compactly in `index.c` (one short row per chapter) and expanded in the browser by
+`MGSearch.expand`. Budget: 40 KB gzip for everything except chapter pages, plus at most 64 B gzip per chapter page
+(about 40 B each today). At ~535 chapters the file will be roughly 55–60 KB gzip; it is fetched lazily (idle or first
+search) and cached by content hash.

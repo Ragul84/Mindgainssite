@@ -51,6 +51,9 @@ body.inner-v2 .py .quiz-player{margin:24px 0 0}
 @media(max-width:600px){.py .pn{grid-template-columns:1fr}.py .pn a.nx{grid-column:auto;text-align:left}}
 </style>`;
 
+// Part II books (e.g. Class 7 SS gees2) restart chapter numbering at 1: such chapters carry part + pn (number printed in the book); n stays a unique running order.
+const CL = (c) => (c.part ? `Part ${c.part}, Chapter ${c.pn}` : `Chapter ${c.n}`);
+const CS = (c) => (c.part ? `Part ${c.part} Ch ${c.pn}` : `Ch ${c.n}`);
 function qcard(q, i, lvl) {
   const ok = q.answer_index;
   return `<article class="pq mg-seo-question" id="q-${i}"><div class="qt" aria-hidden="true"><span class="tp">${esc(lvl)}</span><span class="yt">Practice question</span></div>` +
@@ -72,21 +75,21 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 function chapterPage(S, c, i, list) {
   const K = `Class ${S.cls}`, url = `${S.hub}${c.slug}/`, b = bank(S, c.slug), all = b.questions.filter(exampleReady), shown = sample(all);
   const n = all.length, lv = { easy: 0, medium: 0, hard: 0 }; all.forEach((q) => lv[q.difficulty]++);
-  const title = `${c.title} ${K} MCQs with Answers (Chapter ${c.n}) | NCERT ${S.name} | MindGains`;
-  const desc = `Practise ${n} ${K} ${S.name} Chapter ${c.n} ${c.title} MCQs with answers and short explanations, based on the latest NCERT syllabus. Free, one question at a time.`;
-  const crumbs = [['Home', '/'], ['NCERT', '/ncert/'], [S.name, S.up], [K, S.hub], [`Ch ${c.n}: ${c.title}`, url]];
+  const title = `${c.title} ${K} MCQs with Answers (${CL(c)}) | NCERT ${S.name} | MindGains`;
+  const desc = `Practise ${n} ${K} ${S.name} ${CL(c)} ${c.title} MCQs with answers and short explanations, based on the latest NCERT syllabus. Free, one question at a time.`;
+  const crumbs = [['Home', '/'], ['NCERT', '/ncert/'], [S.name, S.up], [K, S.hub], [`${CS(c)}: ${c.title}`, url]];
   const prev = list[i - 1], next = list[i + 1];
   const ld = [{
     '@context': 'https://schema.org', '@type': ['LearningResource', 'Quiz'], name: `${c.title}: ${K} ${S.name} MCQs`, url: SITE + url,
     description: desc, inLanguage: 'en-IN', educationalLevel: K, learningResourceType: 'Practice questions', isAccessibleForFree: true,
-    teaches: `NCERT ${K} ${S.name} Chapter ${c.n}: ${c.title}`, about: { '@type': 'Thing', name: c.title },
+    teaches: `NCERT ${K} ${S.name} ${CL(c)}: ${c.title}`, about: { '@type': 'Thing', name: c.title },
     isPartOf: { '@type': 'CollectionPage', name: `${K} ${S.name} MCQs`, url: SITE + S.hub },
     provider: { '@type': 'Organization', name: 'MindGains', url: SITE }, numberOfItems: n,
     hasPart: shown.map((q) => ({ '@type': 'Question', name: q.question, acceptedAnswer: { '@type': 'Answer', text: q.options[q.answer_index] } })),
   }];
   const cta = btn('#q-1', 'Start practising') + btn('#round', 'Shuffled 20-question round', 'layers', 's');
   const body =
-    hero(`NCERT ${K} ${S.name} · Chapter ${c.n}`, `${c.title}: ${K} MCQs`,
+    hero(`NCERT ${K} ${S.name} · ${CL(c)}`, `${c.title}: ${K} MCQs`,
       `Practise ${esc(c.title)} one question at a time. Tap an option to check it, then read why the answer is right.`,
       [`${n} practice questions`, `${lv.easy} easy · ${lv.medium} medium · ${lv.hard} hard`, 'Latest NCERT syllabus'], cta, S.icon) +
     sec('about', 'book', 'About this chapter', `<p class="prose">${esc(c.summary)}</p>`) +
@@ -99,8 +102,8 @@ function chapterPage(S, c, i, list) {
     `<div class="cta">${`<button class="btn btn-p" type="button" data-start-quiz>${I('play')}<span>Start a 20-question round</span></button>`}</div>` +
     `<section class="quiz-player" id="quiz-player" data-quiz-src="${bankPath(S, c.slug)}" hidden><div class="quiz-shell"><div class="quiz-status"><span data-progress>Question 1 / 20</span><span data-score>Score 0</span></div><div class="quiz-meter"><span data-meter></span></div><h2 data-question></h2><div class="quiz-options" data-options></div><div class="quiz-feedback" data-feedback hidden></div><div class="quiz-actions"><button type="button" data-next disabled>Next</button></div></div></section></section>` +
     sec('chapters', 'layers', `${K} ${S.name} chapters`,
-      `<nav class="pn" aria-label="Previous and next chapter">${prev ? `<a href="${S.hub}${prev.slug}/"><small>Previous · Chapter ${prev.n}</small><b>${esc(prev.title)}</b></a>` : ''}${next ? `<a class="nx" href="${S.hub}${next.slug}/"><small>Next · Chapter ${next.n}</small><b>${esc(next.title)}</b></a>` : ''}</nav>` +
-      `<div class="yr big" style="margin-top:24px">${list.map((x) => `<a href="${S.hub}${x.slug}/"${x.slug === c.slug ? ' aria-current="page"' : ''}><span class="pi">${I('book')}</span><span class="tx"><b>${x.n}. ${esc(x.title)}</b><small>${x === c ? 'You are here' : 'Chapter MCQs'}</small></span>${I('arrow', 'go')}</a>`).join('')}</div>` +
+      `<nav class="pn" aria-label="Previous and next chapter">${prev ? `<a href="${S.hub}${prev.slug}/"><small>Previous · ${CL(prev)}</small><b>${esc(prev.title)}</b></a>` : ''}${next ? `<a class="nx" href="${S.hub}${next.slug}/"><small>Next · ${CL(next)}</small><b>${esc(next.title)}</b></a>` : ''}</nav>` +
+      `<div class="yr big" style="margin-top:24px">${list.map((x) => `<a href="${S.hub}${x.slug}/"${x.slug === c.slug ? ' aria-current="page"' : ''}><span class="pi">${I('book')}</span><span class="tx"><b>${x.part ? `Part ${x.part}.${x.pn}` : x.n}. ${esc(x.title)}</b><small>${x === c ? 'You are here' : 'Chapter MCQs'}</small></span>${I('arrow', 'go')}</a>`).join('')}</div>` +
       `<p class="note"><a href="${S.hub}">All ${K} ${S.name} MCQs</a> · <a href="${S.up}">NCERT ${S.name}</a></p>`) +
     `<p class="note" id="src">These are practice questions written by MindGains for the current NCERT ${K} ${S.name} syllabus. They are not previous year board questions. Spot a mistake? Write to <a href="mailto:contact@mindgains.ai">contact@mindgains.ai</a>.</p>`;
   let html = D.page({ url, title, desc, crumbs, body, ld });
@@ -117,7 +120,7 @@ function hubBlock(S, rows, H) {
   return `${HUB_START}<section class="mg-ch" aria-labelledby="mg-ch-title"><style>.mg-ch{margin:28px 0 8px}.mg-ch h2{margin:0 0 6px!important;font:600 clamp(22px,5vw,28px)/1.25 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.018em}.mg-ch>p{margin:0 0 18px;color:#5b6b7c;font:400 15px/1.6 Inter,sans-serif}.mg-ch ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:0;padding:0;list-style:none}.mg-ch li{display:flex}.mg-ch li a{flex:1;display:flex;align-items:center;gap:14px;min-height:60px;padding:13px 16px;border:1px solid rgba(15,23,42,.06);border-radius:14px;background:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 6px 14px -6px rgba(15,23,42,.12);color:#0d1b2a;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}.mg-ch li a:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06),0 10px 20px -8px rgba(15,23,42,.16),0 18px 32px -20px rgba(0,128,120,.2)}.mg-ch .n{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;background:#e8f8f6;color:#0a6f68;font:700 14px/1 Inter,sans-serif}.mg-ch .t{flex:1;min-width:0}.mg-ch .t b{display:block;font:600 15.5px/1.35 Inter,sans-serif}.mg-ch .t small{display:block;margin-top:2px;color:#5b6b7c;font:400 13.5px/1.4 Inter,sans-serif}</style>` +
     (H ? `<h2 id="mg-ch-title">Chapter-wise ${K} ${H.name} MCQs</h2><p>${esc(H.note || `${H.name} chapters from the NCERT ${K} ${S.name} textbook. Practise one chapter at a time, with an explanation for every answer.`)}</p>`
       : `<h2 id="mg-ch-title">Chapter-wise ${K} ${S.name} MCQs</h2><p>Practise one NCERT chapter at a time, with an explanation for every answer.</p>`) +
-    `<ol>${rows.map((r) => `<li><a href="${S.hub}${r.c.slug}/"><span class="n">${r.c.n}</span><span class="t"><b>${esc(r.c.title)}</b><small>${r.n} practice questions</small></span></a></li>`).join('')}</ol></section>${HUB_END}`;
+    `<ol>${rows.map((r) => `<li><a href="${S.hub}${r.c.slug}/"><span class="n">${r.c.part ? r.c.pn : r.c.n}</span><span class="t"><b>${esc(r.c.title)}</b><small>${r.c.part ? `Part ${r.c.part} · ` : ''}${r.n} practice questions</small></span></a></li>`).join('')}</ol></section>${HUB_END}`;
 }
 function addHub(S, rows, H) {
   const f = path.join(ROOT, (H || S).hub, 'index.html');

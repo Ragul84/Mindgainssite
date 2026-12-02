@@ -101,7 +101,7 @@ function build() {
           const tw = new Set(words(topic));
           const kw = [...tf.entries()].filter(([w, c]) => c >= 2 && w.length >= 4 && !EN_STOP.has(w) && !tw.has(w))
             .sort((a, b) => b[1] - a[1]).slice(0, 5).map(([w]) => w).join(' ');
-          chap.r.push([si, cls, b.chapter || 0, topic, MGS.slugify(topic) === slug ? 0 : slug, (b.questions || []).length, A.topics[slug] || '', kw]);
+          chap.r.push([si, cls, b.part ? `${b.chapter} (Part ${b.part})` : b.chapter || 0, topic, MGS.slugify(topic) === slug ? 0 : slug, (b.questions || []).length, A.topics[slug] || '', kw]);
         }
       }
     }
