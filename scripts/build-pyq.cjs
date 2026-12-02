@@ -21,7 +21,7 @@ const CSS = `<style>
    link and schema block is the same text as before (scripts/audit/verify_pyq_parity.py checks it). */
 body.inner-v2{background:#fff!important}
 body.inner-v2 main.pyqm{width:min(1040px,calc(100% - 40px))!important}
-.py{display:flex;flex-direction:column;--t:#00d4c7;--td:#0a6f68;--ink:#0d1b2a;--mu:#5b6b7c;--ln:#e8eef2;--soft:#f6f9fa;--hh:60px;
+.py{display:flex;flex-direction:column;--depth:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.04),0 8px 24px -8px rgba(15,23,42,.10),0 24px 48px -24px rgba(0,128,120,.12);--depth-up:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 12px 28px -8px rgba(15,23,42,.13),0 30px 56px -24px rgba(0,128,120,.18);--edge:1px solid rgba(15,23,42,.06);--raise:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 6px 14px -6px rgba(15,23,42,.12);--raise-up:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06),0 10px 20px -8px rgba(15,23,42,.16),0 18px 32px -20px rgba(0,128,120,.2);--t:#00d4c7;--td:#0a6f68;--ink:#0d1b2a;--mu:#5b6b7c;--ln:#e8eef2;--soft:#f6f9fa;--hh:60px;
   color:var(--ink);font:400 16px/1.65 Inter,"Noto Sans Tamil","Nirmala UI",Latha,system-ui,sans-serif;padding-bottom:24px}
 .py .ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .py .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -30,7 +30,7 @@ body.inner-v2 main.pyqm{width:min(1040px,calc(100% - 40px))!important}
 /* the long study-guidance paragraph reads better after the lists than between the hero and the first action */
 .py>.search-intent-guide{order:3}.py>.ibento{order:4}
 /* hero: one small card, the liquid band on top */
-body.inner-v2 .py .pyh{position:relative;display:block!important;width:auto!important;max-width:none!important;margin:20px 0 0!important;padding:56px 24px 28px!important;border:1px solid var(--ln)!important;border-radius:18px!important;background:#fff!important;box-shadow:none!important;overflow:hidden}
+body.inner-v2 .py .pyh{position:relative;display:block!important;width:auto!important;max-width:none!important;margin:20px 0 0!important;padding:56px 24px 28px!important;border:var(--edge)!important;border-radius:20px!important;background:#fff!important;box-shadow:var(--depth)!important;overflow:hidden}
 .py .pyh>*:not(.mg-liquid){position:relative;z-index:1}
 .py .pyh .eyebrow-chip,body.inner-v2 .py .pyh .eyebrow-chip{display:block;padding:0!important;border:0!important;border-radius:0!important;background:none!important;color:var(--td)!important;overflow:visible;white-space:normal;font:700 12px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .py .pyh .eyebrow-chip .ic{display:none}
@@ -43,8 +43,9 @@ body.inner-v2 .py .pyh>p{margin:14px 0 0!important;max-width:58ch;color:var(--mu
 .py .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin:26px 0 0}
 .py .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15px/1 Inter,sans-serif;text-decoration:none!important;cursor:pointer;transition:background .15s,color .15s}
 .py .btn .ic{width:16px;height:16px}
-.py .btn-p{min-height:48px;padding:0 24px;border-radius:12px;border:0;background:var(--t);color:#032f2c!important}
-.py .btn-p:hover{background:#00bfb3}
+.py .btn-p{min-height:48px;padding:0 24px;border-radius:14px;border:0;background:linear-gradient(180deg,#1de0d4,var(--t));color:#032f2c!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 1px 2px rgba(0,110,104,.28),0 8px 18px -6px rgba(0,190,178,.5);transition:transform .15s ease,box-shadow .15s ease}
+.py .btn-p:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 2px rgba(0,110,104,.3),0 12px 24px -6px rgba(0,190,178,.55)}
+.py .btn-p:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 2px rgba(0,110,104,.3),0 3px 8px -4px rgba(0,190,178,.5)}
 .py .btn-s{min-height:44px;padding:0;border:0;background:none;color:var(--td)!important}
 .py .btn-s:hover span{text-decoration:underline;text-underline-offset:4px}
 .py .btn-s .ic{display:none}
@@ -58,9 +59,9 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .inav a{display:inline-flex;align-items:center;min-height:32px;font:500 14.5px Inter,sans-serif;color:var(--mu);text-decoration:none}
 .py .inav a .ic{display:none}.py .inav a:hover{color:var(--td)}
 /* lists of years / papers: plain rows with hairlines */
-.py .yr{display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px;margin:0;padding:0}
-.py .yr a{display:flex;align-items:center;gap:14px;min-height:64px;padding:14px 0;border-bottom:1px solid var(--ln);color:var(--ink);text-decoration:none}
-.py .yr a:first-child{border-top:1px solid var(--ln)}
+.py .yr{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0;padding:0}
+.py .yr a{display:flex;align-items:center;gap:14px;min-height:60px;padding:13px 18px;border:var(--edge);border-radius:14px;background:#fff;box-shadow:var(--raise);color:var(--ink);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.py .yr a:hover{transform:translateY(-2px);box-shadow:var(--raise-up)}.py .yr a:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06)}
 .py .yr a>b{flex:none;min-width:3.4em;font:600 18px/1.3 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
 .py .yr a>small{flex:1;min-width:0;color:var(--mu);font:400 14px/1.45 Inter,sans-serif;text-align:right}
 .py .yr a:hover>b{color:var(--td)}
@@ -68,18 +69,19 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .yr.big a .pi{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:10px;background:#e8f8f6;color:var(--td)}
 .py .yr.big a .tx{flex:1;min-width:0}.py .yr.big a .tx b{display:block;font:600 16.5px/1.35 Inter,sans-serif}.py .yr.big a .tx small{display:block;margin-top:2px;color:var(--mu);font:400 14px/1.45 Inter,sans-serif}
 .py .yr.big a .go{width:18px;height:18px;color:#9aabbb;transition:transform .15s,color .15s}.py .yr.big a:hover .go{color:var(--td);transform:translateX(3px)}
-.py .yr a:first-child{border-top:1px solid var(--ln)}
+
 .py .more{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:14px 0 0;padding:0;border:0;background:none;color:var(--td);font:600 14.5px Inter,sans-serif;cursor:pointer}
 .py .more:hover{text-decoration:underline;text-underline-offset:4px}
 .py .fold>*:nth-child(n+7){display:none}
 /* hub: two exam entries */
 .py .exams{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin:40px 0 0}
-.py .exam{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:28px 24px;border-radius:18px;border:1px solid var(--ln);background:#fff}
+.py .exam{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:28px 24px;border-radius:20px;border:var(--edge);background:#fff;box-shadow:var(--depth);transition:transform .2s ease,box-shadow .2s ease}
+.py .exam:hover{transform:translateY(-3px);box-shadow:var(--depth-up)}.py .exam:active{transform:translateY(-1px)}
 .py .exam .ei{display:none}
 .py .exam h3{margin:0!important;font:600 20px/1.3 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.01em}
 .py .exam p{margin:0!important;color:var(--mu)!important;font-size:15px!important;line-height:1.6!important}
-.py .exam .btn,.py .exam .btn-p{width:auto;min-height:44px;margin-top:10px;padding:0;background:none;color:var(--td)!important;border-radius:0}
-.py .exam .btn:hover{background:none}.py .exam .btn:hover span{text-decoration:underline;text-underline-offset:4px}
+.py .exam .btn,.py .exam .btn-p{box-shadow:none;width:auto;min-height:44px;margin-top:10px;padding:0;background:none;color:var(--td)!important;border-radius:0}
+.py .exam .btn:hover,.py .exam .btn-p:hover,.py .exam .btn-p:active{background:none;box-shadow:none;transform:none}.py .exam .btn:hover span{text-decoration:underline;text-underline-offset:4px}
 .py .exam .btn .ic{transition:transform .15s}.py .exam .btn:hover .ic{transform:translateX(3px)}
 /* paper page: slim progress + questions */
 .py .pwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin:40px 0 0}.py .pwrap>*{min-width:0}
@@ -95,11 +97,11 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .jump{display:flex;flex-wrap:wrap;gap:4px 18px}
 .py .jump a{padding:4px 0;font:500 14px Inter,sans-serif;color:var(--mu);text-decoration:none;white-space:nowrap}
 .py .jump a:hover{color:var(--td)}
-.py .qlist{display:grid;gap:0;min-width:0}
-.py .qg{margin:56px 0 0;padding:0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8494a5;scroll-margin-top:calc(var(--hh) + 24px)}
+.py .qlist{display:block;min-width:0}
+.py .qg{margin:48px 0 20px;padding:0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8494a5;scroll-margin-top:calc(var(--hh) + 24px)}
 .py .qg:first-child{margin-top:0}
-body.inner-v2 .py .pq{position:relative;margin:0!important;padding:40px 0!important;border:0!important;border-top:1px solid var(--ln)!important;border-radius:0!important;background:none!important;box-shadow:none!important;scroll-margin-top:calc(var(--hh) + 20px)}
-.py .qg+.pq,.py .qlist>.pq:first-child{border-top:0!important;padding-top:24px!important}
+body.inner-v2 .py .pq{position:relative;margin:0 0 20px!important;padding:26px 22px!important;border:var(--edge)!important;border-radius:18px!important;background:#fff!important;box-shadow:var(--depth)!important;transition:box-shadow .2s ease;scroll-margin-top:calc(var(--hh) + 20px)}
+body.inner-v2 .py .pq:not(.d):hover{box-shadow:var(--depth-up)!important}
 .py .pq .qt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0 0 12px}
 .py .pq .qt span{padding:0;background:none;font:600 12px/1.4 Inter,sans-serif;color:#8494a5;letter-spacing:.03em}
 .py .pq .qt span.yt{color:#8494a5}
@@ -107,15 +109,16 @@ body.inner-v2 .py .pq h3{margin:0!important;font:500 18px/1.65 Inter,"Noto Sans 
 body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq h3 .qn{color:var(--td);font-weight:600;margin-right:2px}
 .py .pq .o{display:grid;gap:10px;margin:22px 0 0}
-.py .pq .o button{display:flex;gap:14px;align-items:flex-start;width:100%;min-height:52px;padding:14px 16px;border-radius:12px;border:1px solid var(--ln);background:#fff;color:var(--ink);font:400 16px/1.6 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.py .pq .o button{display:flex;gap:14px;align-items:flex-start;width:100%;min-height:52px;padding:14px 16px;border-radius:14px;border:var(--edge);background:#fff;box-shadow:var(--raise);color:var(--ink);font:400 16px/1.6 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif;text-align:left;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,border-color .15s,background .15s}
 .py .pq.ta .o button{line-height:1.8}
 .py .pq .o button b{flex:none;width:1.4em;font:600 14px/1.9 Inter,sans-serif;color:#8494a5}
 .py .pq .o button span{min-width:0;overflow-wrap:anywhere}
-.py .pq:not(.d) .o button:hover{border-color:#8fe3dc;background:#fbfffe}
-.py .pq.d .o button{cursor:default}
-.py .pq .o button.ok,.py .qlist.reveal .pq .o button[data-c]{border-color:#00b8ac;background:#eefbf9}
+.py .pq:not(.d) .o button:hover{transform:translateY(-1px);border-color:#8fe3dc;background:#fbfffe;box-shadow:var(--raise-up)}
+.py .pq:not(.d) .o button:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06)}
+.py .pq.d .o button{cursor:default;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.py .pq .o button.ok,.py .qlist.reveal .pq .o button[data-c]{border-color:#00b8ac;background:#eefbf9;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 1px 2px rgba(0,128,120,.12),0 8px 18px -8px rgba(0,184,172,.35)}
 .py .pq .o button.ok b,.py .qlist.reveal .pq .o button[data-c] b{color:var(--td)}
-.py .pq .o button.no{border-color:#eab3c4;background:#fef6f8}
+.py .pq .o button.no{border-color:#eab3c4;background:#fef6f8;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 1px 2px rgba(180,35,90,.08),0 6px 14px -8px rgba(180,35,90,.25)}
 .py .pq .o button.no b{color:#b4235a}
 .py .pq .ex{display:none;margin-top:20px}.py .pq.d .ex,.py .qlist.reveal .pq .ex{display:block}
 .py .pq.d .ex{animation:pyin .22s ease-out}
@@ -134,7 +137,8 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
 .py .runcta{display:block;margin:64px 0 0;padding:32px 0 0;border:0;border-top:1px solid var(--ln);background:none}
 .py .runcta .ri{display:none}
 .py .runcta b{display:block;font:600 20px/1.35 "Inter Tight",Inter,sans-serif;color:var(--ink)}.py .runcta div span{display:block;margin-top:8px;max-width:56ch;font:400 15px/1.65 Inter,sans-serif;color:var(--mu)}
-/* topic intelligence */
+/* topic intelligence. The year-wise question-count bars are visual only: kept in the DOM, hidden from view */
+.py .tf-years,.py .topic-frequency h4:has(+.tf-years){position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
 .py .topic-frequency{margin:56px 0 0;padding:0;border:0;background:none}
 .py .topic-frequency>p{margin:12px 0 0;max-width:66ch;color:var(--mu);font:400 15px/1.7 Inter,sans-serif}
 .py .topic-frequency h3{margin:40px 0 0!important;font:600 20px/1.3 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.01em}
@@ -151,7 +155,7 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
 .py .tf-topics li span{font:400 14px/1.6 Inter,sans-serif;color:var(--mu)}
 .py+.ibento,.py .ibento{margin-top:80px}
 @media(min-width:700px){body.inner-v2 main.pyqm{width:min(1040px,calc(100% - 64px))!important}
-  .py .yr,.py .tf-years,.py .tf-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.py .yr a:nth-child(2),.py .tf-years li:nth-child(2),.py .tf-topics li:nth-child(2){border-top:1px solid var(--ln)}
+  .py .yr,.py .tf-years,.py .tf-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.py .yr{gap:14px 20px}.py .tf-years li:nth-child(2),.py .tf-topics li:nth-child(2){border-top:1px solid var(--ln)}
   .py .fold>*:nth-child(n+7){display:flex}.py .fold>*:nth-child(n+9){display:none}
   .py .exams{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 @media(min-width:900px){
@@ -163,10 +167,12 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
   .py .pwrap{grid-template-columns:200px minmax(0,720px);gap:72px;align-items:start;margin-top:56px}
   .py .pbar{position:sticky;top:calc(var(--hh) + 24px);padding:0;border:0}
   .py .pbar .row{flex-direction:column;align-items:flex-start;gap:8px}.py .jump{flex-direction:column;gap:2px}
-  .py .qg{margin-top:72px}.py .exam{padding:36px 32px}}
+  .py .qg{margin-top:64px}.py .exam{padding:36px 32px}}
+@media(max-width:699px){.py .yc>a>small{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+  .py .yc>a{justify-content:space-between;min-height:58px}.py .yc>a::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border-top:2px solid #a9b8c6;border-right:2px solid #a9b8c6;transform:rotate(45deg)}.py .yc>a:hover::after{border-color:var(--td)}}
 @media(max-width:600px){.py .sec{margin-top:56px}.py .btn-p{width:100%}.py .cta{gap:6px 24px}
-  body.inner-v2 .py .pq{padding:36px 0!important}.py .pq .o button{padding:13px 14px;gap:12px}}
-@media(prefers-reduced-motion:reduce){.py *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+  body.inner-v2 .py .pq{padding:22px 16px!important}.py .pq .o button{padding:13px 14px;gap:12px}}
+@media(prefers-reduced-motion:reduce){.py *{transition:none!important;animation:none!important;scroll-behavior:auto!important}.py a,.py button{transform:none!important}}
 </style>`;
 const JS = `<script>(function(){document.querySelectorAll('.py .yr,.py .tf-topics,.py .tf-years').forEach(function(l){var n=l.children.length;if(n<9)return;l.classList.add('fold');var b=document.createElement('button');b.type='button';b.className='more';b.setAttribute('aria-expanded','false');b.textContent='Show all '+n;b.onclick=function(){var f=l.classList.toggle('fold');b.setAttribute('aria-expanded',f?'false':'true');b.textContent=f?'Show all '+n:'Show fewer'};l.parentNode.insertBefore(b,l.nextSibling)})})();(function(){var L=document.querySelector('.qlist');var bar=document.querySelector('.pbar');var h=document.querySelector('.hh');var py=document.querySelector('.py');if(h&&py)py.style.setProperty('--hh',h.offsetHeight+'px');
 var qs=document.querySelectorAll('.pq'),N=qs.length,a=0,c=0,cnt=bar&&bar.querySelector('[data-cnt]'),fill=bar&&bar.querySelector('.pfill');
@@ -325,7 +331,7 @@ for (const y of years) {
   const body = hero('TNPSC · ' + y, `TNPSC ${y} Previous Year Question Papers with Answers`, `${qs.length} available questions across ${ps.length} TNPSC ${y} paper${ps.length > 1 ? 's' : ''}. Choose a section to practise questions one by one and check each answer.`, [`${qs.length} available questions`, `${ps.length} paper${ps.length > 1 ? 's' : ''}`],
     btn(`${url}${ps[0][0].slug}/`, `Start with ${ps[0][0].paper.replace(/ · .*/, '')}`, 'play') + btn('/pyq/tnpsc/', 'All TNPSC papers', 'layers', 's'), 'cal') +
     sec('papers', 'layers', 'Papers', `<div class="yr big">${cards.join('')}</div>`) +
-    sec('years', 'cal', 'Other years', `<div class="yr chips">${years.filter((x) => x !== y).map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}${card('/pyq/upsc/', 'UPSC', 'Prelims papers')}</div>`);
+    sec('years', 'cal', 'Other years', `<div class="yr chips yc">${years.filter((x) => x !== y).map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}${card('/pyq/upsc/', 'UPSC', 'Prelims papers')}</div>`);
   out(`pyq/tnpsc/${y}`, page({ url, title: `TNPSC ${y} Question Papers with Answers (${qs.length} Qs) | MindGains`,
     desc: `Choose a TNPSC ${y} paper section and practise ${qs.length} available previous year questions online with answers. Free.`,
     crumbs: [HOME, HUB, ['TNPSC ' + y, url]], body }));
@@ -345,10 +351,10 @@ for (const y of uy) {
   const body = hero('UPSC Prelims', 'UPSC Prelims Previous Year Question Papers with Answers', `Every UPSC Civil Services prelims General Studies paper from ${uy[uy.length - 1]} to ${uy[0]}, with the official UPSC answer key. ${up.length} available questions.`, [`${up.length} available questions`, `${uy[uy.length - 1]}–${uy[0]}`, 'Official answer keys'],
     btn(`/pyq/upsc/${gsY[0]}/`, `Start with ${gsY[0]} GS Paper I`, 'play') + btn('#csat', 'CSAT papers', 'target', 's'), 'landmark') +
     `<nav class="inav" aria-label="On this page"><a href="#gs1">${I('layers')}GS Paper I</a><a href="#csat">${I('target')}CSAT</a><a href="#pyq-topic-intelligence">${I('chart')}Topic mentions</a><a href="#tnpsc">${I('cal')}TNPSC</a></nav>` +
-    sec('gs1', 'layers', 'GS Paper I by year', `<div class="yr">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y && q.slug === 'gs1').length} questions`)).join('')}</div>`) +
-    sec('csat', 'target', 'CSAT (GS Paper II)', `<div class="yr">${uy.filter((y) => up.some((q) => q.year === y && q.slug === 'csat')).map((y) => card(`/pyq/upsc/${y}/csat/`, y, `${up.filter((q) => q.year === y && q.slug === 'csat').length} questions`)).join('')}</div>`) +
+    sec('gs1', 'layers', 'GS Paper I by year', `<div class="yr yc">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y && q.slug === 'gs1').length} questions`)).join('')}</div>`) +
+    sec('csat', 'target', 'CSAT (GS Paper II)', `<div class="yr yc">${uy.filter((y) => up.some((q) => q.year === y && q.slug === 'csat')).map((y) => card(`/pyq/upsc/${y}/csat/`, y, `${up.filter((q) => q.year === y && q.slug === 'csat').length} questions`)).join('')}</div>`) +
     pyqTopicIntelligence.render(topicAnalysis) +
-    sec('tnpsc', 'cal', 'TNPSC by year', `<div class="yr chips">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `TNPSC · ${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
+    sec('tnpsc', 'cal', 'TNPSC by year', `<div class="yr chips yc">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `TNPSC · ${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
   out('pyq/upsc', page({ url, title: `UPSC Prelims Question Papers ${uy[uy.length - 1]}–${uy[0]} with Answers | MindGains`,
     desc: `UPSC prelims GS Paper I and CSAT previous year papers ${uy[uy.length - 1]}–${uy[0]} with official answer keys, year by year. Free.`,
     crumbs: [HOME, HUB, ['UPSC', url]], body }));
@@ -370,7 +376,7 @@ for (const y of uy) {
     btn(`/pyq/tnpsc/${years[0]}/`, `Start with TNPSC ${years[0]}`, 'play') + btn('#years', 'Browse by year', 'cal', 's'), 'layers') +
     `<nav class="inav" aria-label="On this page">${groups.map((g) => `<a href="#g-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}">${esc(g)}</a>`).join('')}<a href="#years">${I('cal')}By year</a></nav>` +
     gcards +
-    sec('years', 'cal', 'TNPSC papers by year', `<div class="yr">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
+    sec('years', 'cal', 'TNPSC papers by year', `<div class="yr yc">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
   out('pyq/tnpsc', page({ url, title: `TNPSC Previous Year Question Papers ${years[years.length - 1]}–${years[0]} with Answers | MindGains`,
     desc: `TNPSC Group 1, Group 2, Group 2A and Group 4 previous year question papers ${years[years.length - 1]}–${years[0]} with answers, in English and Tamil. ${n(tn.length)} questions, free.`,
     crumbs: [HOME, HUB, ['TNPSC', url]], body }));
@@ -381,8 +387,8 @@ out('pyq', page({ url: '/pyq/', title: 'TNPSC & UPSC Previous Year Question Pape
   crumbs: [HOME, HUB],
   body: hero('Previous year questions', 'Attempt TNPSC & UPSC Previous Year Questions Online', `Choose an exam and year, then practise available questions in paper order. Tap each option to check the answer and review its source. ${Q.length.toLocaleString('en-IN')} questions across TNPSC and UPSC.`, [`${Q.length.toLocaleString('en-IN')} available questions`, 'TNPSC', 'UPSC'], '', 'book') +
     `<div class="exams"><div class="exam"><span class="ei">${I('layers')}</span><h3>TNPSC papers</h3><p>${n(tn.length)} questions · Group 1, 2, 2A and 4 · ${years[years.length - 1]}–${years[0]}</p>${btn('/pyq/tnpsc/', 'Open TNPSC papers', 'arrow')}</div><div class="exam up"><span class="ei">${I('landmark')}</span><h3>UPSC prelims</h3><p>${n(up.length)} questions · GS Paper I and CSAT · ${uy[uy.length - 1]}–${uy[0]}</p>${btn('/pyq/upsc/', 'Open UPSC papers', 'arrow')}</div></div>` +
-    `<section class="sec" id="tnpsc"><h2>TNPSC</h2><div class="yr">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div></section>` +
-    `<section class="sec" id="upsc"><h2>UPSC prelims</h2><div class="yr">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y).length} questions`)).join('')}</div></section>` }));
+    `<section class="sec" id="tnpsc"><h2>TNPSC</h2><div class="yr yc">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div></section>` +
+    `<section class="sec" id="upsc"><h2>UPSC prelims</h2><div class="yr yc">${uy.map((y) => card(`/pyq/upsc/${y}/`, y, `${up.filter((q) => q.year === y).length} questions`)).join('')}</div></section>` }));
 // sitemap
 const smP = path.join(ROOT, 'sitemap.xml'); let sm = fs.readFileSync(smP, 'utf8');
 sm = sm.replace(/\s*<!-- PYQ_START -->[\s\S]*?<!-- PYQ_END -->/, '');

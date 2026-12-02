@@ -160,7 +160,7 @@ button.start:hover, a.start:hover {
    link and schema block is the same text as before (scripts/audit/verify_pyq_parity.py checks it). */
 body.inner-v2{background:#fff!important}
 body.inner-v2 main.pyqm{width:min(1040px,calc(100% - 40px))!important}
-.py{display:flex;flex-direction:column;--t:#00d4c7;--td:#0a6f68;--ink:#0d1b2a;--mu:#5b6b7c;--ln:#e8eef2;--soft:#f6f9fa;--hh:60px;
+.py{display:flex;flex-direction:column;--depth:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.04),0 8px 24px -8px rgba(15,23,42,.10),0 24px 48px -24px rgba(0,128,120,.12);--depth-up:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 12px 28px -8px rgba(15,23,42,.13),0 30px 56px -24px rgba(0,128,120,.18);--edge:1px solid rgba(15,23,42,.06);--raise:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 6px 14px -6px rgba(15,23,42,.12);--raise-up:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06),0 10px 20px -8px rgba(15,23,42,.16),0 18px 32px -20px rgba(0,128,120,.2);--t:#00d4c7;--td:#0a6f68;--ink:#0d1b2a;--mu:#5b6b7c;--ln:#e8eef2;--soft:#f6f9fa;--hh:60px;
   color:var(--ink);font:400 16px/1.65 Inter,"Noto Sans Tamil","Nirmala UI",Latha,system-ui,sans-serif;padding-bottom:24px}
 .py .ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .py .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -169,7 +169,7 @@ body.inner-v2 main.pyqm{width:min(1040px,calc(100% - 40px))!important}
 /* the long study-guidance paragraph reads better after the lists than between the hero and the first action */
 .py>.search-intent-guide{order:3}.py>.ibento{order:4}
 /* hero: one small card, the liquid band on top */
-body.inner-v2 .py .pyh{position:relative;display:block!important;width:auto!important;max-width:none!important;margin:20px 0 0!important;padding:56px 24px 28px!important;border:1px solid var(--ln)!important;border-radius:18px!important;background:#fff!important;box-shadow:none!important;overflow:hidden}
+body.inner-v2 .py .pyh{position:relative;display:block!important;width:auto!important;max-width:none!important;margin:20px 0 0!important;padding:56px 24px 28px!important;border:var(--edge)!important;border-radius:20px!important;background:#fff!important;box-shadow:var(--depth)!important;overflow:hidden}
 .py .pyh>*:not(.mg-liquid){position:relative;z-index:1}
 .py .pyh .eyebrow-chip,body.inner-v2 .py .pyh .eyebrow-chip{display:block;padding:0!important;border:0!important;border-radius:0!important;background:none!important;color:var(--td)!important;overflow:visible;white-space:normal;font:700 12px/1.2 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
 .py .pyh .eyebrow-chip .ic{display:none}
@@ -182,8 +182,9 @@ body.inner-v2 .py .pyh>p{margin:14px 0 0!important;max-width:58ch;color:var(--mu
 .py .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin:26px 0 0}
 .py .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15px/1 Inter,sans-serif;text-decoration:none!important;cursor:pointer;transition:background .15s,color .15s}
 .py .btn .ic{width:16px;height:16px}
-.py .btn-p{min-height:48px;padding:0 24px;border-radius:12px;border:0;background:var(--t);color:#032f2c!important}
-.py .btn-p:hover{background:#00bfb3}
+.py .btn-p{min-height:48px;padding:0 24px;border-radius:14px;border:0;background:linear-gradient(180deg,#1de0d4,var(--t));color:#032f2c!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 1px 2px rgba(0,110,104,.28),0 8px 18px -6px rgba(0,190,178,.5);transition:transform .15s ease,box-shadow .15s ease}
+.py .btn-p:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 2px rgba(0,110,104,.3),0 12px 24px -6px rgba(0,190,178,.55)}
+.py .btn-p:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 1px 2px rgba(0,110,104,.3),0 3px 8px -4px rgba(0,190,178,.5)}
 .py .btn-s{min-height:44px;padding:0;border:0;background:none;color:var(--td)!important}
 .py .btn-s:hover span{text-decoration:underline;text-underline-offset:4px}
 .py .btn-s .ic{display:none}
@@ -197,9 +198,9 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .inav a{display:inline-flex;align-items:center;min-height:32px;font:500 14.5px Inter,sans-serif;color:var(--mu);text-decoration:none}
 .py .inav a .ic{display:none}.py .inav a:hover{color:var(--td)}
 /* lists of years / papers: plain rows with hairlines */
-.py .yr{display:grid;grid-template-columns:minmax(0,1fr);gap:0 56px;margin:0;padding:0}
-.py .yr a{display:flex;align-items:center;gap:14px;min-height:64px;padding:14px 0;border-bottom:1px solid var(--ln);color:var(--ink);text-decoration:none}
-.py .yr a:first-child{border-top:1px solid var(--ln)}
+.py .yr{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0;padding:0}
+.py .yr a{display:flex;align-items:center;gap:14px;min-height:60px;padding:13px 18px;border:var(--edge);border-radius:14px;background:#fff;box-shadow:var(--raise);color:var(--ink);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.py .yr a:hover{transform:translateY(-2px);box-shadow:var(--raise-up)}.py .yr a:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06)}
 .py .yr a>b{flex:none;min-width:3.4em;font:600 18px/1.3 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em}
 .py .yr a>small{flex:1;min-width:0;color:var(--mu);font:400 14px/1.45 Inter,sans-serif;text-align:right}
 .py .yr a:hover>b{color:var(--td)}
@@ -207,18 +208,19 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .yr.big a .pi{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:10px;background:#e8f8f6;color:var(--td)}
 .py .yr.big a .tx{flex:1;min-width:0}.py .yr.big a .tx b{display:block;font:600 16.5px/1.35 Inter,sans-serif}.py .yr.big a .tx small{display:block;margin-top:2px;color:var(--mu);font:400 14px/1.45 Inter,sans-serif}
 .py .yr.big a .go{width:18px;height:18px;color:#9aabbb;transition:transform .15s,color .15s}.py .yr.big a:hover .go{color:var(--td);transform:translateX(3px)}
-.py .yr a:first-child{border-top:1px solid var(--ln)}
+
 .py .more{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:14px 0 0;padding:0;border:0;background:none;color:var(--td);font:600 14.5px Inter,sans-serif;cursor:pointer}
 .py .more:hover{text-decoration:underline;text-underline-offset:4px}
 .py .fold>*:nth-child(n+7){display:none}
 /* hub: two exam entries */
 .py .exams{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin:40px 0 0}
-.py .exam{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:28px 24px;border-radius:18px;border:1px solid var(--ln);background:#fff}
+.py .exam{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:28px 24px;border-radius:20px;border:var(--edge);background:#fff;box-shadow:var(--depth);transition:transform .2s ease,box-shadow .2s ease}
+.py .exam:hover{transform:translateY(-3px);box-shadow:var(--depth-up)}.py .exam:active{transform:translateY(-1px)}
 .py .exam .ei{display:none}
 .py .exam h3{margin:0!important;font:600 20px/1.3 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.01em}
 .py .exam p{margin:0!important;color:var(--mu)!important;font-size:15px!important;line-height:1.6!important}
-.py .exam .btn,.py .exam .btn-p{width:auto;min-height:44px;margin-top:10px;padding:0;background:none;color:var(--td)!important;border-radius:0}
-.py .exam .btn:hover{background:none}.py .exam .btn:hover span{text-decoration:underline;text-underline-offset:4px}
+.py .exam .btn,.py .exam .btn-p{box-shadow:none;width:auto;min-height:44px;margin-top:10px;padding:0;background:none;color:var(--td)!important;border-radius:0}
+.py .exam .btn:hover,.py .exam .btn-p:hover,.py .exam .btn-p:active{background:none;box-shadow:none;transform:none}.py .exam .btn:hover span{text-decoration:underline;text-underline-offset:4px}
 .py .exam .btn .ic{transition:transform .15s}.py .exam .btn:hover .ic{transform:translateX(3px)}
 /* paper page: slim progress + questions */
 .py .pwrap{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin:40px 0 0}.py .pwrap>*{min-width:0}
@@ -234,11 +236,11 @@ body.inner-v2 .py h2 .ico{display:none}
 .py .jump{display:flex;flex-wrap:wrap;gap:4px 18px}
 .py .jump a{padding:4px 0;font:500 14px Inter,sans-serif;color:var(--mu);text-decoration:none;white-space:nowrap}
 .py .jump a:hover{color:var(--td)}
-.py .qlist{display:grid;gap:0;min-width:0}
-.py .qg{margin:56px 0 0;padding:0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8494a5;scroll-margin-top:calc(var(--hh) + 24px)}
+.py .qlist{display:block;min-width:0}
+.py .qg{margin:48px 0 20px;padding:0;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8494a5;scroll-margin-top:calc(var(--hh) + 24px)}
 .py .qg:first-child{margin-top:0}
-body.inner-v2 .py .pq{position:relative;margin:0!important;padding:40px 0!important;border:0!important;border-top:1px solid var(--ln)!important;border-radius:0!important;background:none!important;box-shadow:none!important;scroll-margin-top:calc(var(--hh) + 20px)}
-.py .qg+.pq,.py .qlist>.pq:first-child{border-top:0!important;padding-top:24px!important}
+body.inner-v2 .py .pq{position:relative;margin:0 0 20px!important;padding:26px 22px!important;border:var(--edge)!important;border-radius:18px!important;background:#fff!important;box-shadow:var(--depth)!important;transition:box-shadow .2s ease;scroll-margin-top:calc(var(--hh) + 20px)}
+body.inner-v2 .py .pq:not(.d):hover{box-shadow:var(--depth-up)!important}
 .py .pq .qt{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:0 0 12px}
 .py .pq .qt span{padding:0;background:none;font:600 12px/1.4 Inter,sans-serif;color:#8494a5;letter-spacing:.03em}
 .py .pq .qt span.yt{color:#8494a5}
@@ -246,15 +248,16 @@ body.inner-v2 .py .pq h3{margin:0!important;font:500 18px/1.65 Inter,"Noto Sans 
 body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq h3 .qn{color:var(--td);font-weight:600;margin-right:2px}
 .py .pq .o{display:grid;gap:10px;margin:22px 0 0}
-.py .pq .o button{display:flex;gap:14px;align-items:flex-start;width:100%;min-height:52px;padding:14px 16px;border-radius:12px;border:1px solid var(--ln);background:#fff;color:var(--ink);font:400 16px/1.6 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.py .pq .o button{display:flex;gap:14px;align-items:flex-start;width:100%;min-height:52px;padding:14px 16px;border-radius:14px;border:var(--edge);background:#fff;box-shadow:var(--raise);color:var(--ink);font:400 16px/1.6 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif;text-align:left;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,border-color .15s,background .15s}
 .py .pq.ta .o button{line-height:1.8}
 .py .pq .o button b{flex:none;width:1.4em;font:600 14px/1.9 Inter,sans-serif;color:#8494a5}
 .py .pq .o button span{min-width:0;overflow-wrap:anywhere}
-.py .pq:not(.d) .o button:hover{border-color:#8fe3dc;background:#fbfffe}
-.py .pq.d .o button{cursor:default}
-.py .pq .o button.ok,.py .qlist.reveal .pq .o button[data-c]{border-color:#00b8ac;background:#eefbf9}
+.py .pq:not(.d) .o button:hover{transform:translateY(-1px);border-color:#8fe3dc;background:#fbfffe;box-shadow:var(--raise-up)}
+.py .pq:not(.d) .o button:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06)}
+.py .pq.d .o button{cursor:default;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.py .pq .o button.ok,.py .qlist.reveal .pq .o button[data-c]{border-color:#00b8ac;background:#eefbf9;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 1px 2px rgba(0,128,120,.12),0 8px 18px -8px rgba(0,184,172,.35)}
 .py .pq .o button.ok b,.py .qlist.reveal .pq .o button[data-c] b{color:var(--td)}
-.py .pq .o button.no{border-color:#eab3c4;background:#fef6f8}
+.py .pq .o button.no{border-color:#eab3c4;background:#fef6f8;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 1px 2px rgba(180,35,90,.08),0 6px 14px -8px rgba(180,35,90,.25)}
 .py .pq .o button.no b{color:#b4235a}
 .py .pq .ex{display:none;margin-top:20px}.py .pq.d .ex,.py .qlist.reveal .pq .ex{display:block}
 .py .pq.d .ex{animation:pyin .22s ease-out}
@@ -273,7 +276,8 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
 .py .runcta{display:block;margin:64px 0 0;padding:32px 0 0;border:0;border-top:1px solid var(--ln);background:none}
 .py .runcta .ri{display:none}
 .py .runcta b{display:block;font:600 20px/1.35 "Inter Tight",Inter,sans-serif;color:var(--ink)}.py .runcta div span{display:block;margin-top:8px;max-width:56ch;font:400 15px/1.65 Inter,sans-serif;color:var(--mu)}
-/* topic intelligence */
+/* topic intelligence. The year-wise question-count bars are visual only: kept in the DOM, hidden from view */
+.py .tf-years,.py .topic-frequency h4:has(+.tf-years){position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
 .py .topic-frequency{margin:56px 0 0;padding:0;border:0;background:none}
 .py .topic-frequency>p{margin:12px 0 0;max-width:66ch;color:var(--mu);font:400 15px/1.7 Inter,sans-serif}
 .py .topic-frequency h3{margin:40px 0 0!important;font:600 20px/1.3 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.01em}
@@ -290,7 +294,7 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
 .py .tf-topics li span{font:400 14px/1.6 Inter,sans-serif;color:var(--mu)}
 .py+.ibento,.py .ibento{margin-top:80px}
 @media(min-width:700px){body.inner-v2 main.pyqm{width:min(1040px,calc(100% - 64px))!important}
-  .py .yr,.py .tf-years,.py .tf-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.py .yr a:nth-child(2),.py .tf-years li:nth-child(2),.py .tf-topics li:nth-child(2){border-top:1px solid var(--ln)}
+  .py .yr,.py .tf-years,.py .tf-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.py .yr{gap:14px 20px}.py .tf-years li:nth-child(2),.py .tf-topics li:nth-child(2){border-top:1px solid var(--ln)}
   .py .fold>*:nth-child(n+7){display:flex}.py .fold>*:nth-child(n+9){display:none}
   .py .exams{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 @media(min-width:900px){
@@ -302,12 +306,14 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
   .py .pwrap{grid-template-columns:200px minmax(0,720px);gap:72px;align-items:start;margin-top:56px}
   .py .pbar{position:sticky;top:calc(var(--hh) + 24px);padding:0;border:0}
   .py .pbar .row{flex-direction:column;align-items:flex-start;gap:8px}.py .jump{flex-direction:column;gap:2px}
-  .py .qg{margin-top:72px}.py .exam{padding:36px 32px}}
+  .py .qg{margin-top:64px}.py .exam{padding:36px 32px}}
+@media(max-width:699px){.py .yc>a>small{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+  .py .yc>a{justify-content:space-between;min-height:58px}.py .yc>a::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border-top:2px solid #a9b8c6;border-right:2px solid #a9b8c6;transform:rotate(45deg)}.py .yc>a:hover::after{border-color:var(--td)}}
 @media(max-width:600px){.py .sec{margin-top:56px}.py .btn-p{width:100%}.py .cta{gap:6px 24px}
-  body.inner-v2 .py .pq{padding:36px 0!important}.py .pq .o button{padding:13px 14px;gap:12px}}
-@media(prefers-reduced-motion:reduce){.py *{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+  body.inner-v2 .py .pq{padding:22px 16px!important}.py .pq .o button{padding:13px 14px;gap:12px}}
+@media(prefers-reduced-motion:reduce){.py *{transition:none!important;animation:none!important;scroll-behavior:auto!important}.py a,.py button{transform:none!important}}
 </style>
-<link rel="stylesheet" href="/assets/mg-polish.css?v=977ae7cc">
+<link rel="stylesheet" href="/assets/mg-polish.css?v=9356cb62">
 </head>
 <body class="inner-v2">
 <header class="hh">
@@ -325,7 +331,7 @@ html body .py .pq .ex.mg-x p.mg-x-key{display:block!important;font-size:16px!imp
 </header>
 <main class="pyqm"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><a href="/pyq/">Previous year questions</a><span>›</span><span>TNPSC 2025</span></nav>
 <div class="py">
-<section class="topic-hero pyh"><div class="mg-liquid" aria-hidden="true"><canvas></canvas></div><div class="eyebrow-chip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>TNPSC · 2025</div><h1>TNPSC 2025 Previous Year Question Papers with Answers</h1><p>499 available questions across 4 TNPSC 2025 papers. Choose a section to practise questions one by one and check each answer.</p><div class="meta"><span class="st"><b>499</b> available questions</span><span class="st"><b>4</b> papers</span></div><div class="cta"><a class="btn btn-p" href="/pyq/tnpsc/2025/group-1/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="fill:currentColor;stroke:none"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Start with Group 1 Prelims</span></a><a class="btn btn-s" href="/pyq/tnpsc/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>All TNPSC papers</span></a></div></section><section class="sec" id="papers"><h2><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>Papers</h2><div class="yr big"><a href="/pyq/tnpsc/2025/group-1/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="tx"><b>Group 1 Prelims</b><small>200 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/pyq/tnpsc/2025/group-4/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="tx"><b>Group 4</b><small>General Studies · 100 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/pyq/tnpsc/2025/group-4-english/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18l4-12 4 12M4.5 14h5"/><path d="M14 7h7M17.5 5v2c0 4-1.8 8-4.5 9.5M16 11.5c1.2 2.4 3 4 5 5"/></svg></span><span class="tx"><b>Group 4</b><small>General English · 99 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/pyq/tnpsc/2025/group-4-tamil/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18l4-12 4 12M4.5 14h5"/><path d="M14 7h7M17.5 5v2c0 4-1.8 8-4.5 9.5M16 11.5c1.2 2.4 3 4 5 5"/></svg></span><span class="tx"><b>Group 4</b><small>General Tamil · 100 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section><section class="sec" id="years"><h2><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Other years</h2><div class="yr chips"><a href="/pyq/tnpsc/2024/"><b>2024</b><small>698 questions</small></a><a href="/pyq/tnpsc/2023/"><b>2023</b><small>200 questions</small></a><a href="/pyq/tnpsc/2022/"><b>2022</b><small>600 questions</small></a><a href="/pyq/tnpsc/2021/"><b>2021</b><small>200 questions</small></a><a href="/pyq/tnpsc/2019/"><b>2019</b><small>400 questions</small></a><a href="/pyq/tnpsc/2018/"><b>2018</b><small>399 questions</small></a><a href="/pyq/tnpsc/2017/"><b>2017</b><small>400 questions</small></a><a href="/pyq/tnpsc/2016/"><b>2016</b><small>300 questions</small></a><a href="/pyq/tnpsc/2015/"><b>2015</b><small>399 questions</small></a><a href="/pyq/tnpsc/2014/"><b>2014</b><small>398 questions</small></a><a href="/pyq/tnpsc/2013/"><b>2013</b><small>581 questions</small></a><a href="/pyq/tnpsc/2012/"><b>2012</b><small>100 questions</small></a><a href="/pyq/upsc/"><b>UPSC</b><small>Prelims papers</small></a></div></section>
+<section class="topic-hero pyh"><div class="mg-liquid" aria-hidden="true"><canvas></canvas></div><div class="eyebrow-chip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>TNPSC · 2025</div><h1>TNPSC 2025 Previous Year Question Papers with Answers</h1><p>499 available questions across 4 TNPSC 2025 papers. Choose a section to practise questions one by one and check each answer.</p><div class="meta"><span class="st"><b>499</b> available questions</span><span class="st"><b>4</b> papers</span></div><div class="cta"><a class="btn btn-p" href="/pyq/tnpsc/2025/group-1/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="fill:currentColor;stroke:none"><path d="M8 5.5v13l10.5-6.5z"/></svg><span>Start with Group 1 Prelims</span></a><a class="btn btn-s" href="/pyq/tnpsc/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>All TNPSC papers</span></a></div></section><section class="sec" id="papers"><h2><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>Papers</h2><div class="yr big"><a href="/pyq/tnpsc/2025/group-1/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="tx"><b>Group 1 Prelims</b><small>200 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/pyq/tnpsc/2025/group-4/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span class="tx"><b>Group 4</b><small>General Studies · 100 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/pyq/tnpsc/2025/group-4-english/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18l4-12 4 12M4.5 14h5"/><path d="M14 7h7M17.5 5v2c0 4-1.8 8-4.5 9.5M16 11.5c1.2 2.4 3 4 5 5"/></svg></span><span class="tx"><b>Group 4</b><small>General English · 99 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="/pyq/tnpsc/2025/group-4-tamil/"><span class="pi"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 18l4-12 4 12M4.5 14h5"/><path d="M14 7h7M17.5 5v2c0 4-1.8 8-4.5 9.5M16 11.5c1.2 2.4 3 4 5 5"/></svg></span><span class="tx"><b>Group 4</b><small>General Tamil · 100 available questions</small></span><svg class="ic go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section><section class="sec" id="years"><h2><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Other years</h2><div class="yr chips yc"><a href="/pyq/tnpsc/2024/"><b>2024</b><small>698 questions</small></a><a href="/pyq/tnpsc/2023/"><b>2023</b><small>200 questions</small></a><a href="/pyq/tnpsc/2022/"><b>2022</b><small>600 questions</small></a><a href="/pyq/tnpsc/2021/"><b>2021</b><small>200 questions</small></a><a href="/pyq/tnpsc/2019/"><b>2019</b><small>400 questions</small></a><a href="/pyq/tnpsc/2018/"><b>2018</b><small>399 questions</small></a><a href="/pyq/tnpsc/2017/"><b>2017</b><small>400 questions</small></a><a href="/pyq/tnpsc/2016/"><b>2016</b><small>300 questions</small></a><a href="/pyq/tnpsc/2015/"><b>2015</b><small>399 questions</small></a><a href="/pyq/tnpsc/2014/"><b>2014</b><small>398 questions</small></a><a href="/pyq/tnpsc/2013/"><b>2013</b><small>581 questions</small></a><a href="/pyq/tnpsc/2012/"><b>2012</b><small>100 questions</small></a><a href="/pyq/upsc/"><b>UPSC</b><small>Prelims papers</small></a></div></section>
 <section class="ibento" aria-label="More ways to practise">
   
   
