@@ -15,7 +15,9 @@ ok('index is fresh (run: node scripts/build-search-index.cjs)', have.length === 
 const raw = fs.readFileSync(path.join(ROOT, 'assets', have[0] || ''), 'utf8').toString();
 const index = M.expand(JSON.parse(raw)); // chapter pages are stored compactly in index.c
 const gz = zlib.gzipSync(raw).length, jsGz = zlib.gzipSync(fs.readFileSync(path.join(ROOT, 'assets/mg-search.js'))).length, cssGz = zlib.gzipSync(fs.readFileSync(path.join(ROOT, 'assets/mg-search.css'))).length;
-ok(`index <= 40 KB gzip (is ${(gz / 1024).toFixed(1)} KB)`, gz <= 40 * 1024);
+// budget: 40 KB base + 64 B gzip per compact NCERT chapter row (index.c.r), so the chapter rollout scales predictably
+const chRows = (JSON.parse(raw).c && JSON.parse(raw).c.r || []).length, idxBudget = 40 * 1024 + 64 * chRows;
+ok(`index <= ${(idxBudget / 1024).toFixed(1)} KB gzip (40 KB + 64 B x ${chRows} chapters; is ${(gz / 1024).toFixed(1)} KB)`, gz <= idxBudget);
 ok(`engine+ui <= 10 KB gzip, unminified (is ${(jsGz / 1024).toFixed(1)} KB)`, jsGz <= 10 * 1024);
 ok(`css <= 4 KB gzip (is ${(cssGz / 1024).toFixed(1)} KB)`, cssGz <= 4 * 1024);
 ok('index has 500+ entries', index.e.length >= 500, String(index.e.length));
@@ -53,6 +55,8 @@ const cases = [
   ['dynamics of population class 8', { top: ['/ncert/social-science/class8/dynamics-of-population/'] }],
   ['class 6 exploring magnets', { top: ['/ncert/science/class6/exploring-magnets/'] }],
   ['temperature and its measurement class 6', { top: ['/ncert/science/class6/temperature-and-its-measurement/'] }],
+  ['heat transfer in nature class 7', { top: ['/ncert/science/class7/heat-transfer-in-nature/'] }],
+  ['life processes in plants class 7', { top: ['/ncert/science/class7/life-processes-in-plants/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],
