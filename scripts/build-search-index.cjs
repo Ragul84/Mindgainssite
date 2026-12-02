@@ -78,29 +78,30 @@ function build() {
     const kw = [...[...pick].sort((a, b) => d.tf.get(b) - d.tf.get(a)), ...rows.filter((r) => r[2]).slice(0, 4).map((r) => r[0])].join(' ');
     entries.push(['q', title, d.t.url, sub, uniq(`${A.topics[tp] || ''}${cm ? ` class ${cm[1]} ${cm[1]}th std` : ''}`), kw, ex, cm ? +cm[1] : null, null, null, d.n]);
   }
-  // ── NCERT Class 10 chapter practice pages (assets/quiz-data/ncertv2 + /ncert/{subject}/class10/<slug>/)
+  // ── NCERT chapter practice pages (assets/quiz-data/ncertv2/<subject>/class<N>/<slug>.json -> /ncert/<subject>/class<N>/<slug>/)
   const chRoot = path.join(ROOT, 'assets/quiz-data/ncertv2');
   if (fs.existsSync(chRoot)) {
-    const subjName = { science: 'Science', maths: 'Maths' };
-    for (const subject of fs.readdirSync(chRoot)) {
-      const dir = path.join(chRoot, subject, 'class10');
-      if (!fs.existsSync(dir)) continue;
-      for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
-        const b = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
-        const slug = file.replace(/\.json$/, '');
-        const url = `/ncert/${subject}/class10/${slug}/`;
-        const label = subjName[subject] || subject;
-        const title = `${b.topic || niceTopic({ title: slug })} Class 10`;
-        const sub = `NCERT ${label} Chapter ${b.chapter || ''}`.trim();
-        const tf = new Map();
-        for (const q of b.questions || []) {
-          const txt = (q.question || '') + ' ' + (q.options || []).join(' ');
-          for (const w of words(txt)) tf.set(w, (tf.get(w) || 0) + 1);
+    const subjName = { science: 'Science', maths: 'Maths', 'social-science': 'Social Science', english: 'English', history: 'History', geography: 'Geography', polity: 'Polity', economics: 'Economics', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology' };
+    for (const subject of fs.readdirSync(chRoot).sort()) {
+      for (const cdir of fs.readdirSync(path.join(chRoot, subject)).filter((d) => /^class\d+$/.test(d)).sort((a, b) => +a.slice(5) - +b.slice(5))) {
+        const cls = +cdir.slice(5), dir = path.join(chRoot, subject, cdir);
+        for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+          const b = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+          const slug = file.replace(/\.json$/, '');
+          const url = `/ncert/${subject}/${cdir}/${slug}/`;
+          const label = subjName[subject] || subject;
+          const title = `${b.topic || niceTopic({ title: slug })} Class ${cls}`;
+          const sub = `NCERT ${label} Chapter ${b.chapter || ''}`.trim();
+          const tf = new Map();
+          for (const q of b.questions || []) {
+            const txt = (q.question || '') + ' ' + (q.options || []).join(' ');
+            for (const w of words(txt)) tf.set(w, (tf.get(w) || 0) + 1);
+          }
+          const kw = [...tf.entries()].filter(([w, c]) => c >= 2 && w.length >= 4 && !EN_STOP.has(w))
+            .sort((a, b) => b[1] - a[1]).slice(0, 8).map(([w]) => w).join(' ');
+          const alias = uniq(`class ${cls} ${cls}th ncert chapter ${slug.replace(/-/g, ' ')} ${A.topics[slug] || ''}`);
+          entries.push(['q', title, url, sub, alias, kw, 'ncert', cls, null, null, (b.questions || []).length]);
         }
-        const kw = [...tf.entries()].filter(([w, c]) => c >= 2 && w.length >= 4 && !EN_STOP.has(w))
-          .sort((a, b) => b[1] - a[1]).slice(0, 8).map(([w]) => w).join(' ');
-        const alias = uniq(`class 10 10th ncert chapter ${slug.replace(/-/g, ' ')} ${A.topics[slug] || ''}`);
-        entries.push(['q', title, url, sub, alias, kw, 'ncert', 10, null, null, (b.questions || []).length]);
       }
     }
   }
