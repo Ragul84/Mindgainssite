@@ -1,0 +1,432 @@
+{
+ "title": "Class 9 Maths Chapter 11: The World of Algorithms",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "The World of Algorithms",
+ "chapter": 11,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:maths:class9:ch11-the-world-of-algorithms",
+ "source": "MindGains original practice set from the NCERT Class 9 Maths textbook (Ganita Manjari Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_075905fb7704",
+   "question": "gcd(48, 36) is:",
+   "options": [
+    "6",
+    "18",
+    "24",
+    "12"
+   ],
+   "answer_index": 3,
+   "explanation": "Largest common divisor.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0f77c064fd1b",
+   "question": "A good algorithm must always:",
+   "options": [
+    "Finish after a finite number of steps",
+    "Run forever",
+    "Give different answers each time",
+    "Skip steps randomly"
+   ],
+   "answer_index": 0,
+   "explanation": "It must terminate.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_32b681924d58",
+   "question": "The word 'algorithm' comes from the name of:",
+   "options": [
+    "Āryabhaṭa",
+    "Euclid",
+    "Al-Khwārizmī",
+    "Brahmagupta"
+   ],
+   "answer_index": 2,
+   "explanation": "A scholar in Baghdad.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4d3ff8317379",
+   "question": "gcd(17, 5) is:",
+   "options": [
+    "5",
+    "1",
+    "17",
+    "85"
+   ],
+   "answer_index": 1,
+   "explanation": "Coprime numbers.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_52a2661f64c5",
+   "question": "gcd(100, 75) is:",
+   "options": [
+    "5",
+    "75",
+    "15",
+    "25"
+   ],
+   "answer_index": 3,
+   "explanation": "Then gcd(25, 50) … = 25.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_68fc218e7f69",
+   "question": "Each step of an algorithm must be:",
+   "options": [
+    "Optional",
+    "Vague",
+    "Unambiguous",
+    "Hidden"
+   ],
+   "answer_index": 2,
+   "explanation": "Anyone can follow it.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7c6a547b374f",
+   "question": "In column addition, we start from the:",
+   "options": [
+    "Leftmost column",
+    "Middle column",
+    "Largest digit",
+    "Rightmost (units) column"
+   ],
+   "answer_index": 3,
+   "explanation": "Carries move left.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9ea0473b647f",
+   "question": "If gcd(a, b) = 1, the numbers are called:",
+   "options": [
+    "Twin primes",
+    "Composite",
+    "Perfect",
+    "Coprime"
+   ],
+   "answer_index": 3,
+   "explanation": "No common factor other than 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b1bc4c9ef0a8",
+   "question": "Using gcd(m, n) = gcd(n, m − n) on (100, 75), the next pair is:",
+   "options": [
+    "25 and 100",
+    "175 and 75",
+    "75 and 25",
+    "75 and 100"
+   ],
+   "answer_index": 2,
+   "explanation": "100 − 75 = 25.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d5cb49249d15",
+   "question": "Adding 478 + 365 column-wise, the carry from the units column is:",
+   "options": [
+    "1",
+    "13",
+    "0",
+    "3"
+   ],
+   "answer_index": 0,
+   "explanation": "8 + 5 = 13.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e2fc4d389fff",
+   "question": "In the division method, we stop when the remainder is:",
+   "options": [
+    "0",
+    "1",
+    "Equal to the divisor",
+    "Negative"
+   ],
+   "answer_index": 0,
+   "explanation": "The last divisor is the gcd.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e7648979a60c",
+   "question": "478 + 365 equals:",
+   "options": [
+    "833",
+    "843",
+    "743",
+    "853"
+   ],
+   "answer_index": 1,
+   "explanation": "Column addition.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e8802ad70914",
+   "question": "Multiplication of two numbers column by column, as taught in school, is an example of:",
+   "options": [
+    "A conjecture",
+    "A counterexample",
+    "A theorem only",
+    "An algorithm"
+   ],
+   "answer_index": 3,
+   "explanation": "A precise step-wise procedure.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f2c51af9cc66",
+   "question": "A recipe with exact steps for making tea is similar to:",
+   "options": [
+    "A proposition",
+    "An algorithm",
+    "A counterexample",
+    "A graph"
+   ],
+   "answer_index": 1,
+   "explanation": "Ordered, finite steps.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ffca39740d79",
+   "question": "An algorithm is best described as:",
+   "options": [
+    "A finite sequence of precise steps that solves a problem",
+    "A single guess",
+    "A type of number",
+    "A random procedure with no end"
+   ],
+   "answer_index": 0,
+   "explanation": "Steps must be clear and finite.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_094e6160d1a9",
+   "question": "Using subtraction, gcd(91, 35) = gcd(56, 35) = gcd(35, 21) = … =",
+   "options": [
+    "7",
+    "5",
+    "13",
+    "35"
+   ],
+   "answer_index": 0,
+   "explanation": "Continue subtracting.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_18c83920803e",
+   "question": "Compared with listing all divisors, the division method for large numbers is:",
+   "options": [
+    "Much faster",
+    "Much slower",
+    "Exactly the same",
+    "Impossible to use"
+   ],
+   "answer_index": 0,
+   "explanation": "Few steps even for big numbers.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1d2f895a3476",
+   "question": "gcd(252, 105) is:",
+   "options": [
+    "42",
+    "7",
+    "21",
+    "105"
+   ],
+   "answer_index": 2,
+   "explanation": "105 = 2 × 42 + 21; 42 = 2 × 21.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_22fe66b92805",
+   "question": "If gcd(m, n) = 6, then gcd(2m, 2n) is:",
+   "options": [
+    "6",
+    "12",
+    "3",
+    "36"
+   ],
+   "answer_index": 1,
+   "explanation": "Doubling both doubles the gcd.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_28de559601d9",
+   "question": "Al-Khwārizmī worked at the House of Wisdom in:",
+   "options": [
+    "Cairo",
+    "Ujjain",
+    "Baghdad",
+    "Athens"
+   ],
+   "answer_index": 2,
+   "explanation": "c. 780-850 CE.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_57ef2933112b",
+   "question": "gcd(144, 60) is:",
+   "options": [
+    "6",
+    "24",
+    "4",
+    "12"
+   ],
+   "answer_index": 3,
+   "explanation": "144 = 2 × 60 + 24; 60 = 2 × 24 + 12.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6dcd19a592d6",
+   "question": "Āryabhaṭa's division method appears in the Āryabhaṭīya, written in:",
+   "options": [
+    "1200 CE",
+    "499 CE",
+    "300 BCE",
+    "850 CE"
+   ],
+   "answer_index": 1,
+   "explanation": "Fifth century.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7068a9b48c5d",
+   "question": "gcd(375, 825) is:",
+   "options": [
+    "75",
+    "25",
+    "15",
+    "125"
+   ],
+   "answer_index": 0,
+   "explanation": "375 = 3 × 5³, 825 = 3 × 5² × 11.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_75df04ef04b2",
+   "question": "lcm(12, 18) can be found as 12 × 18 ÷ gcd(12, 18), which gives:",
+   "options": [
+    "216",
+    "72",
+    "6",
+    "36"
+   ],
+   "answer_index": 3,
+   "explanation": "216 ÷ 6.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_84b59ad7e346",
+   "question": "gcd(84, 120) is:",
+   "options": [
+    "6",
+    "24",
+    "4",
+    "12"
+   ],
+   "answer_index": 3,
+   "explanation": "84 = 2² × 3 × 7, 120 = 2³ × 3 × 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d0d40e013949",
+   "question": "The rule gcd(m, n) = gcd(n, m − n) works because:",
+   "options": [
+    "m − n is always prime",
+    "Any common divisor of m and n also divides m − n",
+    "m and n are always even",
+    "m − n is always larger than m"
+   ],
+   "answer_index": 1,
+   "explanation": "And conversely.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e08f9f833c7c",
+   "question": "In the division method for gcd(252, 105), the first remainder is:",
+   "options": [
+    "147",
+    "21",
+    "63",
+    "42"
+   ],
+   "answer_index": 3,
+   "explanation": "252 = 2 × 105 + 42.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_47ae7f29ad43",
+   "question": "gcd(n, 0) for a positive integer n is:",
+   "options": [
+    "0",
+    "n itself",
+    "1",
+    "Undefined always"
+   ],
+   "answer_index": 1,
+   "explanation": "Every number divides 0.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_69c0af1824f9",
+   "question": "The number of times the subtraction step is applied for gcd(1001, 1) by repeated subtraction is large; the division method instead needs:",
+   "options": [
+    "Only one division step",
+    "1000 steps",
+    "500 steps",
+    "No step at all"
+   ],
+   "answer_index": 0,
+   "explanation": "1001 = 1001 × 1 + 0.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cdeb05505b53",
+   "question": "gcd(2⁵ × 3², 2³ × 3⁴) equals:",
+   "options": [
+    "72",
+    "36",
+    "288",
+    "24"
+   ],
+   "answer_index": 0,
+   "explanation": "2³ × 3².",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

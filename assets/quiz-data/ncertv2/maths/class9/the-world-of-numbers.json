@@ -1,0 +1,432 @@
+{
+ "title": "Class 9 Maths Chapter 3: The World of Numbers",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "The World of Numbers",
+ "chapter": 3,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:maths:class9:ch03-the-world-of-numbers",
+ "source": "MindGains original practice set from the NCERT Class 9 Maths textbook (Ganita Manjari Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_54646ddfd184",
+   "question": "A rational number between 3.1415 and 3.1416 is:",
+   "options": [
+    "3.1417",
+    "3.1414",
+    "3.15",
+    "3.14155"
+   ],
+   "answer_index": 3,
+   "explanation": "Add a digit.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b1cf432b9fd9",
+   "question": "Between any two rational numbers there are:",
+   "options": [
+    "No rational numbers",
+    "Exactly one rational number",
+    "Exactly ten rational numbers",
+    "Infinitely many rational numbers"
+   ],
+   "answer_index": 3,
+   "explanation": "Keep taking averages.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c7b26513f8a2",
+   "question": "The decimal expansion of an irrational number is:",
+   "options": [
+    "Terminating",
+    "Repeating",
+    "Always zero",
+    "Non-terminating and non-repeating"
+   ],
+   "answer_index": 3,
+   "explanation": "It cannot be a ratio.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d5ae6256da42",
+   "question": "The set of all rational and irrational numbers together forms the:",
+   "options": [
+    "Whole numbers",
+    "Integers",
+    "Real numbers",
+    "Natural numbers"
+   ],
+   "answer_index": 2,
+   "explanation": "Every point on the number line.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d824d09440a2",
+   "question": "0.333… as a fraction is:",
+   "options": [
+    "1/3",
+    "3/10",
+    "33/100",
+    "1/30"
+   ],
+   "answer_index": 0,
+   "explanation": "x = 0.333…, 10x − x = 3.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_db212e1204ba",
+   "question": "1.15 as a fraction in lowest terms is:",
+   "options": [
+    "115/10",
+    "3/20",
+    "23/20",
+    "115/1000"
+   ],
+   "answer_index": 2,
+   "explanation": "115/100 = 23/20.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_dc275db3f911",
+   "question": "Which is NOT a rational number?",
+   "options": [
+    "Minus 7",
+    "0",
+    "3.25",
+    "pi (π)"
+   ],
+   "answer_index": 3,
+   "explanation": "π is irrational.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e4c78c4b475d",
+   "question": "Which number is irrational?",
+   "options": [
+    "0.75",
+    "22/7",
+    "Square root of 9",
+    "Square root of 2"
+   ],
+   "answer_index": 3,
+   "explanation": "√9 = 3 and 22/7 is a ratio.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e703e66396da",
+   "question": "Rational numbers include:",
+   "options": [
+    "Only fractions less than 1",
+    "Only positive numbers",
+    "Irrational numbers",
+    "Natural numbers, whole numbers and integers"
+   ],
+   "answer_index": 3,
+   "explanation": "Every integer n = n/1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fe1fe87fd2b6",
+   "question": "1/7 as a decimal is:",
+   "options": [
+    "Terminating",
+    "Non-terminating and non-repeating",
+    "Exactly 0.14",
+    "Non-terminating and repeating"
+   ],
+   "answer_index": 3,
+   "explanation": "7 is not 2 or 5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_312d6b97758a",
+   "question": "In lowest terms, 0.532 equals:",
+   "options": [
+    "532/100",
+    "53/100",
+    "266/1000",
+    "133/250"
+   ],
+   "answer_index": 3,
+   "explanation": "532/1000 simplified by 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_37167c4a8edc",
+   "question": "The decimal 0.1010010001… (with growing runs of zeros) is:",
+   "options": [
+    "Rational",
+    "Terminating",
+    "Irrational",
+    "Repeating"
+   ],
+   "answer_index": 2,
+   "explanation": "No repeating block.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_43d72d12320c",
+   "question": "0.999… is equal to:",
+   "options": [
+    "0.9",
+    "Less than 1 by a tiny amount",
+    "1",
+    "0.99"
+   ],
+   "answer_index": 2,
+   "explanation": "10x − x = 9 gives x = 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6cf3ec978ccf",
+   "question": "Brahmagupta's term for negative numbers, representing debts, was:",
+   "options": [
+    "Dhana",
+    "Śūnya",
+    "Ganita",
+    "Ṛiṇa"
+   ],
+   "answer_index": 3,
+   "explanation": "Moving left of zero.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_72c05f75687a",
+   "question": "The symbol Z for integers comes from the German word:",
+   "options": [
+    "Zero",
+    "Zahlen",
+    "Zeit",
+    "Zentrum"
+   ],
+   "answer_index": 1,
+   "explanation": "Meaning numbers.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_86818b096403",
+   "question": "The length √5 can be constructed as the hypotenuse of a right triangle with legs:",
+   "options": [
+    "1 and 1",
+    "1 and 2",
+    "2 and 3",
+    "1 and 5"
+   ],
+   "answer_index": 1,
+   "explanation": "1² + 2² = 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9878a48481d0",
+   "question": "Before zero, if you had 5 apples and gave all away, you had:",
+   "options": [
+    "No number to represent the state",
+    "Negative five",
+    "One apple",
+    "Infinity"
+   ],
+   "answer_index": 0,
+   "explanation": "The revolution of śūnya filled this gap.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ada1abfee7f0",
+   "question": "The length √10 can be constructed as the hypotenuse with legs:",
+   "options": [
+    "2 and 3",
+    "1 and 4",
+    "1 and 3",
+    "5 and 5"
+   ],
+   "answer_index": 2,
+   "explanation": "1 + 9 = 10.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bdd682671767",
+   "question": "Which fraction has a non-terminating repeating decimal?",
+   "options": [
+    "3/8",
+    "7/20",
+    "9/25",
+    "4/15"
+   ],
+   "answer_index": 3,
+   "explanation": "15 has the prime factor 3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_be417f690505",
+   "question": "The first proof that √2 is irrational is credited to:",
+   "options": [
+    "Euclid",
+    "Hippasus",
+    "Descartes",
+    "Brahmagupta"
+   ],
+   "answer_index": 1,
+   "explanation": "A Greek mathematician.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c791bb665947",
+   "question": "Which fraction has a terminating decimal expansion?",
+   "options": [
+    "1/3",
+    "5/6",
+    "7/40",
+    "2/7"
+   ],
+   "answer_index": 2,
+   "explanation": "40 = 2³ × 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ca85717e05e2",
+   "question": "√2 × √2 equals:",
+   "options": [
+    "2√2",
+    "4",
+    "2",
+    "√4 is irrational"
+   ],
+   "answer_index": 2,
+   "explanation": "A product of irrationals can be rational.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f1b891591570",
+   "question": "If x = 2.357777…, then 100x equals:",
+   "options": [
+    "23.5777…",
+    "235.7777…",
+    "2357.777…",
+    "235.7"
+   ],
+   "answer_index": 1,
+   "explanation": "Move two places.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f1dd591983b9",
+   "question": "0.272727… as a fraction is:",
+   "options": [
+    "27/100",
+    "3/11",
+    "27/90",
+    "2/7"
+   ],
+   "answer_index": 1,
+   "explanation": "100x − x = 27, x = 27/99.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f5e58fcb1dc1",
+   "question": "Which fraction has a terminating decimal: 3/12 or 3/14?",
+   "options": [
+    "3/14",
+    "Both",
+    "Neither",
+    "3/12"
+   ],
+   "answer_index": 3,
+   "explanation": "3/12 = 1/4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f7ca89401a9a",
+   "question": "The repeating decimal 0.181818… as a fraction is:",
+   "options": [
+    "2/11",
+    "18/100",
+    "9/50",
+    "1/18"
+   ],
+   "answer_index": 0,
+   "explanation": "18/99.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f974b61402cd",
+   "question": "Brahmagupta's term for positive numbers, representing wealth, was:",
+   "options": [
+    "Dhana",
+    "Ṛiṇa",
+    "Śūnya",
+    "Bhinna"
+   ],
+   "answer_index": 0,
+   "explanation": "Debts were ṛiṇa.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f98d46267427",
+   "question": "A rational number between −1/2 and 1/4 is:",
+   "options": [
+    "(−3/4)",
+    "1/2",
+    "(−1/8)",
+    "(−1)"
+   ],
+   "answer_index": 2,
+   "explanation": "The average of −1/2 and 1/4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b16ff876ea96",
+   "question": "2.47000… can also be written as:",
+   "options": [
+    "2.47999…",
+    "2.4699",
+    "2.46999…",
+    "2.48000…"
+   ],
+   "answer_index": 2,
+   "explanation": "Terminating decimals have a repeating-9 form.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bad16d8ef69d",
+   "question": "The sum of a rational number and an irrational number is:",
+   "options": [
+    "Always rational",
+    "Always an integer",
+    "Irrational",
+    "Always zero"
+   ],
+   "answer_index": 2,
+   "explanation": "Otherwise the irrational would be rational.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "title": "Class 9 Maths Chapter 1: Orienting Yourself: The Use of Coordinates",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Orienting Yourself: The Use of Coordinates",
+ "chapter": 1,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:maths:class9:ch01-orienting-yourself-the-use-of-coordinates",
+ "source": "MindGains original practice set from the NCERT Class 9 Maths textbook (Ganita Manjari Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_139785184fa5",
+   "question": "The point (3, −2) lies in:",
+   "options": [
+    "Quadrant IV",
+    "Quadrant I",
+    "Quadrant II",
+    "Quadrant III"
+   ],
+   "answer_index": 0,
+   "explanation": "x positive, y negative.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_58eb35ac1a45",
+   "question": "The distance between C′(−3, 1) and D′(−7, 1) is:",
+   "options": [
+    "4 units",
+    "10 units",
+    "(−4) units",
+    "2 units"
+   ],
+   "answer_index": 0,
+   "explanation": "−3 − (−7) = 4.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5bd269e1fecd",
+   "question": "The midpoint formula for (x₁, y₁) and (x₂, y₂) is:",
+   "options": [
+    "((x₂ − x₁)/2, (y₂ − y₁)/2)",
+    "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+    "(x₁x₂, y₁y₂)",
+    "(x₁ + y₁, x₂ + y₂)"
+   ],
+   "answer_index": 1,
+   "explanation": "Average of each coordinate.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5d8c9f399543",
+   "question": "The reflection of (5, 3) in the x-axis is:",
+   "options": [
+    "(−5, 3)",
+    "(5, −3)",
+    "(−5, −3)",
+    "(3, 5)"
+   ],
+   "answer_index": 1,
+   "explanation": "The y-coordinate changes sign.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5ebb751bba6c",
+   "question": "The midpoint of (−3, 0) and (3, 0) is:",
+   "options": [
+    "(3, 0)",
+    "(−3, 0)",
+    "(6, 0)",
+    "(0, 0)"
+   ],
+   "answer_index": 3,
+   "explanation": "Average the coordinates.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_756fc2f22fef",
+   "question": "The plane containing the coordinate axes is called the:",
+   "options": [
+    "Number line",
+    "Polar disc",
+    "Cartesian plane",
+    "Vertical plane"
+   ],
+   "answer_index": 2,
+   "explanation": "Also the xy-plane.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7bac93716acc",
+   "question": "The distance between (0, 0) and (3, 4) is:",
+   "options": [
+    "7 units",
+    "5 units",
+    "12 units",
+    "1 unit"
+   ],
+   "answer_index": 1,
+   "explanation": "√(9 + 16).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8ef11b29d27a",
+   "question": "The reflection of M (9, 6) in the y-axis is:",
+   "options": [
+    "(9, −6)",
+    "(−9, 6)",
+    "(−9, −6)",
+    "(6, 9)"
+   ],
+   "answer_index": 1,
+   "explanation": "The x-coordinate changes sign.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_971533a6e367",
+   "question": "The point (−1, −7) lies in:",
+   "options": [
+    "Quadrant II",
+    "Quadrant IV",
+    "Quadrant III",
+    "Quadrant I"
+   ],
+   "answer_index": 2,
+   "explanation": "Both negative.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_97fa9ed3363a",
+   "question": "The point (−4, 5) lies in:",
+   "options": [
+    "Quadrant I",
+    "Quadrant III",
+    "Quadrant IV",
+    "Quadrant II"
+   ],
+   "answer_index": 3,
+   "explanation": "x negative, y positive.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9cf98c86b247",
+   "question": "Is (3, 4) the midpoint of (2, 3) and (4, 5)?",
+   "options": [
+    "No, it is not",
+    "Only on the x-axis",
+    "Yes, it is",
+    "Cannot be decided"
+   ],
+   "answer_index": 2,
+   "explanation": "((2+4)/2, (3+5)/2) = (3, 4).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a5ea2db23f67",
+   "question": "A map uses 1 cm = 200 m. Two places 3.5 cm apart on the map are really:",
+   "options": [
+    "200 m apart",
+    "3.5 km apart",
+    "700 m apart",
+    "70 m apart"
+   ],
+   "answer_index": 2,
+   "explanation": "3.5 × 200.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b898d95069eb",
+   "question": "A point on the x-axis has:",
+   "options": [
+    "y-coordinate 0",
+    "x-coordinate 0",
+    "Both coordinates 1",
+    "Both coordinates equal"
+   ],
+   "answer_index": 0,
+   "explanation": "It has no vertical distance.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eb65d002b3cf",
+   "question": "The point where the x-axis and y-axis meet is the:",
+   "options": [
+    "Quadrant",
+    "Abscissa",
+    "Origin",
+    "Midpoint"
+   ],
+   "answer_index": 2,
+   "explanation": "Its coordinates are (0, 0).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f3a3f13ade1b",
+   "question": "A point on the y-axis 5 units below the origin is:",
+   "options": [
+    "(−5, 0)",
+    "(5, 0)",
+    "(0, −5)",
+    "(0, 5)"
+   ],
+   "answer_index": 2,
+   "explanation": "x = 0, y = −5.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_276f22cd1a6a",
+   "question": "Who formalised in 1637 that any point in a plane can be described by two numbers?",
+   "options": [
+    "Āryabhaṭa",
+    "René Descartes",
+    "Euclid",
+    "Ptolemy"
+   ],
+   "answer_index": 1,
+   "explanation": "Hence the name Cartesian plane.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4f2fb19a428f",
+   "question": "A circular icon has centre (250, 230) and radius 100 pixels. Its leftmost point is:",
+   "options": [
+    "(250, 130)",
+    "(350, 230)",
+    "(150, 230)",
+    "(150, 130)"
+   ],
+   "answer_index": 2,
+   "explanation": "Move 100 left.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6ec5d46277ba",
+   "question": "Is (0, −2) the midpoint of (−8, 7) and (6, −3)?",
+   "options": [
+    "Yes, it is",
+    "Only for x",
+    "No, it is not",
+    "Cannot be decided"
+   ],
+   "answer_index": 2,
+   "explanation": "The midpoint is (−1, 2).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6f359e52c236",
+   "question": "In early Indian Siddhāntas, the central longitude meridian passed through:",
+   "options": [
+    "Varanasi",
+    "Pataliputra",
+    "Ujjayinī",
+    "Taxila"
+   ],
+   "answer_index": 2,
+   "explanation": "Other places were measured from it.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7e7e967e338a",
+   "question": "Related work on coordinates was done just before Descartes by:",
+   "options": [
+    "Isaac Newton",
+    "Fibonacci",
+    "Pierre de Fermat",
+    "Euclid"
+   ],
+   "answer_index": 2,
+   "explanation": "Around 1636.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9964b5a02e25",
+   "question": "Without negative numbers, as developed by Brahmagupta, we could not have:",
+   "options": [
+    "The four-quadrant coordinate plane",
+    "The number 1",
+    "Counting",
+    "Addition"
+   ],
+   "answer_index": 0,
+   "explanation": "Negative axes need negatives.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a7279fab2b24",
+   "question": "The distance between (1, 2) and (7, 10) is:",
+   "options": [
+    "14 units",
+    "8 units",
+    "6 units",
+    "10 units"
+   ],
+   "answer_index": 3,
+   "explanation": "√(36 + 64).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b32bb19f49c4",
+   "question": "Points (1, 1), (4, 1) and (4, 5) form a right triangle whose hypotenuse is:",
+   "options": [
+    "7 units",
+    "4 units",
+    "3 units",
+    "5 units"
+   ],
+   "answer_index": 3,
+   "explanation": "Legs 3 and 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b9fafb2a5d60",
+   "question": "The x-coordinate of a point is also called its distance from the:",
+   "options": [
+    "x-axis",
+    "Origin only",
+    "y-axis",
+    "Quadrant line"
+   ],
+   "answer_index": 2,
+   "explanation": "Horizontal distance from the vertical axis.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c1f4b8db0366",
+   "question": "The distance of the point (−6, 8) from the origin is:",
+   "options": [
+    "14 units",
+    "2 units",
+    "48 units",
+    "10 units"
+   ],
+   "answer_index": 3,
+   "explanation": "√(36 + 64).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d49a6a0211de",
+   "question": "The points (2, 3), (2, −1) and (2, 7) all lie on a line:",
+   "options": [
+    "Parallel to the x-axis",
+    "Through the origin",
+    "Parallel to the y-axis",
+    "At 45°"
+   ],
+   "answer_index": 2,
+   "explanation": "Same x-coordinate.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eae0f4b3cc0d",
+   "question": "Āryabhaṭa made coordinate calculations easier by replacing Greek chords with:",
+   "options": [
+    "Logarithms",
+    "Fractions",
+    "Tangents",
+    "Sines"
+   ],
+   "answer_index": 3,
+   "explanation": "Around 499 CE.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fe69fddb0b55",
+   "question": "The window positions cannot be marked on a floor map because a floor map is:",
+   "options": [
+    "Three-dimensional",
+    "One-dimensional only",
+    "Not to scale",
+    "Two-dimensional"
+   ],
+   "answer_index": 3,
+   "explanation": "Height needs a third coordinate.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_35a474fc4e06",
+   "question": "Which point is farthest from the origin?",
+   "options": [
+    "(−6, −8)",
+    "(5, 5)",
+    "(0, 9)",
+    "(7, −3)"
+   ],
+   "answer_index": 0,
+   "explanation": "Distance 10 versus about 7.07, 9 and 7.62.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_abb192c0391c",
+   "question": "If M(−7, 1) is the midpoint of A(3, −4) and B, then B is:",
+   "options": [
+    "(−17, 6)",
+    "(−2, −1.5)",
+    "(10, −5)",
+    "(−4, −3)"
+   ],
+   "answer_index": 0,
+   "explanation": "x: 2(−7) − 3; y: 2(1) + 4.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

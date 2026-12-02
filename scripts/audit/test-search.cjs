@@ -67,6 +67,8 @@ const cases = [
   ['finding the unknown class 7 maths', { top: ['/ncert/maths/class7/finding-the-unknown/'] }],
   ['baudhayana pythagoras theorem class 8', { top: ['/ncert/maths/class8/the-baudhayana-pythagoras-theorem/'] }],
   ['a square and a cube class 8', { top: ['/ncert/maths/class8/a-square-and-a-cube/'] }],
+  ['propositions and their converses', { top: ['/ncert/maths/class9/propositions-and-their-converses/'] }],
+  ['two variables one line class 9', { top: ['/ncert/maths/class9/two-variables-one-line/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],

@@ -1,0 +1,432 @@
+{
+ "title": "Class 9 Maths Chapter 4: Exploring Algebraic Identities",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Exploring Algebraic Identities",
+ "chapter": 4,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:maths:class9:ch04-exploring-algebraic-identities",
+ "source": "MindGains original practice set from the NCERT Class 9 Maths textbook (Ganita Manjari Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_072397e75895",
+   "question": "24 × 16 equals:",
+   "options": [
+    "394",
+    "374",
+    "400",
+    "384"
+   ],
+   "answer_index": 3,
+   "explanation": "20² − 4².",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_24b05ecad070",
+   "question": "An identity is an equation that is true:",
+   "options": [
+    "For exactly one value",
+    "Only for whole numbers",
+    "For all values of its variables",
+    "Never"
+   ],
+   "answer_index": 2,
+   "explanation": "Unlike an ordinary equation.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2b290d844963",
+   "question": "104 × 96 equals:",
+   "options": [
+    "9984",
+    "9996",
+    "10,016",
+    "9904"
+   ],
+   "answer_index": 0,
+   "explanation": "(100 + 4)(100 − 4) = 10000 − 16.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2c218ca5209e",
+   "question": "Algebra tiles showing a rectangle of sides (x + 3) and (x + 4) illustrate:",
+   "options": [
+    "x² + 12",
+    "x² + 7x + 12",
+    "x² + 7x + 7",
+    "2x + 7"
+   ],
+   "answer_index": 1,
+   "explanation": "One x², seven x-strips, twelve units.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3329cc8cfd8b",
+   "question": "(x + 5)(x − 2) equals:",
+   "options": [
+    "x² + 3x − 10",
+    "x² − 3x − 10",
+    "x² + 3x + 10",
+    "x² − 10"
+   ],
+   "answer_index": 0,
+   "explanation": "(a + b) = 3, ab = −10.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5ffcd7c547f8",
+   "question": "(x − 4)(x − 3) equals:",
+   "options": [
+    "x² + 7x + 12",
+    "x² − 7x + 12",
+    "x² − 7x − 12",
+    "x² − x + 12"
+   ],
+   "answer_index": 1,
+   "explanation": "(−4) + (−3) = −7.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_800b6ccfadfe",
+   "question": "x² + 7x + 12 factorises as:",
+   "options": [
+    "(x + 2)(x + 6)",
+    "(x + 1)(x + 12)",
+    "(x + 7)(x + 12)",
+    "(x + 3)(x + 4)"
+   ],
+   "answer_index": 3,
+   "explanation": "3 + 4 = 7 and 3 × 4 = 12.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9447d865b2f1",
+   "question": "a² − b² when a = 51 and b = 49 is:",
+   "options": [
+    "2",
+    "200",
+    "100",
+    "4"
+   ],
+   "answer_index": 1,
+   "explanation": "(51 + 49)(51 − 49).",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f2bcf943bcb4",
+   "question": "49g² + 14gh + h² factorises as:",
+   "options": [
+    "(7g − h)²",
+    "(49g + h)²",
+    "(7g + h)(7g − h)",
+    "(7g + h)²"
+   ],
+   "answer_index": 3,
+   "explanation": "2 × 7g × h = 14gh.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f5914e269a33",
+   "question": "(7x + 4y)² expands to:",
+   "options": [
+    "49x² + 16y²",
+    "49x² + 28xy + 16y²",
+    "49x² + 56xy + 16y²",
+    "7x² + 56xy + 4y²"
+   ],
+   "answer_index": 2,
+   "explanation": "Square, double product, square.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_05597e868d35",
+   "question": "If a + b = 7 and ab = 10, then a² + b² is:",
+   "options": [
+    "49",
+    "39",
+    "29",
+    "19"
+   ],
+   "answer_index": 2,
+   "explanation": "49 − 20.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5b176ad8d776",
+   "question": "(3s/4 + 8t)² expands to:",
+   "options": [
+    "(9/16)s² + 12st + 64t²",
+    "(9/16)s² + 64t²",
+    "(3/4)s² + 12st + 8t²",
+    "(9/16)s² + 6st + 64t²"
+   ],
+   "answer_index": 0,
+   "explanation": "2 × (3s/4) × 8t = 12st.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7c436a6f6d18",
+   "question": "(x + y + z)² equals:",
+   "options": [
+    "x² + y² + z²",
+    "x² + y² + z² + xy + yz + zx",
+    "2x + 2y + 2z",
+    "x² + y² + z² + 2xy + 2yz + 2zx"
+   ],
+   "answer_index": 3,
+   "explanation": "Each pair doubled.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_98970dd77f56",
+   "question": "(2.5p + 1.5q)² expands to:",
+   "options": [
+    "6.25p² + 2.25q²",
+    "5p² + 7.5pq + 3q²",
+    "6.25p² + 3.75pq + 2.25q²",
+    "6.25p² + 7.5pq + 2.25q²"
+   ],
+   "answer_index": 3,
+   "explanation": "2 × 2.5 × 1.5 = 7.5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a8f220a6f263",
+   "question": "(a − b)³ equals:",
+   "options": [
+    "a³ − b³",
+    "a³ + b³ − 3ab",
+    "a³ − b³ − 3ab(a − b)",
+    "a³ − 3ab + b³"
+   ],
+   "answer_index": 2,
+   "explanation": "Replace b by −b in (a + b)³.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_af4055f650fb",
+   "question": "17 × 21 equals:",
+   "options": [
+    "347",
+    "367",
+    "357",
+    "377"
+   ],
+   "answer_index": 2,
+   "explanation": "19² − 2² = 361 − 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b98255443d30",
+   "question": "(a + b)³ equals:",
+   "options": [
+    "a³ + b³ + 3ab(a + b)",
+    "a³ + b³",
+    "a³ + 3ab + b³",
+    "a³ + b³ + 3a²b"
+   ],
+   "answer_index": 0,
+   "explanation": "Expand (a + b)²(a + b).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bbe672a93c0c",
+   "question": "(1/x + 1/y)² expands to:",
+   "options": [
+    "1/x² + 1/y²",
+    "1/x² + 2/(xy) + 1/y²",
+    "2/(x + y)",
+    "1/(x + y)²"
+   ],
+   "answer_index": 1,
+   "explanation": "Middle term 2 × (1/x)(1/y).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bc58894ef36a",
+   "question": "The area model of a² − b² removes a small square of side b from a square of side a, leaving a region equal to:",
+   "options": [
+    "(a − b)²",
+    "a − b",
+    "(a + b)(a − b)",
+    "2ab"
+   ],
+   "answer_index": 2,
+   "explanation": "Rearrange into a rectangle.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bfe59eb6170b",
+   "question": "r² − r − 42 factorises as:",
+   "options": [
+    "(r + 7)(r − 6)",
+    "(r − 42)(r + 1)",
+    "(r − 7)(r + 6)",
+    "(r − 6)(r − 7)"
+   ],
+   "answer_index": 2,
+   "explanation": "−7 + 6 = −1 and −7 × 6 = −42.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d97285ed5058",
+   "question": "16s² + 25t² − 40st factorises as:",
+   "options": [
+    "(4s + 5t)²",
+    "(4s − 5t)²",
+    "(16s − 25t)²",
+    "(4s − 5t)(4s + 5t)"
+   ],
+   "answer_index": 1,
+   "explanation": "a² − 2ab + b².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1885654a50c2",
+   "question": "147³ can be computed as (150 − 3)³. It equals:",
+   "options": [
+    "3,176,253",
+    "3,375,000",
+    "3,176,523",
+    "3,167,523"
+   ],
+   "answer_index": 2,
+   "explanation": "Use the cube identity.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3bb87971f45c",
+   "question": "Checking (a + b)² = a² + 2ab + b² with a = −2/3 and b = 3/4 gives both sides equal to:",
+   "options": [
+    "1/12",
+    "1/144",
+    "145/144",
+    "0"
+   ],
+   "answer_index": 1,
+   "explanation": "(a + b) = 1/12.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4efeeb74b2ed",
+   "question": "(−107)³ equals:",
+   "options": [
+    "(−1,225,043)",
+    "1,225,043",
+    "(−1,225,000)",
+    "(−1,092,727)"
+   ],
+   "answer_index": 0,
+   "explanation": "−(107³).",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_63c3f45be1ec",
+   "question": "9a² + b² + 4c² − 6ab + 12ac − 4bc factorises as:",
+   "options": [
+    "(3a + b + 2c)²",
+    "(3a − b − 2c)²",
+    "(9a + b + 4c)²",
+    "(3a − b + 2c)²"
+   ],
+   "answer_index": 3,
+   "explanation": "Check each cross term.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a09910f2757e",
+   "question": "If a + b = 5 and ab = 6, then a³ + b³ is:",
+   "options": [
+    "125",
+    "90",
+    "35",
+    "215"
+   ],
+   "answer_index": 2,
+   "explanation": "125 − 3 × 6 × 5.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c5666a0430eb",
+   "question": "(x² − 7x + 12)/(5x² + 5x − 100) simplifies to:",
+   "options": [
+    "(x − 3)/(5(x + 5))",
+    "(x − 4)/(x + 5)",
+    "1/5",
+    "(x − 3)/(x + 5)"
+   ],
+   "answer_index": 0,
+   "explanation": "Cancel the common factor x − 4.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c75fdde52186",
+   "question": "99³ can be found using (100 − 1)³. It equals:",
+   "options": [
+    "970,299,000",
+    "970,299",
+    "999,999",
+    "980,299"
+   ],
+   "answer_index": 1,
+   "explanation": "10⁶ − 3 × 10⁴ + 300 − 1.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d30465727622",
+   "question": "If x + y + z = 10 and x² + y² + z² = 40, then xy + yz + zx is:",
+   "options": [
+    "60",
+    "20",
+    "30",
+    "50"
+   ],
+   "answer_index": 2,
+   "explanation": "(100 − 40) ÷ 2.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d7336ecde221",
+   "question": "199³ equals:",
+   "options": [
+    "7,880,599,000",
+    "7,880,599",
+    "7,960,599",
+    "7,880,999"
+   ],
+   "answer_index": 1,
+   "explanation": "(200 − 1)³.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

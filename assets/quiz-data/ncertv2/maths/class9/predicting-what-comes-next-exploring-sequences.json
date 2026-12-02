@@ -1,0 +1,432 @@
+{
+ "title": "Class 9 Maths Chapter 8: Predicting What Comes Next: Exploring Sequences",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Predicting What Comes Next: Exploring Sequences",
+ "chapter": 8,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:maths:class9:ch08-predicting-what-comes-next-exploring-sequences",
+ "source": "MindGains original practice set from the NCERT Class 9 Maths textbook (Ganita Manjari Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_136314215264",
+   "question": "The sum of the first n odd numbers is:",
+   "options": [
+    "2 × n",
+    "n squared",
+    "n(n + 1)",
+    "2n − 1"
+   ],
+   "answer_index": 1,
+   "explanation": "Square numbers.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_190bbc749076",
+   "question": "The common ratio of the GP 81, 27, 9, 3, … is:",
+   "options": [
+    "1/3",
+    "3",
+    "(−3)",
+    "1/9"
+   ],
+   "answer_index": 0,
+   "explanation": "27 ÷ 81.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_26e8f1b40d7f",
+   "question": "The 7th triangular number is:",
+   "options": [
+    "28",
+    "21",
+    "36",
+    "49"
+   ],
+   "answer_index": 0,
+   "explanation": "7 × 8 ÷ 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2ec1f2e8a8ee",
+   "question": "Self-similar patterns that look like the whole when you zoom in are called:",
+   "options": [
+    "Fractals",
+    "Polygons",
+    "Progressions",
+    "Matrices"
+   ],
+   "answer_index": 0,
+   "explanation": "e.g. the Koch snowflake.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_59d128464ac8",
+   "question": "The 10th term of 5, 9, 13, 17, … is:",
+   "options": [
+    "45",
+    "40",
+    "41",
+    "37"
+   ],
+   "answer_index": 2,
+   "explanation": "5 + 9 × 4.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6f545cdffe8c",
+   "question": "The common difference of the AP 7, 3, −1, −5, … is:",
+   "options": [
+    "4",
+    "(−3)",
+    "3",
+    "(−4)"
+   ],
+   "answer_index": 3,
+   "explanation": "3 − 7.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_911f34f7b9a5",
+   "question": "The next term of the Virahāṅka sequence 1, 2, 3, 5, 8, 13 is:",
+   "options": [
+    "18",
+    "26",
+    "20",
+    "21"
+   ],
+   "answer_index": 3,
+   "explanation": "8 + 13.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_932534e029dc",
+   "question": "Is 2, 4, 8, 16, … an AP?",
+   "options": [
+    "No; it is a GP",
+    "Yes, d = 2",
+    "Yes, d = 4",
+    "No; it is neither"
+   ],
+   "answer_index": 0,
+   "explanation": "Constant ratio 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_961ee249bb7d",
+   "question": "A sequence defined by tₙ = n² + 1 has 5th term:",
+   "options": [
+    "25",
+    "26",
+    "11",
+    "36"
+   ],
+   "answer_index": 1,
+   "explanation": "25 + 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9b6fac0e5e3b",
+   "question": "The sum of the first 10 natural numbers is:",
+   "options": [
+    "45",
+    "100",
+    "55",
+    "50"
+   ],
+   "answer_index": 2,
+   "explanation": "10 × 11 ÷ 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b25af8406c87",
+   "question": "The nth term of the AP 2, 5, 8, 11, … is:",
+   "options": [
+    "3n − 1",
+    "3n + 2",
+    "2n + 3",
+    "n + 3"
+   ],
+   "answer_index": 0,
+   "explanation": "a = 2, d = 3.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_dcd8105ff054",
+   "question": "The sum of the first 100 natural numbers is:",
+   "options": [
+    "5000",
+    "10,100",
+    "4950",
+    "5050"
+   ],
+   "answer_index": 3,
+   "explanation": "100 × 101 ÷ 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eb6ae8af7ddb",
+   "question": "In a GP with a = 5 and r = −1, the terms alternate between:",
+   "options": [
+    "5 and 0",
+    "5 and 1",
+    "−1 and 1",
+    "5 and −5"
+   ],
+   "answer_index": 3,
+   "explanation": "Multiply by −1 each time.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f6544325aec6",
+   "question": "Each term of 1, 3, 6, 10, 15, … is:",
+   "options": [
+    "A square number",
+    "The sum of natural numbers up to that position",
+    "An odd number",
+    "Double the position"
+   ],
+   "answer_index": 1,
+   "explanation": "Triangular numbers n(n + 1)/2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_017fe1f35277",
+   "question": "If the 3rd term of an AP is 12 and the 7th term is 28, the common difference is:",
+   "options": [
+    "16",
+    "3",
+    "5",
+    "4"
+   ],
+   "answer_index": 3,
+   "explanation": "4d = 16.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2679acaf52e4",
+   "question": "308 is which term of the AP 3, 8, 13, 18, …?",
+   "options": [
+    "61st",
+    "60th",
+    "63rd",
+    "62nd"
+   ],
+   "answer_index": 3,
+   "explanation": "3 + (n − 1)5 = 308.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_60f2a7ebf99b",
+   "question": "For that AP (3rd term 12, 7th term 28), the first term is:",
+   "options": [
+    "8",
+    "0",
+    "12",
+    "4"
+   ],
+   "answer_index": 3,
+   "explanation": "12 − 2 × 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6b0fa52a8758",
+   "question": "The nth term of the GP 3, 6, 12, 24, … is:",
+   "options": [
+    "3 × 2ⁿ",
+    "6n − 3",
+    "3 × 2ⁿ⁻¹",
+    "2 × 3ⁿ⁻¹"
+   ],
+   "answer_index": 2,
+   "explanation": "a = 3, r = 2.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_705b4e9f0a36",
+   "question": "The 6th term of the GP 2, 6, 18, … is:",
+   "options": [
+    "162",
+    "1458",
+    "54",
+    "486"
+   ],
+   "answer_index": 3,
+   "explanation": "2 × 3⁵.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_836d0684af64",
+   "question": "The points (1, 1), (2, 5), (3, 9), (4, 13) represent the sequence with nth term:",
+   "options": [
+    "4n − 3",
+    "4n + 1",
+    "3n − 2",
+    "n + 4"
+   ],
+   "answer_index": 0,
+   "explanation": "Difference 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a544c6a69a36",
+   "question": "The graph of the terms of an AP plotted against n lies on a:",
+   "options": [
+    "Circle",
+    "Parabola",
+    "Straight line",
+    "Zigzag curve"
+   ],
+   "answer_index": 2,
+   "explanation": "Linear pattern like (1, 1), (2, 5), (3, 9).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_adb47bbd69b2",
+   "question": "A bacteria colony doubles every hour starting from 50. After 5 hours there are:",
+   "options": [
+    "250",
+    "1600",
+    "800",
+    "3200"
+   ],
+   "answer_index": 1,
+   "explanation": "50 × 2⁵.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cbf30c0d6d8a",
+   "question": "The number of terms in the AP 7, 11, 15, …, 95 is:",
+   "options": [
+    "22",
+    "23",
+    "24",
+    "88"
+   ],
+   "answer_index": 1,
+   "explanation": "(95 − 7)/4 + 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cf43d43ba3b4",
+   "question": "The 20th term of the AP 1, 4, 7, 10, … is:",
+   "options": [
+    "61",
+    "60",
+    "57",
+    "58"
+   ],
+   "answer_index": 3,
+   "explanation": "1 + 19 × 3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d76fe0cf0052",
+   "question": "Sum of the AP 2 + 4 + 6 + … + 40 is:",
+   "options": [
+    "400",
+    "440",
+    "210",
+    "420"
+   ],
+   "answer_index": 3,
+   "explanation": "2 × (1 + … + 20).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_de9597165316",
+   "question": "With u₁ = 1 and uₙ = 2uₙ₋₁ + 3, the first four terms are:",
+   "options": [
+    "1, 5, 11, 23",
+    "1, 3, 9, 27",
+    "1, 5, 13, 29",
+    "1, 4, 7, 10"
+   ],
+   "answer_index": 2,
+   "explanation": "Apply the rule repeatedly.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e26a32542449",
+   "question": "An income of ₹4,00,000 rises by ₹50,000 each year. It reaches ₹7,00,000 after:",
+   "options": [
+    "6 years",
+    "7 years",
+    "5 years",
+    "3 years"
+   ],
+   "answer_index": 0,
+   "explanation": "3,00,000 ÷ 50,000.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f10a2b3f2f50",
+   "question": "The 15th term of the AP 20, 17, 14, … is:",
+   "options": [
+    "(−25)",
+    "(−19)",
+    "65",
+    "(−22)"
+   ],
+   "answer_index": 3,
+   "explanation": "20 + 14 × (−3).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_26b41fece9ca",
+   "question": "A GP with first two terms summing to −4 and fifth term 4 times the third has common ratio:",
+   "options": [
+    "2 or −2",
+    "4 or −4",
+    "1/2 only",
+    "3"
+   ],
+   "answer_index": 0,
+   "explanation": "r² = 4.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_358693a5e69b",
+   "question": "Which term of the AP 5, 10, 15, … is 308?",
+   "options": [
+    "The 62nd term",
+    "Not a term, since 308 is not a multiple of 5",
+    "The 61st term",
+    "The 60th term"
+   ],
+   "answer_index": 1,
+   "explanation": "Terms are 5n.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

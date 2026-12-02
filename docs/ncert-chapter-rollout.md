@@ -23,6 +23,7 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 8 | Class 6 Maths (Ganita Prakash fegp1 ch 1–10; all numeric answers solver-verified; 0 existing items kept — legacy bank had wrong keys) | 10 | 302 |
 | 9 | Class 7 Maths (Ganita Prakash gegp1 ch 1–8 + Part II gegp2 ch 1–7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 15 | 450 |
 | 10 | Class 8 Maths (Ganita Prakash hegp1 ch 1–7 + Part II hegp2 ch 1–7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
+| 11 | Class 9 Maths (Ganita Manjari iemh1 ch 1–8 + Part II iemh2 ch 9–14, continuous numbering; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
 
 ## Part II books (verified 2 Dec 2026)
 

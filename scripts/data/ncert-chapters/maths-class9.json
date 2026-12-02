@@ -1,0 +1,207 @@
+{
+ "subject": "maths",
+ "name": "Maths",
+ "cls": 9,
+ "hub": "/ncert/maths/class9/",
+ "up": "/ncert/maths/",
+ "icon": "chart",
+ "alsoHubs": [],
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "orienting-yourself-the-use-of-coordinates",
+   "title": "Orienting Yourself: The Use of Coordinates",
+   "summary": "This chapter, Orienting Yourself: The Use of Coordinates, introduces the two-dimensional Cartesian coordinate system. It traces the history from Ujjayinī as the central meridian in early Indian Siddhāntas, Āryabhaṭa's use of sines (c. 499 CE) and Brahmagupta's negative numbers, to Fermat (1636) and René Descartes (1637), who described every point in a plane by two numbers. It covers the x- and y-axes, origin, quadrants and sign conventions, plotting points, reflections in the axes, distances along horizontal and vertical lines, the distance formula, the midpoint of a segment, and applications like city maps and screen pixels.",
+   "facts": [
+    "The Cartesian plane has two perpendicular number lines, the x-axis and the y-axis, meeting at the origin (0, 0).",
+    "A point is written (x, y); in Quadrant I both coordinates are positive, in II x < 0 and y > 0, in III both are negative, and in IV x > 0 and y < 0.",
+    "Reflecting (x, y) in the y-axis gives (−x, y); reflecting in the x-axis gives (x, −y).",
+    "The distance between (x₁, y₁) and (x₂, y₂) is √((x₂ − x₁)² + (y₂ − y₁)²).",
+    "The midpoint of the segment joining (x₁, y₁) and (x₂, y₂) is ((x₁ + x₂)/2, (y₁ + y₂)/2).",
+    "René Descartes (1637), following related work of Fermat (1636), formalised describing points in a plane by two numbers; Ujjayinī served as the central meridian in early Indian astronomy."
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "introduction-to-linear-polynomials",
+   "title": "Introduction to Linear Polynomials",
+   "summary": "This chapter, Introduction to Linear Polynomials, introduces one-variable polynomials and focuses on linear polynomials of the form ax + b. It models real situations with linear relationships, such as a fixed fee plus a cost per match, savings growing by a fixed amount, mobile bills and depreciating prices, recognises linear growth (a fixed increase over equal intervals) in tile patterns, finds the unknown constants from given data, draws graphs of y = ax + b as straight lines and compares slopes such as y = 3x + 1 and y = −3x + 1, and applies formulas like temperature conversion between Fahrenheit, Celsius and Kelvin and work = force × distance.",
+   "facts": [
+    "A one-variable polynomial is an expression in one variable and its whole-number powers; a linear polynomial has the form ax + b with a ≠ 0.",
+    "Linear growth means a quantity changes by a fixed amount over equal intervals.",
+    "The graph of y = ax + b is a straight line; a is the rate of change (slope) and b is the value when x = 0.",
+    "y = 3x + 1 rises as x increases while y = −3x + 1 falls; both pass through (0, 1).",
+    "Temperature conversions are linear: F = (9/5)C + 32 and K = C + 273.15.",
+    "Work done by a constant force = force × distance moved in the direction of the force."
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "the-world-of-numbers",
+   "title": "The World of Numbers",
+   "summary": "This chapter, The World of Numbers, builds the number system step by step: natural numbers, the revolution of śūnya (zero), Brahmagupta's dhana (fortunes, positive) and ṛiṇa (debts, negative) giving the integers Z (from the German Zahlen), rational numbers Q and the fact that between any two rationals there are infinitely many more. It then meets irrational numbers such as √2 (first proved irrational by Hippasus), constructs lengths like √2, √5 and √10 on the number line, predicts whether a rational number's decimal expansion terminates (denominator with only 2s and 5s) or repeats, converts repeating decimals to fractions, and notes that 0.999… = 1.",
+   "facts": [
+    "Integers are denoted Z, from the German word Zahlen meaning numbers; they include positive and negative whole numbers and zero.",
+    "Brahmagupta called positive numbers dhana (fortunes) and negative numbers ṛiṇa (debts).",
+    "A rational number p/q (q ≠ 0) has a terminating decimal expansion exactly when, in lowest terms, q has no prime factors other than 2 and 5; otherwise the decimal repeats.",
+    "Numbers on the number line that cannot be written as a ratio of integers are irrational; √2 is irrational, first proved by Hippasus.",
+    "Between any two rational numbers there are infinitely many rational numbers, e.g. their average.",
+    "Every terminating decimal has an alternative form with repeating 9s: 1.000… = 0.999…."
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "exploring-algebraic-identities",
+   "title": "Exploring Algebraic Identities",
+   "summary": "This chapter, Exploring Algebraic Identities, revisits identities as equalities true for all values of the variables and checks them for rational numbers. It visualises (a + b)², (a − b)² and a² − b² = (a + b)(a − b) with areas and algebra tiles, extends to (x + a)(x + b) = x² + (a + b)x + ab, (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca, and the cube identities (a + b)³ and (a − b)³, and uses them to expand, to factorise quadratics like x² + 7x + 12 = (x + 3)(x + 4), to simplify rational expressions by cancelling common factors, and to compute products and cubes such as 104 × 96 and 99³ quickly.",
+   "facts": [
+    "An identity is an equality that holds for all values of its variables, e.g. (a + b)² = a² + 2ab + b².",
+    "a² − b² = (a + b)(a − b); e.g. 104 × 96 = 100² − 4² = 9984.",
+    "(x + a)(x + b) = x² + (a + b)x + ab, so x² + 7x + 12 = (x + 3)(x + 4).",
+    "(x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx.",
+    "(a + b)³ = a³ + b³ + 3ab(a + b) and (a − b)³ = a³ − b³ − 3ab(a − b).",
+    "A rational expression can be simplified by factorising numerator and denominator and cancelling a common factor that is not zero."
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "im-up-and-down-and-round-and-round",
+   "title": "I'm Up and Down, and Round and Round",
+   "summary": "This chapter, I'm Up and Down, and Round and Round, studies circles. It defines the centre, radius, diameter, chord, arc (minor and major), sector and segment, constructs the unique circle through three non-collinear points (the circumcircle of a triangle), and proves theorems: the perpendicular from the centre to a chord bisects it, equal chords are equidistant from the centre, the angle subtended by an arc at the centre is double that at any point on the remaining circle, angles in the same segment are equal, the angle in a semicircle is 90°, and opposite angles of a cyclic quadrilateral add up to 180°.",
+   "facts": [
+    "A chord is a segment joining two points on a circle; the diameter is the longest chord.",
+    "The perpendicular from the centre of a circle to a chord bisects the chord, and equal chords are equidistant from the centre.",
+    "Exactly one circle passes through three non-collinear points; for a triangle it is the circumcircle.",
+    "The angle an arc subtends at the centre is twice the angle it subtends at any point on the remaining part of the circle.",
+    "The angle in a semicircle is a right angle (90°).",
+    "The opposite angles of a cyclic quadrilateral add up to 180°."
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "measuring-space-perimeter-and-area",
+   "title": "Measuring Space: Perimeter and Area",
+   "summary": "This chapter, Measuring Space: Perimeter and Area, studies circles and polygons. It traces the history of π: the Mesopotamian value 3⅛ from comparing a hexagon with a circle, Archimedes trapping π between 3 10/71 and 3 1/7 using 96-sided polygons (around 250 BCE), Āryabhaṭa's value 62832/20000 = 3.1416 called 'āsanna' (approximate) in 499 CE, and Mādhava of Sangamagrāma's first exact infinite-series formula, followed by Nīlakaṇṭha, Ramanujan and others. It covers circumference C = 2πr, area πr², arcs, sectors and segments, areas of triangles and quadrilaterals, Heron's formula and Brahmagupta's formula for cyclic quadrilaterals, and problems such as the distance covered by a rotating wheel.",
+   "facts": [
+    "π is the ratio of a circle's circumference to its diameter; it is irrational.",
+    "Circumference = 2πr = πd and area = πr².",
+    "Archimedes (around 250 BCE) used 96-sided polygons to show 3 10/71 < π < 3 1/7.",
+    "In 499 CE Āryabhaṭa gave π ≈ 62832/20000 = 3.1416 and called it āsanna (approximate).",
+    "Mādhava of Sangamagrāma discovered the first exact formula for π as an infinite series.",
+    "Heron's formula: area of a triangle = √(s(s − a)(s − b)(s − c)), where s is the semi-perimeter; it is the special case of Brahmagupta's formula for a cyclic quadrilateral with one side 0."
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "the-mathematics-of-maybe-introduction-to-probability",
+   "title": "The Mathematics of Maybe: Introduction to Probability",
+   "summary": "This chapter, The Mathematics of Maybe: Introduction to Probability, measures uncertainty on a scale from 0 (impossible) to 1 (certain). It defines experiments, outcomes, sample spaces and events, computes experimental (empirical) probability from data such as surveys of favourite fruits or clubs and uses it to estimate counts in a larger population, computes theoretical probability for equally likely outcomes such as coins, dice and drawing balls, and introduces the Law of Large Numbers: as trials increase, experimental probability approaches theoretical probability. It notes that Snakes and Ladders originated in ancient India from the game Jñān-Chaupaḍ.",
+   "facts": [
+    "Probability is measured from 0 (impossible) to 1 (certain); a probability of 0.75 means a 75% chance.",
+    "The sample space is the set of all possible outcomes; an event is a set of outcomes. Rolling a die has sample space {1, 2, 3, 4, 5, 6}.",
+    "Experimental probability = number of times the event occurred ÷ total number of trials.",
+    "For equally likely outcomes, theoretical probability = favourable outcomes ÷ total outcomes.",
+    "Law of Large Numbers: as the number of trials grows, experimental probability gets closer to theoretical probability.",
+    "Snakes and Ladders originated in ancient India from the educational dice game Jñān-Chaupaḍ."
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "predicting-what-comes-next-exploring-sequences",
+   "title": "Predicting What Comes Next: Exploring Sequences",
+   "summary": "This chapter, Predicting What Comes Next: Exploring Sequences, studies number sequences and their rules. It covers explicit formulas for the nth term (squares, triangular numbers n(n + 1)/2), recursive rules such as uₙ = 2uₙ₋₁ + 3 and the Virahāṅka-Fibonacci sequence, arithmetic progressions with a common difference d and nth term a + (n − 1)d, their linear graphs, the sum of the first n natural numbers, geometric progressions a, ar, ar², … with nth term arⁿ⁻¹, growth problems like a rising income, and self-similar patterns such as fractals.",
+   "facts": [
+    "An arithmetic progression (AP) has a constant difference d between consecutive terms; its nth term is a + (n − 1)d.",
+    "A geometric progression (GP) has a constant ratio r; it can be written a, ar, ar², …, and its nth term is arⁿ⁻¹.",
+    "The sum of the first n natural numbers is n(n + 1)/2; for n = 10 it is 55.",
+    "The nth triangular number is n(n + 1)/2 and the nth square number is the sum of the first n odd numbers.",
+    "A recursive rule defines each term from earlier ones, e.g. u₁ = 1 and uₙ = 2uₙ₋₁ + 3 gives 1, 5, 13, 29.",
+    "In the Virahāṅka sequence each term is the sum of the two previous terms."
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "propositions-and-their-converses",
+   "title": "Propositions and their Converses",
+   "summary": "This chapter, Propositions and their Converses, introduces logical statements in mathematics. A proposition is a statement that is either true or false; many have the form 'If X then Y' (X implies Y), and the converse is 'If Y then X'. Through examples from geometry and numbers, such as the isosceles triangle property, the Baudhāyana-Pythagoras theorem and its converse, perfect squares having an odd number of factors, and congruent triangles having equal areas, it shows that a proposition and its converse may both be true, or only one may be true. It explains counterexamples, using cases like Fermat's claim that all numbers 2^(2^n) + 1 are prime and expressions such as n² + n + 11 that are not always prime.",
+   "facts": [
+    "A proposition is a statement that is either true or false.",
+    "The converse of 'If X then Y' is 'If Y then X'; a true proposition can have a false converse.",
+    "A counterexample is a single example that shows a general claim is false.",
+    "'If two triangles are congruent, they have the same area' is true, but its converse 'equal area implies congruent' is false.",
+    "'If n is a perfect square, it has an odd number of factors' and its converse are both true.",
+    "Fermat claimed all numbers 2^(2^n) + 1 are prime; this is false, as 2^32 + 1 = 641 × 6700417."
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "how-quantities-combine-understanding-data",
+   "title": "How Quantities Combine: Understanding Data",
+   "summary": "This chapter, How Quantities Combine: Understanding Data, introduces the weighted mean, where each value is multiplied by a weight reflecting its size or importance. Examples include mixing lemonade or spice mixes of different strengths, combining averages of groups of different sizes, marks with different weightages for tests, projects and exams, hotel ratings with weights for food, ambience and service, and cricket run rates. It also reads and draws 100% stacked bar charts showing how a total is shared among categories, such as household electricity use, and notes that the same 100% bar can come from many different totals.",
+   "facts": [
+    "Weighted mean = (w₁x₁ + w₂x₂ + …) ÷ (w₁ + w₂ + …).",
+    "When groups of different sizes are combined, the combined mean is the weighted mean of the group means with weights equal to group sizes.",
+    "Mixing solutions: 100 mL at 10% and 100 mL at 15% gives 12.5%; unequal volumes shift the result towards the larger volume.",
+    "Run rate in cricket = runs scored ÷ overs bowled.",
+    "A 100% stacked bar shows each category as a percentage of the total, so the full bar always represents 100%.",
+    "Many different totals can give the same 100% stacked bar, since it shows only proportions."
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "the-world-of-algorithms",
+   "title": "The World of Algorithms",
+   "summary": "This chapter, The World of Algorithms, explains that an algorithm is a finite, precise sequence of steps that solves a problem. It revisits familiar procedures such as column addition with carrying, then studies ways to find the greatest common divisor (gcd) of two numbers: listing divisors, using the fact that gcd(m, n) = gcd(n, m − n), and the faster division-based method described by Āryabhaṭa in the Āryabhaṭīya (499 CE), now often called the Euclidean algorithm. It notes that the word 'algorithm' comes from the name of Al-Khwārizmī (c. 780-850 CE), who worked at the House of Wisdom in Baghdad, and compares algorithms by how many steps they need.",
+   "facts": [
+    "An algorithm is a finite sequence of precise, unambiguous steps that solves a problem.",
+    "Column addition proceeds from the rightmost (units) column, carrying to the next column when a sum exceeds 9.",
+    "gcd(m, n) = gcd(n, m − n) for m > n, since any common divisor of m and n also divides m − n.",
+    "The division method replaces (m, n) by (n, remainder of m ÷ n) until the remainder is 0; the last non-zero divisor is the gcd.",
+    "Āryabhaṭa described a division-based method in the Āryabhaṭīya (499 CE).",
+    "The word 'algorithm' comes from Al-Khwārizmī (c. 780-850 CE), a scholar at the House of Wisdom in Baghdad."
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "quadrilaterals",
+   "title": "Quadrilaterals",
+   "summary": "This chapter, Quadrilaterals, defines a quadrilateral ABCD by four vertices with no three collinear, its sides, angles and diagonals, and distinguishes convex from non-convex shapes such as DART, which has an internal angle greater than 180°. It proves properties of parallelograms: opposite sides and opposite angles are equal, adjacent angles add to 180° and diagonals bisect each other, along with converses, and studies rectangles, rhombuses, squares and trapeziums through their diagonals. It proves the Midpoint Theorem and its converse, shows that joining the midpoints of any quadrilateral's sides gives a parallelogram, and explores tilings, including aperiodic tilings and the 'hat' tile.",
+   "facts": [
+    "In a quadrilateral ABCD, no three vertices are collinear; AC and BD are its diagonals.",
+    "The angles of a quadrilateral add up to 360°; a non-convex quadrilateral has one internal angle greater than 180°.",
+    "In a parallelogram, opposite sides are equal, opposite angles are equal, adjacent angles add to 180°, and the diagonals bisect each other.",
+    "If one pair of opposite sides of a quadrilateral is both parallel and equal, it is a parallelogram.",
+    "Midpoint Theorem: the segment joining the midpoints of two sides of a triangle is parallel to the third side and half its length.",
+    "The midpoints of the four sides of any quadrilateral form a parallelogram."
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "two-variables-one-line",
+   "title": "Two Variables, One Line",
+   "summary": "This chapter, Two Variables, One Line, studies linear equations in two variables of the form ax + by + c = 0 and their graphs, which are straight lines. Starting from situations such as two batsmen scoring 176 runs together (x + y = 176), it finds solutions by substitution, draws graphs using intercepts (for 4x + 3y = 12, the points (0, 4) and (3, 0)), and introduces the slope or gradient of a line as rise over run. It then solves pairs of linear equations by graphing, substitution and elimination, in contexts such as ticket and snack prices, incomes and savings, and an old Indian problem about citrons and wood-apples, and notes that some pairs have infinitely many or no solutions.",
+   "facts": [
+    "A linear equation in two variables has the form ax + by + c = 0, with a and b not both zero; its graph is a straight line.",
+    "A linear equation in two variables has infinitely many solutions, each a point on its line.",
+    "For 4x + 3y = 12, x = 0 gives y = 4 and y = 0 gives x = 3.",
+    "Slope (gradient) = rise ÷ run; a slope of 2 means going up 2 units for each unit to the right.",
+    "Pairs of linear equations can be solved by graphing, substitution or elimination.",
+    "9 citrons and 7 wood-apples cost 107 and 7 citrons and 9 wood-apples cost 101, giving a citron price of 8 and a wood-apple price of 5."
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "math-of-space-surface-area-and-volume",
+   "title": "Math of Space: Surface Area and Volume",
+   "summary": "This chapter, Math of Space: Surface Area and Volume, finds surface areas and volumes of solids. It begins with cuboids and cubes (a 9 × 6 × 4 cm cuboid has volume 216 cm³ and surface area 228 cm²), uses cross-sections to understand prisms and cylinders (volume = base area × height), and treats cones and pyramids, whose volume is one-third of base area × height. It presents Archimedes' result that a sphere's surface area 4πr² equals the curved surface of the cylinder that fits tightly around it, gives the sphere's volume (4/3)πr³, and uses guesstimates such as packing balls in a room, counting golgappas and comparing the volumes of Jupiter, the Sun and the Earth.",
+   "facts": [
+    "Cuboid: volume = l × w × h; surface area = 2(lw + wh + lh). A 9 × 6 × 4 cm cuboid has volume 216 cm³ and surface area 228 cm².",
+    "For a prism or cylinder, volume = area of cross-section × height; cylinder volume = πr²h and curved surface area = 2πrh.",
+    "Volumes of a cone and a pyramid are one-third of base area × height; a cone's total surface area is πr(l + r).",
+    "Archimedes showed that a sphere's surface area equals the curved surface area of the circumscribing cylinder: 4πr².",
+    "Volume of a sphere = (4/3)πr³.",
+    "Scaling all lengths by k multiplies surface area by k² and volume by k³."
+   ]
+  }
+ ]
+}

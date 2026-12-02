@@ -1,0 +1,432 @@
+{
+ "title": "Class 9 Maths Chapter 9: Propositions and their Converses",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Propositions and their Converses",
+ "chapter": 9,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:maths:class9:ch09-propositions-and-their-converses",
+ "source": "MindGains original practice set from the NCERT Class 9 Maths textbook (Ganita Manjari Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_1da66a55263c",
+   "question": "For n = 3, the Fermat number 2^(2^n) + 1 equals:",
+   "options": [
+    "65",
+    "257",
+    "17",
+    "129"
+   ],
+   "answer_index": 1,
+   "explanation": "2⁸ + 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_23c9166a1f9b",
+   "question": "The proposition '2 + 2 = 5' is:",
+   "options": [
+    "Not a proposition",
+    "A true proposition",
+    "A false proposition",
+    "A converse"
+   ],
+   "answer_index": 2,
+   "explanation": "It has a definite truth value.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_33a0feabbd20",
+   "question": "An example that shows a general claim is false is a:",
+   "options": [
+    "Converse",
+    "Proof",
+    "Axiom",
+    "Counterexample"
+   ],
+   "answer_index": 3,
+   "explanation": "One is enough.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_65a6ea0b6500",
+   "question": "The value of n² + n + 11 for n = 1 is:",
+   "options": [
+    "12",
+    "11",
+    "15",
+    "13"
+   ],
+   "answer_index": 3,
+   "explanation": "A prime.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6651aa013093",
+   "question": "To prove a general statement false, you need:",
+   "options": [
+    "Ten examples",
+    "Just one counterexample",
+    "A converse",
+    "A diagram only"
+   ],
+   "answer_index": 1,
+   "explanation": "One failure is enough.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_894ec29b4650",
+   "question": "'If X then Y' can also be written as:",
+   "options": [
+    "Y implies X",
+    "X or Y",
+    "Not X",
+    "X implies Y"
+   ],
+   "answer_index": 3,
+   "explanation": "Same meaning.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bd10d1a39461",
+   "question": "In a proof by counterexample of 'all odd numbers are prime', one can use:",
+   "options": [
+    "7",
+    "3",
+    "5",
+    "9"
+   ],
+   "answer_index": 3,
+   "explanation": "9 = 3 × 3.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c5a0f16561e0",
+   "question": "A statement that is either true or false is called a:",
+   "options": [
+    "Variable",
+    "Proposition",
+    "Expression",
+    "Definition only"
+   ],
+   "answer_index": 1,
+   "explanation": "e.g. 'If two sides are equal, the opposite angles are equal.'",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cbe18d827e29",
+   "question": "The Fermat number for n = 2 is:",
+   "options": [
+    "9",
+    "5",
+    "17",
+    "65"
+   ],
+   "answer_index": 2,
+   "explanation": "2⁴ + 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e43508df1e62",
+   "question": "The converse of 'If X then Y' is:",
+   "options": [
+    "If not X then not Y",
+    "X and Y",
+    "If X then not Y",
+    "If Y then X"
+   ],
+   "answer_index": 3,
+   "explanation": "Swap hypothesis and conclusion.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_000ff290f7b7",
+   "question": "'If two angles are vertically opposite, they are equal.' Its converse is:",
+   "options": [
+    "False",
+    "True",
+    "Not a proposition",
+    "True only for right angles"
+   ],
+   "answer_index": 0,
+   "explanation": "Equal angles need not be vertically opposite.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_03d4d2911720",
+   "question": "The converse of the Baudhāyana-Pythagoras theorem says: if a² + b² = c² for sides a, b, c, then:",
+   "options": [
+    "The triangle is equilateral",
+    "The triangle is right-angled",
+    "a = b",
+    "c is the shortest side"
+   ],
+   "answer_index": 1,
+   "explanation": "It is also true.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_167ec5ce3ac7",
+   "question": "'If a number is divisible by 4, it is even.' Its converse is:",
+   "options": [
+    "True",
+    "False, e.g. 8",
+    "False, e.g. 6",
+    "True only for primes"
+   ],
+   "answer_index": 2,
+   "explanation": "6 is even but not divisible by 4.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1f4cea8c40fd",
+   "question": "Fermat claimed that all numbers of the form 2^(2^n) + 1 are:",
+   "options": [
+    "Prime",
+    "Even",
+    "Perfect squares",
+    "Multiples of 3"
+   ],
+   "answer_index": 0,
+   "explanation": "This turned out false.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_27c70490378c",
+   "question": "A counterexample to 'all numbers 4n² + 1 are prime' is n =",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer_index": 0,
+   "explanation": "4 × 16 + 1 = 65 = 5 × 13.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2d1aea5020dc",
+   "question": "'If two triangles are congruent, they have the same area.' Its converse is:",
+   "options": [
+    "False",
+    "True",
+    "Sometimes the same statement",
+    "Not a proposition"
+   ],
+   "answer_index": 0,
+   "explanation": "Different shapes can have equal areas.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4d4076741c0c",
+   "question": "Which statement is NOT a proposition?",
+   "options": [
+    "Please close the door",
+    "7 is a prime number",
+    "2 + 2 = 5",
+    "Every square is a rectangle"
+   ],
+   "answer_index": 0,
+   "explanation": "It is neither true nor false.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_72aeb2ef8470",
+   "question": "Converse of 'If two sides of a triangle are equal, the angles opposite them are equal':",
+   "options": [
+    "If two sides are unequal, the angles are unequal",
+    "If a triangle is equilateral, all angles are 60°",
+    "If angles are equal, the triangle is right-angled",
+    "If two angles of a triangle are equal, the sides opposite them are equal"
+   ],
+   "answer_index": 3,
+   "explanation": "Swap the parts.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7c9a4869a942",
+   "question": "To prove a general statement true, checking many examples is:",
+   "options": [
+    "Always enough",
+    "Not enough; a proof is needed",
+    "Better than a proof",
+    "The same as a converse"
+   ],
+   "answer_index": 1,
+   "explanation": "Examples cannot cover all cases.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8267129090d8",
+   "question": "'If n is a perfect square, it has an odd number of factors.' Its converse is:",
+   "options": [
+    "True",
+    "False",
+    "Only true for even n",
+    "Not meaningful"
+   ],
+   "answer_index": 0,
+   "explanation": "Odd factor count means a square.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b22a6fde09f9",
+   "question": "'If a quadrilateral is a square, its diagonals are equal.' The converse is:",
+   "options": [
+    "True",
+    "False; a rhombus has equal diagonals",
+    "False; a rectangle also has equal diagonals",
+    "True for all parallelograms"
+   ],
+   "answer_index": 2,
+   "explanation": "Equal diagonals do not force a square.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c99cd8fc075c",
+   "question": "'If x = 3, then x² = 9.' Its converse is:",
+   "options": [
+    "False, since x could be −3",
+    "True",
+    "False, since x could be 9",
+    "True for integers"
+   ],
+   "answer_index": 0,
+   "explanation": "(−3)² = 9.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_db4ece5a1a02",
+   "question": "A counterexample to 'all numbers n² + n + 11 are prime' is n =",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "3"
+   ],
+   "answer_index": 2,
+   "explanation": "100 + 10 + 11 = 121 = 11².",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ef06fbfa8949",
+   "question": "A statement and its converse can:",
+   "options": [
+    "Never both be true",
+    "Always have the same truth value",
+    "Have different truth values",
+    "Never be false"
+   ],
+   "answer_index": 2,
+   "explanation": "Examples show both cases.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f76478c3fc9d",
+   "question": "'If a triangle is equilateral, all its angles are 60°.' Its converse is:",
+   "options": [
+    "False",
+    "Meaningless",
+    "True only for right triangles",
+    "True"
+   ],
+   "answer_index": 3,
+   "explanation": "All angles 60° forces equal sides.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4f599982ee45",
+   "question": "A counterexample to 'all numbers 4ⁿ + 3 are prime' is n =",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer_index": 2,
+   "explanation": "256 + 3 = 259 = 7 × 37.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_50cd59512a51",
+   "question": "Fermat's claim fails for n = 5 because 2³² + 1 is divisible by:",
+   "options": [
+    "3",
+    "641",
+    "17",
+    "257"
+   ],
+   "answer_index": 1,
+   "explanation": "2³² + 1 = 641 × 6700417.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_50e7125f0de0",
+   "question": "A counterexample to 'triangles with equal areas are congruent' is:",
+   "options": [
+    "Two equilateral triangles of side 3",
+    "Two copies of the same triangle",
+    "Two triangles with equal sides",
+    "A 2 × 6 right triangle and a 3 × 4 right triangle (both area 6)"
+   ],
+   "answer_index": 3,
+   "explanation": "Same area, different shapes.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_698f34c86cd2",
+   "question": "'If n is even, then n² is even.' Its converse 'If n² is even, then n is even' is:",
+   "options": [
+    "True",
+    "False",
+    "False for n = 2",
+    "Not a proposition"
+   ],
+   "answer_index": 0,
+   "explanation": "An odd n has odd n².",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f5e4f4c45910",
+   "question": "For which pair are both the proposition and its converse true?",
+   "options": [
+    "Perfect square ⇔ odd number of factors",
+    "Congruent ⇔ equal area",
+    "Divisible by 4 ⇔ even",
+    "Square ⇔ equal diagonals"
+   ],
+   "answer_index": 0,
+   "explanation": "Both directions hold.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}
