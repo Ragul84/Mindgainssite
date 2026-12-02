@@ -40,7 +40,11 @@ const cases = [
   ['photosynthesis', { only: (e) => e.k === 'q' }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
-  ['class 10 maths', { max: 6 }],
+  // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)
+  ['class 10 maths', { max: 22 }],
+  ['class 10 triangles', { top: ['/ncert/maths/class10/triangles/'] }],
+  ['class 10 electricity', { top: ['/ncert/science/class10/electricity/'] }],
+  ['real numbers class 10', { top: ['/ncert/maths/class10/real-numbers/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],
