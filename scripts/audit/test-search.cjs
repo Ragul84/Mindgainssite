@@ -71,6 +71,8 @@ const cases = [
   ['two variables one line class 9', { top: ['/ncert/maths/class9/two-variables-one-line/'] }],
   ['a bottle of dew', { top: ['/ncert/english/class6/a-bottle-of-dew/'] }],
   ['neem baba class 6 english', { top: ['/ncert/english/class6/neem-baba/'] }],
+  ['the day the river spoke', { top: ['/ncert/english/class7/the-day-the-river-spoke/'] }],
+  ['three days to see class 7', { top: ['/ncert/english/class7/three-days-to-see/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],

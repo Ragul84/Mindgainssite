@@ -25,6 +25,7 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 10 | Class 8 Maths (Ganita Prakash hegp1 ch 1–7 + Part II hegp2 ch 1–7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
 | 11 | Class 9 Maths (Ganita Manjari iemh1 ch 1–8 + Part II iemh2 ch 9–14, continuous numbering; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
 | 12 | Class 6 English (Poorvi fepr1; 5 unit PDFs split into 16 lessons, numbered 1–16 in unit order; second pass against lesson text; 0 legacy items kept) | 16 | 407 |
+| 13 | Class 7 English (Poorvi gepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 385 |
 
 ## Part II books (verified 2 Dec 2026)
 
