@@ -84,7 +84,10 @@ function pickRound(questions) {
   questions.forEach((q, i) => { if (usable(q)) (pattern.test(q.question) ? stmts : directs).push(i); });
   if (!stmts.length || !directs.length) return shuffle([...stmts, ...directs]).slice(0, ROUND_SIZE);
   const n = Math.max(HALF, Math.min(stmts.length, directs.length));
-  return shuffle([...shuffle(stmts).slice(0, n), ...shuffle(directs).slice(0, n)]).slice(0, ROUND_SIZE);
+  const s = shuffle(stmts), d = shuffle(directs), pick = [...s.slice(0, n), ...d.slice(0, n)];
+  // Top up from the other style when one style has fewer than HALF usable items, so a round is never short.
+  const topUp = shuffle([...s.slice(n), ...d.slice(n)]).slice(0, Math.max(0, ROUND_SIZE - pick.length));
+  return shuffle([...pick, ...topUp]).slice(0, ROUND_SIZE);
 }
 
 // Rate limits (localLimited / limited) live in ./limits.js so the teacher programme shares them.
