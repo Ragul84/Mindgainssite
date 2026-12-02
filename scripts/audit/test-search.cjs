@@ -57,6 +57,8 @@ const cases = [
   ['temperature and its measurement class 6', { top: ['/ncert/science/class6/temperature-and-its-measurement/'] }],
   ['heat transfer in nature class 7', { top: ['/ncert/science/class7/heat-transfer-in-nature/'] }],
   ['life processes in plants class 7', { top: ['/ncert/science/class7/life-processes-in-plants/'] }],
+  ['particulate nature of matter class 8', { top: ['/ncert/science/class8/particulate-nature-of-matter/'] }],
+  ['keeping time with the skies class 8', { top: ['/ncert/science/class8/keeping-time-with-the-skies/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],
