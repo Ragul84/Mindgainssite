@@ -23,6 +23,9 @@ const SKIP_DIRS = new Set(['node_modules', '.git', '.wrangler', 'scripts', 'asse
 // Pages that must never be advertised to search: utility routes, dead legacy copies, and
 // anything that only makes sense mid-flow.
 const EXCLUDE = new Set(['/auth', '/home-legacy.html', '/chat', '/waitlist.html']);
+// Individual kural pages that are "Discovered - not indexed" with no search impressions: kept live, left out of the
+// sitemap (evidence and review rule in the data file; build-thirukkural.cjs applies the same list).
+for (const n of require('./data/thirukkural-sitemap-exclusions.json').excluded) EXCLUDE.add(`/thirukkural/kural/${n}`);
 
 // Rough priority by section. Hubs outrank leaves; the daily page outranks everything because
 // it is the only URL whose content changes every morning.
