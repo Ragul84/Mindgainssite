@@ -59,6 +59,8 @@ const cases = [
   ['life processes in plants class 7', { top: ['/ncert/science/class7/life-processes-in-plants/'] }],
   ['particulate nature of matter class 8', { top: ['/ncert/science/class8/particulate-nature-of-matter/'] }],
   ['keeping time with the skies class 8', { top: ['/ncert/science/class8/keeping-time-with-the-skies/'] }],
+  ['journey inside the atom class 9', { top: ['/ncert/science/class9/journey-inside-the-atom/'] }],
+  ['sound waves characteristics and applications class 9', { top: ['/ncert/science/class9/sound-waves-characteristics-and-applications/'] }],
   ['tnpsc group 4', { only: (e) => e.ex === 'tnpsc' && (e.g === '4' || e.k === 'e' || e.k === 'p') }],
   ['tnpsc group 4', { top: ['/pyq/tnpsc/2025/group-4/', '/pyq/tnpsc/2025/group-4-tamil/', '/pyq/tnpsc/2025/group-4-english/'] }],
   ['upsc polity', { top: ['/upsc/polity/'] }],

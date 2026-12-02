@@ -1,0 +1,460 @@
+{
+ "title": "Class 9 Science Chapter 8: Journey Inside the Atom",
+ "exam": "NCERT",
+ "subject": "Science",
+ "topic": "Journey Inside the Atom",
+ "chapter": 8,
+ "cls": 9,
+ "redis_key": "quiz:ncertv2:science:class9:ch08-journey-inside-the-atom",
+ "source": "MindGains original practice set from the NCERT Class 9 Science textbook (Exploration (Science)). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_331df1bea7fc",
+   "question": "Who proposed an atomic theory in 1808 based on scientific experiments?",
+   "options": [
+    "J. J. Thomson",
+    "Niels Bohr",
+    "John Dalton",
+    "James Chadwick"
+   ],
+   "answer_index": 2,
+   "explanation": "It was the first scientific description of how matter is made.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3b418b587fb5",
+   "question": "Acharya Kanada called the smallest particles of matter that cannot be divided further:",
+   "options": [
+    "Parmanus",
+    "Atomos",
+    "Electrons",
+    "Molecules"
+   ],
+   "answer_index": 0,
+   "explanation": "His ideas are recorded in the Vaisesika Sutras.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5668fe1e946c",
+   "question": "The number of protons in the nucleus of an atom is its:",
+   "options": [
+    "Mass number",
+    "Valency",
+    "Atomic number",
+    "Atomic mass unit"
+   ],
+   "answer_index": 2,
+   "explanation": "It identifies the element.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_777e7f9841ef",
+   "question": "Thomson's model of the atom, with electrons embedded in a positive sphere, is called the:",
+   "options": [
+    "Plum pudding model",
+    "Planetary model",
+    "Bohr model",
+    "Cloud model"
+   ],
+   "answer_index": 0,
+   "explanation": "Electrons were like plums in a pudding.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_95b9d2122801",
+   "question": "The neutron was discovered in 1932 by:",
+   "options": [
+    "Ernest Rutherford",
+    "J. J. Thomson",
+    "James Chadwick",
+    "Homi Bhabha"
+   ],
+   "answer_index": 2,
+   "explanation": "He worked at the Cavendish Laboratory, Cambridge.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9c6c5e6b8226",
+   "question": "In 1897, J. J. Thomson studied electric current passing through gases at very low pressure and discovered the:",
+   "options": [
+    "Proton",
+    "Neutron",
+    "Nucleus",
+    "Electron"
+   ],
+   "answer_index": 3,
+   "explanation": "It was the first subatomic particle identified.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a95e266b79c6",
+   "question": "The mass number of an atom is equal to:",
+   "options": [
+    "Number of electrons only",
+    "Number of protons minus neutrons",
+    "Number of shells",
+    "Number of protons plus number of neutrons"
+   ],
+   "answer_index": 3,
+   "explanation": "Electrons have negligible mass.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ab32be867983",
+   "question": "Chlorine's symbol is written Cl, not CL, because in a two-letter symbol:",
+   "options": [
+    "Both letters must be uppercase",
+    "Both letters must be lowercase",
+    "The first letter is uppercase and the second is lowercase",
+    "The second letter is always uppercase"
+   ],
+   "answer_index": 2,
+   "explanation": "Zinc is written Zn for the same reason.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b901f68dfad7",
+   "question": "The outermost shell of an atom that contains electrons is called its:",
+   "options": [
+    "Nucleus",
+    "Valence shell",
+    "K shell always",
+    "Core shell"
+   ],
+   "answer_index": 1,
+   "explanation": "Its electrons decide how the atom combines.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e377a966e85c",
+   "question": "Atoms of the same element with the same atomic number but different mass numbers are:",
+   "options": [
+    "Isobars",
+    "Ions",
+    "Isotopes",
+    "Allotropes"
+   ],
+   "answer_index": 2,
+   "explanation": "Protium, deuterium and tritium are isotopes of hydrogen.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e72ea5f40ee3",
+   "question": "The Greek word atomos, used by Leucippus and Democritus, means:",
+   "options": [
+    "Indivisible",
+    "Tiny planet",
+    "Charged",
+    "Heavy"
+   ],
+   "answer_index": 0,
+   "explanation": "They proposed indivisible particles of matter.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_185a08e25598",
+   "question": "Sodium has atomic number 11 and mass number 23. The number of neutrons in its nucleus is:",
+   "options": [
+    "11",
+    "23",
+    "12",
+    "34"
+   ],
+   "answer_index": 2,
+   "explanation": "23 − 11 = 12.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1e6c41262608",
+   "question": "A few alpha particles bounced back in the gold foil experiment, so Rutherford concluded that the positive charge is:",
+   "options": [
+    "Spread evenly through the atom",
+    "Carried by electrons",
+    "Concentrated in a tiny nucleus",
+    "Absent from the atom"
+   ],
+   "answer_index": 2,
+   "explanation": "This led to the planetary model.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_28fb997b2aa4",
+   "question": "The mass of atoms is measured in a special unit called the:",
+   "options": [
+    "Kilogram only",
+    "Newton",
+    "Joule",
+    "Unified atomic mass unit (u)"
+   ],
+   "answer_index": 3,
+   "explanation": "Atoms are far too light for everyday units.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2b41470505c8",
+   "question": "Most alpha particles passed straight through the gold foil. This showed that:",
+   "options": [
+    "The atom is solid throughout",
+    "Most of the atom is empty space",
+    "Gold has no electrons",
+    "Alpha particles have no mass"
+   ],
+   "answer_index": 1,
+   "explanation": "Only a few were deflected at large angles.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3c7b702e8310",
+   "question": "Which of the following discoveries is NOT correctly matched with the scientist?",
+   "options": [
+    "Electron - J.J. Thomson",
+    "Proton - E. Rutherford",
+    "Neutron - J. Chadwick",
+    "Nucleus - N. Bohr"
+   ],
+   "answer_index": 3,
+   "explanation": "J.J. Thomson discovered the electron. Ernest Rutherford discovered the proton and the atomic nucleus through his gold foil experiment. James Chadwick discovered the neutron. Niels Bohr proposed the planetary model of the atom, explaining electron orbits and energy levels, but he did not discover the nucleus itself. Rutherford is credited with the discovery of the nucleus.",
+   "difficulty": "medium",
+   "qa": "existing_reviewed"
+  },
+  {
+   "id": "ncq_5e3995d1f823",
+   "question": "Which of the following elements has the highest number of valence electrons?",
+   "options": [
+    "Sodium (Na)",
+    "Magnesium (Mg)",
+    "Aluminium (Al)",
+    "Chlorine (Cl)"
+   ],
+   "answer_index": 3,
+   "explanation": "To determine the number of valence electrons, we need to look at the electronic configuration of each element: Sodium (Na) has atomic number 11, configuration 2, 8, 1 (1 valence electron). Magnesium (Mg) has atomic number 12, configuration 2, 8, 2 (2 valence electrons). Aluminium (Al) has atomic number 13, configuration 2, 8, 3 (3 valence electrons). Chlorine (Cl) has atomic number 17, configuration 2, 8, 7 (7 valence electrons). Therefore, Chlorine has the highest number of valence electrons among the given options.",
+   "difficulty": "medium",
+   "qa": "existing_reviewed"
+  },
+  {
+   "id": "ncq_635f38e5a8b3",
+   "question": "The gold foil experiment of 1911 was carried out by Geiger and Marsden working under:",
+   "options": [
+    "J. J. Thomson",
+    "Ernest Rutherford",
+    "Niels Bohr",
+    "John Dalton"
+   ],
+   "answer_index": 1,
+   "explanation": "It is also called the alpha-ray scattering experiment.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_72315aca422f",
+   "question": "About how many unique chemical elements are known today?",
+   "options": [
+    "69",
+    "92",
+    "118",
+    "200"
+   ],
+   "answer_index": 2,
+   "explanation": "By 1869 only about 69 were known.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_958b04b8705c",
+   "question": "In 1813, Berzelius suggested that symbols of elements be derived from their:",
+   "options": [
+    "Latin names",
+    "Colours",
+    "Discoverers' names",
+    "Atomic masses"
+   ],
+   "answer_index": 0,
+   "explanation": "The first letter of a symbol is always a capital.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9a49d78550af",
+   "question": "Cathode rays were found to be the same whatever the cathode material or gas used. This showed that:",
+   "options": [
+    "Atoms are indivisible",
+    "Electrons are present in all atoms",
+    "Only metals have electrons",
+    "Gases have no atoms"
+   ],
+   "answer_index": 1,
+   "explanation": "Thomson concluded electrons are part of every atom.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_aa451d8393b8",
+   "question": "By the Bohr–Bury rule, the maximum number of electrons the third shell (n = 3) can hold is:",
+   "options": [
+    "8",
+    "9",
+    "32",
+    "18"
+   ],
+   "answer_index": 3,
+   "explanation": "2n² = 2 × 9 = 18.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ba3d93ef3a55",
+   "question": "In Bohr's model, the shell closest to the nucleus with the least energy is the:",
+   "options": [
+    "M shell (n = 3)",
+    "L shell (n = 2)",
+    "N shell (n = 4)",
+    "K shell (n = 1)"
+   ],
+   "answer_index": 3,
+   "explanation": "Energy increases away from the nucleus.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c1b8e0a1990b",
+   "question": "Carbon (2, 4) completes its octet mainly by:",
+   "options": [
+    "Losing four electrons easily",
+    "Sharing four electrons",
+    "Gaining one electron",
+    "Losing all its shells"
+   ],
+   "answer_index": 1,
+   "explanation": "Its valency is four.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c9c5d2792ec5",
+   "question": "Oxygen has the electronic configuration 2, 6. Its valency is:",
+   "options": [
+    "6",
+    "2",
+    "8",
+    "4"
+   ],
+   "answer_index": 1,
+   "explanation": "It gains two electrons to complete its octet.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_dcef48f41c67",
+   "question": "The most abundant isotope of hydrogen in nature is:",
+   "options": [
+    "Protium",
+    "Deuterium",
+    "Tritium",
+    "Helium"
+   ],
+   "answer_index": 0,
+   "explanation": "It makes up about 99.98% of hydrogen.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_efa1ec21e818",
+   "question": "According to Bohr, an electron moving in a fixed shell:",
+   "options": [
+    "Continuously loses energy",
+    "Does not lose energy",
+    "Falls into the nucleus",
+    "Has no energy"
+   ],
+   "answer_index": 1,
+   "explanation": "Such paths are stationary states.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f159147ac90a",
+   "question": "Calcium, potassium and argon atoms that all have mass number 40 are examples of:",
+   "options": [
+    "Isotopes",
+    "Noble gases",
+    "Isobars",
+    "Ions"
+   ],
+   "answer_index": 2,
+   "explanation": "Same mass number, different atomic numbers.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_87dd230ac7e3",
+   "question": "Chlorine is 75% Cl-35 and 25% Cl-37. Its average atomic mass is:",
+   "options": [
+    "36 u",
+    "35 u",
+    "35.5 u",
+    "37 u"
+   ],
+   "answer_index": 2,
+   "explanation": "0.75 × 35 + 0.25 × 37 = 35.5.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_9145781b62a8",
+   "question": "India's Bhabha Atomic Research Centre in Mumbai carries out neutron-scattering experiments using the reactor:",
+   "options": [
+    "Chandrayaan",
+    "Aditya",
+    "Vikram",
+    "Dhruva"
+   ],
+   "answer_index": 3,
+   "explanation": "These studies help develop medicines and materials.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_aeb8240bae6f",
+   "question": "Rutherford, known as the Father of Nuclear Physics, appears on the $100 banknote of:",
+   "options": [
+    "Australia",
+    "Canada",
+    "United Kingdom",
+    "New Zealand"
+   ],
+   "answer_index": 3,
+   "explanation": "He won the 1908 Nobel Prize in Chemistry.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d0463ed74c88",
+   "question": "Compared to the atom, Rutherford found the nucleus to be about:",
+   "options": [
+    "Ten times smaller",
+    "The same size",
+    "One lakh times larger",
+    "One lakh times smaller"
+   ],
+   "answer_index": 3,
+   "explanation": "The nucleus is extremely small.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}
