@@ -9,6 +9,9 @@
 //     into .gl-chips / .gl-row so the shared CSS can render soft wrapped chips; the separator characters stay in the DOM (hidden), "?" becomes "·".
 //  6. Thirukkural browse pages (class="tk" with .iyal / .chg): links assets/mg-tk.css (paal head, centred section titles, button-style adhikaram cards);
 //     each .iyal gets a decorative .mg-liquid span (the Daily Dose glow, drawn by assets/mg-liquid.js) behind its title.
+//  7. quiz search (assets/mg-search.js + .css + the hashed assets/mg-search-index.<hash>.json from scripts/build-search-index.cjs): /quiz/ gets the combobox form,
+//     "Try" chips, the #mgs-page results section and WebSite/SearchAction JSON-LD; the homepage WebSite node gets the same SearchAction;
+//     every page with #quiz-search links the css + script (the old inline search in quiz-search.js is gone). Re-links when any of the three files changes.
 // Markup only gains links/wrappers; scripts/audit/verify_page_parity.py proves nothing was lost.
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
@@ -19,7 +22,16 @@ const CSS_LINK = `<link rel="stylesheet" href="/assets/mg-polish.css?v=${V}">`;
 const TA_FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;600;700&display=swap">';
 const TA = /[\u0B80-\u0BFF]/;
 const TV = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-tk.css'))).digest('hex').slice(0, 8);
-const stats = { files: 0, nav: 0, css: 0, tamil: 0, home: 0 };
+const fh = (f) => crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, f))).digest('hex').slice(0, 8);
+const SIDX = fs.readdirSync(path.join(ROOT, 'assets')).filter((f) => /^mg-search-index\.[0-9a-f]{8}\.json$/.test(f));
+if (SIDX.length !== 1) throw new Error('assets/mg-search-index.<hash>.json missing or duplicated - run: node scripts/build-search-index.cjs');
+const S_CSS = `<link rel="stylesheet" href="/assets/mg-search.css?v=${fh('assets/mg-search.css')}">`;
+const S_JS = `<script defer src="/assets/mg-search.js?v=${fh('assets/mg-search.js')}" data-index="/assets/${SIDX[0]}"></script>`;
+const SEARCH_LD = '{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://mindgains.ai/quiz/?q={search_term_string}"},"query-input":"required name=search_term_string"}';
+const TRY = [['photosynthesis', 'photosynthesis'], ['class 10 maths', 'Class 10 maths'], ['tnpsc group 4', 'TNPSC Group 4'], ['dpsp', 'DPSP'], ['திருக்குறள்', 'திருக்குறள்']];
+const HUB_FORM = `<!--mgs-form--><form class="search mgs" action="/quiz/" method="get" role="search"><span aria-hidden="true">⌕</span><input id="quiz-search" type="search" name="q" aria-label="Search exams, subjects and topics" placeholder="Search topic, class or exam" autocomplete="off" enterkeyhint="search"><button type="submit">Search</button><div id="quiz-search-results" class="mgs-pop" hidden></div></form><div class="mgs-try"><span>Try</span>${TRY.map(([q, l]) => `<a class="mgs-chip" href="/quiz/?q=${encodeURIComponent(q)}" data-q="${q}">${l}</a>`).join('')}</div><!--/mgs-form-->`;
+const HUB_LD = `<!--mgs-ld--><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://mindgains.ai/#website","url":"https://mindgains.ai/","name":"MindGains","potentialAction":${SEARCH_LD}}</script><!--/mgs-ld-->`;
+const stats = { files: 0, search: 0, nav: 0, css: 0, tamil: 0, home: 0 };
 
 function navHh(h) {
   return h.replace(/<div class="hnav">[\s\S]*?<\/div>/, (nav) => {
@@ -88,6 +100,30 @@ function tk(h) {
   }
   return h;
 }
+function search(s, rel) {
+  const hub = rel === 'quiz/index.html', home = rel === 'index.html';
+  if (home && !s.includes('"SearchAction"')) {
+    s = s.replace(/("@type": "WebSite",[\s\S]*?"publisher": \{ "@id": "https:\/\/mindgains\.ai\/#organization" \})/, `$1,\n      "potentialAction": ${SEARCH_LD}`);
+    if (!s.includes('"SearchAction"')) throw new Error('homepage WebSite node not found');
+  }
+  if (!hub && !s.includes('id="quiz-search"')) return s;
+  if (hub) {
+    if (/<!--mgs-form-->[\s\S]*?<!--\/mgs-form-->/.test(s)) s = s.replace(/<!--mgs-form-->[\s\S]*?<!--\/mgs-form-->/, () => HUB_FORM);
+    else {
+      const a = s.indexOf('<form class="search"'), b = s.indexOf('</form>', a) + 7;
+      if (a < 0) throw new Error('quiz hub search form not found');
+      s = s.slice(0, a) + HUB_FORM + s.slice(b);
+    }
+    if (!s.includes('id="mgs-page"')) s = s.replace('<section class="section" id="exams">', '<section id="mgs-page" aria-live="polite" hidden></section>\n<section class="section" id="exams">');
+    if (/<!--mgs-ld-->[\s\S]*?<!--\/mgs-ld-->/.test(s)) s = s.replace(/<!--mgs-ld-->[\s\S]*?<!--\/mgs-ld-->/, () => HUB_LD);
+    else s = s.replace('</head>', () => `${HUB_LD}\n</head>`);
+  }
+  if (hub && !s.includes('family=Noto+Sans+Tamil')) s = s.replace('</head>', () => `${TA_FONT}\n</head>`);
+  s = /<link rel="stylesheet" href="\/assets\/mg-search\.css[^"]*">/.test(s) ? s.replace(/<link rel="stylesheet" href="\/assets\/mg-search\.css[^"]*">/, () => S_CSS) : s.replace('</head>', () => `${S_CSS}\n</head>`);
+  s = /<script defer src="\/assets\/mg-search\.js[^"]*"[^>]*><\/script>/.test(s) ? s.replace(/<script defer src="\/assets\/mg-search\.js[^"]*"[^>]*><\/script>/, () => S_JS) : s.replace('</body>', () => `${S_JS}\n</body>`);
+  return s;
+}
+
 function patch(file) {
   const src = fs.readFileSync(file, 'utf8'); let s = src;
   const rel = path.relative(ROOT, file).replace(/\\/g, '/');
@@ -96,6 +132,7 @@ function patch(file) {
   s = s.replace(/<header class="(?:site-nav|nav)"[^>]*>[\s\S]*?<\/header>/, navPlain);
   if (s !== src) stats.nav++;
   s = tk(s);
+  { const b4 = s; s = search(s, rel); if (s !== b4) stats.search++; }
   const hasGuide = s.includes('class="search-intent-guide"');
   if (hasGuide) s = guide(s);
   if (hh || hasGuide || rel === 'quiz/index.html') {
@@ -128,4 +165,4 @@ function patch(file) {
     if (e.name.endsWith('.html')) patch(path.join(d, e.name));
   }
 })(ROOT);
-console.log(`apply-polish: v=${V}; ${stats.files} files changed; nav ${stats.nav}, css ${stats.css}, tamil ${stats.tamil}, home ${stats.home}`);
+console.log(`apply-polish: v=${V}; ${stats.files} files changed; nav ${stats.nav}, css ${stats.css}, tamil ${stats.tamil}, home ${stats.home}, search ${stats.search}`);

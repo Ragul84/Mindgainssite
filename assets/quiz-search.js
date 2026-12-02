@@ -138,54 +138,7 @@
     })).filter(s => s.text.length > 0);
   }
 
-  // ── search ───────────────────────────────────────────────────────────────
-  let data = [];
-  let indexLoaded = false;
-  const input = document.getElementById('quiz-search');
-  const box = document.getElementById('quiz-search-results');
-
-  function searchable(item) {
-    return [item.title, item.copy, item.type, item.url]
-      .join(' ')
-      .replace(/[/-]/g, ' ')
-      .toLowerCase();
-  }
-
-  function runSearch() {
-    if (!input || !box) return;
-    const q = input.value.trim().toLowerCase();
-    if (q.length < 2) { box.hidden = true; box.innerHTML = ''; return; }
-    if (!indexLoaded) {
-      box.hidden = false;
-      box.innerHTML = '<div class="search-empty">Loading quiz index…</div>';
-      return;
-    }
-    const terms = q.split(/\s+/).filter(Boolean);
-    const hits = data
-      .map((item) => ({ item, haystack: searchable(item) }))
-      .filter(({ haystack }) => terms.every((t) => haystack.includes(t)))
-      .slice(0, 10)
-      .map(({ item }) => item);
-
-    box.hidden = false;
-    box.innerHTML = hits.length
-      ? hits
-          .map(
-            (i) =>
-              `<a href="${esc(i.url)}"><span><strong>${esc(i.title)}</strong><small> — ${esc(i.copy)}</small></span><em>${esc(i.type)}</em></a>`
-          )
-          .join('')
-      : '<div class="search-empty">No matching quiz found. Try a topic like DPSP, photosynthesis, polity, or percentage.</div>';
-  }
-
-  if (input && box) {
-    fetch('/assets/quiz-index.json')
-      .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((x) => { data = Array.isArray(x) ? x : []; indexLoaded = true; runSearch(); })
-      .catch(() => { indexLoaded = true; data = []; runSearch(); });
-    input.addEventListener('input', runSearch);
-    input.addEventListener('focus', runSearch);
-  }
+  // (site search moved to /assets/mg-search.js - this file is the quiz player only)
 
   // ── explanation presentation (shared with the static pages: /assets/mg-explain.js + .css) ──
   // Presentation only: the full text is always rendered; if the formatter fails to load, plain text is shown.

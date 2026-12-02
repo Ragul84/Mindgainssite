@@ -1,0 +1,66 @@
+/* MindGains quiz search (assets/mg-search.js): combobox dropdown, results page, empty-state chips. v4 depth style: layered soft shadows,
+   18px radii, teal accent. Linked by scripts/apply-polish.cjs on /quiz/ and every page with #quiz-search. */
+.mgs-wrap{position:relative}
+.mgs-pop,.mgs-pop *,.mgs-pg,.mgs-pg *{box-sizing:border-box}
+.mgs-pop{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;max-height:min(70vh,540px);overflow:auto;overscroll-behavior:contain;padding:4px 0 10px;text-align:left;
+  background:#fff;border:1px solid rgba(15,23,42,.06);border-radius:18px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 2px 4px rgba(15,23,42,.04),0 16px 36px -10px rgba(15,23,42,.18),0 40px 70px -32px rgba(0,128,120,.22);
+  font-family:Inter,"Noto Sans Tamil",system-ui,sans-serif;color:#0d1b2a;-webkit-overflow-scrolling:touch}
+.mgs-pop[hidden],.mgs-more[hidden]{display:none!important}
+.mgs-gl{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 6px;font:700 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#0a6f68}
+.mgs-clear{border:0;background:none;color:#5b6b7c;font:600 11px/1 Inter,sans-serif;letter-spacing:.04em;text-transform:none;padding:6px 4px;cursor:pointer;min-height:28px}
+.mgs-clear:hover{color:#0a6f68}
+.mgs-row{display:flex;align-items:center;gap:12px;min-height:56px;margin:0 6px;padding:10px 12px 10px 14px;border-radius:12px;color:#0d1b2a!important;text-decoration:none!important;background:transparent;border:0;position:relative;-webkit-tap-highlight-color:transparent}
+.mgs-tx{flex:1;min-width:0}
+.mgs-row b{display:block;font:600 15px/1.3 Inter,"Noto Sans Tamil",sans-serif;color:#0d1b2a;overflow-wrap:anywhere}
+.mgs-row b[lang=ta]{font-family:"Noto Sans Tamil",Inter,sans-serif;font-size:15.5px}
+.mgs-row small{display:block;margin-top:3px;font:500 12.5px/1.35 Inter,"Noto Sans Tamil",sans-serif;color:#5b6b7c!important;overflow-wrap:anywhere}
+.mgs-row mark{background:rgba(0,212,199,.24);color:inherit;border-radius:3px;padding:0 1px}
+.mgs-go{flex:none;width:8px;height:8px;border-right:2px solid #a3b3bf;border-top:2px solid #a3b3bf;transform:rotate(45deg);margin-right:4px;transition:transform .15s,border-color .15s}
+.mgs-row:hover,.mgs-row.on{background:linear-gradient(90deg,#e9f8f6,#f5fbfb)}
+.mgs-row.on{box-shadow:inset 3px 0 0 #0f9a8f}
+.mgs-row:hover .mgs-go,.mgs-row.on .mgs-go,.mgs-all:hover .mgs-go,.mgs-all.on .mgs-go{border-color:#0f9a8f;transform:translateX(2px) rotate(45deg)}
+.mgs-row:focus-visible,.mgs-all:focus-visible,.mgs-chip:focus-visible{outline:2px solid #0f9a8f;outline-offset:2px}
+.mgs-all{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;margin:8px 10px 0;padding:12px 16px;border-radius:14px;background:#f1f7f7;color:#0a6f68!important;font:700 14px/1 Inter,sans-serif;text-decoration:none!important}
+.mgs-all.on,.mgs-all:hover{background:#e3f3f1}
+.mgs-chips{display:flex;flex-wrap:wrap;gap:8px;padding:6px 14px 8px}
+.mgs-chip{display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:999px;border:1px solid rgba(15,23,42,.1);background:#fff;color:#0d1b2a!important;font:600 13.5px/1 Inter,"Noto Sans Tamil",sans-serif;text-decoration:none!important;box-shadow:0 1px 2px rgba(15,23,42,.04);transition:border-color .15s,background .15s,transform .15s}
+.mgs-chip:hover{border-color:#0f9a8f;background:#effaf9}
+.mgs-chip.rec::before{content:"";width:11px;height:11px;margin-right:8px;border:2px solid #8fa1ae;border-radius:50%;border-top-color:transparent;transform:rotate(-30deg);flex:none}
+.mgs-tip{padding:6px 16px 4px;font:500 12.5px/1.55 Inter,"Noto Sans Tamil",sans-serif;color:#5b6b7c}
+.mgs-tip em{font-style:normal;font-weight:600;color:#0d1b2a}
+.mgs-tip kbd{font:600 11px Inter,sans-serif;padding:2px 6px;border-radius:6px;background:#f1f5f7;border:1px solid #dde5ea;color:#334155}
+.mgs-none{padding:18px 16px 4px}.mgs-none b{font:700 15px/1.3 Inter,sans-serif;color:#0d1b2a;overflow-wrap:anywhere}
+.mgs-none p{margin:6px 0 0;font:500 13.5px/1.5 Inter,sans-serif;color:#5b6b7c}
+.mgs-none a{color:#0a6f68;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.mgs-load{padding:20px 16px;font:500 14px Inter,sans-serif;color:#5b6b7c}
+.mgs-note{padding:10px 16px 0;margin:0;font:500 12.5px/1.4 Inter,sans-serif;color:#5b6b7c}
+@media(min-width:760px){.mgs-pop{border-radius:20px}}
+@media(max-width:560px){.mgs-pop{max-height:min(64vh,460px);border-radius:16px}.mgs-row b{font-size:15px}}
+
+/* the hub's hero form: focus ring + the "Try" chips under it */
+form.search.mgs{position:relative}
+form.search.mgs:focus-within{border-color:#0f9a8f;box-shadow:0 0 0 4px rgba(0,212,199,.18),0 5px 16px rgba(15,23,42,.06)}
+form.search.mgs input{font:600 16px/1.3 Inter,"Noto Sans Tamil",system-ui,sans-serif!important;letter-spacing:0!important;text-shadow:none}
+form.search.mgs>span[aria-hidden]{font-size:18px;color:#0a6f68}
+.mgs-try{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0}
+.mgs-try>span{font:700 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5b6b7c;margin-right:2px}
+.mgs-try .mgs-chip{min-height:38px;font-size:13px}
+
+/* results section on /quiz/?q= */
+#mgs-page{position:relative;z-index:1;padding:8px 0 4px;scroll-margin-top:84px}
+#mgs-page[hidden]{display:none}
+.mgs-ph{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0 6px}
+.mgs-ph h2{margin:0;font:600 clamp(20px,2.6vw,26px)/1.25 "Inter Tight",Inter,"Noto Sans Tamil",sans-serif;letter-spacing:-.02em;color:#0d1b2a;overflow-wrap:anywhere}
+.mgs-x,.mgs-showmore{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid rgba(15,23,42,.12);background:#fff;color:#0d1b2a;font:600 13px Inter,sans-serif;cursor:pointer}
+.mgs-x:hover,.mgs-showmore:hover{border-color:#0f9a8f;background:#effaf9}
+.mgs-pg{margin:22px 0 0}
+.mgs-pg h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font:700 12px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#0a6f68}
+.mgs-pg h3 span{font-weight:600;color:#7a8a98;letter-spacing:0}
+.mgs-list{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.mgs-more{display:contents}
+.mgs-pg .mgs-row.big{margin:0;min-height:64px;padding:14px 14px 14px 16px;background:#fff;border:1px solid rgba(15,23,42,.07);border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.04),0 10px 24px -14px rgba(15,23,42,.14)}
+.mgs-pg .mgs-row.big:hover{border-color:rgba(15,154,143,.45);background:#fbfefe;box-shadow:0 1px 2px rgba(15,23,42,.04),0 14px 30px -14px rgba(0,128,120,.28)}
+.mgs-showmore{grid-column:1/-1;justify-self:start}
+#mgs-page .mgs-none,#mgs-page .mgs-gl,#mgs-page .mgs-chips{padding-left:0;padding-right:0}
+@media(prefers-reduced-motion:reduce){.mgs-go,.mgs-chip{transition:none}}

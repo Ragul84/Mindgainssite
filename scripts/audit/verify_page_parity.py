@@ -3,11 +3,27 @@
 Usage: python3 scripts/audit/verify_page_parity.py <baseRef> [--live https://mindgains.ai] [--only path,...]
 Per page: title, every meta, canonical, JSON-LD blocks (exact), question cards (.mg-seo-question / .pq) count and text,
 every h1-h4, internal link targets (may be added, never lost) and every visible text string of the old page."""
-import sys, re, subprocess, os, urllib.request, importlib.util
+import sys, re, json, subprocess, os, urllib.request, importlib.util
 spec = importlib.util.spec_from_file_location('pp', os.path.join(os.path.dirname(__file__), 'verify_pyq_parity.py'))
 src = open(spec.origin).read().replace('\nmain()\n', '\n')
 pp = {}; exec(compile(src, spec.origin, 'exec'), pp)
 parse, norm = pp['parse'], pp['norm']
+def _strip(j):
+    # a WebSite SearchAction (the /quiz search) may be ADDED; nothing else about a JSON-LD block may change
+    if isinstance(j, dict):
+        j.pop('potentialAction', None) if isinstance(j.get('potentialAction'), dict) and j['potentialAction'].get('@type') == 'SearchAction' else None
+        for v in j.values(): _strip(v)
+    elif isinstance(j, list):
+        for v in j: _strip(v)
+    return j
+def ldn(blocks):
+    out = []
+    for x in blocks:
+        try: j = _strip(json.loads(x))
+        except Exception: out.append(x); continue
+        if isinstance(j, dict) and '@graph' not in j and set(j) <= {'@context', '@type', '@id', 'url', 'name'} and 'SearchAction' in x: continue
+        out.append(json.dumps(j, sort_keys=True))
+    return sorted(out)
 QRE = re.compile(r'<article class="(?:mg-seo-question|pq )[^"]*"[\s\S]*?</article>')
 def qtext(h): return [norm(re.sub(r'<[^>]+>', ' ', re.sub(r'<svg[\s\S]*?</svg>', '', a))) for a in QRE.findall(h)]
 args = sys.argv[1:]; base = args[0]
@@ -28,13 +44,13 @@ for f in files:
         if not c: fails.append(f'{f}: {m}')
     chk(norm(b.title) == norm(a.title), 'title')
     for k, v in b.meta.items(): chk(a.meta.get(k) == v, f'meta {k}')
-    chk(b.canon == a.canon, 'canonical'); chk(sorted(b.ld) == sorted(a.ld), 'json-ld')
+    chk(b.canon == a.canon, 'canonical'); chk(ldn(b.ld) == ldn(a.ld), 'json-ld')
     qb, qa = qtext(old), qtext(new); nq += len(qb)
     chk(len(qb) == len(qa), f'question cards {len(qb)} -> {len(qa)}')
     chk(all(x in y for x, y in zip(qb, qa)), 'question card text')
     lh = [h for h in b.heads if h not in a.heads]; chk(not lh, f'headings lost {lh[:2]}')
     ll = b.links - a.links; chk(not ll, f'links lost {sorted(ll)[:4]}')
-    at = ' '.join(a.texts); lost = [t for t in b.texts if t not in at and t != '?']  # a lone '?' was the broken ' \u00b7 ' separator between guide links; apply-polish.cjs now writes it correctly; chk(not lost, f'text lost {lost[:2]}')
+    at = ' '.join(a.texts); lost = [t for t in b.texts if t not in at and t != '?']; chk(not lost, f'text lost {lost[:2]}')  # a lone '?' was the broken ' \u00b7 ' separator between guide links; apply-polish.cjs now writes it correctly
 print(f'pages checked: {checked}; question cards {nq}')
 if fails: print('FAIL'); print('\n'.join(fails[:50])); sys.exit(1)
 print('PASS: no page lost a question, heading, link, meta, canonical, JSON-LD block or text string')

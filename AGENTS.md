@@ -93,3 +93,14 @@ Check with `python3 scripts/audit/verify_page_parity.py <baseRef>` (no page may 
   Do not re-tune its colours or motion; if the app changes, copy the app's new `LIQUID_CANVAS_HTML` instead.
 - PYQ pages are deliberately calm: small hero card, hairline lists, 56px (mobile) / 96px (desktop) section spacing, no stat tiles.
   Long lists get a "Show all N" fold added by JS; every link stays in the HTML. Rebuild: `node scripts/build-pyq.cjs && node scripts/hide-app-links.cjs && node scripts/apply-polish.cjs`.
+
+## Quiz search (Dec 2026)
+One engine for `/quiz/` and every page with `#quiz-search`: `assets/mg-search.js` (+ `mg-search.css`) over a build-time index. It never searches question text
+(banks stay private behind the Worker); each topic carries ~18 TF-IDF keywords from its bank so "photosynthesis" finds the right topics.
+- Index: `node scripts/build-search-index.cjs` writes `assets/mg-search-index.<hash>.json` (exams, subjects, topics, PYQ papers, 133 Thirukkural adhikarams, a few pages).
+  **Rebuild it whenever a quiz bank, `assets/quiz-index.json`, a PYQ page or `scripts/data/thirukkural.json` changes**, then run `node scripts/apply-polish.cjs` so pages link the new hash.
+  `scripts/audit/test-search.cjs` (CI) fails with the exact command when the index is stale.
+- Glossary: `scripts/data/search-aliases.json` (abbreviation / synonym groups, Tamil words, exam words, per-slug aliases, phrase rewrites such as "general knowledge" -> gk, popular chips).
+  A query word expands to its whole group, so `கணிதம்`, `maths`, `quant`, `mathematics` find the same subjects; exam words (upsc/ias, tnpsc, ssc, rrb, ncert, samacheer) and
+  `class N` / `std N` / `10th` / `group 4` / `gr4` / a year / a Thirukkural number are facets, not text, so "class 10 maths" never matches "198 questions".
+- Add a ranking case to `scripts/audit/test-search.cjs` for every query that ever misbehaves. Old inline search in `assets/quiz-search.js` was removed (that file is the player only).

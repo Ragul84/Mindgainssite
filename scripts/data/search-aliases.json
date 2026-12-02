@@ -1,0 +1,1047 @@
+{
+ "_doc": "Hand-written glossary for /quiz search (scripts/build-search-index.cjs). `groups` = words that mean the same thing (English, abbreviations, Tamil, common misspellings); a query word expands to its whole group. `exams` = words that name an exam (used as a hard facet). `subjects`/`topics` = extra words per url slug; `pages` = non-quiz destinations.",
+ "stop": [
+  "quiz",
+  "quizzes",
+  "test",
+  "tests",
+  "mcq",
+  "mcqs",
+  "questions",
+  "question",
+  "practice",
+  "practise",
+  "for",
+  "of",
+  "the",
+  "and",
+  "in",
+  "on",
+  "to",
+  "a",
+  "an",
+  "with",
+  "papers",
+  "paper",
+  "qp",
+  "online",
+  "free",
+  "exam",
+  "exams",
+  "please",
+  "show",
+  "me"
+ ],
+ "groups": [
+  [
+   "maths",
+   "math",
+   "mathematics",
+   "mathematic",
+   "quant",
+   "கணிதம்",
+   "கணக்கு",
+   "கணிதவியல்"
+  ],
+  [
+   "quant",
+   "quantitative",
+   "aptitude",
+   "qa"
+  ],
+  [
+   "science",
+   "sci",
+   "அறிவியல்",
+   "விஞ்ஞானம்"
+  ],
+  [
+   "biology",
+   "bio",
+   "உயிரியல்",
+   "உயிர்"
+  ],
+  [
+   "physics",
+   "phy",
+   "இயற்பியல்"
+  ],
+  [
+   "chemistry",
+   "chem",
+   "வேதியியல்"
+  ],
+  [
+   "history",
+   "hist",
+   "வரலாறு"
+  ],
+  [
+   "geography",
+   "geo",
+   "புவியியல்"
+  ],
+  [
+   "polity",
+   "civics",
+   "politics",
+   "constitution",
+   "அரசியலமைப்பு",
+   "குடிமையியல்"
+  ],
+  [
+   "economics",
+   "economy",
+   "economic",
+   "eco",
+   "econ",
+   "பொருளியல்",
+   "பொருளாதாரம்"
+  ],
+  [
+   "tamil",
+   "தமிழ்",
+   "tamizh"
+  ],
+  [
+   "english",
+   "eng",
+   "ஆங்கிலம்"
+  ],
+  [
+   "reasoning",
+   "reason",
+   "logical",
+   "mental",
+   "ability",
+   "அறிவுக்கூர்மை",
+   "தர்க்கம்"
+  ],
+  [
+   "gk",
+   "awareness"
+  ],
+  [
+   "environment",
+   "ecology",
+   "env",
+   "enviro",
+   "சுற்றுச்சூழல்",
+   "சூழலியல்"
+  ],
+  [
+   "computer",
+   "computers",
+   "cs",
+   "it",
+   "கணினி"
+  ],
+  [
+   "thirukkural",
+   "thirukural",
+   "tirukkural",
+   "tirukural",
+   "thirukural",
+   "kural",
+   "kurals",
+   "valluvar",
+   "thiruvalluvar",
+   "திருக்குறள்",
+   "குறள்",
+   "வள்ளுவர்",
+   "திருவள்ளுவர்"
+  ],
+  [
+   "adhikaram",
+   "athikaram",
+   "adikaram",
+   "chapter",
+   "அதிகாரம்"
+  ],
+  [
+   "paal",
+   "paalam",
+   "பால்"
+  ],
+  [
+   "pyq",
+   "pyqs",
+   "previous",
+   "pastpaper",
+   "pastpapers",
+   "பழைய",
+   "முந்தைய",
+   "வினாத்தாள்",
+   "வினாத்தாள்கள்"
+  ],
+  [
+   "upsc",
+   "ias",
+   "ips",
+   "cse",
+   "civil",
+   "யுபிஎஸ்சி"
+  ],
+  [
+   "tnpsc",
+   "டிஎன்பிஎஸ்சி",
+   "tnpcs"
+  ],
+  [
+   "ssc",
+   "cgl",
+   "chsl",
+   "எஸ்எஸ்சி"
+  ],
+  [
+   "rrb",
+   "railway",
+   "railways",
+   "ntpc",
+   "ரயில்வே",
+   "ரெயில்வே",
+   "ரயில்"
+  ],
+  [
+   "ncert",
+   "என்சிஇஆர்டி"
+  ],
+  [
+   "samacheer",
+   "samacheerkalvi",
+   "samacheerkalvi",
+   "சமச்சீர்"
+  ],
+  [
+   "tn",
+   "tamilnadu",
+   "தமிழ்நாடு",
+   "தமிழகம்"
+  ],
+  [
+   "govt",
+   "government",
+   "அரசு"
+  ],
+  [
+   "int",
+   "international",
+   "intl"
+  ],
+  [
+   "dpsp",
+   "directive",
+   "நெறிமுறை"
+  ],
+  [
+   "preamble",
+   "முகவுரை",
+   "முன்னுரை"
+  ],
+  [
+   "rights",
+   "உரிமைகள்",
+   "உரிமை"
+  ],
+  [
+   "parliament",
+   "நாடாளுமன்றம்",
+   "பாராளுமன்றம்"
+  ],
+  [
+   "judiciary",
+   "நீதித்துறை",
+   "courts"
+  ],
+  [
+   "elections",
+   "election",
+   "தேர்தல்"
+  ],
+  [
+   "inflation",
+   "பணவீக்கம்"
+  ],
+  [
+   "banking",
+   "bank",
+   "வங்கி"
+  ],
+  [
+   "agriculture",
+   "agri",
+   "farming",
+   "வேளாண்மை",
+   "விவசாயம்"
+  ],
+  [
+   "budget",
+   "பட்ஜெட்",
+   "வரவு"
+  ],
+  [
+   "climate",
+   "weather",
+   "காலநிலை",
+   "தட்பவெப்பம்"
+  ],
+  [
+   "pollution",
+   "மாசு",
+   "மாசுபாடு"
+  ],
+  [
+   "biodiversity",
+   "பல்லுயிர்"
+  ],
+  [
+   "rivers",
+   "river",
+   "drainage",
+   "ஆறுகள்",
+   "ஆறு"
+  ],
+  [
+   "population",
+   "census",
+   "மக்கள்தொகை"
+  ],
+  [
+   "soil",
+   "soils",
+   "மண்"
+  ],
+  [
+   "ocean",
+   "oceans",
+   "sea",
+   "கடல்"
+  ],
+  [
+   "ancient",
+   "பண்டைய"
+  ],
+  [
+   "medieval",
+   "இடைக்கால"
+  ],
+  [
+   "modern",
+   "நவீன"
+  ],
+  [
+   "mughal",
+   "mughals",
+   "முகலாயர்"
+  ],
+  [
+   "maratha",
+   "marathas",
+   "மராத்தியர்"
+  ],
+  [
+   "mauryan",
+   "maurya",
+   "மௌரியர்"
+  ],
+  [
+   "gupta",
+   "குப்தர்"
+  ],
+  [
+   "chola",
+   "cholas",
+   "சோழர்",
+   "pandya",
+   "pandyas",
+   "பாண்டியர்"
+  ],
+  [
+   "vijayanagara",
+   "vijayanagar",
+   "விஜயநகரம்"
+  ],
+  [
+   "vedic",
+   "vedas",
+   "வேத"
+  ],
+  [
+   "indus",
+   "harappa",
+   "harappan",
+   "சிந்து"
+  ],
+  [
+   "freedom",
+   "independence",
+   "சுதந்திர",
+   "சுதந்திரம்"
+  ],
+  [
+   "revolt",
+   "புரட்சி",
+   "mutiny"
+  ],
+  [
+   "sangam",
+   "சங்க",
+   "சங்கம்"
+  ],
+  [
+   "tolkappiyam",
+   "tholkappiyam",
+   "tolkaappiyam",
+   "தொல்காப்பியம்"
+  ],
+  [
+   "ilakkanam",
+   "ilakanam",
+   "grammar",
+   "இலக்கணம்"
+  ],
+  [
+   "ezhuthu",
+   "eluthu",
+   "எழுத்து"
+  ],
+  [
+   "sol",
+   "சொல்"
+  ],
+  [
+   "porul",
+   "பொருள்"
+  ],
+  [
+   "epic",
+   "epics",
+   "காப்பியம்",
+   "காப்பிய"
+  ],
+  [
+   "bhakti",
+   "பக்தி"
+  ],
+  [
+   "literature",
+   "இலக்கியம்",
+   "இலக்கிய"
+  ],
+  [
+   "algebra",
+   "இயற்கணிதம்"
+  ],
+  [
+   "geometry",
+   "வடிவியல்"
+  ],
+  [
+   "trigonometry",
+   "trig",
+   "முக்கோணவியல்"
+  ],
+  [
+   "statistics",
+   "stats",
+   "புள்ளியியல்"
+  ],
+  [
+   "percentage",
+   "percent",
+   "perc",
+   "சதவீதம்",
+   "சதவிகிதம்"
+  ],
+  [
+   "ratio",
+   "proportion",
+   "விகிதம்"
+  ],
+  [
+   "interest",
+   "வட்டி"
+  ],
+  [
+   "number",
+   "numbers",
+   "எண்கள்"
+  ],
+  [
+   "series",
+   "தொடர்"
+  ],
+  [
+   "simplification",
+   "simplify",
+   "சுருக்குதல்"
+  ],
+  [
+   "hcf",
+   "lcm",
+   "gcd"
+  ],
+  [
+   "analogy",
+   "ஒப்புமை"
+  ],
+  [
+   "direction",
+   "directions",
+   "திசை"
+  ],
+  [
+   "disease",
+   "health",
+   "நோய்",
+   "ஆரோக்கியம்"
+  ],
+  [
+   "space",
+   "isro",
+   "விண்வெளி"
+  ],
+  [
+   "energy",
+   "ஆற்றல்"
+  ],
+  [
+   "sports",
+   "awards",
+   "விளையாட்டு",
+   "விருதுகள்"
+  ],
+  [
+   "map",
+   "maps",
+   "வரைபடம்"
+  ],
+  [
+   "resources",
+   "வளங்கள்"
+  ],
+  [
+   "transport",
+   "போக்குவரத்து"
+  ],
+  [
+   "districts",
+   "மாவட்டங்கள்"
+  ],
+  [
+   "vocabulary",
+   "vocab",
+   "சொற்களஞ்சியம்"
+  ],
+  [
+   "comprehension",
+   "passage",
+   "reading"
+  ],
+  [
+   "cells",
+   "cell",
+   "செல்"
+  ],
+  [
+   "plants",
+   "plant",
+   "botany",
+   "தாவரவியல்",
+   "தாவரங்கள்"
+  ],
+  [
+   "human",
+   "மனித"
+  ],
+  [
+   "acids",
+   "acid",
+   "அமிலம்"
+  ],
+  [
+   "matter",
+   "பருப்பொருள்"
+  ],
+  [
+   "reactions",
+   "reaction"
+  ],
+  [
+   "electricity",
+   "மின்சாரம்"
+  ],
+  [
+   "motion",
+   "இயக்கம்"
+  ],
+  [
+   "optics",
+   "light",
+   "ஒளி",
+   "ஒளியியல்"
+  ],
+  [
+   "social-reform",
+   "reform",
+   "reformers",
+   "சீர்திருத்தம்"
+  ],
+  [
+   "british",
+   "ஆங்கிலேயர்"
+  ],
+  [
+   "gandhi",
+   "காந்தி"
+  ],
+  [
+   "national",
+   "தேசிய"
+  ],
+  [
+   "india",
+   "indian",
+   "இந்தியா",
+   "இந்திய"
+  ],
+  [
+   "profit",
+   "இலாபம்"
+  ],
+  [
+   "loss",
+   "நட்டம்"
+  ],
+  [
+   "speed",
+   "வேகம்"
+  ],
+  [
+   "distance",
+   "தூரம்"
+  ],
+  [
+   "time",
+   "நேரம்"
+  ],
+  [
+   "work",
+   "வேலை"
+  ],
+  [
+   "relations",
+   "உறவு",
+   "உறவுகள்"
+  ],
+  [
+   "current",
+   "நடப்பு"
+  ],
+  [
+   "affairs",
+   "நிகழ்வுகள்"
+  ],
+  [
+   "social",
+   "சமூக"
+  ],
+  [
+   "daily",
+   "தினசரி"
+  ],
+  [
+   "reform",
+   "reformers",
+   "சீர்திருத்தம்"
+  ],
+  [
+   "hcf",
+   "gcd"
+  ],
+  [
+   "socialscience",
+   "sst"
+  ]
+ ],
+ "exams": {
+  "ncert": [
+   "ncert",
+   "என்சிஇஆர்டி"
+  ],
+  "samacheer": [
+   "samacheer",
+   "samacheerkalvi",
+   "சமச்சீர்"
+  ],
+  "upsc": [
+   "upsc",
+   "ias",
+   "ips",
+   "cse",
+   "யுபிஎஸ்சி"
+  ],
+  "tnpsc": [
+   "tnpsc",
+   "டிஎன்பிஎஸ்சி",
+   "tnpcs"
+  ],
+  "ssc": [
+   "ssc",
+   "cgl",
+   "chsl",
+   "எஸ்எஸ்சி"
+  ],
+  "rrb": [
+   "rrb",
+   "railway",
+   "railways",
+   "ntpc",
+   "ரயில்வே",
+   "ரெயில்வே"
+  ]
+ },
+ "examAliases": {
+  "ncert": "ncert cbse school textbook",
+  "samacheer": "samacheer tn school state board tamilnadu சமச்சீர்",
+  "upsc": "upsc ias ips civil services cse prelims யுபிஎஸ்சி",
+  "tnpsc": "tnpsc tn tamilnadu group டிஎன்பிஎஸ்சி",
+  "ssc": "ssc cgl chsl mts cpo எஸ்எஸ்சி",
+  "rrb": "rrb railway railways ntpc group d alp je ரயில்வே"
+ },
+ "examNames": {
+  "ncert": "NCERT",
+  "samacheer": "Samacheer",
+  "upsc": "UPSC",
+  "tnpsc": "TNPSC",
+  "ssc": "SSC",
+  "rrb": "Railway"
+ },
+ "subjects": {
+  "maths": "maths math mathematics கணிதம்",
+  "quant": "maths quant quantitative aptitude கணிதம்",
+  "csat-quant": "maths quant csat aptitude கணிதம்",
+  "csat-english": "english comprehension csat reading ஆங்கிலம்",
+  "science": "science அறிவியல்",
+  "biology": "biology bio உயிரியல்",
+  "physics": "physics இயற்பியல்",
+  "chemistry": "chemistry வேதியியல்",
+  "history": "history வரலாறு",
+  "geography": "geography geo புவியியல்",
+  "polity": "polity civics constitution politics அரசியலமைப்பு குடிமையியல்",
+  "economics": "economics economy eco பொருளியல் பொருளாதாரம்",
+  "economy": "economics economy eco பொருளியல் பொருளாதாரம்",
+  "tamil": "tamil தமிழ் தமிழ்ப்பாடம்",
+  "english": "english ஆங்கிலம்",
+  "reasoning": "reasoning logical reasoning அறிவுக்கூர்மை",
+  "general-awareness": "gk general knowledge awareness gs பொது அறிவு",
+  "general-aware": "gk general knowledge awareness gs பொது அறிவு",
+  "environment": "environment ecology சுற்றுச்சூழல்",
+  "computer": "computer computers it கணினி",
+  "social-science": "social science sst சமூக அறிவியல்"
+ },
+ "topics": {
+  "dpsp": "directive principles of state policy அரசு நெறிமுறைக் கோட்பாடுகள்",
+  "fundamental-rights": "fundamental rights அடிப்படை உரிமைகள்",
+  "preamble": "preamble முகவுரை",
+  "parliament": "parliament lok sabha rajya sabha நாடாளுமன்றம்",
+  "judiciary": "judiciary supreme court high court நீதித்துறை",
+  "federalism": "federalism union state centre relations கூட்டாட்சி",
+  "elections": "elections election commission தேர்தல்",
+  "president-pm": "president prime minister குடியரசுத் தலைவர் பிரதமர்",
+  "local-bodies": "panchayat local bodies urban rural உள்ளாட்சி",
+  "local-govt": "panchayat local government உள்ளாட்சி",
+  "state-govt": "state government governor chief minister மாநில அரசு",
+  "tn-polity": "tamil nadu polity தமிழ்நாடு அரசியல்",
+  "constitution-features": "constitution features அரசியலமைப்பு",
+  "constitutional-bodies": "constitutional bodies அரசியலமைப்பு அமைப்புகள்",
+  "constitution-making": "constituent assembly constitution making அரசியலமைப்பு",
+  "inflation": "inflation பணவீக்கம்",
+  "national-income": "national income gdp gnp தேசிய வருமானம்",
+  "budget-fiscal": "budget fiscal deficit பட்ஜெட்",
+  "budget-taxation": "budget tax taxation gst பட்ஜெட் வரி",
+  "money-banking": "money banking rbi வங்கி",
+  "banking-finance": "banking finance rbi வங்கி",
+  "poverty-inclusion": "poverty inclusion வறுமை",
+  "poverty-welfare": "poverty welfare வறுமை",
+  "planning": "planning niti aayog five year plans திட்டக்குழு",
+  "tn-economy": "tamil nadu economy தமிழ்நாடு பொருளாதாரம்",
+  "agriculture-eco": "agriculture farming வேளாண்மை",
+  "agriculture": "agriculture farming வேளாண்மை",
+  "industry-msme": "industry msme தொழில்",
+  "trade-balance": "trade balance of payments foreign trade வணிகம்",
+  "international-trade": "international trade wto வணிகம்",
+  "biodiversity": "biodiversity wildlife பல்லுயிர்",
+  "climate-change": "climate change global warming காலநிலை மாற்றம்",
+  "pollution": "pollution air water மாசுபாடு",
+  "protected-areas": "protected areas national parks sanctuaries tiger reserve",
+  "env-laws": "environment laws acts",
+  "ecology-basics": "ecology ecosystem food chain சூழலியல்",
+  "rivers-drainage": "rivers drainage ஆறுகள்",
+  "india-rivers": "rivers ஆறுகள்",
+  "india-soils": "soils மண்",
+  "india-climate": "climate monsoon காலநிலை",
+  "climate": "climate monsoon காலநிலை",
+  "population": "population census மக்கள்தொகை",
+  "natural-resources": "natural resources minerals வளங்கள்",
+  "india-resources": "resources minerals வளங்கள்",
+  "map-based": "map based locations வரைபடம்",
+  "physical-india": "physical india himalaya plateau plains இயற்கை புவியியல்",
+  "india-physical": "physical india himalaya plateau இயற்கை புவியியல்",
+  "physical-world": "physical world earth landforms",
+  "world-geography": "world geography continents உலக புவியியல்",
+  "world-geo": "world geography continents உலக புவியியல்",
+  "world-oceans": "oceans seas currents கடல்",
+  "tn-districts": "tamil nadu districts தமிழ்நாடு மாவட்டங்கள்",
+  "tn-geography": "tamil nadu geography தமிழ்நாடு புவியியல்",
+  "transport-infra": "transport infrastructure போக்குவரத்து",
+  "transport-trade": "transport trade போக்குவரத்து",
+  "earth-universe": "earth universe solar system பூமி",
+  "indus-valley": "indus valley harappan civilisation சிந்து சமவெளி",
+  "prehistoric": "prehistory stone age",
+  "ancient-kingdoms": "ancient kingdoms mahajanapadas",
+  "vedic-age": "vedic age vedas வேத காலம்",
+  "mauryan": "mauryan empire ashoka மௌரியர்",
+  "gupta-post-gupta": "gupta empire குப்தர்",
+  "jainism-buddhism": "jainism buddhism சமணம் பௌத்தம்",
+  "chola-pandya": "chola pandya tamil kingdoms சோழர் பாண்டியர்",
+  "vijayanagara": "vijayanagara empire விஜயநகரம்",
+  "medieval-india": "medieval india sultanate இடைக்கால இந்தியா",
+  "mughal": "mughal empire முகலாயர்",
+  "maratha": "maratha shivaji மராத்தியர்",
+  "british-conquest": "british conquest east india company ஆங்கிலேயர்",
+  "british-rule": "british rule company crown ஆங்கிலேயர் ஆட்சி",
+  "1857-revolt": "1857 revolt sepoy mutiny great rebellion 1857 புரட்சி",
+  "social-reform": "social reform reformers சமூக சீர்திருத்தம்",
+  "gandhi-era": "gandhi era non cooperation civil disobedience காந்தி",
+  "national-movement": "national movement freedom struggle சுதந்திரப் போராட்டம்",
+  "freedom-struggle": "freedom struggle independence சுதந்திரப் போராட்டம்",
+  "post-1947": "post independence after 1947 சுதந்திரத்திற்குப் பின்",
+  "post-independence": "post independence after 1947 சுதந்திரத்திற்குப் பின்",
+  "tamil-history": "tamil history tamil nadu history தமிழக வரலாறு",
+  "art-culture": "art culture dance music painting கலை பண்பாடு",
+  "world-history": "world history உலக வரலாறு",
+  "biotech": "biotechnology biotech உயிரிதொழில்நுட்பம்",
+  "defence-tech": "defence technology drdo missiles",
+  "disease-health": "diseases health நோய் ஆரோக்கியம்",
+  "energy": "energy renewable ஆற்றல்",
+  "space-tech": "space technology isro விண்வெளி",
+  "science-tech": "science technology அறிவியல் தொழில்நுட்பம்",
+  "biology-cells": "cell biology cells செல்",
+  "biology-human": "human body anatomy மனித உடல்",
+  "biology-plants": "plants botany photosynthesis தாவரவியல்",
+  "chemistry-acids": "acids bases salts அமிலம்",
+  "chemistry-matter": "matter atoms molecules பருப்பொருள்",
+  "chemistry-reactions": "chemical reactions வேதி வினைகள்",
+  "physics-electricity": "electricity current circuits மின்சாரம்",
+  "physics-motion": "motion force laws newton இயக்கம்",
+  "physics-optics": "optics light lenses mirrors ஒளியியல்",
+  "computer-basics": "computer basics கணினி",
+  "number-system": "number system எண்கள்",
+  "percentage": "percentage percent சதவீதம்",
+  "profit-loss": "profit loss இலாபம் நட்டம்",
+  "ratio-proportion": "ratio proportion விகிதம்",
+  "simple-interest": "simple interest compound interest வட்டி",
+  "si-ci": "simple interest compound interest வட்டி",
+  "time-work": "time and work நேரம் வேலை",
+  "speed-distance": "speed distance time வேகம் தூரம்",
+  "time-distance": "time distance speed வேகம் தூரம்",
+  "hcf-lcm": "hcf lcm gcd மீ.பொ.வ மீ.சி.ம",
+  "data-interpretation": "data interpretation di charts graphs",
+  "data-sufficiency": "data sufficiency",
+  "algebra": "algebra இயற்கணிதம்",
+  "geometry": "geometry வடிவியல்",
+  "trigonometry": "trigonometry trig முக்கோணவியல்",
+  "statistics": "statistics mean median mode புள்ளியியல்",
+  "series": "series number series தொடர்",
+  "simplification": "simplification bodmas சுருக்குதல்",
+  "arithmetic": "arithmetic",
+  "logical-reasoning": "logical reasoning",
+  "analogy": "analogy ஒப்புமை",
+  "blood-relations": "blood relations family tree இரத்த உறவுகள்",
+  "coding-decoding": "coding decoding",
+  "direction-sense": "direction sense திசை",
+  "matrix-puzzle": "matrix puzzle seating",
+  "non-verbal": "non verbal figures",
+  "syllogism": "syllogism",
+  "venn-diagram": "venn diagram",
+  "ezhuthu-ilakkanam": "ezhuthu ilakkanam letters grammar எழுத்து இலக்கணம்",
+  "sol-ilakkanam": "sol ilakkanam words grammar சொல் இலக்கணம்",
+  "porul-ilakkanam": "porul ilakkanam meaning grammar பொருள் இலக்கணம்",
+  "tolkappiyam": "tolkappiyam tholkappiyam தொல்காப்பியம்",
+  "sangam": "sangam literature எட்டுத்தொகை பத்துப்பாட்டு சங்க இலக்கியம்",
+  "post-sangam": "post sangam literature சங்கம் மருவிய இலக்கியம்",
+  "epic-literature": "epics silappathikaram manimekalai சிலப்பதிகாரம் மணிமேகலை காப்பியம்",
+  "bhakti-literature": "bhakti literature nayanmars alvars பக்தி இலக்கியம்",
+  "modern-tamil": "modern tamil literature நவீன தமிழ் இலக்கியம்",
+  "thirukkural": "thirukkural tirukkural kural valluvar திருக்குறள் குறள்",
+  "grammar": "grammar இலக்கணம்",
+  "vocabulary": "vocabulary vocab synonyms antonyms",
+  "comprehension": "comprehension passage reading",
+  "current-affairs": "current affairs news நடப்பு நிகழ்வுகள்",
+  "current-gk": "current gk general knowledge நடப்பு நிகழ்வுகள்",
+  "sports-awards": "sports awards விளையாட்டு விருதுகள்",
+  "banking": "banking bank வங்கி",
+  "economy": "economy economics பொருளாதாரம்",
+  "polity": "polity constitution அரசியலமைப்பு",
+  "constitution": "constitution அரசியலமைப்பு",
+  "environment": "environment ecology சுற்றுச்சூழல்",
+  "ancient": "ancient history பண்டைய வரலாறு",
+  "medieval": "medieval history இடைக்கால வரலாறு",
+  "modern": "modern history நவீன வரலாறு",
+  "world": "world history உலக வரலாறு",
+  "india-geo": "india geography இந்திய புவியியல்",
+  "governance": "governance egovernance ஆட்சி",
+  "executive": "executive president governor நிர்வாகத்துறை",
+  "int-relations": "international relations foreign policy",
+  "industry": "industry industrial policy தொழில்"
+ },
+ "titleWords": {
+  "tn": "TN",
+  "pm": "PM",
+  "hcf": "HCF",
+  "lcm": "LCM",
+  "msme": "MSME",
+  "govt": "Government",
+  "eco": "Economy",
+  "geo": "Geography",
+  "int": "International",
+  "env": "Environmental",
+  "infra": "Infrastructure",
+  "gk": "GK",
+  "si": "SI",
+  "ci": "CI",
+  "dpsp": "DPSP",
+  "csat": "CSAT",
+  "tamil": "Tamil"
+ },
+ "pages": [
+  {
+   "title": "Quiz Hub",
+   "url": "/quiz/",
+   "sub": "All exams, subjects and topics",
+   "a": "quiz hub home practice start browse all தேர்வு"
+  },
+  {
+   "title": "Previous Year Question Papers",
+   "url": "/pyq/",
+   "sub": "TNPSC and UPSC papers with answers",
+   "a": "pyq pyqs previous year question papers past papers பழைய வினாத்தாள்"
+  },
+  {
+   "title": "Thirukkural",
+   "url": "/thirukkural/",
+   "sub": "All 1330 kurals · 133 adhikarams",
+   "a": "thirukkural tirukkural kural valluvar திருக்குறள் குறள் 1330 kurals அதிகாரம்"
+  },
+  {
+   "title": "Current Affairs",
+   "url": "/current-affairs/",
+   "sub": "Daily cards for UPSC, TNPSC and SSC",
+   "a": "current affairs daily news gk நடப்பு நிகழ்வுகள் today"
+  },
+  {
+   "title": "Daily Dose",
+   "url": "/daily-dose/",
+   "sub": "A 100-day path, one small win a day",
+   "a": "daily dose 100 day plan streak habit"
+  },
+  {
+   "title": "Know Your India",
+   "url": "/know-your-india/",
+   "sub": "Facts, constitution, states and rivers",
+   "a": "know your india facts states constitution civic இந்தியா"
+  },
+  {
+   "title": "Study Lab",
+   "url": "/study-lab/",
+   "sub": "Turn a PDF or notes into a study session",
+   "a": "study lab pdf notes upload ai"
+  }
+ ],
+ "extraSubjects": [
+  {
+   "exam": "ssc",
+   "slug": "general-awareness",
+   "title": "SSC General Awareness",
+   "url": "/ssc/general-awareness/",
+   "sub": "SSC CGL GK practice"
+  }
+ ],
+ "popular": [
+  {
+   "label": "UPSC",
+   "q": "upsc"
+  },
+  {
+   "label": "TNPSC",
+   "q": "tnpsc"
+  },
+  {
+   "label": "Class 10 Maths",
+   "q": "class 10 maths"
+  },
+  {
+   "label": "Thirukkural",
+   "q": "thirukkural"
+  },
+  {
+   "label": "PYQs",
+   "q": "pyq"
+  },
+  {
+   "label": "திருக்குறள்",
+   "q": "திருக்குறள்"
+  }
+ ],
+ "phrases": [
+  [
+   "general knowledge",
+   "gk"
+  ],
+  [
+   "general awareness",
+   "gk"
+  ],
+  [
+   "பொது அறிவு",
+   "gk"
+  ],
+  [
+   "tamil nadu",
+   "tn"
+  ],
+  [
+   "தமிழ் நாடு",
+   "tn"
+  ],
+  [
+   "previous year",
+   "pyq"
+  ],
+  [
+   "question paper",
+   "pyq"
+  ],
+  [
+   "past paper",
+   "pyq"
+  ],
+  [
+   "பழைய வினாத்தாள்",
+   "pyq"
+  ],
+  [
+   "social science",
+   "socialscience"
+  ],
+  [
+   "சமூக அறிவியல்",
+   "socialscience"
+  ],
+  [
+   "computer science",
+   "computer"
+  ]
+ ]
+}
