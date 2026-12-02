@@ -85,3 +85,11 @@ link, meta, canonical, JSON-LD block or text string.
 links `assets/mg-polish.css?v=<hash>` (flowing brand stripe `.mg-flow` modelled on the app's Daily Dose card, mobile spacing
 rhythm, Tamil font fallback), the Noto Sans Tamil font on Tamil question pages, and the homepage PYQ card (`pyq-entry` markers).
 Check with `python3 scripts/audit/verify_page_parity.py <baseRef>` (no page may lose text, links, questions, meta or JSON-LD).
+
+## PYQ design v3 and the liquid glow (Dec 2026)
+- The top-of-card animation is the Daily Dose card from the MindGains app, ported verbatim: `assets/mg-liquid.js` holds the
+  `LIQUID_CANVAS_HTML` wave maths, colours, speed and CSS (`.mg-liquid` in `assets/mg-polish.css`: 75px band, blur(10px) saturate(190%),
+  opacity .9, white fade). Markup: `<div class="mg-liquid" aria-hidden="true"><canvas></canvas></div>` inside a `position:relative;overflow:hidden` card.
+  Do not re-tune its colours or motion; if the app changes, copy the app's new `LIQUID_CANVAS_HTML` instead.
+- PYQ pages are deliberately calm: small hero card, hairline lists, 56px (mobile) / 96px (desktop) section spacing, no stat tiles.
+  Long lists get a "Show all N" fold added by JS; every link stays in the HTML. Rebuild: `node scripts/build-pyq.cjs && node scripts/hide-app-links.cjs && node scripts/apply-polish.cjs`.

@@ -1,7 +1,7 @@
 // Dec 2026 polish pass (idempotent; run after any page generator, next to hide-app-links.cjs):
 //  1. adds an official "PYQs" link (/pyq/) to the site header nav: header.hh .hnav (next to Quiz Hub), header.site-nav <nav>
 //     and header.nav nav.navlinks / nav.links. assets/nav-mobile.js copies these links into the phone menu.
-//  2. links assets/mg-polish.css (flowing stripe, mobile rhythm, Tamil fallback) on header.hh pages and the quiz hub;
+//  2. links assets/mg-polish.css (liquid glow card top (assets/mg-liquid.js), mobile rhythm, Tamil fallback) on header.hh pages and the quiz hub;
 //     the ?v= is the file's hash, so re-running after a CSS change refreshes every link.
 //  3. pages with Tamil question text get the Noto Sans Tamil font (unicode-range: fetched only for Tamil glyphs) + body.mg-ta.
 //  4. homepage: the previous-year-papers card (between <!-- pyq-entry:start/end -->) after the exam picker.
@@ -10,6 +10,7 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
 const SKIP = new Set(['node_modules', '.git', '.claude', '.wrangler', 'scripts', 'worker', 'art', 'docs']);
 const V = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-polish.css'))).digest('hex').slice(0, 8);
+const LV = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-liquid.js'))).digest('hex').slice(0, 8);
 const CSS_LINK = `<link rel="stylesheet" href="/assets/mg-polish.css?v=${V}">`;
 const TA_FONT = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@500;600;700&display=swap">';
 const TA = /[\u0B80-\u0BFF]/;
@@ -38,7 +39,7 @@ function homeCard() {
   const link = (href, icon, b, s) => `<a href="${href}">${ic(icon)}<span class="pe-t"><b>${b}</b><small>${s}</small></span>${go}</a>`;
   return `<!-- pyq-entry:start -->
   <section class="wrap sec" id="pyq">
-    <div class="pyq-entry"><span class="mg-flow-glow" aria-hidden="true"></span><span class="mg-flow" aria-hidden="true"></span>
+    <div class="pyq-entry"><div class="mg-liquid" aria-hidden="true"><canvas></canvas></div>
       <div class="pe-copy"><span class="pe-k">Previous year papers</span><h2>Real UPSC and TNPSC papers, with answers</h2><p>Practise past papers question by question. Tap an option and see the answer and its source straight away.</p>
         <ul class="pe-stats"><li><b>${Q.length.toLocaleString('en-IN')}</b>questions</li><li><b>${yrs(Q)}</b>papers</li><li><b>Free</b>no sign-up</li></ul></div>
       <div class="pe-links">
@@ -48,7 +49,7 @@ function homeCard() {
       </div>
     </div>
   </section>
-  <script>(function(){var f=document.querySelectorAll('.mg-flow,.mg-flow-glow');if(!f.length||!('IntersectionObserver' in window))return;var o=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mg-paused',!e.isIntersecting)})});f.forEach(function(n){o.observe(n)})})();</script>
+  <script defer src="/assets/mg-liquid.js?v=${LV}"></script>
   <!-- pyq-entry:end -->`;
 }
 function patch(file) {

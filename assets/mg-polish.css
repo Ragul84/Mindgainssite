@@ -1,63 +1,37 @@
 /* MindGains polish (Dec 2026): flowing brand stripe, mobile spacing rhythm, PYQ entry card.
    Linked by scripts/apply-polish.cjs on pages with the shared header + the quiz hub. Layout/visual only. */
 
-/* ---- Fluid glow (Gemini-style response gradient). One continuous liquid colour wash: two very wide, seamlessly repeating
-   multi-stop LINEAR gradients (no radial shapes, so no blobs or circles can ever appear) slide past each other at different
-   speeds and directions and are blurred together. Colours come from the site tokens: teal #00d4c7 (--mg-teal), cyan, mint #7be3b0
-   (--accent), a soft blue, and only a touch of lavender and pink. The line sits on the card's top edge, the halo bleeds ~84px
-   into the card and fades to white. transform-only animation (GPU); static filter blur; static gradient under reduced motion;
-   paused offscreen (mgFlowObserve in the page script). ---- */
-.mg-flow,.mg-flow-glow{position:absolute;left:0;right:0;top:0;pointer-events:none;overflow:hidden;contain:strict;isolation:isolate}
-.mg-flow{height:7px;z-index:2;filter:blur(.5px)}
-.mg-flow-glow{height:88px;z-index:0;filter:blur(20px) saturate(1.15);
-  -webkit-mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,.7) 38%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,.7) 38%,transparent 100%);
-  animation:mgBreathe 11s ease-in-out infinite alternate}
-.mg-flow::before,.mg-flow::after,.mg-flow-glow::before,.mg-flow-glow::after{content:"";position:absolute;top:-30%;bottom:-30%;left:0;
-  will-change:transform;transform:translate3d(0,0,0);animation-iteration-count:infinite;animation-timing-function:linear}
-/* layer A: one period = 100% of the container, 3 periods wide */
-.mg-flow::before,.mg-flow-glow::before{width:300%;
-  background:linear-gradient(100deg,#00d4c7 0%,#22d3ee 14%,#7be3b0 27%,#38bdf8 40%,#7aa7f7 52%,#b9a6f5 61%,#f4b3d6 69%,#7be3b0 81%,#00d4c7 100%) 0 0/33.3334% 100% repeat-x;
-  animation-name:mgWashA;animation-duration:16s}
-/* layer B: slower, opposite direction, softer, different period (50%) so the two never line up */
-.mg-flow::after,.mg-flow-glow::after{width:400%;opacity:.55;
-  background:linear-gradient(80deg,#7be3b0 0%,#00d4c7 22%,#38bdf8 44%,#a5c8fb 60%,#d8c9fb 72%,#00d4c7 90%,#7be3b0 100%) 0 0/25% 100% repeat-x;
-  animation-name:mgWashB;animation-duration:23s}
-.mg-flow-glow::after{animation-delay:-9s}.mg-flow::after{animation-delay:-9s}.mg-flow-glow::before{animation-delay:-4s}
-@keyframes mgWashA{from{transform:translate3d(0,0,0)}to{transform:translate3d(-33.3334%,0,0)}}
-@keyframes mgWashB{from{transform:translate3d(-25%,0,0)}to{transform:translate3d(0,0,0)}}
-@keyframes mgBreathe{0%{opacity:.38}100%{opacity:.62}}
-.mg-paused,.mg-paused::before,.mg-paused::after{animation-play-state:paused!important}
-@keyframes mgFlowY{0%{background-position:0 0}100%{background-position:0 100%}}
+/* ---- Liquid glow: the Daily Dose card animation from the MindGains app, ported verbatim (assets/mg-liquid.js draws it on a canvas).
+   A 75px band at the top of a card: two flowing teal / emerald / sky / indigo waves, blur(10px) saturate(190%) at .9 opacity,
+   faded to white. The same markup works on any card with position:relative + overflow:hidden. ---- */
+.mg-liquid{position:absolute;top:0;left:0;right:0;height:75px;overflow:hidden;pointer-events:none;border-radius:inherit;z-index:0;contain:layout paint}
+.mg-liquid canvas{display:block;width:100%;height:100%;filter:blur(10px) saturate(190%);opacity:.9}
+.mg-liquid:not(.on){background:linear-gradient(90deg,rgba(15,118,110,.7),rgba(123,227,176,.7),rgba(56,189,248,.65),rgba(99,102,241,.6));filter:blur(10px) saturate(190%);opacity:.9}
+.mg-liquid::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(255,255,255,.4),#fff)}
 
-/* explanation accent: a slim fluid bar on the left of a single visible explanation (player feedback, an answered PYQ) */
+/* explanation accent: a slim teal bar on the left of a single visible explanation (player feedback, an answered PYQ) */
 html body :is(.quiz-feedback, .py .pq.d) .mg-x{border-left-color:transparent!important}
-html body :is(.quiz-feedback, .py .pq.d) .mg-x::before{content:"";position:absolute;left:-3px;top:0;bottom:0;width:4px;border-radius:4px;
-  background:linear-gradient(180deg,#00d4c7,#22d3ee,#7be3b0,#38bdf8,#7aa7f7,#00d4c7) 0 0/100% 300%;box-shadow:0 0 10px rgba(0,212,199,.35);
-  animation:mgFlowY 9s ease-in-out infinite alternate}
+html body :is(.quiz-feedback, .py .pq.d) .mg-x::before{content:"";position:absolute;left:-3px;top:0;bottom:0;width:3px;border-radius:3px;background:linear-gradient(180deg,#0f766e,#00d4c7,#7be3b0)}
 
-@media (prefers-reduced-motion:reduce){
-  .mg-flow::before,.mg-flow::after,.mg-flow-glow::before,.mg-flow-glow::after,html body :is(.quiz-feedback,.py .pq.d) .mg-x::before{animation:none!important}
-  .mg-flow-glow{animation:none!important;opacity:.5}.mg-flow::before,.mg-flow-glow::before{transform:translate3d(-8%,0,0)}.mg-flow::after,.mg-flow-glow::after{transform:translate3d(-12%,0,0)}
-}
-
-/* ---- PYQ entry on the homepage ---- */
-.pyq-entry{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:32px;border-radius:24px;border:1.5px solid var(--line,#e3eaf0);background:#fff;box-shadow:0 5px 0 var(--line,#e3eaf0)}
-.pyq-entry .pe-k{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:#e6fbf9;color:#0a6f68;font:800 12px/1 Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase}
-.pyq-entry h2{margin:14px 0 0;font-size:clamp(24px,3.2vw,32px);line-height:1.15}
-.pyq-entry .pe-copy p{margin:10px 0 0;color:var(--ink-3,#4a5b70);font-size:15.5px;line-height:1.6}
-.pyq-entry .pe-stats{display:flex;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-.pyq-entry .pe-stats li{flex:1;padding:10px 12px;border-radius:14px;background:#f4f8fa;font:600 12.5px/1.3 Inter,sans-serif;color:#4a5b70}
-.pyq-entry .pe-stats b{display:block;font:800 20px/1.15 "Inter Tight",Inter,sans-serif;color:#0d1b2a}
-.pyq-entry .pe-links{display:grid;gap:10px}
-.pyq-entry .pe-links a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;border:2px solid var(--line,#e3eaf0);background:#fff;color:#0d1b2a;text-decoration:none;box-shadow:0 4px 0 var(--line,#e3eaf0);transition:transform .12s,border-color .12s}
-.pyq-entry .pe-links a:hover{border-color:#00d4c7;transform:translateY(-1px)}
-.pyq-entry .pe-links a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
-.pyq-entry .pe-ic{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:13px;background:#e6fbf9;color:#0a6f68}
-.pyq-entry .pe-links a:nth-child(2) .pe-ic{background:#eef4ff;color:#1d4ed8}.pyq-entry .pe-links a:nth-child(3) .pe-ic{background:#f4efff;color:#6d28d9}
-.pyq-entry .pe-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.pyq-entry .pe-t{flex:1;min-width:0}.pyq-entry .pe-t b{display:block;font:800 16px/1.3 Inter,sans-serif}.pyq-entry .pe-t small{display:block;margin-top:2px;color:#4a5b70;font:500 13px/1.4 Inter,sans-serif}
-.pyq-entry .pe-go{width:18px;height:18px;color:#9aabbb;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:860px){.pyq-entry{grid-template-columns:1fr;gap:20px;padding:26px 20px 22px}}
+/* ---- PYQ entry on the homepage: one calm card, the liquid band on top ---- */
+.pyq-entry{position:relative;overflow:hidden;border-radius:18px;border:1px solid #e6edf1;background:#fff;padding:64px 24px 28px;display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.pyq-entry>*{position:relative;z-index:1}.pyq-entry>.mg-liquid{position:absolute;z-index:0}
+.pyq-entry .pe-k{display:block;color:#0a6f68;font:700 12px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.pyq-entry h2{margin:12px 0 0;font:600 clamp(24px,3vw,30px)/1.2 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;color:#0d1b2a}
+.pyq-entry .pe-copy p{margin:12px 0 0;max-width:46ch;color:#5b6b7c;font-size:16px;line-height:1.65}
+.pyq-entry .pe-stats{display:flex;flex-wrap:wrap;gap:4px 18px;margin:18px 0 0;padding:0;list-style:none}
+.pyq-entry .pe-stats li{color:#5b6b7c;font:500 14px/1.5 Inter,sans-serif}
+.pyq-entry .pe-stats b{display:inline;margin-right:5px;font-weight:700;color:#0d1b2a}
+.pyq-entry .pe-links{display:grid;gap:0;align-content:center}
+.pyq-entry .pe-links a{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid #eef2f5;color:#0d1b2a;text-decoration:none}
+.pyq-entry .pe-links a:first-child{border-top:1px solid #eef2f5}
+.pyq-entry .pe-links a:hover .pe-go{color:#00a99e;transform:translateX(3px)}
+.pyq-entry .pe-links a:focus-visible{outline:3px solid #2563eb;outline-offset:2px;border-radius:8px}
+.pyq-entry .pe-ic{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:10px;background:#e8f8f6;color:#0a6f68}
+.pyq-entry .pe-ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pyq-entry .pe-t{flex:1;min-width:0}.pyq-entry .pe-t b{display:block;font:600 16px/1.35 Inter,sans-serif}.pyq-entry .pe-t small{display:block;margin-top:3px;color:#6b7b8c;font:400 13.5px/1.5 Inter,sans-serif}
+.pyq-entry .pe-go{width:18px;height:18px;flex:none;color:#9aabbb;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s,color .15s}
+@media(min-width:900px){.pyq-entry{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;padding:76px 48px 44px;align-items:center}}
 
 /* Tamil: proper fallback + line height wherever Tamil text appears in question cards */
 :is(.mg-seo-question,.pq,.quiz-feedback,.quiz-player) :lang(ta),.mg-seo-question[lang="ta"]{font-family:"Noto Sans Tamil","Nirmala UI",Latha,"Tamil Sangam MN",Inter,system-ui,sans-serif}
@@ -83,8 +57,6 @@ html body :is(.quiz-feedback, .py .pq.d) .mg-x::before{content:"";position:absol
   .hub-v2 .feats,.hub-v2 .bento,.hub-v2 .bento3{gap:14px}
   .hub-v2 .band{padding:22px 18px;gap:16px}
   .home .home-art{max-width:170px}
-  .pyq-entry .pe-stats li{padding:9px 10px}.pyq-entry .pe-stats b{font-size:18px}
-  .pyq-entry .pe-links a{padding:12px 14px}
 
   /* class / topic pages (inner-v2) */
   .inner-v2 main :is(a,p,li,h1,h2,h3){overflow-wrap:anywhere}
