@@ -64,8 +64,16 @@ body.inner-v2{background:#fbfcfd!important;color:#0d1b2a!important;font-family:I
 /* worked questions preview */
 .inner-v2 .mg-seo-study{margin:28px 0 0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important}
 .inner-v2 .mg-seo-kicker{font:600 12px/1.2 Inter,sans-serif!important;letter-spacing:.06em!important;text-transform:uppercase!important;color:#0b7a72!important;margin:0 0 6px!important}
-.inner-v2 .mg-seo-study>h2{font-size:clamp(22px,3vw,28px)!important;margin:0!important}
+.inner-v2 .mg-seo-study>h2{margin:0 0 6px!important;font:600 clamp(22px,5vw,28px)/1.25 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.018em!important}
 .inner-v2 .mg-seo-study>p{color:#55667a!important;font-size:15px!important;margin:6px 0 0!important}
+.inner-v2 .mg-seo-study>p.mg-seo-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:0;margin:0 0 18px!important;color:#5b6b7c!important;font:400 15px/1.6 Inter,sans-serif!important;max-width:none}
+.inner-v2 .mg-seo-study>p.mg-seo-meta b{font-weight:600;color:#0d1b2a}
+.inner-v2 .mg-seo-study>p.mg-seo-meta i{font-style:normal;margin:0 12px;color:#9aa8b5}
+@media(max-width:700px){
+  body.inner-v2 .mg-seo-study>h2{font-size:22px!important;margin:0 0 6px!important}
+  body.inner-v2 .mg-seo-study>p.mg-seo-meta{font-size:14.5px!important;margin:0 0 16px!important}
+  body.inner-v2 .mg-seo-study>p.mg-seo-meta i{margin:0 10px}
+}
 .inner-v2 .mg-seo-questions{display:grid!important;gap:10px!important;margin-top:16px!important}
 .inner-v2 .mg-seo-question{padding:18px!important;border-radius:16px!important;background:#fff!important;border:1px solid rgba(13,27,42,.08)!important;box-shadow:none!important;margin:0!important}
 .inner-v2 .mg-seo-question h3{font-size:16px!important;line-height:1.4!important;font-weight:650!important;margin:0 0 10px!important}

@@ -12,8 +12,10 @@
 //  7. quiz search (assets/mg-search.js + .css + the hashed assets/mg-search-index.<hash>.json from scripts/build-search-index.cjs): /quiz/ gets the combobox form,
 //     "Try" chips, the #mgs-page results section and WebSite/SearchAction JSON-LD; the homepage WebSite node gets the same SearchAction;
 //     every page with #quiz-search links the css + script (the old inline search in quiz-search.js is gone). Re-links when any of the three files changes.
-// Markup only gains links/wrappers; scripts/audit/verify_page_parity.py proves nothing was lost.
+//   8. .mg-seo-study header: 'Class10' -> 'Class 10' in the H2, and the long intro paragraph is replaced by short stat chips (.mg-seo-meta). Idempotent; same markup as build-static-seo-content.cjs (scripts/lib/study-header.cjs). The dropped sentence is an intentional layout change; verify_page_parity allows it.
+// Markup only gains links/wrappers (plus the intentional study-header rewrite); scripts/audit/verify_page_parity.py proves nothing else was lost.
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
+const studyHeader = require('./lib/study-header.cjs');
 const ROOT = path.join(__dirname, '..');
 const SKIP = new Set(['node_modules', '.git', '.claude', '.wrangler', 'scripts', 'worker', 'art', 'docs']);
 const V = crypto.createHash('sha1').update(fs.readFileSync(path.join(ROOT, 'assets/mg-polish.css'))).digest('hex').slice(0, 8);
@@ -32,7 +34,7 @@ const SEARCH_LD = '{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTe
 const TRY = [['photosynthesis', 'photosynthesis'], ['class 10 maths', 'Class 10 maths'], ['tnpsc group 4', 'TNPSC Group 4'], ['dpsp', 'DPSP'], ['திருக்குறள்', 'திருக்குறள்']];
 const HUB_FORM = `<!--mgs-form--><form class="search mgs" action="/quiz/" method="get" role="search"><span aria-hidden="true">⌕</span><input id="quiz-search" type="search" name="q" aria-label="Search exams, subjects and topics" placeholder="Search topic, class or exam" autocomplete="off" enterkeyhint="search"><button type="submit">Search</button><div id="quiz-search-results" class="mgs-pop" hidden></div></form><div class="mgs-try"><span>Try</span>${TRY.map(([q, l]) => `<a class="mgs-chip" href="/quiz/?q=${encodeURIComponent(q)}" data-q="${q}">${l}</a>`).join('')}</div><!--/mgs-form-->`;
 const HUB_LD = `<!--mgs-ld--><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://mindgains.ai/#website","url":"https://mindgains.ai/","name":"MindGains","potentialAction":${SEARCH_LD}}</script><!--/mgs-ld-->`;
-const stats = { files: 0, search: 0, nav: 0, css: 0, tamil: 0, home: 0 };
+const stats = { files: 0, search: 0, nav: 0, css: 0, tamil: 0, home: 0, study: 0 };
 
 function navHh(h) {
   return h.replace(/<div class="hnav">[\s\S]*?<\/div>/, (nav) => {
@@ -159,6 +161,7 @@ function patch(file) {
     }
     stats.home++;
   }
+  { const b4 = s; s = studyHeader.polish(s); if (s !== b4) stats.study++; }
   if (s !== src) { fs.writeFileSync(file, s); stats.files++; }
 }
 (function walk(d) {
@@ -167,4 +170,4 @@ function patch(file) {
     if (e.name.endsWith('.html')) patch(path.join(d, e.name));
   }
 })(ROOT);
-console.log(`apply-polish: v=${V}; ${stats.files} files changed; nav ${stats.nav}, css ${stats.css}, tamil ${stats.tamil}, home ${stats.home}, search ${stats.search}`);
+console.log(`apply-polish: v=${V}; ${stats.files} files changed; nav ${stats.nav}, css ${stats.css}, tamil ${stats.tamil}, home ${stats.home}, search ${stats.search}, study ${stats.study}`);

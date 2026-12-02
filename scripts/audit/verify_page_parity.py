@@ -2,7 +2,7 @@
 """Parity for every HTML page changed since a base ref (layout/markup passes such as scripts/apply-polish.cjs).
 Usage: python3 scripts/audit/verify_page_parity.py <baseRef> [--live https://mindgains.ai] [--only path,...]
 Per page: title, every meta, canonical, JSON-LD blocks (exact), question cards (.mg-seo-question / .pq) count and text,
-every h1-h4, internal link targets (may be added, never lost) and every visible text string of the old page."""
+every h1-h4, internal link targets (may be added, never lost) and every visible text string of the old page. Two intentional exceptions (Dec 2026 study-header redesign): a 'ClassN' heading may become 'Class N', and the long .mg-seo-study intro paragraph may be replaced by short stat chips."""
 import sys, re, json, subprocess, os, urllib.request, importlib.util
 spec = importlib.util.spec_from_file_location('pp', os.path.join(os.path.dirname(__file__), 'verify_pyq_parity.py'))
 src = open(spec.origin).read().replace('\nmain()\n', '\n')
@@ -48,9 +48,15 @@ for f in files:
     qb, qa = qtext(old), qtext(new); nq += len(qb)
     chk(len(qb) == len(qa), f'question cards {len(qb)} -> {len(qa)}')
     chk(all(x in y for x, y in zip(qb, qa)), 'question card text')
-    lh = [h for h in b.heads if h not in a.heads]; chk(not lh, f'headings lost {lh[:2]}')
+    def class_space(x): return re.sub(r'\bClass(\d+)\b', r'Class \1', x)
+    # "Class10" -> "Class 10" in the .mg-seo-study H2 is a typo fix, not a dropped heading
+    ah = {class_space(h) for h in a.heads}
+    lh = [h for h in b.heads if class_space(h) not in ah]; chk(not lh, f'headings lost {lh[:2]}')
     ll = b.links - a.links; chk(not ll, f'links lost {sorted(ll)[:4]}')
-    at = ' '.join(a.texts); lost = [t for t in b.texts if t not in at and t != '?']; chk(not lost, f'text lost {lost[:2]}')  # a lone '?' was the broken ' \u00b7 ' separator between guide links; apply-polish.cjs now writes it correctly
+    # The long .mg-seo-study intro ("Use these N worked … full practice set contains M questions.")
+    # was intentionally replaced by short stat chips in apply-polish / build-static-seo-content (Dec 2026).
+    INTRO = re.compile(r'^Use these \d+ worked .+ questions to revise the .+ syllabus\. Each answer includes an explanation; the full practice set contains [\d,]+ questions\.$')
+    at = class_space(' '.join(a.texts)); lost = [t for t in b.texts if class_space(t) not in at and t != '?' and not INTRO.match(t)]; chk(not lost, f'text lost {lost[:2]}')  # a lone '?' was the broken ' \u00b7 ' separator between guide links; apply-polish.cjs now writes it correctly
 print(f'pages checked: {checked}; question cards {nq}')
 if fails: print('FAIL'); print('\n'.join(fails[:50])); sys.exit(1)
 print('PASS: no page lost a question, heading, link, meta, canonical, JSON-LD block or text string')
