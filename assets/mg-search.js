@@ -61,7 +61,20 @@
     return best;
   }
 
+  // URL slug of an NCERT chapter title (same rule as the chapter table): "India's Cultural Roots" -> "indias-cultural-roots"
+  function slugify(t) { return String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  // chapter pages are stored compactly in index.c; rebuild them as normal 'q' rows (once)
+  function expandChapters(index) {
+    var c = index.c; if (!c || index.cx) return index; index.cx = 1;
+    c.r.forEach(function (r) {
+      var sub = c.s[r[0]], cls = r[1], slug = r[4] || slugify(r[3]);
+      index.e.push(['q', r[3] + ' Class ' + cls, '/ncert/' + sub + '/class' + cls + '/' + slug + '/', 'NCERT ' + c.l[r[0]] + ' Chapter ' + r[2],
+        'class ' + cls + ' ' + cls + 'th ncert chapter ' + slug.replace(/-/g, ' ') + (r[6] ? ' ' + r[6] : ''), r[7], 'ncert', cls, null, null, r[5]]);
+    });
+    return index;
+  }
   function create(index) {
+    expandChapters(index);
     var stop = {}; (index.s || []).forEach(function (w) { stop[w] = 1; });
     var examOf = {}; Object.keys(index.x || {}).forEach(function (id) { index.x[id].forEach(function (w) { examOf[norm(w)] = id; }); });
     var syn = {};
@@ -214,7 +227,7 @@
     return { search: search, suggest: suggest, parse: parse, size: entries.length };
   }
 
-  var api = { create: create, norm: norm, dist: dist };
+  var api = { create: create, expand: expandChapters, slugify: slugify, norm: norm, dist: dist };
   if (typeof document === 'undefined') return api;
 
   // ───────────────────────────── UI ─────────────────────────────

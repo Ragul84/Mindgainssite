@@ -7,6 +7,7 @@
  *   node scripts/build-search-index.cjs --check    fail when assets/mg-search-index.*.json is stale (CI)
  * Exported: build() -> { json, hash, index }.   Record = [kind, title, url, sub, aliases, keywords, exam, class, group, year, n]
  *   kind: e exam, s subject, q quiz (topic), p previous-year paper, t thirukkural adhikaram, h page.  n = questions (t: adhikaram number). */
+const MGS = require('../assets/mg-search.js');
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
 const A = JSON.parse(fs.readFileSync(path.join(__dirname, 'data/search-aliases.json'), 'utf8'));
@@ -79,28 +80,28 @@ function build() {
     entries.push(['q', title, d.t.url, sub, uniq(`${A.topics[tp] || ''}${cm ? ` class ${cm[1]} ${cm[1]}th std` : ''}`), kw, ex, cm ? +cm[1] : null, null, null, d.n]);
   }
   // ── NCERT chapter practice pages (assets/quiz-data/ncertv2/<subject>/class<N>/<slug>.json -> /ncert/<subject>/class<N>/<slug>/)
+  // Stored compactly in index.c (hundreds of chapters): [subject#, class, chapter, topic, slug (0 when it equals slugify(topic)),
+  // questions, extra aliases, bank keywords]. MGSearch.expand() rebuilds the normal 'q' rows (url, title, sub, aliases) in the browser.
   const chRoot = path.join(ROOT, 'assets/quiz-data/ncertv2');
+  const chap = { s: [], l: [], r: [] };
   if (fs.existsSync(chRoot)) {
     const subjName = { science: 'Science', maths: 'Maths', 'social-science': 'Social Science', english: 'English', history: 'History', geography: 'Geography', polity: 'Polity', economics: 'Economics', physics: 'Physics', chemistry: 'Chemistry', biology: 'Biology' };
     for (const subject of fs.readdirSync(chRoot).sort()) {
+      const si = chap.s.push(subject) - 1; chap.l.push(subjName[subject] || subject);
       for (const cdir of fs.readdirSync(path.join(chRoot, subject)).filter((d) => /^class\d+$/.test(d)).sort((a, b) => +a.slice(5) - +b.slice(5))) {
         const cls = +cdir.slice(5), dir = path.join(chRoot, subject, cdir);
         for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
           const b = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
-          const slug = file.replace(/\.json$/, '');
-          const url = `/ncert/${subject}/${cdir}/${slug}/`;
-          const label = subjName[subject] || subject;
-          const title = `${b.topic || niceTopic({ title: slug })} Class ${cls}`;
-          const sub = `NCERT ${label} Chapter ${b.chapter || ''}`.trim();
+          const slug = file.replace(/\.json$/, ''), topic = b.topic || niceTopic({ title: slug });
           const tf = new Map();
           for (const q of b.questions || []) {
             const txt = (q.question || '') + ' ' + (q.options || []).join(' ');
             for (const w of words(txt)) tf.set(w, (tf.get(w) || 0) + 1);
           }
-          const kw = [...tf.entries()].filter(([w, c]) => c >= 2 && w.length >= 4 && !EN_STOP.has(w))
-            .sort((a, b) => b[1] - a[1]).slice(0, 8).map(([w]) => w).join(' ');
-          const alias = uniq(`class ${cls} ${cls}th ncert chapter ${slug.replace(/-/g, ' ')} ${A.topics[slug] || ''}`);
-          entries.push(['q', title, url, sub, alias, kw, 'ncert', cls, null, null, (b.questions || []).length]);
+          const tw = new Set(words(topic));
+          const kw = [...tf.entries()].filter(([w, c]) => c >= 2 && w.length >= 4 && !EN_STOP.has(w) && !tw.has(w))
+            .sort((a, b) => b[1] - a[1]).slice(0, 5).map(([w]) => w).join(' ');
+          chap.r.push([si, cls, b.chapter || 0, topic, MGS.slugify(topic) === slug ? 0 : slug, (b.questions || []).length, A.topics[slug] || '', kw]);
         }
       }
     }
@@ -130,7 +131,7 @@ function build() {
   const seen = new Set(); const out = [];
   for (const e of entries) { if (seen.has(e[2])) continue; seen.add(e[2]); while (e.length > 6 && (e[e.length - 1] === null || e[e.length - 1] === '')) e.pop(); out.push(e); }
   const kinds = {}; for (const e of out) kinds[e[0]] = (kinds[e[0]] || 0) + 1;
-  const index = { g: A.groups, x: A.exams, s: A.stop, h: A.phrases, p: A.popular, e: out };
+  const index = { g: A.groups, x: A.exams, s: A.stop, h: A.phrases, p: A.popular, e: out, c: chap };
   const body = JSON.stringify(index);
   const hash = crypto.createHash('sha1').update(body).digest('hex').slice(0, 8);
   return { json: body, hash, index, kinds };

@@ -13,7 +13,7 @@ const ok = (name, cond, detail) => { if (cond) pass++; else { fail++; fails.push
 const built = B.build(), have = B.existing();
 ok('index is fresh (run: node scripts/build-search-index.cjs)', have.length === 1 && have[0] === `mg-search-index.${built.hash}.json`, `have ${have.join(',')} want ${built.hash}`);
 const raw = fs.readFileSync(path.join(ROOT, 'assets', have[0] || ''), 'utf8').toString();
-const index = JSON.parse(raw);
+const index = M.expand(JSON.parse(raw)); // chapter pages are stored compactly in index.c
 const gz = zlib.gzipSync(raw).length, jsGz = zlib.gzipSync(fs.readFileSync(path.join(ROOT, 'assets/mg-search.js'))).length, cssGz = zlib.gzipSync(fs.readFileSync(path.join(ROOT, 'assets/mg-search.css'))).length;
 ok(`index <= 40 KB gzip (is ${(gz / 1024).toFixed(1)} KB)`, gz <= 40 * 1024);
 ok(`engine+ui <= 10 KB gzip, unminified (is ${(jsGz / 1024).toFixed(1)} KB)`, jsGz <= 10 * 1024);
