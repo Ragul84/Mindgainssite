@@ -1,0 +1,109 @@
+# EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
+Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
+Last update: Batch 15 (Class 9 English) push. Latest deployed commit/worker: see `git log` and the last row of docs/ncert-chapter-rollout.md.
+Read fully before touching anything.
+
+## Goal
+Every NCERT class (6-12) x subject gets one page per real NCERT chapter at
+`/ncert/<subject>/class<N>/<chapter-slug>/`, each with >=25 (target ~26-30) ORIGINAL paraphrased MCQs
+(4 options, exactly one correct, short explanation), summary + key points, 10 sample "Practice question"
+cards (`SHOW = 10` in the builder), and a shuffled 20-question round via the existing `/api/quiz/round` API.
+Existing hub URLs (`/ncert/<subject>/class<N>/`) must stay; hubs ONLY gain a chapter-list block
+(`<!-- MG_NCERT_CHAPTERS_START -->` ... `END`). NEVER remove existing SEO content, questions, URLs, titles, meta, JSON-LD.
+Kadamparth dataset is NOT used (it's open Q&A, not MCQs; licence risk). Do not import it.
+
+## Repo / branches / deploy
+- Repo: github.com/Ragul84/Mindgainssite, branch `main`. All batches below are pushed to main.
+- `git pull` first; Claude + Grok both push/deploy, so always fetch + fast-forward before building and before pushing.
+- Deploy = wrangler from PC clone `C:\Users\ragul\mg-deploy-20261202` (PowerShell). Its refspec only tracks an old
+  branch, so fetch main explicitly:
+  `git fetch origin main:refs/remotes/origin/main; git merge --ff-only origin/main; npx wrangler deploy --message "Batch N: ..."`
+  Worker name `mindgainssite`. No cloud agent for deploys.
+- Do NOT edit `C:\mindgains-waitlist` unless the user says so.
+- Redis: NOT written (user instruction). Planned keys `quiz:ncertv2:{subject}:class{N}:chNN-<slug>` are stored in each
+  bank's `redis_key` but unused. Pages serve banks from `assets/quiz-data/ncertv2/...` through `/api/quiz/round`.
+
+## Key files (in repo)
+- `docs/ncert-chapter-rollout.md`  <- living doc: batch table, Part II rules, search budget. Add a row per batch.
+- `docs/ncert-class10-chapter-pilot.md` (pilot notes)
+- `scripts/build-ncert-chapters.cjs` - generic page + hub-list builder for every `scripts/data/ncert-chapters/*.json`;
+  also writes `scripts/data/ncert-chapter-urls.json` (all chapter URLs, used for the sitemap).
+- `scripts/data/ncert-chapters/<subject>-class<N>.json` - chapter copy. Shape:
+  `{subject, name, cls, hub:"/ncert/<s>/class<N>/", up:"/ncert/<s>/", icon, alsoHubs:[{hub,name,ns:[chapter n...]}],
+    chapters:[{n, slug, title, summary, facts:[6 strings], part?:2, pn?:<number printed in book>}]}`
+  `alsoHubs` lists chapters on related hubs too (e.g. Social Science -> history/geography/polity/economics hubs).
+- `assets/quiz-data/ncertv2/<subject>/class<N>/<slug>.json` - banks. Shape:
+  `{title, exam:"NCERT", subject, topic, chapter, cls, redis_key, source, questions:[{id:"ncq_<12 hex>", question,
+    options:[4], answer_index, explanation, difficulty:"easy|medium|hard", qa}]}`
+- `worker/practice-eligibility.cjs` `usable(q)` - a question is only served if every option is >2 chars (or a 1-2 digit
+  number) and options are distinct case-insensitively. "Me", "In", "pi", "-1", "0°" all FAIL. Check every bank with it.
+- `scripts/apply-polish.cjs`, `scripts/lib/study-header.cjs` (styling/header; re-run after any generator)
+- `scripts/build-search-index.cjs` + `assets/mg-search.js` (chapter rows stored compactly in `index.c`,
+  expanded by `MGSearch.expand`). Budget: 40 KB gzip + 64 B per chapter row. Tests: `scripts/audit/test-search.cjs`
+  (add 2 cases per batch). The build's "N entries" print undercounts; test-search prints the real count.
+- `worker/index.js` `pickRound`: top-up fix (commit 84228683d) so rounds always serve 20.
+- `sitemap.xml`: add every new chapter URL (insert `<url>` blocks right after the hub's `<url>` block;
+  lastmod, changefreq monthly, priority 0.6).
+
+## Build commands (per batch, in the repo root)
+```
+git fetch -q origin main && git merge --ff-only origin/main
+node scripts/build-ncert-chapters.cjs && node scripts/hide-app-links.cjs && node scripts/apply-polish.cjs
+# add the new chapter URLs to sitemap.xml (see above)
+git rm -q assets/mg-search-index.*.json && node scripts/build-search-index.cjs && node scripts/apply-polish.cjs
+```
+CI = these 13 commands, all must exit 0:
+`node scripts/audit/test.cjs`, `node scripts/audit/verify_corrections.cjs`, `node scripts/audit/verify_history.cjs`,
+`node scripts/audit/apply_ledger.cjs --check`, `node scripts/audit/build_policy.cjs --check`, `node scripts/test-cutoff-run.cjs`,
+`node scripts/audit/test-explain.cjs`, `node scripts/audit/test-search.cjs`, `node scripts/audit/sync-counts.cjs --check`,
+`python3 scripts/audit/test_math.py`, `python3 scripts/audit/run.py`, `python3 scripts/audit/key_conflicts.py`,
+`python3 scripts/audit/verify_page_parity.py origin/main`.
+Then `git checkout scripts/audit/SEO_AUDIT.csv scripts/audit/summary.json scripts/audit/CORRECTION_CONFLICTS.csv`
+(CI rewrites them). Extra parity check: every modified hub .html must equal origin/main once the
+MG_NCERT_CHAPTERS block and the search-index/mg-search.js hashes are ignored.
+Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-search-index.*.json`, then `git add -u`.
+
+## Question-writing method (quality bar)
+1. Source = official NCERT chapter PDF text (current books: NCF-2023 for 6-9, rationalised for 10-12).
+   Chapter table: 535 chapters / 63 books (box: /workspace/mg-quiz-audit/phase1/chapters/chapters.json; each row has
+   cls, subject, book_code, chapter_no, title, slug, url, source PDF URL).
+2. Write ~26-30 original MCQs per chapter from the text (paraphrase, never copy). Mostly easy + medium, a few hard.
+3. Options must pass `usable()` (above): write "Inside" not "In", "Minus one" not "-1", "0 degrees" not "0°".
+4. Maths: every computable key verified by a script (plain arithmetic/fraction checks). Other subjects: a script flags
+   Q/answer not supported by chapter text (word overlap); every flag re-read by hand.
+5. Dedupe vs existing bank and within chapter. Old legacy questions only kept if reviewed correct
+   (legacy Maths banks had many wrong keys: 0 kept for Maths 6-9; legacy English items are generic grammar: 0 kept).
+6. Part II books: Class 7 & 8 SS and Maths Part II restart at Ch 1 -> shown "Part 2, Chapter N" (`part`/`pn` fields).
+   Class 9 Maths Part II (iemh2) continues 9-14. Class 9 SS Part II (iest2) continues 10-15.
+   English 6-8 (Poorvi) unit PDFs split into lessons numbered continuously in unit order.
+
+## DONE (all live on mindgains.ai)
+| Batch | Scope | Ch | Qs |
+|---|---|---|---|
+| Pilot | Class 10 Science (13) + Maths (14) | 27 | 849 |
+| 1-3 | Social Science Class 6, 7, 8 | 49 | 1,446 |
+| 4-7 | Science Class 6, 7, 8, 9 | 50 | 1,452 |
+| 8-11 | Maths Class 6, 7, 8, 9 | 53 | 1,592 |
+| 12-14 | English Class 6, 7, 8 | 46 | 1,180 |
+| 15 | English Class 9 (Kaveri iebe1; chapter page also covers the unit's companion story/poem) | 8 | 213 |
+<!-- HANDOFF_DONE_END -->
+Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
+
+## TODO (in this order)
+1. Class 9 Social Science (iest1 ch 1-9 + iest2 ch 10-15; hub exists; create scripts/data/ncert-chapters/social-science-class9.json
+   with alsoHubs for history/geography/polity/economics class9).
+2. Class 10 English (18 chapters in table) + Class 10 Social Science (22 chapters in table).
+3. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics.
+   Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
+   /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
+   Before 11-12 Part II books (e.g. kegp2/legp2/leph2...) verify chapter numbering from book text.
+4. Per batch: git pull -> build -> 13 CI + parity -> screenshots -> push -> deploy -> live check
+   (hub 200 + chapter list, 2 chapter pages 200, sitemap count, a round returns 20, search index 200).
+5. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
+
+## Box-only working files (Grok's computer; NOT in the repo, NOT on the PC)
+/workspace/mg-quiz-audit/: phase1/ (chapter table, extracted chapter text), phase3/newq/*.py (per-chapter question
+sources), phase3/assemble3.py (newq -> bank JSON + chapter JSON), ground.py, tools/mverify.py, tools/sitemap_add.py,
+tools/ci.sh, shoot.cjs (screenshots). The repo has every published bank, chapter file and builder, so the site can be
+rebuilt and extended from the repo alone; new questions just need to be written straight into the bank/chapter JSON
+shapes above.

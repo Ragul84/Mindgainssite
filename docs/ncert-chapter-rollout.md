@@ -27,6 +27,7 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 12 | Class 6 English (Poorvi fepr1; 5 unit PDFs split into 16 lessons, numbered 1–16 in unit order; second pass against lesson text; 0 legacy items kept) | 16 | 407 |
 | 13 | Class 7 English (Poorvi gepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 385 |
 | 14 | Class 8 English (Poorvi hepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 388 |
+| 15 | Class 9 English (Kaveri iebe1 ch 1–8; each chapter page also covers its unit's companion story/poem; second pass against chapter text; 0 legacy items kept) | 8 | 213 |
 
 ## Part II books (verified 2 Dec 2026)
 
