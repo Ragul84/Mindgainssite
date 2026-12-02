@@ -27,6 +27,7 @@ const SIDX = fs.readdirSync(path.join(ROOT, 'assets')).filter((f) => /^mg-search
 if (SIDX.length !== 1) throw new Error('assets/mg-search-index.<hash>.json missing or duplicated - run: node scripts/build-search-index.cjs');
 const S_CSS = `<link rel="stylesheet" href="/assets/mg-search.css?v=${fh('assets/mg-search.css')}">`;
 const S_JS = `<script defer src="/assets/mg-search.js?v=${fh('assets/mg-search.js')}" data-index="/assets/${SIDX[0]}"></script>`;
+const QS_V = '20261202_search';
 const SEARCH_LD = '{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://mindgains.ai/quiz/?q={search_term_string}"},"query-input":"required name=search_term_string"}';
 const TRY = [['photosynthesis', 'photosynthesis'], ['class 10 maths', 'Class 10 maths'], ['tnpsc group 4', 'TNPSC Group 4'], ['dpsp', 'DPSP'], ['திருக்குறள்', 'திருக்குறள்']];
 const HUB_FORM = `<!--mgs-form--><form class="search mgs" action="/quiz/" method="get" role="search"><span aria-hidden="true">⌕</span><input id="quiz-search" type="search" name="q" aria-label="Search exams, subjects and topics" placeholder="Search topic, class or exam" autocomplete="off" enterkeyhint="search"><button type="submit">Search</button><div id="quiz-search-results" class="mgs-pop" hidden></div></form><div class="mgs-try"><span>Try</span>${TRY.map(([q, l]) => `<a class="mgs-chip" href="/quiz/?q=${encodeURIComponent(q)}" data-q="${q}">${l}</a>`).join('')}</div><!--/mgs-form-->`;
@@ -119,6 +120,7 @@ function search(s, rel) {
     else s = s.replace('</head>', () => `${HUB_LD}\n</head>`);
   }
   if (hub && !s.includes('family=Noto+Sans+Tamil')) s = s.replace('</head>', () => `${TA_FONT}\n</head>`);
+  s = s.replace(/(\/assets\/quiz-search\.js\?v=)[A-Za-z0-9_]+/g, '$1' + QS_V);   // the player file lost its old search: bust cached copies on the search pages
   s = /<link rel="stylesheet" href="\/assets\/mg-search\.css[^"]*">/.test(s) ? s.replace(/<link rel="stylesheet" href="\/assets\/mg-search\.css[^"]*">/, () => S_CSS) : s.replace('</head>', () => `${S_CSS}\n</head>`);
   s = /<script defer src="\/assets\/mg-search\.js[^"]*"[^>]*><\/script>/.test(s) ? s.replace(/<script defer src="\/assets\/mg-search\.js[^"]*"[^>]*><\/script>/, () => S_JS) : s.replace('</body>', () => `${S_JS}\n</body>`);
   return s;
