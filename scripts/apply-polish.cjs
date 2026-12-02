@@ -5,6 +5,8 @@
 //     the ?v= is the file's hash, so re-running after a CSS change refreshes every link.
 //  3. pages with Tamil question text get the Noto Sans Tamil font (unicode-range: fetched only for Tamil glyphs) + body.mg-ta.
 //  4. homepage: the previous-year-papers card (between <!-- pyq-entry:start/end -->) after the exam picker.
+//  5. study guide blocks (<section class="search-intent-guide">): a run of links joined by " · " (or a broken "?" separator) is wrapped
+//     into .gl-chips / .gl-row so the shared CSS can render soft wrapped chips; the separator characters stay in the DOM (hidden), "?" becomes "·".
 // Markup only gains links/wrappers; scripts/audit/verify_page_parity.py proves nothing was lost.
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
@@ -52,6 +54,21 @@ function homeCard() {
   <script defer src="/assets/mg-liquid.js?v=${LV}"></script>
   <!-- pyq-entry:end -->`;
 }
+const SEP = /^\s*[?\u00b7|]\s*$/;
+function guideP(m, inner) {
+  const links = [...inner.matchAll(/<a\b[^>]*>[\s\S]*?<\/a>/g)];
+  if (links.length < 2) return m;
+  for (let k = 1; k < links.length; k++) if (!SEP.test(inner.slice(links[k - 1].index + links[k - 1][0].length, links[k].index))) return m;
+  const first = links[0].index, last = links[links.length - 1], end = last.index + last[0].length;
+  const chips = links.map((l) => l[0]).join('<i class="gs"> \u00b7 </i>');
+  const lead = inner.slice(0, first).trim(), rest = inner.slice(end);
+  if (!lead && !rest.replace(/[.\s]/g, '')) return `<p class="gl-row">${chips}${rest.trim() ? `<i class="gs">${rest.trim()}</i>` : ''}</p>`;
+  const rm = rest.match(/^(\s*[.,;:]?)([\s\S]*)$/), tail = rm[2].trim();
+  return `<p class="gl-p">${lead ? `<span class="gl-lead">${lead}</span>` : ''}<span class="gl-chips">${chips}</span>${rm[1].trim() ? `<i class="gs">${rm[1].trim()}</i>` : ''}${tail ? `<span class="gl-rest">${tail}</span>` : ''}</p>`;
+}
+function guide(h) {
+  return h.replace(/(<section class="search-intent-guide"[^>]*>)([\s\S]*?)(<\/section>)/g, (m, a, b, z) => a + b.replace(/<p>([\s\S]*?)<\/p>/g, guideP) + z);
+}
 function patch(file) {
   const src = fs.readFileSync(file, 'utf8'); let s = src;
   const rel = path.relative(ROOT, file).replace(/\\/g, '/');
@@ -59,7 +76,9 @@ function patch(file) {
   s = s.replace(/<header class="hh">[\s\S]*?<\/header>/, navHh);
   s = s.replace(/<header class="(?:site-nav|nav)"[^>]*>[\s\S]*?<\/header>/, navPlain);
   if (s !== src) stats.nav++;
-  if (hh || rel === 'quiz/index.html') {
+  const hasGuide = s.includes('class="search-intent-guide"');
+  if (hasGuide) s = guide(s);
+  if (hh || hasGuide || rel === 'quiz/index.html') {
     const before = s;
     if (/<link rel="stylesheet" href="\/assets\/mg-polish\.css[^"]*">/.test(s)) s = s.replace(/<link rel="stylesheet" href="\/assets\/mg-polish\.css[^"]*">/, CSS_LINK);
     else s = s.replace('</head>', `${CSS_LINK}\n</head>`);

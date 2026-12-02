@@ -159,14 +159,15 @@ function structure(body) {
   const g = parseGroup(body, 0);
   return g ? [{ g, p: { s: body, off: 0, sep: null } }] : null;
 }
-function structHtml(groups, terms) {
-  let out = '';
+function structHtml(groups, terms, pre = '') {
+  let out = '', first = true;
   groups.forEach(({ g, p }, gi) => {
     if (!g) { out += `<span class="ql2">${markup(p.s, p.off, terms)}</span>`; }
     else {
       if (g.lead) out += `<span class="${gi ? 'ql2' : 'ql'}">${markup(g.lead.s, g.lead.off, terms)}</span> `;
       for (const it of g.items) {
-        out += `<span class="it"><span class="sl">${esc(it.label)}</span> <span class="sx">${markup(it.text, it.textOff, terms)}</span></span> `;
+        out += `<span class="it">${first ? pre : ''}<span class="sl">${esc(it.label)}</span> <span class="sx">${markup(it.text, it.textOff, terms)}</span></span> `;
+        first = false;
         if (it.tail) out += `<span class="tr">${markup(it.tail.s, it.tail.off, terms)}</span> `;
       }
     }
@@ -178,7 +179,10 @@ function stemHtml(q, pre = '', post = '') {
   const t = String(q.q), terms = keyTerms(q, 4), sp = splitAsk(t);
   const body = sp ? sp.body : t, bl = body.length;
   const st = structure(body), cls = st ? 'qb bl' : 'qb';
-  const inner = st ? structHtml(st, terms) : markup(body, 0, terms);
+  // a question that opens straight with a list (no lead line): the number goes inside the first item so it stays on that line
+  const lead0 = st && st[0].g && st[0].g.lead, numIn = st && !lead0 && st[0].g;
+  const inner = st ? structHtml(st, terms, numIn ? pre : '') : markup(body, 0, terms);
+  if (numIn) pre = '';
   if (!sp) return { html: `<span class="${cls}">${pre}${inner}${post}</span>`, fold: false, split: false, struct: !!st };
   const long = bl > 210, ask = markup(sp.ask, bl + sp.sep.length, terms);
   return { html: `<span class="${cls}"${long ? ' data-f="1"' : ''}>${pre}${inner}</span>${sp.sep.includes('\n') ? '\n' : ' '}<span class="qa">${ask}${post}</span>`, fold: long, split: true, struct: !!st };

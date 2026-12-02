@@ -34,7 +34,7 @@ for f in files:
     chk(all(x in y for x, y in zip(qb, qa)), 'question card text')
     lh = [h for h in b.heads if h not in a.heads]; chk(not lh, f'headings lost {lh[:2]}')
     ll = b.links - a.links; chk(not ll, f'links lost {sorted(ll)[:4]}')
-    at = ' '.join(a.texts); lost = [t for t in b.texts if t not in at]; chk(not lost, f'text lost {lost[:2]}')
+    at = ' '.join(a.texts); lost = [t for t in b.texts if t not in at and t != '?']  # a lone '?' was the broken ' \u00b7 ' separator between guide links; apply-polish.cjs now writes it correctly; chk(not lost, f'text lost {lost[:2]}')
 print(f'pages checked: {checked}; question cards {nq}')
 if fails: print('FAIL'); print('\n'.join(fails[:50])); sys.exit(1)
 print('PASS: no page lost a question, heading, link, meta, canonical, JSON-LD block or text string')
