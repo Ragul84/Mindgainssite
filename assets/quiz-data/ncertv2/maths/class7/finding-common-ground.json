@@ -1,0 +1,433 @@
+{
+ "title": "Class 7 Maths Part 2 Chapter 3: Finding Common Ground",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Finding Common Ground",
+ "chapter": 3,
+ "part": 2,
+ "cls": 7,
+ "redis_key": "quiz:ncertv2:maths:class7:p2-ch03-finding-common-ground",
+ "source": "MindGains original practice set from the NCERT Class 7 Maths textbook (Ganita Prakash Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_01e6901c26b9",
+   "question": "Which number is a common factor of 45 and 60?",
+   "options": [
+    "15",
+    "30",
+    "45",
+    "20"
+   ],
+   "answer_index": 0,
+   "explanation": "15 divides both.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_10275f1ac977",
+   "question": "The LCM of 6 and 8 is:",
+   "options": [
+    "48",
+    "14",
+    "24",
+    "12"
+   ],
+   "answer_index": 2,
+   "explanation": "Smallest common multiple.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_106e1d150cfb",
+   "question": "The HCF of 12 and 18 is:",
+   "options": [
+    "3",
+    "6",
+    "36",
+    "2"
+   ],
+   "answer_index": 1,
+   "explanation": "2 · 3.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_2db12bcb7b62",
+   "question": "Two numbers with HCF 1 are called:",
+   "options": [
+    "Twin primes",
+    "Composite pairs",
+    "Perfect numbers",
+    "Co-prime"
+   ],
+   "answer_index": 3,
+   "explanation": "They have no common factor other than 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_628d0f341cda",
+   "question": "The LCM of 12 and 18 is:",
+   "options": [
+    "36",
+    "216",
+    "72",
+    "6"
+   ],
+   "answer_index": 0,
+   "explanation": "2² · 3².",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7751941a7c43",
+   "question": "The LCM of 9 and 27 is:",
+   "options": [
+    "243",
+    "9",
+    "27",
+    "54"
+   ],
+   "answer_index": 2,
+   "explanation": "27 is already a multiple of 9.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8652e5c65605",
+   "question": "Two children stitch torans with bead patterns repeating every 6 cm and 8 cm. Which length could both stitch?",
+   "options": [
+    "14 cm",
+    "20 cm",
+    "48 cm",
+    "36 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "48 is a common multiple of 6 and 8.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_140aa687098d",
+   "question": "The HCF of 72 and 120 is:",
+   "options": [
+    "12",
+    "8",
+    "360",
+    "24"
+   ],
+   "answer_index": 3,
+   "explanation": "2³ · 3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_1749afaee8d7",
+   "question": "The HCF of two consecutive numbers is always:",
+   "options": [
+    "2",
+    "The smaller number",
+    "1",
+    "Their sum"
+   ],
+   "answer_index": 2,
+   "explanation": "Any common factor would divide their difference 1.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_19c4c817f7ce",
+   "question": "The HCF of 84 and 108 is:",
+   "options": [
+    "6",
+    "4",
+    "36",
+    "12"
+   ],
+   "answer_index": 3,
+   "explanation": "84 = 2²·3·7, 108 = 2²·3³.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_5f761211315c",
+   "question": "A common multiple of two numbers must contain:",
+   "options": [
+    "Only their common prime factors",
+    "The prime factors of both numbers",
+    "Only odd primes",
+    "Only the factor 2"
+   ],
+   "answer_index": 1,
+   "explanation": "Each number must divide it.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_60e9d82623cd",
+   "question": "The LCM of 72 and 120 is:",
+   "options": [
+    "720",
+    "8640",
+    "360",
+    "240"
+   ],
+   "answer_index": 2,
+   "explanation": "2³ · 3² · 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6755039441fd",
+   "question": "Rice of 84 kg and 108 kg is to be packed in equal bags of the largest possible size. Each bag holds:",
+   "options": [
+    "12 kg",
+    "6 kg",
+    "4 kg",
+    "24 kg"
+   ],
+   "answer_index": 0,
+   "explanation": "HCF of 84 and 108.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_72a36d34dafc",
+   "question": "A rectangle 48 cm by 36 cm is to be tiled with the largest equal squares. The side of each square is:",
+   "options": [
+    "12 cm",
+    "6 cm",
+    "18 cm",
+    "4 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "HCF of 48 and 36.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7bb4d659a5e3",
+   "question": "The smallest number divisible by each of 2, 3, 4, 5 and 6 is:",
+   "options": [
+    "120",
+    "60",
+    "30",
+    "720"
+   ],
+   "answer_index": 1,
+   "explanation": "LCM of 2, 3, 4, 5, 6.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7fa5690c15b7",
+   "question": "The LCM of 4, 6 and 10 is:",
+   "options": [
+    "60",
+    "240",
+    "120",
+    "30"
+   ],
+   "answer_index": 0,
+   "explanation": "2² · 3 · 5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8a271e424980",
+   "question": "Which is always true for two numbers a and b?",
+   "options": [
+    "LCM < HCF",
+    "HCF > both numbers",
+    "HCF ≤ smaller number ≤ larger number ≤ LCM",
+    "LCM < both numbers"
+   ],
+   "answer_index": 2,
+   "explanation": "HCF divides both; LCM is a multiple of both.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8b4aeebbac68",
+   "question": "If both numbers are doubled, their HCF:",
+   "options": [
+    "Stays the same",
+    "Halves",
+    "Becomes 1",
+    "Doubles"
+   ],
+   "answer_index": 3,
+   "explanation": "A factor 2 joins the common part.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_954f8f8cc392",
+   "question": "Which pair is co-prime?",
+   "options": [
+    "8 and 15",
+    "6 and 9",
+    "10 and 25",
+    "14 and 21"
+   ],
+   "answer_index": 0,
+   "explanation": "8 = 2³ and 15 = 3·5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a9703aeb04a2",
+   "question": "Bells ring every 6 and 15 minutes. They ring together again after:",
+   "options": [
+    "90 minutes",
+    "21 minutes",
+    "15 minutes",
+    "30 minutes"
+   ],
+   "answer_index": 3,
+   "explanation": "LCM of 6 and 15.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b677d6119989",
+   "question": "The HCF of 18, 24 and 30 is:",
+   "options": [
+    "3",
+    "6",
+    "2",
+    "12"
+   ],
+   "answer_index": 1,
+   "explanation": "Common prime part 2 · 3.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c292946f5ee3",
+   "question": "The LCM of two different prime numbers m and n is:",
+   "options": [
+    "1",
+    "The larger of m and n",
+    "m + n",
+    "m × n"
+   ],
+   "answer_index": 3,
+   "explanation": "They share no factor.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c7724933b8da",
+   "question": "The HCF of 96 and 275 is:",
+   "options": [
+    "5",
+    "3",
+    "11",
+    "1"
+   ],
+   "answer_index": 3,
+   "explanation": "96 = 2⁵·3 and 275 = 5²·11 share no prime.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c7b3bebe2dc8",
+   "question": "The prime factorisation of 840 is:",
+   "options": [
+    "2 × 2 × 3 × 5 × 7",
+    "2 × 3 × 4 × 5 × 7",
+    "2 × 2 × 2 × 3 × 5 × 7",
+    "2 × 2 × 2 × 3 × 3 × 5"
+   ],
+   "answer_index": 2,
+   "explanation": "8 × 105 = 840.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d3f313c02912",
+   "question": "For two numbers, HCF × LCM is equal to:",
+   "options": [
+    "The product of the numbers",
+    "Their sum",
+    "Their difference",
+    "Always 1"
+   ],
+   "answer_index": 0,
+   "explanation": "e.g. 24 × 1440 = 96 × 360.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_91a328ee5c36",
+   "question": "If HCF(a, b) = 4 and a × b = 192, the LCM is:",
+   "options": [
+    "768",
+    "44",
+    "48",
+    "12"
+   ],
+   "answer_index": 2,
+   "explanation": "192 ÷ 4.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_92f41a598dca",
+   "question": "The LCM of 96 and 360 is:",
+   "options": [
+    "720",
+    "1440",
+    "34560",
+    "2880"
+   ],
+   "answer_index": 1,
+   "explanation": "2⁵ · 3² · 5.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a2528ca7e206",
+   "question": "The HCF of 96 and 360 is:",
+   "options": [
+    "12",
+    "48",
+    "8",
+    "24"
+   ],
+   "answer_index": 3,
+   "explanation": "2³ · 3.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c77c6dc6d068",
+   "question": "The number of factors of 225 is:",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "15"
+   ],
+   "answer_index": 2,
+   "explanation": "225 = 3²·5², so (2+1)(2+1).",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fd7220757db4",
+   "question": "The LCM of two consecutive numbers n and n + 1 is:",
+   "options": [
+    "n + 1",
+    "n × (n + 1)",
+    "1",
+    "2n + 1"
+   ],
+   "answer_index": 1,
+   "explanation": "They are co-prime.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

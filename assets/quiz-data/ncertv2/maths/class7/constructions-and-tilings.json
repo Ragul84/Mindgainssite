@@ -1,0 +1,433 @@
+{
+ "title": "Class 7 Maths Part 2 Chapter 6: Constructions and Tilings",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Constructions and Tilings",
+ "chapter": 6,
+ "part": 2,
+ "cls": 7,
+ "redis_key": "quiz:ncertv2:maths:class7:p2-ch06-constructions-and-tilings",
+ "source": "MindGains original practice set from the NCERT Class 7 Maths textbook (Ganita Prakash Part II). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_03732a921dbf",
+   "question": "Angles around a point add up to:",
+   "options": [
+    "180°",
+    "90°",
+    "360°",
+    "270°"
+   ],
+   "answer_index": 2,
+   "explanation": "A complete turn.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0c8da929b3e5",
+   "question": "How many congruent equilateral triangles make a regular hexagon around a centre?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "8"
+   ],
+   "answer_index": 1,
+   "explanation": "6 × 60° = 360°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0f323fd3d4b2",
+   "question": "How many equilateral triangles meet at each vertex of a triangle tiling?",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "6"
+   ],
+   "answer_index": 3,
+   "explanation": "6 × 60° = 360°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4c19222d42db",
+   "question": "The line that cuts a segment into two equal halves at 90° is its:",
+   "options": [
+    "Angle bisector",
+    "Perpendicular bisector",
+    "Diagonal",
+    "Altitude only"
+   ],
+   "answer_index": 1,
+   "explanation": "It is perpendicular and passes through the midpoint.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_64a4225605c9",
+   "question": "To construct a 60° angle with a compass, we effectively construct:",
+   "options": [
+    "A square",
+    "A right triangle",
+    "An equilateral triangle",
+    "A regular pentagon"
+   ],
+   "answer_index": 2,
+   "explanation": "All its angles are 60°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6e1be3c824db",
+   "question": "Tangrams are puzzles that originated in:",
+   "options": [
+    "China",
+    "India",
+    "Greece",
+    "Egypt"
+   ],
+   "answer_index": 0,
+   "explanation": "Seven pieces form many shapes.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_74afd74e802d",
+   "question": "How many squares meet at each vertex of a square tiling?",
+   "options": [
+    "3",
+    "6",
+    "4",
+    "8"
+   ],
+   "answer_index": 2,
+   "explanation": "4 × 90° = 360°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7beb572f45d0",
+   "question": "How many regular hexagons meet at each vertex of a hexagon tiling?",
+   "options": [
+    "4",
+    "6",
+    "2",
+    "3"
+   ],
+   "answer_index": 3,
+   "explanation": "3 × 120° = 360°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_adfbe230111a",
+   "question": "A 2 × 1 rectangle tile is called a:",
+   "options": [
+    "Domino",
+    "Tangram",
+    "Hexomino",
+    "Trapezium"
+   ],
+   "answer_index": 0,
+   "explanation": "Two unit squares joined.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_b18e6928827d",
+   "question": "The side of a regular hexagon built from equilateral triangles of side 5 cm is:",
+   "options": [
+    "5 cm",
+    "10 cm",
+    "2.5 cm",
+    "30 cm"
+   ],
+   "answer_index": 0,
+   "explanation": "The triangle sides become the hexagon sides.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_bf2b98c14bb4",
+   "question": "How many dominoes are needed to tile a 4 × 6 board?",
+   "options": [
+    "24",
+    "12",
+    "10",
+    "6"
+   ],
+   "answer_index": 1,
+   "explanation": "24 squares ÷ 2.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_c52b916bd288",
+   "question": "Bisecting a 30° angle gives:",
+   "options": [
+    "10°",
+    "60°",
+    "20°",
+    "15°"
+   ],
+   "answer_index": 3,
+   "explanation": "Half of 30°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cbbe04b95f03",
+   "question": "Bisecting a 90° angle gives:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "22°"
+   ],
+   "answer_index": 1,
+   "explanation": "Half of 90°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d9249fbe7876",
+   "question": "A tiling covers a region:",
+   "options": [
+    "With small gaps",
+    "With overlaps allowed",
+    "Without gaps or overlaps",
+    "Using only circles"
+   ],
+   "answer_index": 2,
+   "explanation": "That is the definition of tiling.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e849eab75841",
+   "question": "Bisecting a 60° angle gives:",
+   "options": [
+    "120°",
+    "45°",
+    "15°",
+    "30°"
+   ],
+   "answer_index": 3,
+   "explanation": "Half of 60°.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fab7bc4b9272",
+   "question": "Dividing a line segment or an angle into two identical parts is called:",
+   "options": [
+    "Tiling",
+    "Reflection",
+    "Translation",
+    "Bisection"
+   ],
+   "answer_index": 3,
+   "explanation": "Bi means two.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0e59b15c5f58",
+   "question": "Six equilateral triangles fit around a point without gaps because:",
+   "options": [
+    "6 × 60° = 360°",
+    "6 × 90° = 360°",
+    "6 × 30° = 180°",
+    "Triangles bend"
+   ],
+   "answer_index": 0,
+   "explanation": "The full angle is 360°.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_10c67bff5b26",
+   "question": "To draw a perpendicular to line l through a point P on it, one can:",
+   "options": [
+    "Draw a circle through P only",
+    "Draw a parallel line",
+    "Bisect any acute angle",
+    "Bisect the straight angle at P"
+   ],
+   "answer_index": 3,
+   "explanation": "Half of 180° is 90°.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3a78b6f54ad3",
+   "question": "Using angle bisection repeatedly from 90°, which angle can be made?",
+   "options": [
+    "65.5°",
+    "22.5°",
+    "20°",
+    "50°"
+   ],
+   "answer_index": 1,
+   "explanation": "90 → 45 → 22.5.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_6885b59dbd40",
+   "question": "A 120° angle can be made by:",
+   "options": [
+    "Bisecting 60°",
+    "Constructing two 60° angles side by side",
+    "Bisecting 90°",
+    "Bisecting 45°"
+   ],
+   "answer_index": 1,
+   "explanation": "60° + 60°.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_7840c3871e0a",
+   "question": "Angles around a point are 40°, 60°, 50°, 30°, 40° and 90°. The gap angle is:",
+   "options": [
+    "40°",
+    "60°",
+    "70°",
+    "50°"
+   ],
+   "answer_index": 3,
+   "explanation": "360 − 310.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_998e304a120c",
+   "question": "The earliest known Indian texts containing geometric construction methods are the:",
+   "options": [
+    "Patiganita",
+    "Brāhmasphuṭasiddhānta",
+    "Śulba-Sūtras",
+    "Līlāvatī"
+   ],
+   "answer_index": 2,
+   "explanation": "They describe altar constructions.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a363e205faa5",
+   "question": "Which regular polygon CANNOT tile the plane on its own?",
+   "options": [
+    "Square",
+    "Regular pentagon",
+    "Equilateral triangle",
+    "Regular hexagon"
+   ],
+   "answer_index": 1,
+   "explanation": "108° does not divide 360°.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_a5599e26f302",
+   "question": "Each interior angle of a regular hexagon is:",
+   "options": [
+    "60°",
+    "108°",
+    "120°",
+    "135°"
+   ],
+   "answer_index": 2,
+   "explanation": "60° + 60° from two triangles.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_d3d2126cec53",
+   "question": "Which regular polygons can tile the plane by themselves?",
+   "options": [
+    "Triangle, square and hexagon only",
+    "All regular polygons",
+    "Only squares",
+    "Pentagon and octagon"
+   ],
+   "answer_index": 0,
+   "explanation": "Their angles divide 360°.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fbeffb36ae7a",
+   "question": "Can a board with an odd number of squares be tiled by dominoes?",
+   "options": [
+    "Yes, always",
+    "Only if square-shaped",
+    "No, each domino covers 2 squares",
+    "Only if it has 9 squares"
+   ],
+   "answer_index": 2,
+   "explanation": "The total would have to be even.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_032fe930f7e0",
+   "question": "Each angle of a regular pentagon is 108°. Around a point, three pentagons leave a gap of:",
+   "options": [
+    "36°",
+    "72°",
+    "18°",
+    "108°"
+   ],
+   "answer_index": 0,
+   "explanation": "360 − 324.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_af9aa00cc438",
+   "question": "A regular octagon has angles of 135°. Two octagons at a point leave room for:",
+   "options": [
+    "A square (90°)",
+    "A triangle (60°)",
+    "A hexagon (120°)",
+    "A pentagon (108°)"
+   ],
+   "answer_index": 0,
+   "explanation": "360 − 270 = 90.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f5bf2b323d2e",
+   "question": "Combining squares and equilateral triangles, at one vertex 3 triangles and how many squares fit?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer_index": 2,
+   "explanation": "3 × 60° + 2 × 90° = 360°.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f968710a0813",
+   "question": "In a regular hexagon ABCDEF with centre O, AOD is a:",
+   "options": [
+    "Right angle",
+    "60° angle",
+    "Straight line",
+    "Curve"
+   ],
+   "answer_index": 2,
+   "explanation": "Three 60° angles make 180°.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}

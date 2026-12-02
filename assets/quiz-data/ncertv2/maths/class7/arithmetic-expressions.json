@@ -1,0 +1,432 @@
+{
+ "title": "Class 7 Maths Chapter 2: Arithmetic Expressions",
+ "exam": "NCERT",
+ "subject": "Maths",
+ "topic": "Arithmetic Expressions",
+ "chapter": 2,
+ "cls": 7,
+ "redis_key": "quiz:ncertv2:maths:class7:ch02-arithmetic-expressions",
+ "source": "MindGains original practice set from the NCERT Class 7 Maths textbook (Ganita Prakash Part I). Not previous year questions.",
+ "questions": [
+  {
+   "id": "ncq_00c02163ac1c",
+   "question": "The terms of the expression 8 × 4 + 1 are:",
+   "options": [
+    "8, 4 and 1",
+    "8 and 4 + 1",
+    "32 and 4",
+    "8 × 4 and 1"
+   ],
+   "answer_index": 3,
+   "explanation": "Terms are the parts that are added.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_088689b71e57",
+   "question": "The value of 12 × 99 is:",
+   "options": [
+    "1199",
+    "1108",
+    "1218",
+    "1188"
+   ],
+   "answer_index": 3,
+   "explanation": "1200 − 12 = 1188.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_127edb1a4cad",
+   "question": "An expression for 'the cost of 5 pens at ₹12 each and 3 notebooks at ₹40 each' is:",
+   "options": [
+    "(5 + 12) × (3 + 40)",
+    "5 × 3 + 12 × 40",
+    "5 × 12 + 3 × 40",
+    "5 + 12 + 3 + 40"
+   ],
+   "answer_index": 2,
+   "explanation": "Each term is a quantity times its price.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_34cdc4a6dc94",
+   "question": "Queen Alia gave 100 gold coins to each of two princesses and an extra 50 in total. The expression 2 × 100 + 50 has value:",
+   "options": [
+    "300",
+    "200",
+    "250",
+    "350"
+   ],
+   "answer_index": 2,
+   "explanation": "200 + 50 = 250.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_40c57f01edf1",
+   "question": "Swapping terms does not change the sum. This is called the:",
+   "options": [
+    "Distributive property",
+    "Commutative property of addition",
+    "Associative property of multiplication",
+    "Property of zero"
+   ],
+   "answer_index": 1,
+   "explanation": "Term 1 + Term 2 = Term 2 + Term 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_588d9f5d08ca",
+   "question": "The value of 5 × 12 + 3 × 40 is:",
+   "options": [
+    "1080",
+    "180",
+    "100",
+    "160"
+   ],
+   "answer_index": 1,
+   "explanation": "60 + 120 = 180.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_68ccb54a889c",
+   "question": "A snail climbs 3 cm by day and slips 2 cm at night. Its net progress per full day is:",
+   "options": [
+    "5 cm",
+    "3 cm",
+    "1 cm",
+    "2 cm"
+   ],
+   "answer_index": 2,
+   "explanation": "3 − 2 = 1.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e31a209c24a0",
+   "question": "7 × (9 + 11) kg of mangoes equals:",
+   "options": [
+    "140 kg",
+    "74 kg",
+    "63 kg",
+    "77 kg"
+   ],
+   "answer_index": 0,
+   "explanation": "7 × 20 = 140.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_e7f9e76b034e",
+   "question": "The value of (30 + 5) × 4 is:",
+   "options": [
+    "50",
+    "35",
+    "120",
+    "140"
+   ],
+   "answer_index": 3,
+   "explanation": "The bracket is evaluated first: 35 × 4.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_eda5eed63b81",
+   "question": "The value of 4 × 5 + 3 × 5 is:",
+   "options": [
+    "75",
+    "23",
+    "35",
+    "100"
+   ],
+   "answer_index": 2,
+   "explanation": "20 + 15 = 35.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_fd6743b283da",
+   "question": "The value of 30 + 5 × 4 is:",
+   "options": [
+    "140",
+    "35",
+    "50",
+    "120"
+   ],
+   "answer_index": 2,
+   "explanation": "Multiply first: 5 × 4 = 20, then 30 + 20.",
+   "difficulty": "easy",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0c2bd8897a37",
+   "question": "Arrange in increasing order: 67 − 19, 67 − 20, 35 + 25, 5 × 11, 120 ÷ 3. The smallest is:",
+   "options": [
+    "67 − 20",
+    "120 ÷ 3",
+    "67 − 19",
+    "5 × 11"
+   ],
+   "answer_index": 1,
+   "explanation": "Values: 48, 47, 60, 55, 40.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0e40b55293bf",
+   "question": "Compare 245 + 289 with 246 + 285:",
+   "options": [
+    "245 + 289 < 246 + 285",
+    "245 + 289 = 246 + 285",
+    "245 + 289 > 246 + 285",
+    "They cannot be compared"
+   ],
+   "answer_index": 2,
+   "explanation": "534 > 531.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_0f1205bb89f4",
+   "question": "Grouping terms differently without changing the sum is the:",
+   "options": [
+    "Commutative property of subtraction",
+    "Distributive property",
+    "Inverse property",
+    "Associative property"
+   ],
+   "answer_index": 3,
+   "explanation": "(a + b) + c = a + (b + c).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3bcb332b00a5",
+   "question": "Using 63 × 18 = 53 × 18 + 10 × 18, the product is:",
+   "options": [
+    "954",
+    "1314",
+    "1034",
+    "1134"
+   ],
+   "answer_index": 3,
+   "explanation": "954 + 180 = 1134.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3eeb3822d4fc",
+   "question": "In the list 67 − 19, 67 − 20, 35 + 25, 5 × 11, 120 ÷ 3, the largest value is:",
+   "options": [
+    "5 × 11",
+    "67 − 19",
+    "35 + 25",
+    "67 − 20"
+   ],
+   "answer_index": 2,
+   "explanation": "35 + 25 = 60.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_3f09d5711d7c",
+   "question": "500 − (250 − 100) is equal to:",
+   "options": [
+    "500 − 250 − 100",
+    "500 − 250 + 100",
+    "500 + 250 − 100",
+    "500 − 100 − 250"
+   ],
+   "answer_index": 1,
+   "explanation": "A minus before a bracket flips the signs inside.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_450b77551c92",
+   "question": "The value of 64 − 4 × 8 + 2 is:",
+   "options": [
+    "482",
+    "34",
+    "30",
+    "42"
+   ],
+   "answer_index": 1,
+   "explanation": "4 × 8 = 32; 64 − 32 + 2 = 34.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_454e927f16b7",
+   "question": "The sum (−7) + 10 + (−11) equals:",
+   "options": [
+    "(+8)",
+    "(−28)",
+    "(+14)",
+    "(−8)"
+   ],
+   "answer_index": 3,
+   "explanation": "10 − 18 = −8.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_461271c71be6",
+   "question": "The expression 2 × 43 + 24 means:",
+   "options": [
+    "Twice the sum of 43 and 24",
+    "43 more than twice 24",
+    "24 times 2 plus 43",
+    "24 more than twice 43"
+   ],
+   "answer_index": 3,
+   "explanation": "Terms are 2 × 43 and 24.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4813ec40a1d9",
+   "question": "12 × 99 can be computed quickly as:",
+   "options": [
+    "12 × 100 − 12",
+    "12 × 100 − 1",
+    "12 × 90 + 9",
+    "12 + 99 × 10"
+   ],
+   "answer_index": 0,
+   "explanation": "Distributive property: 12 × (100 − 1).",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_4de904e10d05",
+   "question": "207 − 68 is equal to:",
+   "options": [
+    "210 − 65",
+    "210 − 71",
+    "204 − 71",
+    "210 − 68"
+   ],
+   "answer_index": 1,
+   "explanation": "Add 3 to both numbers; the difference is unchanged.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_635f967a4559",
+   "question": "The value of 500 − (250 − 100) is:",
+   "options": [
+    "150",
+    "650",
+    "350",
+    "250"
+   ],
+   "answer_index": 2,
+   "explanation": "500 − 150 = 350.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_8de4218c4460",
+   "question": "Which expression equals (4 + 3) × 5?",
+   "options": [
+    "4 × 5 + 3 × 5",
+    "4 + 3 × 5",
+    "4 × 5 + 3",
+    "4 + 3 + 5"
+   ],
+   "answer_index": 0,
+   "explanation": "Distributive property.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_cf571ca9e71e",
+   "question": "Is 5 × 4 + 3 equal to 5 × (4 + 3)?",
+   "options": [
+    "Yes; both are 35",
+    "No; the values are 23 and 35",
+    "Yes; both are 23",
+    "No; the values are 27 and 35"
+   ],
+   "answer_index": 1,
+   "explanation": "Brackets change the order of operations.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_ee967d35a001",
+   "question": "Which of these is TRUE?",
+   "options": [
+    "Subtraction is commutative",
+    "a − b is usually not equal to b − a",
+    "a − (b − c) = a − b − c",
+    "a ÷ b always equals b ÷ a"
+   ],
+   "answer_index": 1,
+   "explanation": "Swapping changes a difference.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f24d92cd73ed",
+   "question": "Which expression has the same value as 200 − 40 − 60?",
+   "options": [
+    "200 − (40 − 60)",
+    "200 − (40 + 60)",
+    "200 + 40 − 60",
+    "(200 − 40) + 60"
+   ],
+   "answer_index": 1,
+   "explanation": "Subtracting two numbers is subtracting their sum.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_f48af5f53ac7",
+   "question": "Compare 273 − 145 with 272 − 144:",
+   "options": [
+    "273 − 145 > 272 − 144",
+    "273 − 145 = 272 − 144",
+    "273 − 145 < 272 − 144",
+    "273 − 145 = 272 − 146"
+   ],
+   "answer_index": 1,
+   "explanation": "Reducing both numbers by 1 keeps the difference.",
+   "difficulty": "medium",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_61ed1a71844c",
+   "question": "Binu earns ₹20,000 a month and spends ₹5000 + ₹5000 + ₹2000 a month. His savings in a year are:",
+   "options": [
+    "₹1,44,000",
+    "₹96,000",
+    "₹84,000",
+    "₹8,000"
+   ],
+   "answer_index": 1,
+   "explanation": "12 × 20,000 − 12 × 12,000 = 96,000.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  },
+  {
+   "id": "ncq_72ba85d48199",
+   "question": "1342 + 774 + 8611 + 9055 + 1022 equals:",
+   "options": [
+    "20,804",
+    "11,749",
+    "20,084",
+    "19,804"
+   ],
+   "answer_index": 0,
+   "explanation": "Add the five numbers.",
+   "difficulty": "hard",
+   "qa": "new_ss_2pass"
+  }
+ ]
+}
