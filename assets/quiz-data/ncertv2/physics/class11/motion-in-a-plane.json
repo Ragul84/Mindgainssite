@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Motion in a Plane",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Motion in a Plane",
+  "chapter": 3,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch03-motion-in-a-plane",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 3 (Motion in a Plane; official PDF https://ncert.nic.in/textbook/pdf/keph103.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_c2390962b109",
+      "question": "What information does a vector quantity include?",
+      "options": [
+        "Unit but no magnitude",
+        "Direction only",
+        "Magnitude only",
+        "Magnitude and direction"
+      ],
+      "answer_index": 3,
+      "explanation": "Vectors require both a magnitude and a direction for full specification.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4dc91c6ef852",
+      "question": "Which of these is a scalar quantity?",
+      "options": [
+        "Velocity",
+        "Mass",
+        "Displacement",
+        "Acceleration"
+      ],
+      "answer_index": 1,
+      "explanation": "Mass has magnitude but no direction, so it is scalar.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2b59951bad82",
+      "question": "What is the magnitude of a unit vector?",
+      "options": [
+        "It depends on the chosen coordinate system",
+        "1",
+        "It has no magnitude",
+        "Zero resultant"
+      ],
+      "answer_index": 1,
+      "explanation": "A unit vector is defined to have magnitude one.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5b4f3c17c40c",
+      "question": "How is a vector written in two-dimensional Cartesian components?",
+      "options": [
+        "A_x j + A_y k",
+        "A_x + A_y only",
+        "A_x i - A_y k",
+        "A_x i + A_y j"
+      ],
+      "answer_index": 3,
+      "explanation": "The x and y components multiply unit vectors i and j.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6c822c4b13d7",
+      "question": "A vector of magnitude A makes angle theta with the positive x-axis. What is its x-component?",
+      "options": [
+        "A sin(theta)",
+        "A cos(theta)",
+        "A tan(theta)",
+        "A/theta"
+      ],
+      "answer_index": 1,
+      "explanation": "The adjacent component is A cos theta when the angle is measured from the x-axis.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aeee001fd9ad",
+      "question": "For the same vector, what is its y-component?",
+      "options": [
+        "A/theta",
+        "A cot(theta)",
+        "A cos(theta)",
+        "A sin(theta)"
+      ],
+      "answer_index": 3,
+      "explanation": "The perpendicular component is A sin theta.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e7527b2b5bb6",
+      "question": "What is the magnitude of a vector with perpendicular components 3 and 4 units?",
+      "options": [
+        "7 units",
+        "12 units",
+        "1 unit",
+        "5 units"
+      ],
+      "answer_index": 3,
+      "explanation": "The magnitude is the square root of 3 squared plus 4 squared, which is 5.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ece61c8d1ed8",
+      "question": "What is the resultant of two equal perpendicular vectors, each of magnitude A?",
+      "options": [
+        "Twice the magnitude",
+        "A times square root of 2",
+        "Half the magnitude",
+        "Zero resultant"
+      ],
+      "answer_index": 1,
+      "explanation": "Pythagoras gives resultant magnitude square root of A squared plus A squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_65364d301af1",
+      "question": "When do two vectors have zero resultant?",
+      "options": [
+        "When they have equal magnitudes and opposite directions",
+        "When one has zero direction",
+        "When they point in the same direction",
+        "When they are perpendicular"
+      ],
+      "answer_index": 0,
+      "explanation": "Equal opposite vectors cancel in vector addition.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b96066ac3906",
+      "question": "What does the parallelogram law determine?",
+      "options": [
+        "The acceleration due to gravity",
+        "The product of two scalar quantities",
+        "The length of a circular path only",
+        "The resultant of two vectors represented by adjacent sides"
+      ],
+      "answer_index": 3,
+      "explanation": "The diagonal through the common origin gives the vector sum.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b63ee76e18e",
+      "question": "What is the direction of velocity for an object moving along a curved path?",
+      "options": [
+        "Tangent to the path at that point",
+        "Toward the centre of curvature always",
+        "Opposite to the acceleration in every case",
+        "Perpendicular to the path"
+      ],
+      "answer_index": 0,
+      "explanation": "Instantaneous velocity is tangent to the trajectory.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0c27ce5c49b8",
+      "question": "What is the direction of centripetal acceleration in uniform circular motion?",
+      "options": [
+        "It is zero",
+        "Away from the centre",
+        "Toward the centre of the circle",
+        "Along the tangent in the direction of motion"
+      ],
+      "answer_index": 2,
+      "explanation": "Centripetal acceleration continually changes the direction of velocity toward the centre.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_88727be351f6",
+      "question": "What is the magnitude of centripetal acceleration for speed v and radius r?",
+      "options": [
+        "r/v^2",
+        "v^2/r",
+        "v/r^2",
+        "v times r"
+      ],
+      "answer_index": 1,
+      "explanation": "For uniform circular motion, centripetal acceleration equals speed squared divided by radius.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_18017065b5d7",
+      "question": "How are linear speed v and angular speed omega related in circular motion?",
+      "options": [
+        "v = r/omega",
+        "v = r omega^2",
+        "v = omega/r",
+        "v = r omega"
+      ],
+      "answer_index": 3,
+      "explanation": "Arc length per time equals radius times angular displacement per time.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d163a2ea62b6",
+      "question": "In uniform circular motion, which quantity remains constant?",
+      "options": [
+        "Speed",
+        "Position vector",
+        "Centripetal acceleration vector",
+        "Velocity vector"
+      ],
+      "answer_index": 0,
+      "explanation": "The speed is constant but velocity direction changes continuously.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8ecb0bc5e785",
+      "question": "What is the direction of acceleration at a point in uniform circular motion?",
+      "options": [
+        "Opposite the position vector",
+        "Perpendicular to instantaneous velocity",
+        "Parallel to instantaneous velocity",
+        "Zero because speed is constant"
+      ],
+      "answer_index": 1,
+      "explanation": "Centripetal acceleration is radial while velocity is tangential.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_252f57956349",
+      "question": "What is the horizontal acceleration of an ideal projectile after launch?",
+      "options": [
+        "Negative g along x",
+        "The horizontal velocity value",
+        "Gravitational acceleration g",
+        "Zero resultant"
+      ],
+      "answer_index": 3,
+      "explanation": "Neglecting air resistance, gravity is the only force and acts vertically.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_713fb17585fe",
+      "question": "What is the vertical acceleration of a projectile near Earth if upward is positive?",
+      "options": [
+        "The vertical velocity value",
+        "Zero resultant",
+        "Positive g",
+        "Negative g"
+      ],
+      "answer_index": 3,
+      "explanation": "Gravity acts downward, so the upward-positive acceleration is negative g.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e73357f2df50",
+      "question": "Why can projectile motion be analysed as two independent motions?",
+      "options": [
+        "The path is always a circle",
+        "Horizontal and vertical components evolve independently under gravity alone",
+        "Gravity acts equally in every horizontal direction",
+        "The projectile has no vertical motion"
+      ],
+      "answer_index": 1,
+      "explanation": "With air resistance neglected, gravity affects only the vertical component.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_06aee74cda55",
+      "question": "What is the time of flight for a projectile launched and landing at the same height with speed u at angle theta?",
+      "options": [
+        "2u cos(theta)/g",
+        "u^2 sin(theta)/g",
+        "2u sin(theta)/g",
+        "u cos(theta)/g"
+      ],
+      "answer_index": 2,
+      "explanation": "The vertical velocity returns to its launch value after twice the time to reach the apex.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a6971e189d73",
+      "question": "What is the maximum height for a projectile launched at speed u and angle theta?",
+      "options": [
+        "2u sin(theta)/g",
+        "u^2 sin(2theta)/g",
+        "u^2 cos^2(theta)/(2g)",
+        "u^2 sin^2(theta)/(2g)"
+      ],
+      "answer_index": 3,
+      "explanation": "At the top vertical velocity is zero; using v_y squared = u_y squared - 2gH gives the result.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a86b1f276bcf",
+      "question": "What is the horizontal range for a projectile landing at its launch height?",
+      "options": [
+        "u^2 cos(theta)/g",
+        "2u^2 sin(theta)/g",
+        "u^2 sin(2theta)/g",
+        "u sin(theta)/g"
+      ],
+      "answer_index": 2,
+      "explanation": "Range is horizontal speed times time of flight, giving u squared sin 2 theta over g.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a8a7c4b79290",
+      "question": "At what launch angle is projectile range greatest for a fixed speed and equal launch/landing height?",
+      "options": [
+        "45 degrees",
+        "90 degrees",
+        "60 degrees",
+        "30 degrees"
+      ],
+      "answer_index": 0,
+      "explanation": "The range is proportional to sin 2 theta, maximised when 2 theta is 90 degrees.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_670e89931d9c",
+      "question": "For a fixed launch speed, which pair of launch angles gives equal range on level ground?",
+      "options": [
+        "Angles that differ by 180 degrees",
+        "Any two equal angles",
+        "Angles that add to 45 degrees",
+        "Angles that add to 90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Complementary angles have the same sine of twice the angle.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_663e0e0c34a9",
+      "question": "What is the trajectory of an ideal projectile in a uniform gravitational field?",
+      "options": [
+        "A circle",
+        "A parabola",
+        "A straight line",
+        "A hyperbola in every case"
+      ],
+      "answer_index": 1,
+      "explanation": "Uniform horizontal velocity and uniformly accelerated vertical motion produce a parabolic path.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_61f3437ce5e0",
+      "question": "How is relative velocity of A with respect to B defined?",
+      "options": [
+        "v_A - v_B",
+        "v_A + v_B in every case",
+        "The product v_A v_B",
+        "v_B - v_A squared"
+      ],
+      "answer_index": 0,
+      "explanation": "Relative velocity is the vector difference between the two velocities.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d887fef8940e",
+      "question": "Two objects move in the same direction at speeds 8 m/s and 3 m/s. What is the faster object’s speed relative to the slower one?",
+      "options": [
+        "3 m/s",
+        "5 m/s",
+        "24 m/s",
+        "11 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "For same-direction motion, relative speed is the difference: 8 - 3 = 5 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_860658c31416",
+      "question": "What is the displacement magnitude after one complete revolution on a circular track?",
+      "options": [
+        "Twice the diameter",
+        "Zero resultant",
+        "The radius",
+        "The circumference"
+      ],
+      "answer_index": 1,
+      "explanation": "The final position equals the initial position after a full revolution.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_13680197506d",
+      "question": "What is the distance travelled in one complete circle of radius r?",
+      "options": [
+        "pi r squared",
+        "2 pi r",
+        "r squared",
+        "pi r"
+      ],
+      "answer_index": 1,
+      "explanation": "One full circumference is 2 pi r.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1baaa0f8e31",
+      "question": "What is the magnitude of average velocity over one complete circular revolution?",
+      "options": [
+        "The constant speed",
+        "The centripetal acceleration",
+        "Zero resultant",
+        "2 pi r divided by the period"
+      ],
+      "answer_index": 2,
+      "explanation": "Net displacement over a full revolution is zero, so average velocity is zero.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

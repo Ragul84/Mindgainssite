@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Units and Measurements",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Units and Measurements",
+  "chapter": 1,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch01-units-and-measurements",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 1 (Units and Measurements; official PDF https://ncert.nic.in/textbook/pdf/keph101.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_80a45818f560",
+      "question": "What is the SI base unit of length?",
+      "options": [
+        "Kilometre",
+        "Centimetre",
+        "Metre",
+        "Foot"
+      ],
+      "answer_index": 2,
+      "explanation": "The metre is the SI base unit for length.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1ee1cf8aa29d",
+      "question": "What is the SI base unit of mass?",
+      "options": [
+        "Gram",
+        "Tonne",
+        "Kilogram",
+        "Newton"
+      ],
+      "answer_index": 2,
+      "explanation": "The kilogram is the SI base unit for mass.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1ce2a633a13d",
+      "question": "Which is the SI base unit of thermodynamic temperature?",
+      "options": [
+        "Degree Celsius",
+        "Joule",
+        "Kelvin",
+        "Fahrenheit"
+      ],
+      "answer_index": 2,
+      "explanation": "The kelvin is the SI base unit for thermodynamic temperature.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b14edada8dbd",
+      "question": "What is the SI unit of electric current?",
+      "options": [
+        "Volt",
+        "Ohm",
+        "Coulomb",
+        "Ampere"
+      ],
+      "answer_index": 3,
+      "explanation": "The ampere is the SI base unit of electric current.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2daa3a8790d7",
+      "question": "Which is the SI base unit of amount of substance?",
+      "options": [
+        "Mole",
+        "Candela",
+        "Litre",
+        "Kilogram"
+      ],
+      "answer_index": 0,
+      "explanation": "The mole is the SI base unit for amount of substance.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d10d590f8638",
+      "question": "What is the SI base unit of luminous intensity?",
+      "options": [
+        "Lux",
+        "Watt",
+        "Lumen",
+        "Candela"
+      ],
+      "answer_index": 3,
+      "explanation": "The candela is the SI base unit for luminous intensity.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aaa0ecbb53cd",
+      "question": "Which unit is used for time in the SI system?",
+      "options": [
+        "Hour",
+        "Day",
+        "Minute",
+        "Second"
+      ],
+      "answer_index": 3,
+      "explanation": "The second is the SI base unit for time.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_55a5d57d6086",
+      "question": "What is the SI derived unit of force?",
+      "options": [
+        "Newton",
+        "Watt",
+        "Pascal",
+        "Joule"
+      ],
+      "answer_index": 0,
+      "explanation": "One newton is one kilogram metre per second squared.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5c529660e037",
+      "question": "What is the SI unit of work or energy?",
+      "options": [
+        "Newton",
+        "Pascal",
+        "Joule",
+        "Watt"
+      ],
+      "answer_index": 2,
+      "explanation": "A joule equals a newton metre.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ecb568d49274",
+      "question": "What is the SI unit of power?",
+      "options": [
+        "Watt",
+        "Joule",
+        "Pascal",
+        "Ampere"
+      ],
+      "answer_index": 0,
+      "explanation": "Power is energy per unit time and is measured in watts.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e0fd5fd81cd6",
+      "question": "What is the SI unit of pressure?",
+      "options": [
+        "Newton",
+        "Pascal",
+        "Watt",
+        "Joule"
+      ],
+      "answer_index": 1,
+      "explanation": "One pascal equals one newton per square metre.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fb07b12c0d1a",
+      "question": "Which prefix represents a factor of one thousand?",
+      "options": [
+        "Milli",
+        "Nano",
+        "Kilo",
+        "Micro"
+      ],
+      "answer_index": 2,
+      "explanation": "The SI prefix kilo denotes 10 to the power 3.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6d245054fe2e",
+      "question": "Which prefix represents one millionth?",
+      "options": [
+        "Mega",
+        "Milli",
+        "Micro",
+        "Nano"
+      ],
+      "answer_index": 2,
+      "explanation": "The prefix micro denotes 10 to the power minus 6.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7f15eb49c4a6",
+      "question": "What is the dimensional formula of velocity?",
+      "options": [
+        "[M L T^-1]",
+        "[M L^2 T^-2]",
+        "[L T^-2]",
+        "[L T^-1]"
+      ],
+      "answer_index": 3,
+      "explanation": "Velocity is displacement divided by time, so its dimensions are length per time.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c3a6afdbe79d",
+      "question": "What are the dimensions of acceleration?",
+      "options": [
+        "[L T^-1]",
+        "[L T^-2]",
+        "[M L^2 T^-2]",
+        "[M L T^-2]"
+      ],
+      "answer_index": 1,
+      "explanation": "Acceleration is change in velocity per time, giving length per time squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_89a671520f4d",
+      "question": "What are the dimensions of force?",
+      "options": [
+        "[M L T^-1]",
+        "[L T^-2]",
+        "[M L T^-2]",
+        "[M L^2 T^-2]"
+      ],
+      "answer_index": 2,
+      "explanation": "From F = ma, force has dimensions mass times acceleration.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f820508a001f",
+      "question": "What are the dimensions of work?",
+      "options": [
+        "[M L T^-2]",
+        "[M L T^-1]",
+        "[L^2 T^-1]",
+        "[M L^2 T^-2]"
+      ],
+      "answer_index": 3,
+      "explanation": "Work is force times displacement, so its dimensions are M L squared T minus squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d256ec0974e4",
+      "question": "What are the dimensions of density?",
+      "options": [
+        "[M L T^-1]",
+        "[M L^-2]",
+        "[L^3 M^-1]",
+        "[M L^-3]"
+      ],
+      "answer_index": 3,
+      "explanation": "Density is mass divided by volume.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c5521ccd11f5",
+      "question": "Which pair has the same dimensions?",
+      "options": [
+        "Momentum and energy",
+        "Work and power",
+        "Force and pressure",
+        "Work and torque"
+      ],
+      "answer_index": 3,
+      "explanation": "Both work and torque have dimensions M L squared T minus squared, though they are different physical quantities.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_182b44f643d7",
+      "question": "What does dimensional analysis help check?",
+      "options": [
+        "Whether physical equations are dimensionally consistent",
+        "Whether every equation is experimentally exact",
+        "The numerical value of every constant",
+        "The direction of a vector"
+      ],
+      "answer_index": 0,
+      "explanation": "Both sides of a valid physical equation must have matching dimensions.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_adca11dd95c8",
+      "question": "Can dimensional analysis determine a dimensionless numerical constant in a formula?",
+      "options": [
+        "Only when the units are SI",
+        "Only for forces",
+        "Yes, always",
+        "No, dimensionless constants are undetermined"
+      ],
+      "answer_index": 3,
+      "explanation": "Dimensional analysis cannot determine pure numerical factors such as 2 or pi.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bdd141ee7911",
+      "question": "What is the number of significant figures in 0.00450?",
+      "options": [
+        "Three",
+        "Four",
+        "Two",
+        "Five"
+      ],
+      "answer_index": 0,
+      "explanation": "Leading zeros are not significant; the trailing zero after the decimal is significant.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6de0778aa44b",
+      "question": "How many significant figures are in 2.030?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer_index": 2,
+      "explanation": "The zero between nonzero digits and the final decimal zero are significant.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_66038c9abaaa",
+      "question": "When adding measured values, how is the result rounded?",
+      "options": [
+        "To the least precise decimal place among the terms",
+        "Always to three decimal places",
+        "Never rounded",
+        "To the most significant digits of any term"
+      ],
+      "answer_index": 0,
+      "explanation": "For addition and subtraction, rounding follows the least precise decimal place.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_753c48efc264",
+      "question": "When multiplying measured values, how many significant figures should the result have?",
+      "options": [
+        "Always four",
+        "As many as the factor with the most significant figures",
+        "Always one",
+        "As many as the factor with the fewest significant figures"
+      ],
+      "answer_index": 3,
+      "explanation": "For multiplication and division, the result follows the fewest significant figures in the inputs.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0711e4e61ca8",
+      "question": "What is absolute error in one measurement?",
+      "options": [
+        "The sum of all measured values",
+        "The error expressed as a percentage",
+        "The magnitude of its difference from the accepted or mean value",
+        "The error divided by the measured value"
+      ],
+      "answer_index": 2,
+      "explanation": "Absolute error is the magnitude of the difference between a measured value and the reference value.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0201b8186af2",
+      "question": "How is relative error calculated?",
+      "options": [
+        "Measured value plus absolute error",
+        "Reference value divided by absolute error",
+        "Absolute error divided by the reference or mean value",
+        "Absolute error multiplied by the unit"
+      ],
+      "answer_index": 2,
+      "explanation": "Relative error compares absolute error with the magnitude of the reference value.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fd7462963dbb",
+      "question": "How is percentage error obtained from relative error?",
+      "options": [
+        "Multiply relative error by 100",
+        "Divide relative error by 100",
+        "Square the measured value",
+        "Add 100 to absolute error"
+      ],
+      "answer_index": 0,
+      "explanation": "Percentage error is relative error expressed as a percentage.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_863bdbfe3797",
+      "question": "Which kind of error can often be reduced by repeating measurements and averaging?",
+      "options": [
+        "Random error",
+        "A fixed zero error",
+        "A calibration error with the same bias each time",
+        "A wrong unit conversion"
+      ],
+      "answer_index": 0,
+      "explanation": "Random variations partly cancel when multiple measurements are averaged.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0f4d2ce9b151",
+      "question": "What is the least count of an instrument?",
+      "options": [
+        "The average of all readings",
+        "Its maximum possible reading",
+        "The smallest value it can resolve or measure directly",
+        "The difference between two experiments"
+      ],
+      "answer_index": 2,
+      "explanation": "Least count describes the instrument’s measurement resolution.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Motion in a Straight Line",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Motion in a Straight Line",
+  "chapter": 2,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch02-motion-in-a-straight-line",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 2 (Motion in a Straight Line; official PDF https://ncert.nic.in/textbook/pdf/keph102.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_f8510e9a560e",
+      "question": "What does position describe in one-dimensional motion?",
+      "options": [
+        "The rate of change of velocity",
+        "The path length travelled only",
+        "The force acting on the object",
+        "An object’s location relative to a chosen origin"
+      ],
+      "answer_index": 3,
+      "explanation": "Position is specified relative to an origin on the chosen coordinate axis.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_617f1ff95b06",
+      "question": "What is displacement?",
+      "options": [
+        "The change in position from initial to final point",
+        "The magnitude of acceleration",
+        "The total path length regardless of direction",
+        "Distance divided by time"
+      ],
+      "answer_index": 0,
+      "explanation": "Displacement is final position minus initial position and includes direction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f6c7c9410cb1",
+      "question": "Which quantity is always non-negative for ordinary path length?",
+      "options": [
+        "Acceleration",
+        "Velocity",
+        "Distance",
+        "Displacement"
+      ],
+      "answer_index": 2,
+      "explanation": "Distance is scalar path length, whereas displacement may be positive, negative or zero in 1D.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3807e6922b48",
+      "question": "What is average speed?",
+      "options": [
+        "Displacement divided by time",
+        "Total distance divided by total elapsed time",
+        "Distance multiplied by time",
+        "Change in speed divided by time"
+      ],
+      "answer_index": 1,
+      "explanation": "Average speed uses total path length over the time interval.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c6bad1a0c271",
+      "question": "What is average velocity in one dimension?",
+      "options": [
+        "Acceleration multiplied by time",
+        "Final position divided by initial position",
+        "Displacement divided by elapsed time",
+        "Total distance divided by elapsed time"
+      ],
+      "answer_index": 2,
+      "explanation": "Average velocity is change in position per elapsed time.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b4024896189a",
+      "question": "A runner moves 12 m east then 12 m west to the start. What is the displacement?",
+      "options": [
+        "12 m east",
+        "24 m",
+        "0 m",
+        "24 m west"
+      ],
+      "answer_index": 2,
+      "explanation": "The final and initial positions are identical, so net displacement is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_93d92c33ee90",
+      "question": "A body travels 20 m in 4 s at constant speed. What is its speed?",
+      "options": [
+        "16 m/s",
+        "5 m/s",
+        "4 m/s",
+        "80 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Speed equals distance divided by time: 20/4 = 5 m/s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a5bd31a5d35a",
+      "question": "What is instantaneous velocity?",
+      "options": [
+        "Average velocity over the whole journey",
+        "Velocity at a particular instant",
+        "Total distance travelled",
+        "The slope of a distance-time curve at every point"
+      ],
+      "answer_index": 1,
+      "explanation": "Instantaneous velocity is the limiting value of average velocity over a very small time interval.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_536e2378eae2",
+      "question": "What does the slope of a position-time graph represent?",
+      "options": [
+        "Velocity",
+        "Distance",
+        "Acceleration",
+        "Force"
+      ],
+      "answer_index": 0,
+      "explanation": "The slope is change in position divided by time.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b699e57e7747",
+      "question": "What does the slope of a velocity-time graph represent?",
+      "options": [
+        "Speed",
+        "Jerk only",
+        "Displacement",
+        "Acceleration"
+      ],
+      "answer_index": 3,
+      "explanation": "Acceleration is the rate of change of velocity.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_37af87173875",
+      "question": "What does the area under a velocity-time graph represent?",
+      "options": [
+        "Average speed in every case",
+        "Acceleration",
+        "Force",
+        "Displacement"
+      ],
+      "answer_index": 3,
+      "explanation": "Integrating velocity over time gives change in position.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_17b78f69b337",
+      "question": "What is acceleration?",
+      "options": [
+        "Distance travelled per unit time",
+        "Rate of change of velocity with time",
+        "Rate of change of position with distance",
+        "Change in force per unit mass"
+      ],
+      "answer_index": 1,
+      "explanation": "Acceleration measures how rapidly velocity changes.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_452719c5ecf2",
+      "question": "A velocity changes from 2 m/s to 14 m/s in 4 s. What is the average acceleration?",
+      "options": [
+        "16 m/s^2",
+        "12 m/s^2",
+        "3 m/s^2",
+        "4 m/s^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Acceleration is (14 - 2)/4 = 3 m/s squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_77734bf41fa5",
+      "question": "For constant acceleration, which equation relates final velocity, initial velocity and time?",
+      "options": [
+        "v = u + at",
+        "v^2 = u + 2as",
+        "s = u + at^2",
+        "s = vt^2"
+      ],
+      "answer_index": 0,
+      "explanation": "With constant acceleration, velocity changes linearly with time: v = u + at.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_88cbbdc632c9",
+      "question": "For constant acceleration, which equation gives displacement using initial velocity and time?",
+      "options": [
+        "s = ut + 1/2 at^2",
+        "s = u + at",
+        "s = vt^2",
+        "s = 2ut + a"
+      ],
+      "answer_index": 0,
+      "explanation": "The displacement is the initial-velocity contribution plus the acceleration contribution.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0f69fc1376f0",
+      "question": "Which constant-acceleration relation does not contain time explicitly?",
+      "options": [
+        "a = (v + u)/t",
+        "v^2 = u^2 + 2as",
+        "s = ut + 1/2 at^2",
+        "v = u + at"
+      ],
+      "answer_index": 1,
+      "explanation": "Eliminating time from the kinematic equations gives v squared = u squared + 2as.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_800c7bee6303",
+      "question": "A body starts from rest and accelerates at 2 m/s^2 for 3 s. What is its final velocity?",
+      "options": [
+        "2 m/s",
+        "6 m/s",
+        "3 m/s",
+        "12 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Using v = u + at with u = 0 gives v = 6 m/s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_627d4a735e1f",
+      "question": "A body starts from rest with acceleration 2 m/s^2 for 3 s. What distance does it travel?",
+      "options": [
+        "9 m",
+        "6 m",
+        "18 m",
+        "12 m"
+      ],
+      "answer_index": 0,
+      "explanation": "Using s = 1/2 at squared gives 0.5 × 2 × 9 = 9 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_10db69e1767e",
+      "question": "An object moving at 10 m/s slows uniformly at 2 m/s^2. How long until it stops?",
+      "options": [
+        "5 s",
+        "20 s",
+        "2 s",
+        "8 s"
+      ],
+      "answer_index": 0,
+      "explanation": "Using v = u + at with final v = 0 gives t = 5 s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6b07d41b9914",
+      "question": "What is the acceleration of an object moving with constant velocity?",
+      "options": [
+        "It depends only on distance",
+        "Its velocity value",
+        "0 m/s^2",
+        "1 m/s^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Constant velocity means no change in velocity, so acceleration is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_725c9e34a153",
+      "question": "What is free fall near Earth when air resistance is neglected?",
+      "options": [
+        "Motion with gravitational acceleration alone",
+        "Motion at constant speed",
+        "Motion caused only by buoyancy",
+        "Motion with zero acceleration"
+      ],
+      "answer_index": 0,
+      "explanation": "A freely falling object accelerates due to gravity alone in the ideal model.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2f5880d0c70c",
+      "question": "What is the approximate magnitude of gravitational acceleration near Earth’s surface?",
+      "options": [
+        "1.6 m/s^2",
+        "0.98 m/s^2",
+        "98 m/s^2",
+        "9.8 m/s^2"
+      ],
+      "answer_index": 3,
+      "explanation": "Near Earth, g is approximately 9.8 metres per second squared.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_586b247c0eb7",
+      "question": "If upward is chosen positive, what is the acceleration of a freely falling object?",
+      "options": [
+        "Positive g",
+        "Negative g",
+        "0",
+        "It has no sign"
+      ],
+      "answer_index": 1,
+      "explanation": "Gravity acts downward, opposite the positive upward direction.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a39d503d3a2b",
+      "question": "A ball is thrown vertically upward. What is its velocity at the highest point?",
+      "options": [
+        "9.8 m/s downward",
+        "9.8 m/s upward",
+        "Its initial velocity",
+        "0 m/s"
+      ],
+      "answer_index": 3,
+      "explanation": "At the highest point the instantaneous vertical velocity is zero, though acceleration remains downward.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_96ebe86e8cc3",
+      "question": "At the highest point of a vertical throw, what is the ball’s acceleration?",
+      "options": [
+        "0 m/s^2",
+        "It changes to the initial velocity",
+        "Approximately 9.8 m/s^2 downward",
+        "9.8 m/s^2 upward"
+      ],
+      "answer_index": 2,
+      "explanation": "Gravity continues to act downward throughout the flight.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_615c3f5da5b3",
+      "question": "What is the relation between average velocity and displacement for uniform motion?",
+      "options": [
+        "Average velocity is always zero",
+        "They point in the same direction and have magnitude displacement per time",
+        "Average velocity has no direction",
+        "Average velocity always equals average speed"
+      ],
+      "answer_index": 1,
+      "explanation": "For uniform one-dimensional motion, velocity is displacement divided by elapsed time.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a5dad0b5536c",
+      "question": "Can an object have zero displacement but nonzero distance?",
+      "options": [
+        "Yes, if it returns to its starting point",
+        "Only if time is zero",
+        "No, distance and displacement are always equal",
+        "Only if acceleration is constant"
+      ],
+      "answer_index": 0,
+      "explanation": "A round trip can have positive path length and zero net position change.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_77b03a011bd2",
+      "question": "When is average speed equal to the magnitude of average velocity?",
+      "options": [
+        "Only when the object starts at the origin",
+        "When distance is zero",
+        "When motion does not reverse direction during the interval",
+        "Whenever acceleration is zero at one instant"
+      ],
+      "answer_index": 2,
+      "explanation": "If direction does not reverse, distance equals displacement magnitude.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ed7923c33a31",
+      "question": "What does a horizontal line on a position-time graph indicate?",
+      "options": [
+        "The object is at rest",
+        "The object moves with constant nonzero velocity",
+        "The object has constant acceleration",
+        "The object is in free fall"
+      ],
+      "answer_index": 0,
+      "explanation": "Constant position means zero velocity over that interval.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_174c0bd6aac1",
+      "question": "What does a horizontal line on a velocity-time graph indicate?",
+      "options": [
+        "Increasing acceleration",
+        "Constant acceleration with changing velocity",
+        "Constant velocity",
+        "Zero displacement"
+      ],
+      "answer_index": 2,
+      "explanation": "A constant velocity has zero acceleration and appears as a horizontal v-t line.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

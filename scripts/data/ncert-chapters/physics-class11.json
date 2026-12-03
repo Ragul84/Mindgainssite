@@ -1,0 +1,53 @@
+{
+  "subject": "physics",
+  "name": "Physics",
+  "cls": 11,
+  "hub": "/ncert/physics/class11/",
+  "up": "/ncert/physics/",
+  "icon": "atom",
+  "alsoHubs": [],
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "units-and-measurements",
+      "title": "Units and Measurements",
+      "summary": "This chapter introduces the measurement of physical quantities through SI units, prefixes and dimensions. It covers significant figures, uncertainty and errors, and shows how dimensional analysis can check relationships between quantities.",
+      "facts": [
+        "The SI system defines seven base units; derived units combine these bases.",
+        "Dimensions express how a physical quantity depends on base quantities such as mass, length and time.",
+        "Dimensional consistency is necessary for a valid physical equation.",
+        "Dimensional analysis cannot determine dimensionless numerical constants.",
+        "Significant figures communicate the precision of a measured value.",
+        "Absolute, relative and percentage errors describe measurement uncertainty in different forms."
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "motion-in-a-straight-line",
+      "title": "Motion in a Straight Line",
+      "summary": "This chapter describes one-dimensional motion using position, displacement, distance, speed and velocity. It interprets position-time and velocity-time graphs, derives constant-acceleration relations, and applies them to free fall near Earth.",
+      "facts": [
+        "Displacement is change in position; distance is total path length.",
+        "Average speed uses total distance, while average velocity uses displacement.",
+        "The slope of a position-time graph gives velocity; the slope of a velocity-time graph gives acceleration.",
+        "The signed area under a velocity-time graph gives displacement.",
+        "Constant-acceleration equations apply only when acceleration is uniform.",
+        "Near Earth, free-fall acceleration is approximately 9.8 m/s² downward when air resistance is neglected."
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "motion-in-a-plane",
+      "title": "Motion in a Plane",
+      "summary": "This chapter extends kinematics to two dimensions using vectors and components. It develops projectile motion by separating horizontal and vertical motion, describes relative velocity, and explains uniform circular motion through centripetal acceleration.",
+      "facts": [
+        "A vector is specified by magnitude and direction; its Cartesian components use unit vectors.",
+        "Instantaneous velocity is tangent to a curved path.",
+        "In ideal projectile motion, horizontal acceleration is zero and vertical acceleration is due to gravity.",
+        "For launch and landing at the same height, projectile range varies with sin(2θ).",
+        "In uniform circular motion, speed can remain constant while velocity changes direction.",
+        "Centripetal acceleration points toward the circle’s centre and has magnitude v²/r."
+      ]
+    }
+  ]
+}

@@ -59,6 +59,12 @@ const cases = [
   ['locomotion and movement class 11', { top: ['/ncert/biology/class11/locomotion-and-movement/'] }],
   ['neural control and coordination class 11', { top: ['/ncert/biology/class11/neural-control-and-coordination/'] }],
   ['chemical coordination and integration class 11', { top: ['/ncert/biology/class11/chemical-coordination-and-integration/'] }],
+  ['units and measurements class 11 physics', { top: ['/ncert/physics/class11/units-and-measurements/'] }],
+  ['motion in a straight line class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-straight-line/'] }],
+  ['motion in a plane class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-plane/'] }],
+  ['units and measurements class 11 physics', { top: ['/ncert/physics/class11/units-and-measurements/'] }],
+  ['motion in a straight line class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-straight-line/'] }],
+  ['motion in a plane class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-plane/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)
