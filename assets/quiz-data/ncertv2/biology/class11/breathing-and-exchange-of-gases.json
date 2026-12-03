@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Breathing and Exchange of Gases",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Breathing and Exchange of Gases",
+  "chapter": 14,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch14-breathing-and-exchange-of-gases",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 14 (Breathing and Exchange of Gases; official PDF https://ncert.nic.in/textbook/pdf/kebo114.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_385a4d51c3f6",
+      "question": "What is breathing?",
+      "options": [
+        "The exchange of nutrients between blood and tissues",
+        "The cellular oxidation of glucose only",
+        "The physical movement of air into and out of the lungs",
+        "The transport of blood through arteries"
+      ],
+      "answer_index": 2,
+      "explanation": "Breathing ventilates the lungs; cellular respiration is a separate process.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_44ef90329c6b",
+      "question": "Where does exchange of oxygen and carbon dioxide occur in human lungs?",
+      "options": [
+        "Inside the nasal cavity only",
+        "Across the pleural membrane",
+        "Across the alveolar-capillary membrane",
+        "Across the tracheal cartilage"
+      ],
+      "answer_index": 2,
+      "explanation": "Gas exchange occurs by diffusion across the thin respiratory membrane around alveoli.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_aa0e63114601",
+      "question": "What happens to the diaphragm during inspiration?",
+      "options": [
+        "It remains fixed while air is pushed into lungs",
+        "It contracts and flattens, increasing thoracic volume",
+        "It contracts and reduces thoracic volume",
+        "It relaxes and domes upward, increasing thoracic volume"
+      ],
+      "answer_index": 1,
+      "explanation": "Diaphragm contraction increases the vertical dimension and volume of the thoracic cavity.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_622da39b4302",
+      "question": "What is the effect of external intercostal muscle contraction during inspiration?",
+      "options": [
+        "The ribs and sternum move upward and outward",
+        "The alveoli collapse completely",
+        "The ribs move down and inward",
+        "The thorax volume decreases"
+      ],
+      "answer_index": 0,
+      "explanation": "External intercostals lift the rib cage and help expand thoracic volume.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_285632313cc3",
+      "question": "Why does air enter the lungs during inspiration?",
+      "options": [
+        "Intrapulmonary pressure falls below atmospheric pressure",
+        "The alveoli create a vacuum independent of volume",
+        "Oxygen is actively pumped through the trachea",
+        "Intrapulmonary pressure rises above atmospheric pressure"
+      ],
+      "answer_index": 0,
+      "explanation": "Increasing thoracic volume lowers lung pressure below atmospheric pressure, drawing air inward.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8087e5508f45",
+      "question": "What occurs during quiet expiration?",
+      "options": [
+        "The diaphragm contracts further and thoracic volume rises",
+        "Inspiratory muscles relax and elastic recoil helps expel air",
+        "The ribs lift and intrapulmonary pressure falls",
+        "The lungs actively pump oxygen into blood"
+      ],
+      "answer_index": 1,
+      "explanation": "Quiet expiration is largely passive as respiratory muscles relax and elastic recoil reduces lung volume.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_943c6c5bf5de",
+      "question": "What does tidal volume measure?",
+      "options": [
+        "The maximum volume of both lungs",
+        "Air remaining after forceful expiration",
+        "Extra air forcibly inspired after a normal inspiration",
+        "Air inspired or expired in a normal quiet breath"
+      ],
+      "answer_index": 3,
+      "explanation": "Tidal volume is the air moved during an ordinary breath.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d0f16170875f",
+      "question": "What is inspiratory reserve volume?",
+      "options": [
+        "Air remaining after maximal expiration",
+        "Additional air that can be forcibly inhaled after a normal inspiration",
+        "Extra air forcibly exhaled after quiet expiration",
+        "Air exhaled in an ordinary breath"
+      ],
+      "answer_index": 1,
+      "explanation": "IRV is the additional volume inspired beyond tidal inspiration.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f27dbd603f2",
+      "question": "What is expiratory reserve volume?",
+      "options": [
+        "Air remaining after maximal expiration",
+        "The total air in the respiratory tract",
+        "Air moved during quiet inspiration",
+        "Additional air that can be forcibly exhaled after a normal expiration"
+      ],
+      "answer_index": 3,
+      "explanation": "ERV is the extra volume that can be expelled after a usual expiration.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1bcfab3f03ed",
+      "question": "What does residual volume represent?",
+      "options": [
+        "Air remaining in the lungs after forceful expiration",
+        "The sum of tidal volume and inspiratory reserve only",
+        "Air moved in a quiet breath",
+        "The volume forcibly inhaled after tidal inspiration"
+      ],
+      "answer_index": 0,
+      "explanation": "Residual volume remains after maximal forced expiration and helps prevent lung collapse.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_eb01048681b2",
+      "question": "How is vital capacity defined?",
+      "options": [
+        "The maximum air expelled after a maximum inspiration",
+        "The air moved in one quiet breath",
+        "The air remaining after maximal expiration",
+        "The volume of blood pumped per heartbeat"
+      ],
+      "answer_index": 0,
+      "explanation": "Vital capacity equals inspiratory reserve plus tidal volume plus expiratory reserve.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8a7cd2cab472",
+      "question": "Why can spirometry not directly measure residual volume?",
+      "options": [
+        "The spirometer measures blood volume only",
+        "Residual volume is always zero",
+        "Air left after maximal expiration does not pass through the spirometer",
+        "Residual volume is produced only during sleep"
+      ],
+      "answer_index": 2,
+      "explanation": "Residual volume remains in the lungs and is not breathed out into the measuring device.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_83f7f7a988a0",
+      "question": "What is the principal form in which oxygen is transported in blood?",
+      "options": [
+        "Dissolved only in plasma",
+        "As bicarbonate ions inside red blood cells",
+        "Bound irreversibly to albumin",
+        "Bound reversibly to haemoglobin in red blood cells"
+      ],
+      "answer_index": 3,
+      "explanation": "Most oxygen is carried as oxyhaemoglobin; a small fraction is physically dissolved in plasma.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1fabea9d59f1",
+      "question": "What happens to haemoglobin affinity for oxygen in tissues with higher carbon dioxide and lower pH?",
+      "options": [
+        "It increases, preventing oxygen release",
+        "It decreases, aiding oxygen unloading",
+        "It becomes permanently bound to oxygen",
+        "It has no relation to pH or carbon dioxide"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher CO2 and H+ promote oxygen release from haemoglobin in metabolically active tissues.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b7dba2a527e3",
+      "question": "In what form is most carbon dioxide transported in human blood?",
+      "options": [
+        "As dissolved gas only",
+        "As glucose in plasma",
+        "As carbon monoxide bound to haemoglobin",
+        "As bicarbonate ions"
+      ],
+      "answer_index": 3,
+      "explanation": "Most CO2 is converted to bicarbonate, largely within red blood cells.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8e86795b5c4",
+      "question": "Which enzyme speeds the conversion of carbon dioxide and water to carbonic acid in red blood cells?",
+      "options": [
+        "ATP synthase",
+        "Pepsin",
+        "Amylase",
+        "Carbonic anhydrase"
+      ],
+      "answer_index": 3,
+      "explanation": "Carbonic anhydrase catalyses the reversible hydration of CO2.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7e2ff3c421ea",
+      "question": "What is the chloride shift?",
+      "options": [
+        "Exchange of bicarbonate and chloride ions across the red blood cell membrane",
+        "Diffusion of chloride into the nucleus",
+        "Exchange of sodium and potassium in the diaphragm",
+        "Movement of oxygen into alveoli by active transport"
+      ],
+      "answer_index": 0,
+      "explanation": "Chloride moves to balance charge when bicarbonate leaves red blood cells in tissues.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2c7d6cb224e6",
+      "question": "Which part of the brainstem contains respiratory rhythm centres?",
+      "options": [
+        "Cerebellar cortex",
+        "Medulla oblongata",
+        "Spinal ganglion",
+        "Hypothalamic pituitary portal system"
+      ],
+      "answer_index": 1,
+      "explanation": "The medullary respiratory centres generate the basic rhythm of breathing.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e700c7e6612",
+      "question": "Which stimulus is especially important in regulating breathing under ordinary conditions?",
+      "options": [
+        "A rise in blood glucose after a meal",
+        "A fall in plasma albumin",
+        "Rise in carbon dioxide and hydrogen ion concentration",
+        "A small change in blood urea only"
+      ],
+      "answer_index": 2,
+      "explanation": "Central and peripheral chemoreceptors respond strongly to CO2-related changes in pH.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8625e83026d5",
+      "question": "What is the role of the pneumotaxic centre in the pons?",
+      "options": [
+        "It can moderate the respiratory rhythm and limit inspiration",
+        "It controls kidney filtration",
+        "It produces haemoglobin",
+        "It carries oxygen from alveoli to blood"
+      ],
+      "answer_index": 0,
+      "explanation": "The pontine centre influences the duration and pattern of inspiration.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9db2d3aa723d",
+      "question": "What is the role of surfactant in alveoli?",
+      "options": [
+        "It reduces surface tension and helps prevent alveolar collapse",
+        "It transports carbon dioxide in plasma",
+        "It forms the cartilage rings of bronchi",
+        "It increases surface tension to trap air"
+      ],
+      "answer_index": 0,
+      "explanation": "Surfactant lowers alveolar surface tension, improving lung compliance and stability.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d7db6c1aaaef",
+      "question": "What is the function of the pleural fluid?",
+      "options": [
+        "It reduces friction between the pleural membranes during breathing",
+        "It carries oxygen from alveoli to blood",
+        "It makes the trachea rigid",
+        "It separates the lungs from the thoracic wall completely"
+      ],
+      "answer_index": 0,
+      "explanation": "A thin fluid layer allows the pleural surfaces to slide with little friction.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ba2ba18c5f8c",
+      "question": "What is asthma commonly associated with?",
+      "options": [
+        "Failure of haemoglobin to bind carbon dioxide only",
+        "Permanent absence of alveoli from birth",
+        "Inflammation and narrowing of airways that can cause breathing difficulty",
+        "Clotting of pulmonary arteries in every case"
+      ],
+      "answer_index": 2,
+      "explanation": "Asthma involves airway inflammation and bronchoconstriction, often with wheezing.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_eaddb28a2f3b",
+      "question": "What is emphysema?",
+      "options": [
+        "A disorder of heart valves only",
+        "An infection limited to the nasal cavity",
+        "A condition involving damage to alveolar walls and reduced respiratory surface area",
+        "A temporary increase in tidal volume after exercise"
+      ],
+      "answer_index": 2,
+      "explanation": "Emphysema damages alveolar walls and reduces the effective gas-exchange area.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9ed94dd19872",
+      "question": "What is the role of the epiglottis during swallowing?",
+      "options": [
+        "It helps prevent food from entering the larynx and airway",
+        "It produces surfactant",
+        "It exchanges gases with capillaries",
+        "It expands the alveoli during inspiration"
+      ],
+      "answer_index": 0,
+      "explanation": "The epiglottis helps guard the airway while food passes into the oesophagus.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f8b6dd7a853",
+      "question": "What does partial pressure determine in gas exchange?",
+      "options": [
+        "The contraction force of the diaphragm",
+        "The direction of diffusion of each gas across a membrane",
+        "The amount of ATP made by haemoglobin",
+        "The number of lung lobes"
+      ],
+      "answer_index": 1,
+      "explanation": "Gases diffuse down their own partial-pressure gradients.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_950749711998",
+      "question": "Why is the alveolar wall suitable for gas exchange?",
+      "options": [
+        "It is thick and made of cartilage",
+        "It is thin, moist and closely associated with capillaries",
+        "It lacks blood vessels",
+        "It prevents diffusion of oxygen"
+      ],
+      "answer_index": 1,
+      "explanation": "A large thin moist surface with dense capillary supply supports rapid diffusion.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1816b486cda5",
+      "question": "What is the Bohr effect in oxygen transport?",
+      "options": [
+        "Increased CO2 or H+ lowers haemoglobin oxygen affinity, encouraging unloading",
+        "Chloride binds irreversibly to haemoglobin",
+        "High oxygen prevents carbon dioxide from entering blood",
+        "Oxygen converts haemoglobin to a digestive enzyme"
+      ],
+      "answer_index": 0,
+      "explanation": "The Bohr effect describes reduced oxygen affinity in more acidic, CO2-rich tissues.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d3d06bca1132",
+      "question": "What is the main role of the respiratory membrane?",
+      "options": [
+        "To provide a thin barrier across which O2 and CO2 diffuse",
+        "To generate the respiratory rhythm",
+        "To filter nitrogen from inspired air",
+        "To pump blood through pulmonary arteries"
+      ],
+      "answer_index": 0,
+      "explanation": "The respiratory membrane separates alveolar air from blood while permitting gas diffusion.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9c6254b5137b",
+      "question": "Why does oxygen move from alveoli into pulmonary capillary blood?",
+      "options": [
+        "Venous blood has a higher oxygen partial pressure than alveolar air",
+        "Oxygen is actively transported by alveolar cells",
+        "Carbon dioxide pulls oxygen into haemoglobin",
+        "Alveolar oxygen partial pressure is higher than that in incoming venous blood"
+      ],
+      "answer_index": 3,
+      "explanation": "Oxygen diffuses down its partial-pressure gradient from alveoli to blood.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

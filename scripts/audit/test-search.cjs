@@ -52,6 +52,9 @@ const cases = [
   ['cell cycle and cell division class 11', { top: ['/ncert/biology/class11/cell-cycle-and-cell-division/'] }],
   ['photosynthesis in higher plants class 11', { top: ['/ncert/biology/class11/photosynthesis-in-higher-plants/'] }],
   ['respiration in plants class 11', { top: ['/ncert/biology/class11/respiration-in-plants/'] }],
+  ['plant growth and development class 11', { top: ['/ncert/biology/class11/plant-growth-and-development/'] }],
+  ['breathing and exchange of gases class 11', { top: ['/ncert/biology/class11/breathing-and-exchange-of-gases/'] }],
+  ['body fluids and circulation class 11', { top: ['/ncert/biology/class11/body-fluids-and-circulation/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

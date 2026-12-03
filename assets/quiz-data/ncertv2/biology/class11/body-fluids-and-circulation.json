@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Body Fluids and Circulation",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Body Fluids and Circulation",
+  "chapter": 15,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch15-body-fluids-and-circulation",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 15 (Body Fluids and Circulation; official PDF https://ncert.nic.in/textbook/pdf/kebo115.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_c8ed0b2adf05",
+      "question": "What is the main function of plasma in blood?",
+      "options": [
+        "It contracts to pump blood",
+        "It transports dissolved substances and suspends blood cells",
+        "It produces nerve impulses",
+        "It forms the walls of arteries"
+      ],
+      "answer_index": 1,
+      "explanation": "Plasma is the fluid matrix carrying cells, nutrients, gases, hormones and wastes.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_bf64b2e7ce93",
+      "question": "Which plasma protein is most directly involved in blood clot formation?",
+      "options": [
+        "Myosin",
+        "Albumin only",
+        "Haemoglobin",
+        "Fibrinogen"
+      ],
+      "answer_index": 3,
+      "explanation": "Fibrinogen is converted to fibrin during coagulation.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_77798b23ebba",
+      "question": "What is the main role of albumin in plasma?",
+      "options": [
+        "Forming the heart valves",
+        "Digesting fibrin",
+        "Maintaining colloid osmotic pressure and contributing to transport",
+        "Carrying oxygen inside red cells"
+      ],
+      "answer_index": 2,
+      "explanation": "Albumin helps maintain plasma osmotic pressure and also binds various substances.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a6ab70796958",
+      "question": "Which formed element transports most oxygen in blood?",
+      "options": [
+        "Lymphocytes",
+        "Platelets",
+        "Red blood cells",
+        "Neutrophils"
+      ],
+      "answer_index": 2,
+      "explanation": "Haemoglobin in red blood cells carries most of the oxygen.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_60b369a6d2e7",
+      "question": "What is a key feature of mature human red blood cells?",
+      "options": [
+        "They lack a nucleus and contain haemoglobin",
+        "They form fibrin directly",
+        "They produce antibodies as their main function",
+        "They have a large nucleus and no pigment"
+      ],
+      "answer_index": 0,
+      "explanation": "Mature human erythrocytes are anucleate and specialised for gas transport.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b93ccb14bae7",
+      "question": "What is the primary role of platelets?",
+      "options": [
+        "Producing bile",
+        "Helping haemostasis and blood clotting",
+        "Destroying all red blood cells",
+        "Carrying oxygen to tissues"
+      ],
+      "answer_index": 1,
+      "explanation": "Platelets participate in the response that limits blood loss after vessel injury.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d26ea84da207",
+      "question": "Which white blood cells can differentiate into antibody-producing plasma cells?",
+      "options": [
+        "B lymphocytes",
+        "Neutrophils only",
+        "Erythrocytes",
+        "Platelets"
+      ],
+      "answer_index": 0,
+      "explanation": "Activated B lymphocytes can become plasma cells that secrete antibodies.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b77d99a76863",
+      "question": "Which leukocytes are commonly associated with phagocytosis of pathogens?",
+      "options": [
+        "Reticulocytes and plasma cells",
+        "Neutrophils and monocytes",
+        "Basophils only",
+        "Erythrocytes and platelets"
+      ],
+      "answer_index": 1,
+      "explanation": "Neutrophils and monocytes are phagocytic cells in innate defence.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_05bd4ed6e5d6",
+      "question": "Which ABO blood group has A antigen on red cells and anti-B antibodies in plasma?",
+      "options": [
+        "Group A",
+        "Group AB",
+        "Group B",
+        "Group O"
+      ],
+      "answer_index": 0,
+      "explanation": "Group A red cells display A antigen; its plasma normally contains anti-B antibodies.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_209d20b6475f",
+      "question": "Which ABO blood group has both A and B antigens on red cells?",
+      "options": [
+        "Group B",
+        "Group AB",
+        "Group A",
+        "Group O"
+      ],
+      "answer_index": 1,
+      "explanation": "Group AB erythrocytes carry both A and B antigens.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc81c204b041",
+      "question": "Which ABO blood group lacks A and B antigens on red blood cells?",
+      "options": [
+        "Group B",
+        "Group AB",
+        "Group A",
+        "Group O"
+      ],
+      "answer_index": 3,
+      "explanation": "Group O red cells lack both A and B antigens.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee845dc5ea14",
+      "question": "Why can incompatible blood transfusion cause agglutination?",
+      "options": [
+        "Donor plasma turns haemoglobin into fibrin",
+        "Recipient antibodies can bind donor red-cell antigens",
+        "Oxygen converts red cells into white cells",
+        "Platelets dissolve red-cell membranes in every transfusion"
+      ],
+      "answer_index": 1,
+      "explanation": "Antigen-antibody reactions can clump incompatible red blood cells and cause serious complications.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f536e9008276",
+      "question": "What does Rh-positive mean in the common classroom classification?",
+      "options": [
+        "Both A and B antigens are absent",
+        "Anti-D antibody is always present in plasma",
+        "The D antigen is present on red blood cells",
+        "The blood contains no haemoglobin"
+      ],
+      "answer_index": 2,
+      "explanation": "Rh-positive indicates the D antigen is present on erythrocytes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_bcbe597f6c77",
+      "question": "What is the function of the sinoatrial node?",
+      "options": [
+        "It closes the aortic valve",
+        "It carries oxygen to the heart muscle",
+        "It produces plasma proteins",
+        "It initiates the normal heartbeat as the primary pacemaker"
+      ],
+      "answer_index": 3,
+      "explanation": "The SA node normally initiates the electrical impulse that sets heart rhythm.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c1a2f8041c54",
+      "question": "What is the role of the atrioventricular node?",
+      "options": [
+        "It briefly delays the impulse before passing it to the ventricles",
+        "It initiates blood clotting",
+        "It separates oxygenated and deoxygenated blood in the lung",
+        "It pumps blood directly into the aorta"
+      ],
+      "answer_index": 0,
+      "explanation": "The AV nodal delay allows atrial contraction to precede ventricular contraction.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f77560cd2108",
+      "question": "Which structures conduct impulses from the AV bundle through ventricular walls?",
+      "options": [
+        "Purkinje fibres",
+        "Semilunar valves",
+        "Coronary veins",
+        "Chordae tendineae"
+      ],
+      "answer_index": 0,
+      "explanation": "Purkinje fibres distribute excitation through ventricular myocardium.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8e3f098c0a8e",
+      "question": "What is the function of the tricuspid valve?",
+      "options": [
+        "Separating left atrium from left ventricle",
+        "Preventing backflow from aorta to left ventricle",
+        "Opening the pulmonary veins",
+        "Preventing backflow from the right ventricle to the right atrium"
+      ],
+      "answer_index": 3,
+      "explanation": "The right atrioventricular valve closes during ventricular contraction to prevent regurgitation.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_98de5549a527",
+      "question": "Which valve lies between the left ventricle and the aorta?",
+      "options": [
+        "Tricuspid valve",
+        "Pulmonary semilunar valve",
+        "Aortic semilunar valve",
+        "Bicuspid valve"
+      ],
+      "answer_index": 2,
+      "explanation": "The aortic valve controls flow from the left ventricle into the aorta.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_de0cb2c63872",
+      "question": "What is double circulation in humans?",
+      "options": [
+        "Blood passes through the heart twice in one complete circuit of the body",
+        "Blood never enters the pulmonary circuit",
+        "Blood passes through the lungs twice before reaching the heart",
+        "The heart has two chambers only"
+      ],
+      "answer_index": 0,
+      "explanation": "Pulmonary and systemic circuits keep oxygenation and body delivery in a two-loop pathway.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a7207cddfee9",
+      "question": "What is the pulmonary circuit?",
+      "options": [
+        "Flow only through coronary arteries",
+        "Flow from vena cava to aorta without the heart",
+        "Flow from the right ventricle to lungs and back to the left atrium",
+        "Flow from left ventricle through body tissues back to right atrium"
+      ],
+      "answer_index": 2,
+      "explanation": "The pulmonary circuit carries blood between heart and lungs for gas exchange.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ef16ed380aab",
+      "question": "What does stroke volume measure?",
+      "options": [
+        "Blood ejected by one ventricle in one heartbeat",
+        "Blood pumped by the heart in one minute",
+        "The volume of plasma in the body",
+        "Blood remaining in the atrium after contraction"
+      ],
+      "answer_index": 0,
+      "explanation": "Stroke volume is the volume pumped per ventricular beat.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6178749522a4",
+      "question": "How is cardiac output calculated?",
+      "options": [
+        "Blood pressure divided by haemoglobin concentration",
+        "Respiratory rate multiplied by tidal volume",
+        "Stroke volume divided by heart rate",
+        "Heart rate multiplied by stroke volume"
+      ],
+      "answer_index": 3,
+      "explanation": "Cardiac output is the volume pumped by a ventricle per minute: heart rate × stroke volume.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ce92edb6bb5f",
+      "question": "What does the P wave of a normal ECG represent?",
+      "options": [
+        "Closure of the semilunar valves",
+        "Ventricular repolarisation",
+        "Ventricular depolarisation",
+        "Depolarisation of the atria"
+      ],
+      "answer_index": 3,
+      "explanation": "The P wave corresponds to atrial depolarisation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_41bc5e52df75",
+      "question": "What does the QRS complex represent?",
+      "options": [
+        "Blood entering the vena cava",
+        "Ventricular repolarisation",
+        "Depolarisation of the ventricles",
+        "Atrial repolarisation only"
+      ],
+      "answer_index": 2,
+      "explanation": "The QRS complex reflects ventricular depolarisation; atrial repolarisation is obscured within it.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_14593a44da97",
+      "question": "What does the T wave represent?",
+      "options": [
+        "Depolarisation of the atria",
+        "Repolarisation of the ventricles",
+        "Contraction of the atria only",
+        "Depolarisation of the ventricles"
+      ],
+      "answer_index": 1,
+      "explanation": "The T wave corresponds to ventricular repolarisation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_dd19bc547e58",
+      "question": "What is lymph?",
+      "options": [
+        "A plasma protein that carries oxygen",
+        "A fluid made only inside the heart",
+        "A tissue fluid that enters lymphatic vessels and is returned to the blood circulation",
+        "A type of red blood cell"
+      ],
+      "answer_index": 2,
+      "explanation": "Lymph originates from tissue fluid and eventually drains back into venous blood.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7448695425b2",
+      "question": "How does lymph help transport absorbed fats?",
+      "options": [
+        "Red cells convert fats directly into glucose",
+        "The aorta absorbs fats from the intestine",
+        "Platelets carry all dietary fats",
+        "Lacteals in intestinal villi take up dietary lipids into lymph"
+      ],
+      "answer_index": 3,
+      "explanation": "Intestinal lacteals absorb fats and carry them through lymphatic circulation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_963ecf42ff6e",
+      "question": "What is the role of the coronary circulation?",
+      "options": [
+        "Supplying oxygenated blood to the heart muscle itself",
+        "Returning lymph to the intestine",
+        "Filtering blood in the kidneys",
+        "Carrying blood from the heart to the lungs only"
+      ],
+      "answer_index": 0,
+      "explanation": "Coronary vessels supply the myocardium with oxygen and nutrients.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fa94b0d93661",
+      "question": "Which sequence correctly describes a simplified clotting response?",
+      "options": [
+        "Platelet activation leads to a cascade that forms fibrin from fibrinogen",
+        "Red cells dissolve and create a valve",
+        "Albumin converts directly to oxygen",
+        "Haemoglobin becomes fibrin before platelets act"
+      ],
+      "answer_index": 0,
+      "explanation": "Coagulation reactions generate thrombin, which converts fibrinogen into fibrin strands.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca0f95b6a37d",
+      "question": "What is hypertension?",
+      "options": [
+        "Persistently elevated arterial blood pressure",
+        "A reduced number of platelets",
+        "Low oxygen in alveoli",
+        "A temporary rise in heart rate during exercise only"
+      ],
+      "answer_index": 0,
+      "explanation": "Hypertension refers to chronically elevated blood pressure and is a cardiovascular risk.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}
