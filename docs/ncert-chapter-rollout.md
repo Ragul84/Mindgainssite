@@ -42,7 +42,7 @@ Batch 16 is in progress. The current Class 9 Social Science textbook has Part I 
 - Next: Class 9 Social Science Part I Chapter 5, “State and Society up to 1000 CE” (`iest105.pdf`); then Part I Chapters 6–9 and Part II Chapters 1–6.
 - Then: Class 10 English and Social Science, followed by all remaining eligible subjects in Classes 11–12 from the NCERT chapter inventory.
 - Do not treat the original 535-chapter inventory as a final count until it is reconciled against the current book editions and completed rollout. At the handoff, the builder reports 236 generated chapter pages across all completed and in-progress batches.
-- Latest deployed source commit: `b3c402b0c` (Class 9 Social Science Chapter 3). Latest Cloudflare Worker version: `b6ab3eb6-1c71-4c85-bf91-c67dd07b5ebf`.
+- Latest deployed source commit: `ee96286af` (Class 9 Social Science Chapter 4). Latest Cloudflare Worker version: `15355f81-b3db-4a06-8f6f-c2a3aa27cbf1`.
 
 ## Part II books (verified 2 Dec 2026)
 
