@@ -55,6 +55,9 @@ export const CANARIES = {
 // Which canary group a set path belongs to.
 export function canaryGroup(set) {
   const s = set.toLowerCase();
+  // `social-science` contains the substring `science`; mixed-topic banks must not
+  // receive unrelated Science canary questions in their practice rounds.
+  if (/social[- ]?science/.test(s)) return null;
   if (/polity|constitution|governance/.test(s)) return 'polity';
   if (/history/.test(s)) return 'history';
   if (/geograph/.test(s)) return 'geography';
