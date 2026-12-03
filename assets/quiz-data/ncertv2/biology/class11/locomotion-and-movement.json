@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Locomotion and Movement",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Locomotion and Movement",
+  "chapter": 17,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch17-locomotion-and-movement",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 17 (Locomotion and Movement; official PDF https://ncert.nic.in/textbook/pdf/kebo117.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_dca4ca17a773",
+      "question": "How does locomotion differ from movement?",
+      "options": [
+        "Locomotion moves the organism from one place to another; movement may occur without relocation",
+        "They mean exactly the same thing in all contexts",
+        "Locomotion occurs only in plants",
+        "Movement always changes location; locomotion never does"
+      ],
+      "answer_index": 0,
+      "explanation": "Locomotion is movement that results in displacement from place to place.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5339b1029de7",
+      "question": "Which muscle type is voluntary and usually attached to bones?",
+      "options": [
+        "Skeletal muscle",
+        "Smooth muscle",
+        "Cardiac muscle",
+        "Ciliary muscle"
+      ],
+      "answer_index": 0,
+      "explanation": "Skeletal muscles are striated and generally under voluntary control.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e233fd10ba3",
+      "question": "Which muscle type forms the muscular wall of the heart?",
+      "options": [
+        "Connective tissue",
+        "Cardiac muscle",
+        "Smooth muscle",
+        "Skeletal muscle"
+      ],
+      "answer_index": 1,
+      "explanation": "Cardiac muscle is specialised for rhythmic contraction in the heart.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3bbdc2a04747",
+      "question": "Where is smooth muscle commonly found?",
+      "options": [
+        "Only attached to limb bones",
+        "In the epidermis of leaves",
+        "Only in the heart ventricles",
+        "In walls of internal organs such as the gut and blood vessels"
+      ],
+      "answer_index": 3,
+      "explanation": "Smooth muscle is present in visceral organs and is usually involuntary.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8dc401e4a28b",
+      "question": "What is a sarcomere?",
+      "options": [
+        "A type of cartilage cell",
+        "The whole muscle attached to bone",
+        "A motor neuron at a synapse",
+        "The contractile unit between two successive Z lines"
+      ],
+      "answer_index": 3,
+      "explanation": "Sarcomeres are repeating units of striated muscle myofibrils.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1970d745224d",
+      "question": "Which filaments form the thin filaments of a sarcomere?",
+      "options": [
+        "Actin with associated regulatory proteins",
+        "Myosin only",
+        "Keratin and tubulin",
+        "Collagen and elastin"
+      ],
+      "answer_index": 0,
+      "explanation": "Thin filaments contain actin plus troponin and tropomyosin.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_126a0e57b432",
+      "question": "Which filaments form the thick filaments?",
+      "options": [
+        "Actin only",
+        "Myosin",
+        "Fibrin",
+        "Collagen"
+      ],
+      "answer_index": 1,
+      "explanation": "Thick filaments are primarily composed of myosin molecules.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ea403464a049",
+      "question": "What happens to the I band during muscle contraction?",
+      "options": [
+        "It becomes a Z line",
+        "It lengthens while the A band disappears",
+        "It remains the only band unchanged",
+        "It shortens"
+      ],
+      "answer_index": 3,
+      "explanation": "Thin filaments slide inward, reducing the I-band width.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b47394e94bba",
+      "question": "What happens to the A band during the sliding-filament contraction cycle?",
+      "options": [
+        "Its length remains essentially constant",
+        "It shortens to zero",
+        "It doubles in length",
+        "It disappears before the I band"
+      ],
+      "answer_index": 0,
+      "explanation": "The A band corresponds to thick filament length, which does not change during sliding.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_140d2f596617",
+      "question": "What is the role of calcium ions in skeletal-muscle contraction?",
+      "options": [
+        "They replace ATP in the cross-bridge cycle",
+        "They bind troponin and expose myosin-binding sites on actin",
+        "They split actin into monomers",
+        "They permanently block myosin heads"
+      ],
+      "answer_index": 1,
+      "explanation": "Calcium binding shifts the regulatory complex so myosin can bind actin.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_10329ac727b6",
+      "question": "What is the role of ATP in the cross-bridge cycle?",
+      "options": [
+        "It enables myosin detachment and re-energises the myosin head",
+        "It blocks calcium release permanently",
+        "It forms the Z line",
+        "It binds oxygen in red blood cells"
+      ],
+      "answer_index": 0,
+      "explanation": "ATP binding detaches myosin from actin; hydrolysis energises the head for another cycle.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2899df4be9bc",
+      "question": "What causes the power stroke in the sliding-filament model?",
+      "options": [
+        "Calcium pushes the thick filaments outward",
+        "Actin filaments actively shorten by losing subunits",
+        "The Z lines produce ATP",
+        "Myosin heads pivot while attached to actin and pull thin filaments"
+      ],
+      "answer_index": 3,
+      "explanation": "The myosin head’s conformational change pulls actin toward the sarcomere centre.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0fa77ba6e513",
+      "question": "Which connective tissue connects muscle to bone?",
+      "options": [
+        "Tendon",
+        "Cartilage",
+        "Ligament",
+        "Synovial fluid"
+      ],
+      "answer_index": 0,
+      "explanation": "Tendons attach muscles to bones.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6521e7e15fdb",
+      "question": "Which connective tissue connects one bone to another at a joint?",
+      "options": [
+        "Tendon",
+        "Ligament",
+        "Myofibril",
+        "Epimysium only"
+      ],
+      "answer_index": 1,
+      "explanation": "Ligaments stabilise joints by connecting bones.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7801d3618b60",
+      "question": "Which joint allows movement in many directions, as at the shoulder?",
+      "options": [
+        "Pivot joint",
+        "Hinge joint",
+        "Ball-and-socket joint",
+        "Fixed fibrous joint"
+      ],
+      "answer_index": 2,
+      "explanation": "Ball-and-socket joints permit movement in several planes.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8be07fff6f1c",
+      "question": "Which joint type is found at the elbow?",
+      "options": [
+        "Ball-and-socket joint",
+        "Saddle joint",
+        "Gliding joint only",
+        "Hinge joint"
+      ],
+      "answer_index": 3,
+      "explanation": "The elbow mainly permits flexion and extension like a hinge.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8779cd5b1e1d",
+      "question": "What is the main function of synovial fluid?",
+      "options": [
+        "Producing red blood cells",
+        "Connecting muscle to bone",
+        "Lubricating movable joints and reducing friction",
+        "Conducting nerve impulses"
+      ],
+      "answer_index": 2,
+      "explanation": "Synovial fluid lubricates articular surfaces in synovial joints.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1244d0486388",
+      "question": "Which bones form the pectoral girdle?",
+      "options": [
+        "Ribs and sternum only",
+        "Ilium and ischium",
+        "Clavicles and scapulae",
+        "Femur and tibia"
+      ],
+      "answer_index": 2,
+      "explanation": "The pectoral girdle consists of the clavicle and scapula on each side.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a8d129faa7ee",
+      "question": "Which structure protects the spinal cord?",
+      "options": [
+        "Vertebral column",
+        "Pectoral girdle",
+        "Pelvic cavity only",
+        "Sternum alone"
+      ],
+      "answer_index": 0,
+      "explanation": "The vertebrae surround and protect the spinal cord.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7375cc0e0f6a",
+      "question": "What is the role of the axial skeleton?",
+      "options": [
+        "Forming only the arms and legs",
+        "Supporting the body’s central axis and protecting major organs",
+        "Producing digestive enzymes",
+        "Connecting tendons to muscle fibres"
+      ],
+      "answer_index": 1,
+      "explanation": "The axial skeleton includes the skull, vertebral column, ribs and sternum.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_99497823cd72",
+      "question": "Which mineral is important for bone hardness?",
+      "options": [
+        "Glucose",
+        "Calcium salts",
+        "Iodine crystals",
+        "Sodium chloride only"
+      ],
+      "answer_index": 1,
+      "explanation": "Mineral salts, especially calcium compounds, contribute to bone rigidity.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9668648fe9b",
+      "question": "What is osteoporosis?",
+      "options": [
+        "A tear in a tendon at birth",
+        "A condition in which bone mass and strength decrease",
+        "A disorder of the synovial fluid caused by excess glucose",
+        "An inflammation of skeletal muscle only"
+      ],
+      "answer_index": 1,
+      "explanation": "Osteoporosis weakens bones and increases fracture risk.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9cd6b469e28e",
+      "question": "What is arthritis?",
+      "options": [
+        "A fracture of every vertebra",
+        "Inflammation or disorder affecting joints",
+        "Loss of haemoglobin from blood",
+        "A disease of the alveolar membrane"
+      ],
+      "answer_index": 1,
+      "explanation": "Arthritis refers to joint inflammation and related joint disorders.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_22e02cbd0863",
+      "question": "What is myasthenia gravis associated with?",
+      "options": [
+        "Loss of bone mineral in the skull",
+        "Excess thyroid hormone only",
+        "Autoimmune impairment of neuromuscular transmission causing muscle weakness",
+        "Abnormal clotting in the heart"
+      ],
+      "answer_index": 2,
+      "explanation": "Autoantibodies can disrupt acetylcholine receptor function at the neuromuscular junction.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_67f5134c2244",
+      "question": "What is muscular dystrophy?",
+      "options": [
+        "A bacterial infection of cartilage",
+        "A temporary muscle cramp from exercise",
+        "A condition of excess synovial fluid only",
+        "A group of inherited disorders involving progressive muscle degeneration"
+      ],
+      "answer_index": 3,
+      "explanation": "Muscular dystrophies are genetic disorders that lead to progressive muscle weakness.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c3db541750ba",
+      "question": "Which event initiates contraction at the neuromuscular junction?",
+      "options": [
+        "Insulin binds to actin",
+        "Myosin releases calcium into blood",
+        "Acetylcholine released by a motor neuron binds receptors on the muscle membrane",
+        "Haemoglobin releases oxygen into the sarcomere"
+      ],
+      "answer_index": 2,
+      "explanation": "Motor-neuron acetylcholine depolarises the muscle membrane and triggers excitation-contraction coupling.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a2ffd98843d7",
+      "question": "What is rigor mortis associated with after death?",
+      "options": [
+        "Failure to detach actin–myosin cross-bridges as ATP becomes unavailable",
+        "Excess ATP causing continuous relaxation",
+        "Calcium disappearing from all tissues",
+        "Complete destruction of every myosin filament"
+      ],
+      "answer_index": 0,
+      "explanation": "Without ATP, myosin cannot detach normally from actin, producing stiffness.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_64d058ded953",
+      "question": "Which statement best describes the sliding-filament theory?",
+      "options": [
+        "Myosin filaments slide out of the muscle and dissolve",
+        "Only the Z lines move while filaments remain detached",
+        "Both actin and myosin shorten by half",
+        "Actin filaments slide past myosin; the filaments themselves do not shorten appreciably"
+      ],
+      "answer_index": 3,
+      "explanation": "Contraction results from relative sliding of thin and thick filaments.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_00a148c2392f",
+      "question": "What is the function of a motor unit?",
+      "options": [
+        "A tendon with its attached ligament",
+        "One motor neuron and the muscle fibres it controls",
+        "One sarcomere and its two Z lines",
+        "A joint and all bones that meet there"
+      ],
+      "answer_index": 1,
+      "explanation": "A motor unit consists of a motor neuron and all innervated muscle fibres.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_967c04da9605",
+      "question": "How does a flexor–extensor pair move a limb?",
+      "options": [
+        "Both muscles always contract maximally together",
+        "Tendons shorten and bones lengthen",
+        "One muscle contracts while its antagonist relaxes, then the roles can reverse",
+        "Ligaments contract to pull the bones"
+      ],
+      "answer_index": 2,
+      "explanation": "Many skeletal movements use antagonistic muscle pairs to produce opposite actions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

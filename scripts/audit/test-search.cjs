@@ -55,6 +55,10 @@ const cases = [
   ['plant growth and development class 11', { top: ['/ncert/biology/class11/plant-growth-and-development/'] }],
   ['breathing and exchange of gases class 11', { top: ['/ncert/biology/class11/breathing-and-exchange-of-gases/'] }],
   ['body fluids and circulation class 11', { top: ['/ncert/biology/class11/body-fluids-and-circulation/'] }],
+  ['excretory products and their elimination class 11', { top: ['/ncert/biology/class11/excretory-products-and-their-elimination/'] }],
+  ['locomotion and movement class 11', { top: ['/ncert/biology/class11/locomotion-and-movement/'] }],
+  ['neural control and coordination class 11', { top: ['/ncert/biology/class11/neural-control-and-coordination/'] }],
+  ['chemical coordination and integration class 11', { top: ['/ncert/biology/class11/chemical-coordination-and-integration/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

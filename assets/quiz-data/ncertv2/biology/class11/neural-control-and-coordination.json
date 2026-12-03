@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Neural Control and Coordination",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Neural Control and Coordination",
+  "chapter": 18,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch18-neural-control-and-coordination",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 18 (Neural Control and Coordination; official PDF https://ncert.nic.in/textbook/pdf/kebo118.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_874507667753",
+      "question": "What is the basic structural and functional unit of the nervous system?",
+      "options": [
+        "Alveolus",
+        "Sarcomere",
+        "Nephron",
+        "Neuron"
+      ],
+      "answer_index": 3,
+      "explanation": "Neurons receive and conduct nerve impulses.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_627a37d2d048",
+      "question": "Which part of a neuron usually receives incoming signals?",
+      "options": [
+        "Dendrites",
+        "Myelin sheath",
+        "Axon terminal only",
+        "Node of Ranvier only"
+      ],
+      "answer_index": 0,
+      "explanation": "Dendrites receive signals and carry them toward the cell body.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fba7a89c3ba3",
+      "question": "What is the usual direction of impulse conduction through a neuron?",
+      "options": [
+        "Axon to cell body to dendrite only",
+        "Myelin sheath to nucleus to synapse",
+        "Dendrite to cell body to axon",
+        "Cell body to dendrite to receptor"
+      ],
+      "answer_index": 2,
+      "explanation": "Signals generally pass from receptive regions toward the axon terminals.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_463552eef098",
+      "question": "What is the function of myelin around many axons?",
+      "options": [
+        "Producing neurotransmitter in the synaptic cleft",
+        "Insulating the axon and increasing conduction speed",
+        "Preventing every action potential",
+        "Forming the neuron’s nucleus"
+      ],
+      "answer_index": 1,
+      "explanation": "Myelin enables rapid saltatory conduction between nodes.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_92b53a7945a3",
+      "question": "What are nodes of Ranvier?",
+      "options": [
+        "Synaptic vesicles in a dendrite",
+        "Gaps between successive myelin segments on an axon",
+        "Junctions between two muscle bones",
+        "Openings in the skull"
+      ],
+      "answer_index": 1,
+      "explanation": "Nodes are exposed regions of axonal membrane between myelin sheaths.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_beccf05d3300",
+      "question": "What is the resting membrane potential of a neuron?",
+      "options": [
+        "The voltage across a cardiac valve",
+        "A voltage difference across its membrane when it is not conducting an impulse",
+        "The pressure in cerebrospinal fluid",
+        "The amount of ATP in an axon"
+      ],
+      "answer_index": 1,
+      "explanation": "Ion gradients and membrane permeability create a resting electrical potential.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_96588fed4d91",
+      "question": "What occurs during depolarisation of a typical neuronal action potential?",
+      "options": [
+        "Chloride leaves through myelin",
+        "Voltage-gated sodium channels open and sodium enters the cell",
+        "Calcium is pumped into the nucleus",
+        "Potassium enters and makes the inside more negative"
+      ],
+      "answer_index": 1,
+      "explanation": "Rapid sodium influx makes the membrane potential less negative.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6346d30b88c8",
+      "question": "What helps repolarise the neuronal membrane after depolarisation?",
+      "options": [
+        "Sodium influx continuing without limit",
+        "Potassium efflux through voltage-gated potassium channels",
+        "Myelin breakdown",
+        "Glucose moving out of the axon"
+      ],
+      "answer_index": 1,
+      "explanation": "Potassium leaves the cell, returning the membrane potential toward its resting state.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a5fbb465e6e8",
+      "question": "What is a synapse?",
+      "options": [
+        "The membrane surrounding the nucleus",
+        "A junction where a neuron communicates with another cell",
+        "The gap between two bones in a hinge joint",
+        "A kidney filtration barrier"
+      ],
+      "answer_index": 1,
+      "explanation": "Synapses transmit signals between neurons or from neurons to effectors.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_028dda2d8478",
+      "question": "How is a signal commonly transmitted across a chemical synapse?",
+      "options": [
+        "A neurotransmitter is released into the synaptic cleft and binds receptors",
+        "The action potential jumps directly through a fused membrane",
+        "Haemoglobin carries the signal across the gap",
+        "The nucleus sends DNA through the cleft"
+      ],
+      "answer_index": 0,
+      "explanation": "Presynaptic neurotransmitter release enables chemical communication across the synapse.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2539c0fd861a",
+      "question": "Which division includes the brain and spinal cord?",
+      "options": [
+        "Somatic nervous system only",
+        "Autonomic nervous system only",
+        "Peripheral sensory receptors only",
+        "Central nervous system"
+      ],
+      "answer_index": 3,
+      "explanation": "The CNS consists of the brain and spinal cord.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_14c5d0b60031",
+      "question": "What does the peripheral nervous system include?",
+      "options": [
+        "Only the spinal cord",
+        "Nerves and ganglia outside the brain and spinal cord",
+        "Only the cerebral cortex",
+        "The heart and lungs only"
+      ],
+      "answer_index": 1,
+      "explanation": "The PNS links the CNS with sensory receptors and effectors.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c42a7e33da46",
+      "question": "What does the somatic nervous system mainly control?",
+      "options": [
+        "Only smooth muscle in the gut",
+        "Only cardiac muscle rhythm",
+        "Only hormone secretion",
+        "Voluntary skeletal-muscle activity and related sensory pathways"
+      ],
+      "answer_index": 3,
+      "explanation": "The somatic system includes voluntary motor control of skeletal muscles.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c29c066fe6ba",
+      "question": "Which division regulates many involuntary visceral functions?",
+      "options": [
+        "Spinal sensory roots only",
+        "Autonomic nervous system",
+        "Visual cortex only",
+        "Somatic nervous system"
+      ],
+      "answer_index": 1,
+      "explanation": "The autonomic system controls functions such as heart rate and smooth-muscle activity.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_232bbeda0012",
+      "question": "What is a reflex action?",
+      "options": [
+        "A slow change in bone growth",
+        "A rapid, automatic response to a stimulus mediated through a reflex pathway",
+        "The formation of a hormone in a gland",
+        "A voluntary decision after conscious planning"
+      ],
+      "answer_index": 1,
+      "explanation": "Reflexes provide quick, involuntary responses to stimuli.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_02ca0406ae5a",
+      "question": "What is a reflex arc?",
+      "options": [
+        "A loop of the nephron",
+        "The sequence of sarcomeres in muscle",
+        "The path of blood through the heart",
+        "The neural pathway that carries a reflex from receptor to effector"
+      ],
+      "answer_index": 3,
+      "explanation": "A reflex arc includes receptor, sensory neuron, CNS integration and motor output to an effector.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_41f7ca74c22f",
+      "question": "Which part of the brain is strongly associated with coordination and balance?",
+      "options": [
+        "Hypothalamus only",
+        "Cerebellum",
+        "Corpus callosum",
+        "Medulla oblongata"
+      ],
+      "answer_index": 1,
+      "explanation": "The cerebellum coordinates posture, balance and precision of movement.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0014e4be5042",
+      "question": "Which brain region contains vital centres for breathing and heart-rate regulation?",
+      "options": [
+        "Corpus callosum",
+        "Cerebral cortex",
+        "Medulla oblongata",
+        "Cerebellar cortex"
+      ],
+      "answer_index": 2,
+      "explanation": "The medulla contains centres that regulate several involuntary visceral functions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0023a6b80ae0",
+      "question": "What is a major role of the hypothalamus?",
+      "options": [
+        "Producing red blood cells",
+        "Forming the lens of the eye",
+        "Linking neural regulation with endocrine and homeostatic control",
+        "Conducting impulses along peripheral nerves"
+      ],
+      "answer_index": 2,
+      "explanation": "The hypothalamus helps coordinate autonomic and endocrine responses and homeostasis.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6da2ab168f85",
+      "question": "Which part of the eye controls the amount of light entering through the pupil?",
+      "options": [
+        "Optic nerve",
+        "Retina",
+        "Iris",
+        "Cornea only"
+      ],
+      "answer_index": 2,
+      "explanation": "The iris adjusts pupil diameter and regulates incoming light.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f87472c51673",
+      "question": "Where are photoreceptors located in the eye?",
+      "options": [
+        "Iris",
+        "Cornea",
+        "Sclera",
+        "Retina"
+      ],
+      "answer_index": 3,
+      "explanation": "Rods and cones in the retina detect light.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_06381ae7e429",
+      "question": "Which photoreceptors support colour vision and detailed vision in bright light?",
+      "options": [
+        "Cones",
+        "Bipolar cells only",
+        "Ganglion cells only",
+        "Rods"
+      ],
+      "answer_index": 0,
+      "explanation": "Cones function best in bright light and mediate colour and high-acuity vision.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d2d3f5f52de",
+      "question": "Which photoreceptors are more sensitive in dim light?",
+      "options": [
+        "Lens cells",
+        "Ciliary muscles",
+        "Cones",
+        "Rods"
+      ],
+      "answer_index": 3,
+      "explanation": "Rods support vision in low-light conditions but do not mediate colour vision.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_99d735ebbf0a",
+      "question": "What is the function of the organ of Corti?",
+      "options": [
+        "Balancing blood pressure in the ear",
+        "Converting sound-induced vibrations into neural signals in the cochlea",
+        "Focusing light on the retina",
+        "Regulating body temperature"
+      ],
+      "answer_index": 1,
+      "explanation": "Hair cells in the organ of Corti transduce mechanical vibration into auditory signals.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_03c27f7ff3ab",
+      "question": "Which inner-ear structure is especially important for balance and angular movement?",
+      "options": [
+        "Semicircular canals",
+        "Eustachian tube",
+        "External auditory canal",
+        "Cochlea only"
+      ],
+      "answer_index": 0,
+      "explanation": "Semicircular canals detect rotational movement of the head.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_cf718afddcb1",
+      "question": "What is the role of the Eustachian tube?",
+      "options": [
+        "Producing endolymph in the cochlea",
+        "Detecting angular acceleration",
+        "Equalising pressure across the eardrum by connecting middle ear to the pharynx",
+        "Carrying auditory signals to the cortex"
+      ],
+      "answer_index": 2,
+      "explanation": "The auditory tube helps equalise pressure on both sides of the tympanic membrane.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6f1c27a0d5bf",
+      "question": "What is the main function of cerebrospinal fluid?",
+      "options": [
+        "Carrying oxygen on haemoglobin",
+        "Digesting neurotransmitters",
+        "Cushioning and supporting the brain and spinal cord",
+        "Forming myelin around every axon"
+      ],
+      "answer_index": 2,
+      "explanation": "CSF provides mechanical protection and a stable fluid environment for the CNS.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3be8e5824cf3",
+      "question": "What does the corpus callosum connect?",
+      "options": [
+        "The two cerebral hemispheres",
+        "The brain and spinal cord only",
+        "The cerebellum and inner ear",
+        "The retina and optic nerve"
+      ],
+      "answer_index": 0,
+      "explanation": "The corpus callosum is a major fibre tract linking the cerebral hemispheres.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_14817e060676",
+      "question": "What is one function of the frontal lobe?",
+      "options": [
+        "Regulating kidney filtration",
+        "Detecting light in the retina",
+        "Planning, voluntary movement and aspects of reasoning and behaviour",
+        "Primary hearing in the cochlea"
+      ],
+      "answer_index": 2,
+      "explanation": "The frontal lobe contributes to executive functions and voluntary motor control.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d8f44105536a",
+      "question": "What is one role of the medulla in the autonomic system?",
+      "options": [
+        "Regulating involuntary functions such as respiration and cardiovascular activity",
+        "Producing thyroid hormone",
+        "Coordinating only fine finger movement",
+        "Interpreting colour vision"
+      ],
+      "answer_index": 0,
+      "explanation": "Medullary centres contribute to breathing, heart rate and other vital autonomic functions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}
