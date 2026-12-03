@@ -40,6 +40,9 @@ const cases = [
   // the queries that failed on the old substring search
   ['photosynthesis', { in: ['/ncert/biology/class11/', '/ncert/biology/class12/', '/tnpsc/science/biology-plants/'], n: 8 }],
   ['photosynthesis', { only: (e) => e.k === 'q' }],
+  ['the living world class 11', { top: ['/ncert/biology/class11/the-living-world/'] }],
+  ['biological classification class 11', { top: ['/ncert/biology/class11/biological-classification/'] }],
+  ['plant kingdom class 11', { top: ['/ncert/biology/class11/plant-kingdom/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

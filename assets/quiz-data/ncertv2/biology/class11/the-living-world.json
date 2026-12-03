@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: The Living World",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "The Living World",
+  "chapter": 1,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch01-the-living-world",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 1 (The Living World; official chapter PDF https://ncert.nic.in/textbook/pdf/kebo101.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_43553d0c18db",
+      "question": "Which set names the three basic activities used to organise knowledge about organisms?",
+      "options": [
+        "Identification, nomenclature and classification",
+        "Digestion, respiration and circulation",
+        "Observation, prediction and experimentation",
+        "Adaptation, mutation and selection"
+      ],
+      "answer_index": 0,
+      "explanation": "Identification recognises an organism, nomenclature gives it a standard name, and classification groups it by shared characters.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8f946c70a693",
+      "question": "Why are standard scientific names useful when organisms have different local names?",
+      "options": [
+        "They show the exact habitat of every organism",
+        "They let scientists refer to the same organism consistently across regions",
+        "They replace the need to identify organisms",
+        "They guarantee that all species have identical traits"
+      ],
+      "answer_index": 1,
+      "explanation": "Local names vary by language and region; a standard name reduces that ambiguity.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b74cd2122af4",
+      "question": "What does identification establish in taxonomy?",
+      "options": [
+        "The evolutionary age of every specimen",
+        "The common name used in one village",
+        "The identity of the organism being studied",
+        "The number of individuals in a habitat"
+      ],
+      "answer_index": 2,
+      "explanation": "Identification determines which organism a specimen represents before it is formally named and classified.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3a946fca18d5",
+      "question": "What is the main purpose of classification?",
+      "options": [
+        "To describe only the internal chemistry of organisms",
+        "To arrange organisms by their economic value",
+        "To assign a different local name to every population",
+        "To place organisms into convenient groups based on shared observable characters"
+      ],
+      "answer_index": 3,
+      "explanation": "Classification groups organisms using observable similarities so their diversity can be studied systematically.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_74423b8d4237",
+      "question": "Which additional perspective is included in systematics beyond basic naming and grouping?",
+      "options": [
+        "Evolutionary relationships among organisms",
+        "Only the market value of organisms",
+        "Only the colour of an organism",
+        "Only the location where a specimen was found"
+      ],
+      "answer_index": 0,
+      "explanation": "Systematics considers evolutionary relationships as well as identification, nomenclature and classification.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_35a508344f32",
+      "question": "How many parts make up the scientific name in binomial nomenclature?",
+      "options": [
+        "Three",
+        "Two",
+        "Four",
+        "One"
+      ],
+      "answer_index": 1,
+      "explanation": "A binomial consists of the genus name and the specific epithet.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_865abc16b659",
+      "question": "In the scientific name Panthera leo, which word is the genus?",
+      "options": [
+        "leo",
+        "Neither word",
+        "Both words together",
+        "Panthera"
+      ],
+      "answer_index": 3,
+      "explanation": "The first word of a binomial names the genus.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_713606fddbcf",
+      "question": "In a printed binomial, how should the specific epithet begin?",
+      "options": [
+        "With the author abbreviation",
+        "With a capital letter",
+        "With a lower-case letter",
+        "With a numeral"
+      ],
+      "answer_index": 2,
+      "explanation": "The specific epithet is written in lower case, while the genus begins with a capital.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_941c948f9ff2",
+      "question": "Which order is correct for the two parts of a binomial name?",
+      "options": [
+        "Genus first, specific epithet second",
+        "Specific epithet first, genus second",
+        "Author first, genus second",
+        "Family first, genus second"
+      ],
+      "answer_index": 0,
+      "explanation": "The genus precedes the specific epithet in a scientific name.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f0929d28a4f9",
+      "question": "Which rule correctly describes a printed binomial name?",
+      "options": [
+        "Genus begins with a capital and the specific epithet with a lower-case letter; both are italicised",
+        "Both words begin with capitals and are written in plain type",
+        "The specific epithet comes first and is capitalised",
+        "The genus is omitted when an author citation is included"
+      ],
+      "answer_index": 0,
+      "explanation": "A binomial is printed in italics, with a capitalised genus followed by a lower-case specific epithet.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8acfb727c34a",
+      "question": "How are scientific names conventionally shown in printed text?",
+      "options": [
+        "The words are written in quotation marks",
+        "Only the specific epithet is italicised",
+        "Both words are underlined and capitalised",
+        "Both words are italicised"
+      ],
+      "answer_index": 3,
+      "explanation": "Printed scientific names use italics for both genus and specific epithet.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f7be5e01515c",
+      "question": "Where is the abbreviated author citation placed in a botanical scientific name such as Mangifera indica Linn.?",
+      "options": [
+        "After the two-part name",
+        "In place of the specific epithet",
+        "Before the genus",
+        "Between the genus and specific epithet"
+      ],
+      "answer_index": 0,
+      "explanation": "The author citation follows the binomial and indicates who first described the species under that name.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_40ecf3ffa45d",
+      "question": "In Homo sapiens, what does sapiens represent?",
+      "options": [
+        "The specific epithet",
+        "The kingdom",
+        "The order",
+        "The family"
+      ],
+      "answer_index": 0,
+      "explanation": "Homo is the genus; sapiens is the specific epithet.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c55ea1bc1b1b",
+      "question": "In Mangifera indica, which term is the genus?",
+      "options": [
+        "indica",
+        "Neither is a genus",
+        "Both are genera",
+        "Mangifera"
+      ],
+      "answer_index": 3,
+      "explanation": "The first word, Mangifera, is the genus name.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_e8db2ce212e8",
+      "question": "What does the word taxon refer to in a classification hierarchy?",
+      "options": [
+        "A habitat shared by unrelated organisms",
+        "A taxonomic group at a particular rank",
+        "A scientific instrument for naming plants",
+        "A local name for an organism"
+      ],
+      "answer_index": 1,
+      "explanation": "A taxon is a unit of classification at a given rank, such as species, genus or family.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1da5525bbb23",
+      "question": "Which sequence moves from a narrower group toward progressively broader animal categories?",
+      "options": [
+        "Kingdom, phylum, class, order",
+        "Species, genus, family, order",
+        "Family, species, genus, kingdom",
+        "Order, species, class, family"
+      ],
+      "answer_index": 1,
+      "explanation": "The hierarchy ascends from species to genus to family to order and then broader ranks.",
+      "difficulty": "hard",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b1565e61979e",
+      "question": "Which term is generally used instead of phylum for a major plant rank in the hierarchy described in the chapter?",
+      "options": [
+        "Tribe",
+        "Division",
+        "Variety",
+        "Population"
+      ],
+      "answer_index": 1,
+      "explanation": "For plants, classes are grouped into divisions; the corresponding animal rank is phylum.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_056dfe1b5277",
+      "question": "What generally happens to shared characteristics as one moves upward from species toward kingdom?",
+      "options": [
+        "They become more numerous",
+        "They become fewer",
+        "They remain exactly the same",
+        "They are replaced by local names"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher ranks contain more diverse organisms, so members generally share fewer characteristics.",
+      "difficulty": "hard",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6e9fb3b9a3b7",
+      "question": "Which group is made by combining related genera?",
+      "options": [
+        "Kingdom",
+        "Family",
+        "Individual",
+        "Species"
+      ],
+      "answer_index": 1,
+      "explanation": "A family contains related genera that share broader characteristics.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9e98df448541",
+      "question": "Which category groups related families?",
+      "options": [
+        "Genus",
+        "Order",
+        "Species",
+        "Individual"
+      ],
+      "answer_index": 1,
+      "explanation": "An order is a higher rank that includes related families.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5fd0359143e9",
+      "question": "When classifying plant families, which kinds of features are considered in the chapter?",
+      "options": [
+        "Vegetative and reproductive features",
+        "Only seed colour",
+        "Only habitat and climate",
+        "Only economic use"
+      ],
+      "answer_index": 0,
+      "explanation": "Plant families are characterised using both vegetative and reproductive features.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_acc0ba2a3df9",
+      "question": "Which statement best describes a genus?",
+      "options": [
+        "A group of closely related species",
+        "A single population in one locality",
+        "A group of unrelated kingdoms",
+        "A list of common names"
+      ],
+      "answer_index": 0,
+      "explanation": "A genus aggregates species that have more characters in common with one another than with species of other genera.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1d2ab9ce44ff",
+      "question": "Potato and brinjal are different species placed in which genus in the chapter example?",
+      "options": [
+        "Felis",
+        "Homo",
+        "Solanum",
+        "Panthera"
+      ],
+      "answer_index": 2,
+      "explanation": "The chapter uses potato and brinjal as examples of distinct species in Solanum.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_95e8c2326f74",
+      "question": "Which family includes the genera Panthera and Felis in the chapter examples?",
+      "options": [
+        "Felidae",
+        "Canidae",
+        "Hominidae",
+        "Solanaceae"
+      ],
+      "answer_index": 0,
+      "explanation": "Cats and Panthera species are grouped in the family Felidae.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5391278bc333",
+      "question": "Lion, leopard and tiger are examples of species in which genus?",
+      "options": [
+        "Solanum",
+        "Canis",
+        "Felis",
+        "Panthera"
+      ],
+      "answer_index": 3,
+      "explanation": "The chapter groups lion, leopard and tiger within Panthera.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d3f5bc6078ea",
+      "question": "Which taxonomic rank is the most specific among these choices?",
+      "options": [
+        "Order",
+        "Kingdom",
+        "Species",
+        "Class"
+      ],
+      "answer_index": 2,
+      "explanation": "Species is the lowest principal rank listed here and its members share the greatest number of characteristics.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6fe173dc3a3b",
+      "question": "Which basis is most directly useful when forming a taxonomic group?",
+      "options": [
+        "The size of the collection cabinet",
+        "Shared observable characteristics",
+        "The order in which specimens arrive",
+        "The language spoken by the observer"
+      ],
+      "answer_index": 1,
+      "explanation": "Classification uses shared characters to form meaningful groups.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a67ec66f079e",
+      "question": "Why do scientific names follow internationally agreed rules?",
+      "options": [
+        "To give every organism a different name in each country",
+        "To show which researcher currently owns a specimen",
+        "To make biological names consistent and interpretable across countries",
+        "To describe an organism’s full life history in two words"
+      ],
+      "answer_index": 2,
+      "explanation": "International nomenclature rules standardise names so scientists can communicate across language boundaries.",
+      "difficulty": "hard",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_dafb4cc7bc33",
+      "question": "Which relationship is represented by Homo sapiens?",
+      "options": [
+        "A species placed in the genus Homo",
+        "A kingdom with two species names",
+        "A genus placed in the family Homo",
+        "A family placed in the order Sapiens"
+      ],
+      "answer_index": 0,
+      "explanation": "Homo sapiens is the binomial name of humans, with Homo as genus and sapiens as specific epithet.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_cc7288bbce4f",
+      "question": "How can taxonomy support biodiversity conservation?",
+      "options": [
+        "It prevents organisms from evolving",
+        "It makes every ecosystem contain the same species",
+        "It replaces field observations with common names",
+        "It helps identify and organise organisms so their diversity can be studied"
+      ],
+      "answer_index": 3,
+      "explanation": "Reliable identification and classification help document biodiversity and support its study and conservation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}
