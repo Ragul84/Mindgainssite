@@ -30,8 +30,9 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 15 | Class 9 English (Kaveri iebe1 ch 1–8; each chapter page also covers its unit's companion story/poem; second pass against chapter text; 0 legacy items kept) | 8 | 213 |
 | 16a | Class 9 Social Science, Part I, Chapter 1 — Understanding Social Science (NCERT 2026 textbook; original questions grounded in chapter text) | 1 | 30 |
 | 16b | Class 9 Social Science, Part I, Chapter 2 — Shaping of the Earth's Surface (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 16c | Class 9 Social Science, Part I, Chapter 3 — Atmosphere and Climate (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
 
-Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 13 chapters remain after 16b. Complete each remaining chapter at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
+Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 12 chapters remain after 16c. Complete each remaining chapter at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
 
 ## Part II books (verified 2 Dec 2026)
 
