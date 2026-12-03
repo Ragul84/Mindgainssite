@@ -49,17 +49,18 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 17d | Class 10 English Footprints without Feet Chapter 3 - The Midnight Visitor (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp103; live 2026-12-03; Worker b5970590-768f-4003-af32-b695bf1fd00e) | 1 | 30 |
 | 17e | Class 10 English Footprints without Feet Chapter 4 - A Question of Trust (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp104; live 2026-12-03; Worker 058a4ad0-9abc-4a44-83e7-7233e042e0fc) | 1 | 30 |
 | 17f | Class 10 English Footprints without Feet Chapter 5 - Footprints without Feet (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp105; live 2026-12-03; Worker d385554d-b0b7-4175-b65b-71dc0af282bd) | 1 | 30 |
+| 17g | Class 10 English Footprints without Feet Chapter 6 - The Making of a Scientist (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp106; live 2026-12-03; Worker e8a9f1f2-efe0-4b94-b39f-1237edf024ad) | 1 | 30 |
 
-Batches 16-17f are complete. Class 9 Social Science Part I and Part II have all 15 chapters live (450 questions). Class 10 First Flight Units 1-9 (270 questions) and Footprints without Feet Chapters 1-5 (150 questions) are live. Remaining Class 10 work: Footprints Chapters 6-9 (4), then the four Social Science books (22 chapters total).
+Batches 16-17g are complete. Class 9 Social Science Part I and Part II have all 15 chapters live (450 questions). Class 10 First Flight Units 1-9 (270 questions) and Footprints without Feet Chapters 1-6 (180 questions) are live. Remaining Class 10 work: Footprints Chapters 7-9 (3), then the four Social Science books (22 chapters total).
 
 ### Continuation checkpoint (3 Dec 2026)
 
-- Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths, plus English First Flight Units 1-9 and Footprints without Feet Chapters 1-5.
-- Completed: Class 9 Social Science, all 15 chapters live (450 questions); Class 10 First Flight, all 9 units live (270 questions); and Footprints without Feet Chapters 1-5 (150 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
-- Next: Class 10 English supplementary reader Footprints without Feet, Chapters 6-9 (4 remaining); then Class 10 Social Science: Geography 7, Economics 5, History 5, and Political Science 5 chapters, using their existing canonical subject hubs.
+- Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths, plus English First Flight Units 1-9 and Footprints without Feet Chapters 1-6.
+- Completed: Class 9 Social Science, all 15 chapters live (450 questions); Class 10 First Flight, all 9 units live (270 questions); and Footprints without Feet Chapters 1-6 (180 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
+- Next: Class 10 English supplementary reader Footprints without Feet, Chapters 7-9 (3 remaining); then Class 10 Social Science: Geography 7, Economics 5, History 5, and Political Science 5 chapters, using their existing canonical subject hubs.
 - Then: the eligible Classes 11–12 subjects listed in `docs/NCERT-HANDOFF-FOR-CLAUDE.md`, after verifying current official books and chapter inventories.
 - Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 259 generated chapter pages.
-- Latest deployed source commit: `bf9294026` (Class 10 English Footprints without Feet Chapter 5). Worker version: `d385554d-b0b7-4175-b65b-71dc0af282bd`. Previous production Worker version for rollback: `058a4ad0-9abc-4a44-83e7-7233e042e0fc`. Builder reports 262 generated chapter pages; sitemap has 1,767 URLs.
+- Latest deployed source commit: `9fdc22d6b` (Class 10 English Footprints without Feet Chapter 6). Worker version: `e8a9f1f2-efe0-4b94-b39f-1237edf024ad`. Previous production Worker version for rollback: `d385554d-b0b7-4175-b65b-71dc0af282bd`. Builder reports 263 generated chapter pages; sitemap has 1,768 URLs.
 
 ## Part II books (verified 2 Dec 2026)
 
