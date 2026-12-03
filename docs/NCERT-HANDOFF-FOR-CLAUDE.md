@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
 Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
-Last update: Batch 21 (Class 10 Political Science) is live. Source commit `10f6227a3`; active Worker `935dbd72-9036-4df4-b9c2-ee70ce90d704`; rollback Worker `16f0d076-1e87-4546-88e3-74f79801129a`.
+Last update: Batch 22 (Class 11 Biology Chapters 1-3) is live. Source commit `50b2a877d`; Worker `0a9df1e9-0544-4d38-a833-286b39a75002`; pre-batch rollback Worker `599cb52d-f4b7-4361-806a-1168cbdc4fb8`.
 Read fully before touching anything.
 
 ## Goal
@@ -101,12 +101,13 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 19 | Class 10 Economics, Chapters 1-5 (NCERT 2026-27; 30 original questions each checked against official PDFs jess201-jess205; live 2026-12-03; Worker 6ba61da7-9e40-418a-9ab3-63b5c00ce77f) | 5 | 150 |
 | 20 | Class 10 History, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess301-jess305; live 2026-12-03; Worker 16f0d076-1e87-4546-88e3-74f79801129a) | 5 | 150 |
 | 21 | Class 10 Political Science, Chapters 1-5 (30 original MCQs each based on official PDFs jess401-jess405; live 2026-12-03; Worker 935dbd72-9036-4df4-b9c2-ee70ce90d704) | 5 | 150 |
+| 22 | Class 11 Biology, Chapters 1-3 (30 original MCQs per chapter from official PDFs kebo101-kebo103; live 2026-12-03; Worker 0a9df1e9-0544-4d38-a833-286b39a75002; rollback 599cb52d-f4b7-4361-806a-1168cbdc4fb8) | 3 | 90 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 10 Social Science is complete: 22 chapter pages / 660 questions across Geography, Economics, History and Political Science. See the latest continuation checkpoint in docs/ncert-chapter-rollout.md.
-2. Continue with an evidence-based inventory of current official Classes 11-12 books and chapters across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics. Only add a chapter when its official text, current title and existing product fit have been verified.
+1. Class 11 Biology Chapters 1-3 are live (90 questions). Continue with Chapters 4-19, confirming each current official chapter PDF and title; the Reprint 2026-27 contents page lists 19 chapters. Next inventory current Class 11-12 books in supported subjects. See docs/ncert-chapter-rollout.md.
+2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
    Before 11-12 Part II books (e.g. kegp2/legp2/leph2...) verify chapter numbering from book text.
