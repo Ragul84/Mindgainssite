@@ -60,10 +60,19 @@ Batches 16-17j are complete. Class 9 Social Science Part I and Part II have all 
 
 - Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths, plus English First Flight Units 1-9 and all nine Footprints without Feet chapters.
 - Completed: Class 9 Social Science, all 15 chapters live (450 questions); Class 10 First Flight, all 9 units live (270 questions); and Footprints without Feet all nine chapters (270 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
-- Next: Class 10 English supplementary reader Class 10 Social Science: Geography 7, Economics 5, History 5, and Political Science 5 chapters (22 total), using their existing canonical subject hubs.
+- Next: add the 22 Class 10 Social Science chapters to the existing Geography, Economics, History and Political Science hubs, then inventory eligible Classes 11-12 books from current official NCERT editions.
 - Then: the eligible Classes 11–12 subjects listed in `docs/NCERT-HANDOFF-FOR-CLAUDE.md`, after verifying current official books and chapter inventories.
 - Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 259 generated chapter pages.
 - Latest deployed source commit: `4128eb3c3` (Class 10 English Footprints without Feet Chapter 9). Worker version: `ee36350f-a1e4-4369-a796-900dab721844`. Previous production Worker version for rollback: `fb09bc14-542d-48b7-a4df-62a2560818d7`. Builder reports 266 generated chapter pages; sitemap has 1,771 URLs.
+
+## Continuation checkpoint (3 Dec 2026, after Footprints Chapter 9)
+
+- Classes 6-9 work and Class 10 Science, Maths and English are live. Class 10 English now includes all First Flight Units 1-9 and all Footprints without Feet Chapters 1-9.
+- Next scope: Class 10 Social Science: Geography 7, Economics 5, History 5, Political Science 5 (22 chapters). Existing subject hubs are the intended destinations; preserve their canonical URLs and existing content. Do not create chapter pages until each current NCERT chapter PDF has been checked and the question bank is prepared.
+- Official NCERT current-book PDFs checked by HTTP HEAD (all returned 200): Geography prelims/Chapter 1 `jess1ps.pdf`/`jess101.pdf`; Economics `jess2ps.pdf`/`jess201.pdf`; History `jess3ps.pdf`/`jess301.pdf`; Political Science `jess4ps.pdf`/`jess401.pdf`. Verify the remainder through `jess1NN.pdf` to `jess4NN.pdf` and confirm each title against its book before drafting.
+- Then inventory the eligible Classes 11-12 official books and verify current chapter lists and subject hubs before writing. Handoff TODO already lists Physics, Chemistry, Biology, Maths, English, History, Geography, Polity and Economics.
+- Latest deployment contains 266 generated chapter pages and 1,771 sitemap URLs. Source commit `4128eb3c3`; Worker `ee36350f-a1e4-4369-a796-900dab721844`; previous Worker `fb09bc14-542d-48b7-a4df-62a2560818d7`.
+- Caveat: Footprints Chapter 8 (`jefp108.pdf`) downloaded, but embedded-font errors prevented text extraction/rendering for story pages. Its factual set was checked against an accessible chapter rendering; keep this limitation visible and seek a direct manual spot-check if available.
 
 ## Part II books (verified 2 Dec 2026)
 

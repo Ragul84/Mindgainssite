@@ -101,7 +101,7 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 10 Social Science (official 2026-27 reprints; Geography 7, Economics 5, History 5, Political Science 5 = 22 chapters). Existing canonical hubs are present. All nine Footprints without Feet chapters are now live.
+1. Class 10 Social Science (official 2026-27 reprints; Geography 7, Economics 5, History 5, Political Science 5 = 22 chapters). All nine Footprints without Feet chapters are live. Verified NCERT PDF patterns: Geography jess1, Economics jess2, History jess3, Political Science jess4; verify each chapter title/PDF before drafting. Build into existing subject hubs without changing canonical URLs. See the continuation checkpoint in docs/ncert-chapter-rollout.md.
 2. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics, subject to current official book and chapter inventory verification.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
