@@ -40,18 +40,18 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 16j | Class 9 Social Science, Part II, Chapter 1 ? Oceans and Life (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026; mixed-topic canaries excluded by Worker hotfix) | 1 | 30 |
 | 16k | Class 9 Social Science, Part II, Chapter 2 ? Life on Earth (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker 047c5c8f-835b-41f8-b6a7-08169573e731) | 1 | 30 |
 | 16l | Class 9 Social Science, Part II, Chapter 3 ? Resistance and Resilience (1000?1700 CE) (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker feaebbcf-e166-4567-9dac-224ca3cb2ef4) | 1 | 30 |
-| 16m | Class 9 Social Science, Part II, Chapter 4 ? Governance and Public Policy (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker d1e04e35-6910-4bc5-8568-e5c7f9eb7618) | 1 | 30 |
+| 16m | Class 9 Social Science Part II Chapter 4 - Governance and Public Policy (NCERT 2026; 30 original questions checked against official PDF; live 2026-12-03; Worker d1e04e35-6910-4bc5-8568-e5c7f9eb7618) | 1 | 30 |
 
-Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 2 chapters remain (Part II Chapters 5?6). Complete each at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
+Batch 16 is in progress. Class 9 Social Science has 15 chapters across two parts; 2 remain (Part II Chapters 5-6). Add about 30 original questions per chapter, verify against the official text, and record after checks and live verification.
 
 ### Continuation checkpoint (3 Dec 2026)
 
 - Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths.
-- In progress: Class 9 Social Science, 13 of 15 chapters live (390 questions); 2 chapters remain. The public pages use the existing class hub and interactive `/api/quiz/round` flow.
-- Next: Class 9 Social Science Part II Chapter 5, ?Managing Your Personal Finances? (`iest205.pdf`), then Part II Chapter 6.
+- In progress: Class 9 Social Science, 13 of 15 chapters live (390 questions); 2 remain. Pages use the existing hub and interactive `/api/quiz/round` flow.
+- Next: Class 9 Social Science Part II Chapter 5, Managing Your Personal Finances (`iest205.pdf`), then Part II Chapter 6.
 - Then: Class 10 English and Social Science, followed by all remaining eligible subjects in Classes 11–12 from the NCERT chapter inventory.
-- Do not treat the original 535-chapter inventory as a final count until it is reconciled against the current book editions and completed rollout. At the handoff, the builder reports 246 generated chapter pages across all completed and in-progress batches.
-- Latest deployed source commit: `f946819d7` (Class 9 Social Science Part II Chapter 4). Latest Cloudflare Worker version: `d1e04e35-6910-4bc5-8568-e5c7f9eb7618` (includes the Social Science canary-classification fix).
+- Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 246 generated chapter pages.
+- Latest deployed source commit: `f946819d7` (Class 9 Social Science Part II Chapter 4). Worker version: `d1e04e35-6910-4bc5-8568-e5c7f9eb7618` (includes the Social Science canary-classification fix).
 
 ## Part II books (verified 2 Dec 2026)
 
