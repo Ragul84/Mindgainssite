@@ -53,8 +53,9 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 17h | Class 10 English Footprints without Feet Chapter 7 - The Necklace (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp107; live 2026-12-03; Worker 3d5f2351-fee5-42a5-89f4-eda6261dee14) | 1 | 30 |
 | 17i | Class 10 English Footprints without Feet Chapter 8 - Bholi (30 original MCQs; live 2026-12-03; Worker fb09bc14-542d-48b7-a4df-62a2560818d7; official PDF jefp108 had embedded-font extraction errors, so the narrative was checked against an accessible chapter rendering) | 1 | 30 |
 | 17j | Class 10 English Footprints without Feet Chapter 9 - The Book That Saved the Earth (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp109; live 2026-12-03; Worker ee36350f-a1e4-4369-a796-900dab721844) | 1 | 30 |
+| 18 | Class 10 Geography, Contemporary India-II Chapters 1-7 (NCERT Reprint 2026-27; 30 original questions per chapter checked against official PDFs jess101-jess107; live 2026-12-03; Worker 535e4af1-fd90-4f94-bff7-469a490d35b8) | 7 | 210 |
 
-Batches 16-17j are complete. Class 9 Social Science Part I and Part II have all 15 chapters live (450 questions). Class 10 First Flight Units 1-9 (270 questions) and Footprints without Feet Chapters 1-9 (270 questions) are live. Remaining Class 10 work: Social Science Geography 7, Economics 5, History 5, and Political Science 5 chapters (22 total), then eligible Classes 11-12 books.
+Batches 16-18 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions), and Class 10 Geography has all 7 chapters live (210 questions). Remaining Class 10 Social Science: Economics 5, History 5 and Political Science 5 chapters (15 total), then eligible Classes 11-12 books.
 
 ### Continuation checkpoint (3 Dec 2026)
 
@@ -63,7 +64,7 @@ Batches 16-17j are complete. Class 9 Social Science Part I and Part II have all 
 - Next: add the 22 Class 10 Social Science chapters to the existing Geography, Economics, History and Political Science hubs, then inventory eligible Classes 11-12 books from current official NCERT editions.
 - Then: the eligible Classes 11–12 subjects listed in `docs/NCERT-HANDOFF-FOR-CLAUDE.md`, after verifying current official books and chapter inventories.
 - Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 259 generated chapter pages.
-- Latest deployed source commit: `4128eb3c3` (Class 10 English Footprints without Feet Chapter 9). Worker version: `ee36350f-a1e4-4369-a796-900dab721844`. Previous production Worker version for rollback: `fb09bc14-542d-48b7-a4df-62a2560818d7`. Builder reports 266 generated chapter pages; sitemap has 1,771 URLs.
+- Latest deployed source commit: `b8091035b` (Class 10 Geography Chapters 1-7). Worker version: `535e4af1-fd90-4f94-bff7-469a490d35b8`. Previous production Worker version for rollback: `4052fd1f-78e0-4edf-b591-fbc10b8008bd`. Builder reports 273 generated chapter pages; the committed sitemap has 1,778 URLs and the live Worker filters eight redirected legacy URLs.
 
 ## Continuation checkpoint (3 Dec 2026, after Footprints Chapter 9)
 
@@ -87,3 +88,12 @@ Chapter pages are stored compactly in `index.c` (one short row per chapter) and 
 `MGSearch.expand`. Budget: 40 KB gzip for everything except chapter pages, plus at most 64 B gzip per chapter page
 (about 40 B each today). At ~535 chapters the file will be roughly 55–60 KB gzip; it is fetched lazily (idle or first
 search) and cached by content hash.
+
+
+## Continuation checkpoint (3 Dec 2026, after Class 10 Geography)
+
+- Completed and live: Class 10 Geography Chapters 1-7, 210 original MCQs total, 30 per chapter, based on official NCERT Contemporary India-II Reprint 2026-27 PDFs `jess101.pdf` through `jess107.pdf`.
+- Live routes use existing `/ncert/geography/class10/` hub and preserve its canonical URL and prior content. Chapter routes are in the sitemap; the quiz uses the existing Worker round/check API. Direct bank URLs remain blocked.
+- Latest commit: `b8091035bdfa292d6077ea8e74b882b4330df2d2`; deployed Worker `535e4af1-fd90-4f94-bff7-469a490d35b8`; rollback Worker `4052fd1f-78e0-4edf-b591-fbc10b8008bd`.
+- Next: Class 10 Economics Chapters 1-5, History Chapters 1-5 and Political Science Chapters 1-5 (15 chapters). Official PDFs are `jess2NN.pdf`, `jess3NN.pdf` and `jess4NN.pdf`; check each extracted title/content before writing. Then inventory current eligible Class 11-12 books.
+- The committed sitemap has 1,778 URLs; the production Worker removes eight legacy URLs that redirect, so the live sitemap contains 1,770 entries, including all seven new Geography chapters.
