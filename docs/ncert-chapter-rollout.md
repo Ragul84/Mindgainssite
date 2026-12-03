@@ -31,14 +31,15 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 16a | Class 9 Social Science, Part I, Chapter 1 — Understanding Social Science (NCERT 2026 textbook; original questions grounded in chapter text) | 1 | 30 |
 | 16b | Class 9 Social Science, Part I, Chapter 2 — Shaping of the Earth's Surface (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
 | 16c | Class 9 Social Science, Part I, Chapter 3 — Atmosphere and Climate (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 16d | Class 9 Social Science, Part I, Chapter 4 — Early Humans and Beginning of Civilisation (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
 
-Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 12 chapters remain after 16c. Complete each remaining chapter at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
+Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 11 chapters remain after 16d. Complete each remaining chapter at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
 
 ### Continuation checkpoint (3 Dec 2026)
 
 - Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths.
-- In progress: Class 9 Social Science, 3 of 15 chapters live (90 questions); 12 chapters remain. The three public pages use the existing class hub and interactive `/api/quiz/round` flow.
-- Next: Class 9 Social Science Part I Chapter 4, “Early Humans and Beginning of Civilisation” (`iest104.pdf`); then Part I Chapters 5–9 and Part II Chapters 1–6.
+- In progress: Class 9 Social Science, 4 of 15 chapters live (120 questions); 11 chapters remain. The public pages use the existing class hub and interactive `/api/quiz/round` flow.
+- Next: Class 9 Social Science Part I Chapter 5, “State and Society up to 1000 CE” (`iest105.pdf`); then Part I Chapters 6–9 and Part II Chapters 1–6.
 - Then: Class 10 English and Social Science, followed by all remaining eligible subjects in Classes 11–12 from the NCERT chapter inventory.
 - Do not treat the original 535-chapter inventory as a final count until it is reconciled against the current book editions and completed rollout. At the handoff, the builder reports 236 generated chapter pages across all completed and in-progress batches.
 - Latest deployed source commit: `b3c402b0c` (Class 9 Social Science Chapter 3). Latest Cloudflare Worker version: `b6ab3eb6-1c71-4c85-bf91-c67dd07b5ebf`.
