@@ -228,3 +228,12 @@ search) and cached by content hash.
 - Source commit `6650c8d75c06895958db3c4a405d3055ef3c3318`; pushed to GitHub `main`. Manual Worker `0c822c7d-7885-4aba-a45f-a26be96da59b`; pre-batch rollback Worker `d9b8128f-a81e-4aea-b9cf-81ca719dce53`.
 - Live checks: all three routes returned 200 with correct canonical and indexability. Each round returned 20 questions; answer checks matched local keys and returned explanations; raw question-bank URLs returned 404. Chemistry hub links, sitemap entries, robots sitemap declaration and search index passed. Live sitemap has 1,821 URLs; local sitemap has 1,829 (eight legacy redirects are filtered from the live sitemap).
 - Class 11 Chemistry Chapters 1-3 are live (90 questions). Next continue reconciling current Class 11-12 books, prioritising Chemistry chapters 4 onward.
+
+
+## Batch 34 - Class 11 Chemistry Chapters 4-6 (4 Dec 2026)
+
+- Added Chemical Bonding and Molecular Structure, Thermodynamics and Equilibrium using official NCERT Chemistry Class XI Reprint 2026-27 PDFs `kech104.pdf` through `kech106.pdf`; extracted unit headings verified the titles. Each has 30 original paraphrased questions with explanations (90 total), unit notes, canonical route, hub entry, sitemap URL and search regressions. These are MindGains practice questions, not PYQs.
+- Validation: all three banks passed structural/publication checks (30/30 each); five enthalpy, equilibrium, pH and solubility calculation assertions passed. Search suite: 191 passed. All 13 repository CI checks and parity passed (111 pages); Cut-Off Run checks passed. Browser smoke passed at 390px and 1366px for all pages, including interactive answer flow and no overflow. Wrangler dry-run passed (1,213.04 KiB; 262.51 KiB gzip).
+- Source commit `3e10ce562fb7fa46fe5a761f7e29598d13366621`; pushed to GitHub `main`. Manual Worker `2b37f7b9-2e6a-4d9d-b13d-1c29b0596813`; pre-batch rollback Worker `498a3079-8445-4d12-b650-aa0166e19c52`.
+- Live checks: all three routes returned 200 with canonical and indexable metadata. Each round returned 20 questions; live answer checks matched local keys and returned explanations; raw banks returned 404. Hub links, three sitemap entries, robots sitemap declaration and search index passed. Live sitemap has 1,824 URLs; local sitemap has 1,832 (eight legacy redirects are filtered from the live sitemap).
+- Class 11 Chemistry Units 1-6 are live (180 questions). Next verify and add the remaining current Chemistry units.
