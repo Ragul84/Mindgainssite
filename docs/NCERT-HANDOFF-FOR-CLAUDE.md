@@ -95,11 +95,12 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 17f | Class 10 English Footprints without Feet Chapter 5 - Footprints without Feet (30 original MCQs; live 2026-12-03; Worker d385554d-b0b7-4175-b65b-71dc0af282bd) | 1 | 30 |
 | 17g | Class 10 English Footprints without Feet Chapter 6 - The Making of a Scientist (30 original MCQs; live 2026-12-03; Worker e8a9f1f2-efe0-4b94-b39f-1237edf024ad) | 1 | 30 |
 | 17h | Class 10 English Footprints without Feet Chapter 7 - The Necklace (30 original MCQs; live 2026-12-03; Worker 3d5f2351-fee5-42a5-89f4-eda6261dee14) | 1 | 30 |
+| 17i | Class 10 English Footprints without Feet Chapter 8 - Bholi (30 original MCQs; live 2026-12-03; Worker fb09bc14-542d-48b7-a4df-62a2560818d7) | 1 | 30 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 10 English Footprints without Feet Chapters 8-9 (2 remaining; Chapters 1-7 are live). Then Class 10 Social Science (official 2026-27 reprints; Geography 7, Economics 5, History 5, Political Science 5 = 22 chapters). Existing canonical hubs are present.
+1. Class 10 English Footprints without Feet Chapter 9 (1 remaining; Chapters 1-8 are live). Then Class 10 Social Science (official 2026-27 reprints; Geography 7, Economics 5, History 5, Political Science 5 = 22 chapters). Existing canonical hubs are present.
 2. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics, subject to current official book and chapter inventory verification.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
