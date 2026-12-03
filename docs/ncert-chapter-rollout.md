@@ -51,18 +51,19 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 17f | Class 10 English Footprints without Feet Chapter 5 - Footprints without Feet (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp105; live 2026-12-03; Worker d385554d-b0b7-4175-b65b-71dc0af282bd) | 1 | 30 |
 | 17g | Class 10 English Footprints without Feet Chapter 6 - The Making of a Scientist (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp106; live 2026-12-03; Worker e8a9f1f2-efe0-4b94-b39f-1237edf024ad) | 1 | 30 |
 | 17h | Class 10 English Footprints without Feet Chapter 7 - The Necklace (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp107; live 2026-12-03; Worker 3d5f2351-fee5-42a5-89f4-eda6261dee14) | 1 | 30 |
-| 17i | Class 10 English Footprints without Feet Chapter 8 - Bholi (NCERT 2026-27, 30 original MCQs checked against chapter text; live 2026-12-03; Worker fb09bc14-542d-48b7-a4df-62a2560818d7) | 1 | 30 |
+| 17i | Class 10 English Footprints without Feet Chapter 8 - Bholi (30 original MCQs; live 2026-12-03; Worker fb09bc14-542d-48b7-a4df-62a2560818d7; official PDF jefp108 had embedded-font extraction errors, so the narrative was checked against an accessible chapter rendering) | 1 | 30 |
+| 17j | Class 10 English Footprints without Feet Chapter 9 - The Book That Saved the Earth (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp109; live 2026-12-03; Worker ee36350f-a1e4-4369-a796-900dab721844) | 1 | 30 |
 
-Batches 16-17i are complete. Class 9 Social Science Part I and Part II have all 15 chapters live (450 questions). Class 10 First Flight Units 1-9 (270 questions) and Footprints without Feet Chapters 1-8 (240 questions) are live. Remaining Class 10 work: Footprints Chapter 9 (1), then the four Social Science books (22 chapters total).
+Batches 16-17j are complete. Class 9 Social Science Part I and Part II have all 15 chapters live (450 questions). Class 10 First Flight Units 1-9 (270 questions) and Footprints without Feet Chapters 1-9 (270 questions) are live. Remaining Class 10 work: Social Science Geography 7, Economics 5, History 5, and Political Science 5 chapters (22 total), then eligible Classes 11-12 books.
 
 ### Continuation checkpoint (3 Dec 2026)
 
-- Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths, plus English First Flight Units 1-9 and Footprints without Feet Chapters 1-8.
-- Completed: Class 9 Social Science, all 15 chapters live (450 questions); Class 10 First Flight, all 9 units live (270 questions); and Footprints without Feet Chapters 1-8 (240 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
-- Next: Class 10 English supplementary reader Footprints without Feet, Chapter 9 (1 remaining); then Class 10 Social Science: Geography 7, Economics 5, History 5, and Political Science 5 chapters, using their existing canonical subject hubs.
+- Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths, plus English First Flight Units 1-9 and all nine Footprints without Feet chapters.
+- Completed: Class 9 Social Science, all 15 chapters live (450 questions); Class 10 First Flight, all 9 units live (270 questions); and Footprints without Feet all nine chapters (270 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
+- Next: Class 10 English supplementary reader Class 10 Social Science: Geography 7, Economics 5, History 5, and Political Science 5 chapters (22 total), using their existing canonical subject hubs.
 - Then: the eligible Classes 11–12 subjects listed in `docs/NCERT-HANDOFF-FOR-CLAUDE.md`, after verifying current official books and chapter inventories.
 - Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 259 generated chapter pages.
-- Latest deployed source commit: `3e75a2fe1` (Class 10 English Footprints without Feet Chapter 8). Worker version: `fb09bc14-542d-48b7-a4df-62a2560818d7`. Previous production Worker version for rollback: `3d5f2351-fee5-42a5-89f4-eda6261dee14`. Builder reports 265 generated chapter pages; sitemap has 1,770 URLs.
+- Latest deployed source commit: `4128eb3c3` (Class 10 English Footprints without Feet Chapter 9). Worker version: `ee36350f-a1e4-4369-a796-900dab721844`. Previous production Worker version for rollback: `fb09bc14-542d-48b7-a4df-62a2560818d7`. Builder reports 266 generated chapter pages; sitemap has 1,771 URLs.
 
 ## Part II books (verified 2 Dec 2026)
 
