@@ -1,4 +1,4 @@
-﻿# NCERT chapter pages: rollout beyond the Class 10 pilot (Dec 2026)
+# NCERT chapter pages: rollout beyond the Class 10 pilot (Dec 2026)
 
 Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is now generic.
 
@@ -14,26 +14,26 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | Batch | Scope | Chapters | Questions |
 |---|---|---|---|
 | 1 | Class 6 Social Science (Exploring Society: India and Beyond, fees1) | 14 | 387 |
-| 2 | Class 7 Social Science (Exploring Society: India and Beyond Part 1 gees1 ch 1â€“12, Part 2 gees2 ch 1â€“8) | 20 | 607 |
-| 3 | Class 8 Social Science (Exploring Society: India and Beyond Part 1 hees1 ch 1â€“7, Part 2 hees2 ch 1â€“8) | 15 | 452 |
-| 4 | Class 6 Science (Curiosity fecu1 ch 1â€“12; 8 reviewed existing items kept) | 12 | 330 |
-| 5 | Class 7 Science (Curiosity gecu1 ch 1â€“12; 4 reviewed existing items kept; search budget now 40 KB + 64 B per chapter row) | 12 | 336 |
-| 6 | Class 8 Science (Curiosity hecu1 ch 1â€“13; 5 reviewed existing items kept) | 13 | 371 |
-| 7 | Class 9 Science (Exploration iesc1 ch 1â€“13; 12 reviewed existing items kept) | 13 | 415 |
-| 8 | Class 6 Maths (Ganita Prakash fegp1 ch 1â€“10; all numeric answers solver-verified; 0 existing items kept â€” legacy bank had wrong keys) | 10 | 302 |
-| 9 | Class 7 Maths (Ganita Prakash gegp1 ch 1â€“8 + Part II gegp2 ch 1â€“7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 15 | 450 |
-| 10 | Class 8 Maths (Ganita Prakash hegp1 ch 1â€“7 + Part II hegp2 ch 1â€“7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
-| 11 | Class 9 Maths (Ganita Manjari iemh1 ch 1â€“8 + Part II iemh2 ch 9â€“14, continuous numbering; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
-| 12 | Class 6 English (Poorvi fepr1; 5 unit PDFs split into 16 lessons, numbered 1â€“16 in unit order; second pass against lesson text; 0 legacy items kept) | 16 | 407 |
-| 13 | Class 7 English (Poorvi gepr1; 5 unit PDFs split into 15 lessons, numbered 1â€“15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 385 |
-| 14 | Class 8 English (Poorvi hepr1; 5 unit PDFs split into 15 lessons, numbered 1â€“15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 388 |
-| 15 | Class 9 English (Kaveri iebe1 ch 1â€“8; each chapter page also covers its unit's companion story/poem; second pass against chapter text; 0 legacy items kept) | 8 | 213 |
-| 16a | Class 9 Social Science, Part I, Chapter 1 â€” Understanding Social Science (NCERT 2026 textbook; original questions grounded in chapter text) | 1 | 30 |
-| 16b | Class 9 Social Science, Part I, Chapter 2 â€” Shaping of the Earth's Surface (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
-| 16c | Class 9 Social Science, Part I, Chapter 3 â€” Atmosphere and Climate (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
-| 16d | Class 9 Social Science, Part I, Chapter 4 â€” Early Humans and Beginning of Civilisation (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
-| 16e | Class 9 Social Science, Part I, Chapter 5 â€” State and Society up to 1000 CE (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
-| 16f | Class 9 Social Science, Part I, Chapter 6 â€” Democracy (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 2 | Class 7 Social Science (Exploring Society: India and Beyond Part 1 gees1 ch 1–12, Part 2 gees2 ch 1–8) | 20 | 607 |
+| 3 | Class 8 Social Science (Exploring Society: India and Beyond Part 1 hees1 ch 1–7, Part 2 hees2 ch 1–8) | 15 | 452 |
+| 4 | Class 6 Science (Curiosity fecu1 ch 1–12; 8 reviewed existing items kept) | 12 | 330 |
+| 5 | Class 7 Science (Curiosity gecu1 ch 1–12; 4 reviewed existing items kept; search budget now 40 KB + 64 B per chapter row) | 12 | 336 |
+| 6 | Class 8 Science (Curiosity hecu1 ch 1–13; 5 reviewed existing items kept) | 13 | 371 |
+| 7 | Class 9 Science (Exploration iesc1 ch 1–13; 12 reviewed existing items kept) | 13 | 415 |
+| 8 | Class 6 Maths (Ganita Prakash fegp1 ch 1–10; all numeric answers solver-verified; 0 existing items kept — legacy bank had wrong keys) | 10 | 302 |
+| 9 | Class 7 Maths (Ganita Prakash gegp1 ch 1–8 + Part II gegp2 ch 1–7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 15 | 450 |
+| 10 | Class 8 Maths (Ganita Prakash hegp1 ch 1–7 + Part II hegp2 ch 1–7, shown as Part 2; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
+| 11 | Class 9 Maths (Ganita Manjari iemh1 ch 1–8 + Part II iemh2 ch 9–14, continuous numbering; all numeric answers solver-verified; 0 legacy items kept) | 14 | 420 |
+| 12 | Class 6 English (Poorvi fepr1; 5 unit PDFs split into 16 lessons, numbered 1–16 in unit order; second pass against lesson text; 0 legacy items kept) | 16 | 407 |
+| 13 | Class 7 English (Poorvi gepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 385 |
+| 14 | Class 8 English (Poorvi hepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 388 |
+| 15 | Class 9 English (Kaveri iebe1 ch 1–8; each chapter page also covers its unit's companion story/poem; second pass against chapter text; 0 legacy items kept) | 8 | 213 |
+| 16a | Class 9 Social Science, Part I, Chapter 1 — Understanding Social Science (NCERT 2026 textbook; original questions grounded in chapter text) | 1 | 30 |
+| 16b | Class 9 Social Science, Part I, Chapter 2 — Shaping of the Earth's Surface (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 16c | Class 9 Social Science, Part I, Chapter 3 — Atmosphere and Climate (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 16d | Class 9 Social Science, Part I, Chapter 4 — Early Humans and Beginning of Civilisation (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 16e | Class 9 Social Science, Part I, Chapter 5 — State and Society up to 1000 CE (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
+| 16f | Class 9 Social Science, Part I, Chapter 6 — Democracy (NCERT 2026 textbook; original questions checked against the official chapter PDF) | 1 | 30 |
 | 16g | Class 9 Social Science, Part I, Chapter 7 ? Elections (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker 9e67f2e4-d83f-4fb5-9f64-a1923ae48083) | 1 | 30 |
 | 16h | Class 9 Social Science, Part I, Chapter 8 ? Building Blocks in Economics: The Problem of Choice (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker 653083cf-5954-4ac8-9ab5-bf18f5ff9830) | 1 | 30 |
 | 16i | Class 9 Social Science, Part I, Chapter 9 ? The Price Puzzle: What Drives the Market (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker 69b3b199-5036-473f-8e97-77fa4d34a843) | 1 | 30 |
@@ -42,28 +42,27 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 16l | Class 9 Social Science, Part II, Chapter 3 ? Resistance and Resilience (1000?1700 CE) (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker feaebbcf-e166-4567-9dac-224ca3cb2ef4) | 1 | 30 |
 | 16m | Class 9 Social Science, Part II, Chapter 4 ? Governance and Public Policy (NCERT 2026 textbook; original questions checked against the official chapter PDF; live 3 Dec 2026, Worker d1e04e35-6910-4bc5-8568-e5c7f9eb7618) | 1 | 30 |
 
-Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 2 chapters remain (Part II Chapters 5â€“6). Complete each at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
+Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 2 chapters remain (Part II Chapters 5?6). Complete each at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
 
 ### Continuation checkpoint (3 Dec 2026)
 
-- Completed and live: Classes 6â€“8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths.
+- Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths.
 - In progress: Class 9 Social Science, 13 of 15 chapters live (390 questions); 2 chapters remain. The public pages use the existing class hub and interactive `/api/quiz/round` flow.
-- Next: Class 9 Social Science Part II Chapter 5, â€œManaging Your Personal Financesâ€ (`iest205.pdf`), then Part II Chapter 6.
-- Then: Class 10 English and Social Science, followed by all remaining eligible subjects in Classes 11â€“12 from the NCERT chapter inventory.
+- Next: Class 9 Social Science Part II Chapter 5, ?Managing Your Personal Finances? (`iest205.pdf`), then Part II Chapter 6.
+- Then: Class 10 English and Social Science, followed by all remaining eligible subjects in Classes 11–12 from the NCERT chapter inventory.
 - Do not treat the original 535-chapter inventory as a final count until it is reconciled against the current book editions and completed rollout. At the handoff, the builder reports 246 generated chapter pages across all completed and in-progress batches.
 - Latest deployed source commit: `f946819d7` (Class 9 Social Science Part II Chapter 4). Latest Cloudflare Worker version: `d1e04e35-6910-4bc5-8568-e5c7f9eb7618` (includes the Social Science canary-classification fix).
 
 ## Part II books (verified 2 Dec 2026)
 
 Part II textbooks restart chapter numbering at 1. Verified from the chapter headers of the source text:
-gees2 (Class 7 SS Part 2) prints "CHAPTER â€¦ 1" to "8"; hees2 (Class 8 SS Part 2) prints 1 to 8.
-The chapter table keeps a running number (13â€“20, 8â€“15) for ordering; pages, titles and bank metadata use
+gees2 (Class 7 SS Part 2) prints "CHAPTER … 1" to "8"; hees2 (Class 8 SS Part 2) prints 1 to 8.
+The chapter table keeps a running number (13–20, 8–15) for ordering; pages, titles and bank metadata use
 `part` + `pn` (the number printed in the book), e.g. "Part 2, Chapter 1". URLs are slug-based and unaffected.
 
 ## Search index budget
 
 Chapter pages are stored compactly in `index.c` (one short row per chapter) and expanded in the browser by
 `MGSearch.expand`. Budget: 40 KB gzip for everything except chapter pages, plus at most 64 B gzip per chapter page
-(about 40 B each today). At ~535 chapters the file will be roughly 55â€“60 KB gzip; it is fetched lazily (idle or first
+(about 40 B each today). At ~535 chapters the file will be roughly 55–60 KB gzip; it is fetched lazily (idle or first
 search) and cached by content hash.
-
