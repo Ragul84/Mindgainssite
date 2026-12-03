@@ -98,11 +98,12 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 17i | Class 10 English Footprints without Feet Chapter 8 - Bholi (30 original MCQs; live 2026-12-03; Worker fb09bc14-542d-48b7-a4df-62a2560818d7; official PDF jefp108 text extraction failed because of embedded font errors; see rollout doc) | 1 | 30 |
 | 17j | Class 10 English Footprints without Feet Chapter 9 - The Book That Saved the Earth (30 original MCQs; live 2026-12-03; Worker ee36350f-a1e4-4369-a796-900dab721844) | 1 | 30 |
 | 18 | Class 10 Geography, Contemporary India-II Chapters 1-7 (NCERT 2026-27; 30 original questions each checked against official PDFs jess101-jess107; live 2026-12-03; Worker 535e4af1-fd90-4f94-bff7-469a490d35b8) | 7 | 210 |
+| 19 | Class 10 Economics, Chapters 1-5 (NCERT 2026-27; 30 original questions each checked against official PDFs jess201-jess205; live 2026-12-03; Worker 6ba61da7-9e40-418a-9ab3-63b5c00ce77f) | 5 | 150 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Finish Class 10 Social Science: Geography 1-7 is live; 15 chapters remain (Economics 5, History 5, Political Science 5). Verify each official PDF and title before drafting, preserve existing hubs and SEO content. Source code patterns: Geography jess1, Economics jess2, History jess3, Political Science jess4. See the latest continuation checkpoint in docs/ncert-chapter-rollout.md.
+1. Finish Class 10 Social Science: Geography 1-7 and Economics 1-5 are live; 10 chapters remain (History 5, Political Science 5). Verify each official PDF and title before drafting; preserve existing hubs and SEO content. Source patterns: History jess3, Political Science jess4. See the latest continuation checkpoint in docs/ncert-chapter-rollout.md.
 2. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics, subject to current official book and chapter inventory verification.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
