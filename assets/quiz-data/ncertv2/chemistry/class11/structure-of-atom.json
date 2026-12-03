@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Chemistry: Structure of Atom",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Structure of Atom",
+  "chapter": 2,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:chemistry:class11:ch2-structure-of-atom",
+  "source": "MindGains original practice questions based on NCERT Chemistry, Class XI, Reprint 2026-27, Unit 2 (Structure of Atom; official PDF https://ncert.nic.in/textbook/pdf/kech102.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_173ce20d503f",
+      "question": "Cathode-ray experiments identifying the electron are associated with:",
+      "options": [
+        "Niels Bohr",
+        "Henry Moseley",
+        "J. J. Thomson",
+        "James Chadwick"
+      ],
+      "answer_index": 2,
+      "explanation": "Thomson established the electron through cathode-ray studies.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_616c4382ae2d",
+      "question": "Proton charge is:",
+      "options": [
+        "Negative, equal to electron charge",
+        "Zero",
+        "Positive and twice electron charge",
+        "Positive, equal in magnitude to electron charge"
+      ],
+      "answer_index": 3,
+      "explanation": "Proton and electron have equal-magnitude opposite charges.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_82be04578bb5",
+      "question": "The neutron was discovered by:",
+      "options": [
+        "James Chadwick",
+        "Ernest Rutherford",
+        "J. J. Thomson",
+        "Max Planck"
+      ],
+      "answer_index": 0,
+      "explanation": "Chadwick identified the neutral nuclear particle.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_769150291d2f",
+      "question": "Most alpha particles crossed thin metal foil undeviated because:",
+      "options": [
+        "Electrons are heavier than alpha particles",
+        "Most atomic volume is empty space",
+        "The nucleus fills the atom",
+        "Alpha particles have no charge"
+      ],
+      "answer_index": 1,
+      "explanation": "The atom has a tiny nucleus and mostly empty volume.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4de37806926d",
+      "question": "Rare large-angle alpha-particle deflections showed that positive charge is:",
+      "options": [
+        "Absent from atoms",
+        "Concentrated in a small nucleus",
+        "Uniformly spread throughout the atom",
+        "Located in electrons"
+      ],
+      "answer_index": 1,
+      "explanation": "Strong repulsion occurs near a compact positive centre.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_be2e0d72b4c8",
+      "question": "In Bohr?s model, an electron in an allowed stationary orbit:",
+      "options": [
+        "Must be inside the nucleus",
+        "Does not radiate while remaining in that orbit",
+        "Radiates continuously",
+        "Has no angular momentum"
+      ],
+      "answer_index": 1,
+      "explanation": "Bohr postulated discrete stationary states.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ad565ba04055",
+      "question": "An atom emits a photon when an electron moves:",
+      "options": [
+        "From higher to lower energy",
+        "From lower to higher energy without input",
+        "Within the same state",
+        "From the nucleus outward"
+      ],
+      "answer_index": 0,
+      "explanation": "The energy difference is emitted as a photon.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e36ccea56f78",
+      "question": "Photon energy is given by:",
+      "options": [
+        "E=nu/h",
+        "E=h nu squared",
+        "E=h nu",
+        "E=h/nu"
+      ],
+      "answer_index": 2,
+      "explanation": "Planck relation is energy equals h times frequency.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc0597551863",
+      "question": "The de Broglie wavelength of momentum p is:",
+      "options": [
+        "h/p",
+        "p/h",
+        "h times p",
+        "h times p squared"
+      ],
+      "answer_index": 0,
+      "explanation": "Matter-wave wavelength is Planck constant divided by momentum.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b64973c019b",
+      "question": "The uncertainty principle limits simultaneous precision of:",
+      "options": [
+        "Position and momentum",
+        "Mass and charge",
+        "Temperature and colour",
+        "Proton and neutron count"
+      ],
+      "answer_index": 0,
+      "explanation": "Position and momentum cannot both be arbitrarily precise.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4015fcf4da4e",
+      "question": "Principal quantum number n identifies mainly the:",
+      "options": [
+        "Shell and approximate energy level",
+        "Orbital orientation only",
+        "Electron spin only",
+        "Proton number"
+      ],
+      "answer_index": 0,
+      "explanation": "n labels the main shell and its size-energy scale.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5c8399e3c5a8",
+      "question": "For a given n, allowed azimuthal quantum numbers l are:",
+      "options": [
+        "Any negative integer",
+        "0 through n minus 1",
+        "1 through n",
+        "Only n"
+      ],
+      "answer_index": 1,
+      "explanation": "l takes integer values from zero to n-1.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_608a35948297",
+      "question": "An orbital with l=1 is in the:",
+      "options": [
+        "p subshell",
+        "s subshell",
+        "d subshell",
+        "f subshell"
+      ],
+      "answer_index": 0,
+      "explanation": "l=0,1,2,3 correspond to s,p,d,f.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a2fe66d06349",
+      "question": "A p subshell contains how many orbitals?",
+      "options": [
+        "7",
+        "3",
+        "1",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "For l=1, magnetic quantum numbers are -1, 0 and +1.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4af7a5e61e1e",
+      "question": "Maximum electrons in one orbital:",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "Pauli exclusion permits two opposite-spin electrons per orbital.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cb751e5282ee",
+      "question": "Maximum electrons in a p subshell:",
+      "options": [
+        "2",
+        "10",
+        "14",
+        "6"
+      ],
+      "answer_index": 3,
+      "explanation": "Three p orbitals hold two electrons each.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4187caa6ceae",
+      "question": "Maximum electrons in a d subshell:",
+      "options": [
+        "6",
+        "2",
+        "14",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Five d orbitals hold two electrons each.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b0d7c1948350",
+      "question": "Aufbau principle fills orbitals generally by:",
+      "options": [
+        "Decreasing charge",
+        "Increasing orbital energy",
+        "Decreasing n only",
+        "Increasing atomic mass"
+      ],
+      "answer_index": 1,
+      "explanation": "Lower-energy orbitals are filled before higher-energy ones.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6bed35c7ddd3",
+      "question": "Hund rule says degenerate orbitals are first occupied:",
+      "options": [
+        "By pairing in one orbital first",
+        "With opposite spins in every orbital",
+        "Starting at highest energy",
+        "Singly with parallel spins"
+      ],
+      "answer_index": 3,
+      "explanation": "Single parallel-spin occupancy maximises multiplicity before pairing.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bb198ee23d4a",
+      "question": "Pauli exclusion says two electrons cannot share:",
+      "options": [
+        "The same energy",
+        "The same four quantum numbers",
+        "The same principal quantum number",
+        "Opposite spins"
+      ],
+      "answer_index": 1,
+      "explanation": "No two electrons in an atom have identical sets of four quantum numbers.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1493f9703fcc",
+      "question": "Ground-state electron configuration of hydrogen:",
+      "options": [
+        "1s1",
+        "1s2",
+        "2s1",
+        "2p1"
+      ],
+      "answer_index": 0,
+      "explanation": "Hydrogen?s single electron occupies the lowest-energy 1s orbital.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_17194c20145f",
+      "question": "Ground-state configuration of helium:",
+      "options": [
+        "2p2",
+        "1s2",
+        "1s1",
+        "1s2 2s1"
+      ],
+      "answer_index": 1,
+      "explanation": "Two electrons fill the 1s orbital.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9544dd12cdd4",
+      "question": "Ground-state configuration of carbon, Z=6:",
+      "options": [
+        "1s2 2s2 2p2",
+        "1s2 2s2 2p4",
+        "1s2 2p4",
+        "1s2 2s1 2p3"
+      ],
+      "answer_index": 0,
+      "explanation": "After filling 1s and 2s, two electrons enter 2p.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_dd40d7d2e90c",
+      "question": "Ground-state nitrogen has how many unpaired electrons?",
+      "options": [
+        "2",
+        "5",
+        "3",
+        "1"
+      ],
+      "answer_index": 2,
+      "explanation": "The three 2p electrons occupy separate orbitals by Hund rule.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f05fc398e83a",
+      "question": "Number of subshells in shell n=3:",
+      "options": [
+        "1",
+        "9",
+        "3",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "Allowed l values are 0, 1 and 2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b16b912d55a9",
+      "question": "For n=3 and l=1, the subshell is:",
+      "options": [
+        "3d subshell",
+        "2p subshell",
+        "3p subshell",
+        "3s subshell"
+      ],
+      "answer_index": 2,
+      "explanation": "n=3 identifies the shell and l=1 identifies p.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ec037caa5cec",
+      "question": "Allowed magnetic quantum numbers for l=1 are:",
+      "options": [
+        "Only +1",
+        "-1, 0 and +1",
+        "Only 0",
+        "-2 through +2"
+      ],
+      "answer_index": 1,
+      "explanation": "Magnetic quantum numbers run from -l through +l.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e1db97d0090f",
+      "question": "Electron spin quantum number can be:",
+      "options": [
+        "0 or 1",
+        "Only +1",
+        "Any integer",
+        "+1/2 or -1/2"
+      ],
+      "answer_index": 3,
+      "explanation": "An electron has two allowed spin projections.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2f89d0d9320d",
+      "question": "An atomic orbital is:",
+      "options": [
+        "A precise classical circular path",
+        "A proton path",
+        "A solid atomic boundary",
+        "A region with high probability of finding an electron"
+      ],
+      "answer_index": 3,
+      "explanation": "An orbital describes a quantum probability distribution.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_93a7cb590fe2",
+      "question": "Absorption of energy can move an electron to a higher allowed state; this is:",
+      "options": [
+        "Nuclear fusion",
+        "Ground-state decay",
+        "Isotope formation",
+        "Excitation"
+      ],
+      "answer_index": 3,
+      "explanation": "Promotion to a higher electronic state is excitation.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

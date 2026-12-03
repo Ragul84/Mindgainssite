@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Chemistry: Some Basic Concepts of Chemistry",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Some Basic Concepts of Chemistry",
+  "chapter": 1,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:chemistry:class11:ch1-some-basic-concepts-of-chemistry",
+  "source": "MindGains original practice questions based on NCERT Chemistry, Class XI, Reprint 2026-27, Unit 1 (Some Basic Concepts of Chemistry; official PDF https://ncert.nic.in/textbook/pdf/kech101.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_e8cdab2429c2",
+      "question": "Chemistry studies the preparation, properties, structure and reactions of material substances.",
+      "options": [
+        "Geology",
+        "Botany",
+        "Chemistry",
+        "Astronomy"
+      ],
+      "answer_index": 2,
+      "explanation": "Chemistry is the branch concerned with material substances and their changes.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b3fe828401ca",
+      "question": "In a closed chemical system, total mass during a reaction:",
+      "options": [
+        "Becomes equal to volume",
+        "Remains unchanged",
+        "Always increases",
+        "Always decreases"
+      ],
+      "answer_index": 1,
+      "explanation": "Mass is conserved in a chemical reaction.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e9fbd5c1b1f9",
+      "question": "One mole contains approximately:",
+      "options": [
+        "6.022 times 10 to the 20 entities",
+        "1.00 times 10 to the 3 entities",
+        "3.00 times 10 to the 8 entities",
+        "6.022 times 10 to the 23 entities"
+      ],
+      "answer_index": 3,
+      "explanation": "This is the Avogadro constant per mole.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fa6cf47982dd",
+      "question": "Molar mass of water, with H=1 and O=16, is:",
+      "options": [
+        "20 g/mol",
+        "18 g/mol",
+        "16 g/mol",
+        "17 g/mol"
+      ],
+      "answer_index": 1,
+      "explanation": "H2O has molar mass 2 times 1 plus 16.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7dce8397b3d7",
+      "question": "Moles in 44 g of CO2 (molar mass 44 g/mol):",
+      "options": [
+        "2 mol",
+        "0.5 mol",
+        "44 mol",
+        "1 mol"
+      ],
+      "answer_index": 3,
+      "explanation": "Amount equals mass divided by molar mass.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_26c04f870a12",
+      "question": "Number of molecules in 0.5 mol is:",
+      "options": [
+        "0.5 times Avogadro constant",
+        "Twice Avogadro constant",
+        "Avogadro constant squared",
+        "One half molecule"
+      ],
+      "answer_index": 0,
+      "explanation": "Multiply amount in moles by Avogadro constant.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_69d6846dd011",
+      "question": "Mass of 2 mol O2, with O=16:",
+      "options": [
+        "64 g",
+        "32 g",
+        "16 g",
+        "2 g"
+      ],
+      "answer_index": 0,
+      "explanation": "O2 molar mass is 32 g/mol; 2 mol weighs 64 g.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3bc3509c20a3",
+      "question": "An empirical formula gives the:",
+      "options": [
+        "Actual molecular size in all cases",
+        "Molecular shape only",
+        "Mass of one mole only",
+        "Simplest whole-number atom ratio"
+      ],
+      "answer_index": 3,
+      "explanation": "Empirical formulas give the simplest integer ratio.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ae23d4bed8c1",
+      "question": "Empirical formula of C6H12O6 is:",
+      "options": [
+        "C6H12O6",
+        "CHO",
+        "CH2O",
+        "C2H4O2"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide the subscripts 6, 12 and 6 by 6.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_eeaf1c39b833",
+      "question": "The limiting reagent is the reactant that:",
+      "options": [
+        "Is always a catalyst",
+        "Remains in the greatest excess",
+        "Is consumed first and limits product amount",
+        "Has the largest molar mass"
+      ],
+      "answer_index": 2,
+      "explanation": "Stoichiometry determines which reactant is used up first.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c21aab7f95b",
+      "question": "A balanced equation has equal numbers of each element on:",
+      "options": [
+        "Both sides",
+        "Reactant side only",
+        "Product side only",
+        "Neither side"
+      ],
+      "answer_index": 0,
+      "explanation": "Balancing conserves atoms of every element.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d11c2a32e18c",
+      "question": "Molarity is moles of solute per:",
+      "options": [
+        "Kilogram of solvent",
+        "Litre of solvent only",
+        "Mole of solvent",
+        "Litre of solution"
+      ],
+      "answer_index": 3,
+      "explanation": "Molarity uses total solution volume in litres.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_902af2dcfa78",
+      "question": "0.20 mol solute in 0.50 L solution has molarity:",
+      "options": [
+        "2.5 mol/L",
+        "0.70 mol/L",
+        "0.40 mol/L",
+        "0.10 mol/L"
+      ],
+      "answer_index": 2,
+      "explanation": "M=0.20/0.50=0.40 mol/L.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_21843ebca706",
+      "question": "Diluting 1.0 L of solution to 2.0 L with no solute added makes its concentration:",
+      "options": [
+        "Twice as large",
+        "Four times as large",
+        "Unchanged",
+        "Half as large"
+      ],
+      "answer_index": 3,
+      "explanation": "Fixed solute amount in twice the volume halves concentration.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_232540d46952",
+      "question": "Mass percentage equals component mass divided by total mass, multiplied by:",
+      "options": [
+        "1000",
+        "Molar mass",
+        "100",
+        "10"
+      ],
+      "answer_index": 2,
+      "explanation": "A mass fraction is converted to percentage by multiplying by 100.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_27ac3c902e73",
+      "question": "A 10 g sample contains 2 g of a component. Its mass percentage is:",
+      "options": [
+        "2 percent",
+        "50 percent",
+        "20 percent",
+        "5 percent"
+      ],
+      "answer_index": 2,
+      "explanation": "(2/10) times 100 equals 20 percent.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a1d1737e15be",
+      "question": "The mass ratio of elements in a pure compound is:",
+      "options": [
+        "Fixed for that compound",
+        "Changed by sample size",
+        "Always 1:1",
+        "Set by the container"
+      ],
+      "answer_index": 0,
+      "explanation": "A pure compound has definite composition by mass.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cb91b91366c9",
+      "question": "A formula unit is used especially for:",
+      "options": [
+        "Ionic solids without discrete molecules",
+        "All gases",
+        "Pure metals only",
+        "Single atoms only"
+      ],
+      "answer_index": 0,
+      "explanation": "Ionic solids are represented by simplest ion ratios.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_43a27c4171d8",
+      "question": "The SI base unit for amount of substance is the:",
+      "options": [
+        "Kilogram",
+        "Kelvin",
+        "Candela",
+        "Mole"
+      ],
+      "answer_index": 3,
+      "explanation": "The mole is the SI base unit for amount of substance.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_71ab1e1490f4",
+      "question": "Significant figures in a measured value communicate its:",
+      "options": [
+        "Measurement precision",
+        "Chemical name",
+        "Temperature scale",
+        "Number of moles only"
+      ],
+      "answer_index": 0,
+      "explanation": "Significant figures indicate measurement precision.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ef58826e151",
+      "question": "12.0 g divided by 3.0 g/mol is:",
+      "options": [
+        "4.0 mol",
+        "4.0 mol/L",
+        "36 mol",
+        "0.25 mol"
+      ],
+      "answer_index": 0,
+      "explanation": "Amount=mass/molar mass=4.0 mol.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6e5a1f37ce56",
+      "question": "In 2H2 + O2 -> 2H2O, the H2:O2 mole ratio is:",
+      "options": [
+        "2:1",
+        "1:2",
+        "2:2",
+        "1:1"
+      ],
+      "answer_index": 0,
+      "explanation": "The balanced coefficients give a 2-to-1 ratio.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_67794d666c38",
+      "question": "In 2H2 + O2 -> 2H2O, 4 mol H2 with excess oxygen can make:",
+      "options": [
+        "4 mol H2O",
+        "2 mol H2O",
+        "8 mol H2O",
+        "1 mol H2O"
+      ],
+      "answer_index": 0,
+      "explanation": "H2 and H2O have a 1:1 coefficient ratio.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_001b5c0592a3",
+      "question": "At fixed temperature and pressure, if 1 mol gas occupies 24 L, 2 mol occupies:",
+      "options": [
+        "48 L",
+        "12 L",
+        "24 L",
+        "6 L"
+      ],
+      "answer_index": 0,
+      "explanation": "Gas volume is proportional to amount under the same conditions.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d43e0dbd1bd",
+      "question": "Number of atoms in one H2SO4 molecule:",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer_index": 3,
+      "explanation": "There are 2 H, 1 S and 4 O atoms.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_07d357c5397f",
+      "question": "0.25 mol NaCl formula units contain how many moles of chloride ions?",
+      "options": [
+        "0.125 mol",
+        "0.25 mol",
+        "0.50 mol",
+        "1.00 mol"
+      ],
+      "answer_index": 1,
+      "explanation": "Each formula unit has one chloride ion.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_eb9556077dd0",
+      "question": "Molecular formula for empirical CH2 and molar mass 42 g/mol:",
+      "options": [
+        "C3H6",
+        "C2H4",
+        "C6H12",
+        "CH2"
+      ],
+      "answer_index": 0,
+      "explanation": "Empirical mass is 14; multiplier is 42/14=3.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_85a87fbb036d",
+      "question": "Mass of 0.5 mol NaOH (Na=23, O=16, H=1):",
+      "options": [
+        "0.5 g",
+        "20 g",
+        "40 g",
+        "10 g"
+      ],
+      "answer_index": 1,
+      "explanation": "Molar mass is 40 g/mol; half a mole has mass 20 g.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9686cf76ce0c",
+      "question": "Balancing an equation changes the:",
+      "options": [
+        "Identity of reactants",
+        "Coefficients before formulas",
+        "Subscripts in formulas",
+        "Element symbols"
+      ],
+      "answer_index": 1,
+      "explanation": "Coefficients change ratios without changing substance identity.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_db6a3e7da5bf",
+      "question": "0.1 mol solute in 250 mL solution has molarity:",
+      "options": [
+        "4.0 mol/L",
+        "0.40 mol/L",
+        "2.5 mol/L",
+        "0.025 mol/L"
+      ],
+      "answer_index": 1,
+      "explanation": "250 mL=0.250 L; 0.1/0.250=0.40 mol/L.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

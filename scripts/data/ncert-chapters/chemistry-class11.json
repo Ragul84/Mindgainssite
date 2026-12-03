@@ -1,0 +1,53 @@
+{
+  "subject": "chemistry",
+  "name": "Chemistry",
+  "cls": 11,
+  "hub": "/ncert/chemistry/class11/",
+  "up": "/ncert/chemistry/",
+  "icon": "atom",
+  "alsoHubs": [],
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "some-basic-concepts-of-chemistry",
+      "title": "Some Basic Concepts of Chemistry",
+      "summary": "This unit introduces matter, chemical laws, atomic and molecular masses, the mole concept and quantitative chemical composition. It applies balanced equations to stoichiometry, concentration and limiting-reagent calculations.",
+      "facts": [
+        "The law of conservation of mass applies to a closed chemical reaction system.",
+        "One mole contains the Avogadro constant of specified entities.",
+        "Moles can be calculated from sample mass divided by molar mass.",
+        "Empirical formulas give simplest whole-number atom ratios; molecular formulas give actual atom counts.",
+        "Molarity is solute amount in moles per litre of solution.",
+        "Balanced-equation coefficients give mole ratios for stoichiometric calculations."
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "structure-of-atom",
+      "title": "Structure of Atom",
+      "summary": "This unit traces atomic models from subatomic-particle experiments to the quantum-mechanical description. It covers atomic spectra, Bohr?s model, matter waves, uncertainty, quantum numbers, orbitals and electronic configurations.",
+      "facts": [
+        "Rutherford scattering supports a small, dense, positively charged nucleus and mostly empty atomic volume.",
+        "Bohr model assigns discrete stationary energies; transitions between levels involve photon absorption or emission.",
+        "The de Broglie relation connects particle momentum with wavelength.",
+        "Quantum numbers specify shell, subshell, orbital orientation and electron spin.",
+        "An orbital is a probability description, not a fixed classical path.",
+        "Aufbau, Pauli exclusion and Hund rules guide ground-state electron configurations."
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "classification-of-elements-and-periodicity-in-properties",
+      "title": "Classification of Elements and Periodicity in Properties",
+      "summary": "This unit develops periodic classification based on atomic number and electronic configuration. It explains how valence-shell patterns connect to recurring chemical properties and examines trends in size, ionisation enthalpy, electron gain enthalpy and electronegativity.",
+      "facts": [
+        "Modern periodic law states that properties recur periodically with atomic number.",
+        "Elements in a period fill the same highest principal shell; group similarities reflect valence configurations.",
+        "Across a period, atomic radius generally decreases as effective nuclear charge rises.",
+        "Down a group, atomic radius generally increases as additional shells are occupied.",
+        "Cations are usually smaller and anions usually larger than their neutral parent atoms.",
+        "Periodic trends have exceptions arising from subshell energies and electron configurations."
+      ]
+    }
+  ]
+}
