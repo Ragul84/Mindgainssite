@@ -43,17 +43,18 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 16m | Class 9 Social Science Part II Chapter 4 - Governance and Public Policy (NCERT 2026; 30 original questions checked against official PDF; live 2026-12-03; Worker d1e04e35-6910-4bc5-8568-e5c7f9eb7618) | 1 | 30 |
 | 16n | Class 9 Social Science Part II Chapter 5 - Managing Your Personal Finances (NCERT 2026; 30 original questions checked against official PDF; live 2026-12-03; Worker 02eee6aa-689d-43e8-975c-b802dc1b3843) | 1 | 30 |
 | 16o | Class 9 Social Science Part II Chapter 6 - From Ideas to Startups (NCERT 2026; 30 original questions checked against official PDF; live 2026-12-03; Worker ec4cfbfa-dfb2-4ede-b6a1-722751422172) | 1 | 30 |
+| 17a | Class 10 English First Flight Units 1-9 (official 2026-27 reprint; original questions checked against unit PDFs; live 2026-12-03; Worker 0926978f-bc20-4dbf-ae3f-1222405a920e) | 9 | 270 |
 
-Batch 16 is complete. Class 9 Social Science Part I and Part II now have all 15 chapters live (450 questions). The current rollout moves to Class 10 English and Social Science after checking the official textbook inventory and existing hubs.
+Batch 16 is complete. Class 9 Social Science Part I and Part II have all 15 chapters live (450 questions). Class 10 First Flight Units 1-9 are also live (270 questions); the next English book is Footprints without Feet (9 chapters), followed by the four Class 10 Social Science books (22 chapters total).
 
 ### Continuation checkpoint (3 Dec 2026)
 
 - Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths.
-- Completed: Class 9 Social Science, all 15 chapters live (450 questions). Pages use the existing hub and interactive `/api/quiz/round` flow.
-- Next: verify official Class 10 English and Social Science textbooks, chapter counts, and hub routes; then implement those chapters without replacing existing hub content.
+- Completed: Class 9 Social Science, all 15 chapters live (450 questions), and Class 10 First Flight, all 9 units live (270 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
+- Next: Class 10 English supplementary reader Footprints without Feet, Chapters 1-9; then Class 10 Social Science: Geography 7, Economics 5, History 5, and Political Science 5 chapters, using their existing canonical subject hubs.
 - Then: the eligible Classes 11–12 subjects listed in `docs/NCERT-HANDOFF-FOR-CLAUDE.md`, after verifying current official books and chapter inventories.
-- Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 249 generated chapter pages.
-- Latest deployed source commit: `6c655bce9` (Class 9 Social Science Part II Chapter 6). Worker version: `ec4cfbfa-dfb2-4ede-b6a1-722751422172` (includes the Social Science canary-classification fix).
+- Do not treat the original 535-chapter inventory as final until reconciled against current editions and completed rollout. The builder reports 257 generated chapter pages.
+- Latest deployed source commit: `7b8722b56` (Class 10 English First Flight Units 6-9). Worker version: `0926978f-bc20-4dbf-ae3f-1222405a920e` (includes the Social Science canary-classification fix).
 
 ## Part II books (verified 2 Dec 2026)
 
