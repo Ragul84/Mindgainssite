@@ -58,8 +58,9 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 20 | Class 10 History, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess301-jess305; live 2026-12-03; Worker 16f0d076-1e87-4546-88e3-74f79801129a) | 5 | 150 |
 | 21 | Class 10 Political Science, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess401-jess405; live 2026-12-03; Worker 935dbd72-9036-4df4-b9c2-ee70ce90d704) | 5 | 150 |
 | 22 | Class 11 Biology, Chapters 1-3 (NCERT 2026-27 reprint; 30 original MCQs per chapter checked against official PDFs kebo101-kebo103; live 2026-12-03; Worker 0a9df1e9-0544-4d38-a833-286b39a75002; rollback 599cb52d-f4b7-4361-806a-1168cbdc4fb8) | 3 | 90 |
+| 23 | Class 11 Biology, Chapters 4-6 (NCERT 2026-27 reprint; 30 original MCQs per chapter checked against official PDFs kebo104-kebo106; live 2026-12-03; Worker 86424af1-c34e-4932-89ab-42215d82cf5c; rollback 8a7e7b95-7732-4ad1-bfcd-06900d8cf1b9) | 3 | 90 |
 
-Batches 16-22 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Class 10 Social Science has 22 chapters live (660 questions). Class 11 Biology has Chapters 1-3 live (90 questions); the current Reprint 2026-27 contents lists 19 chapters in this book.
+Batches 16-23 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Class 10 Social Science has 22 chapters live (660 questions). Class 11 Biology has Chapters 1-6 live (180 questions); the current Reprint 2026-27 contents lists 19 chapters in this book.
 
 
 ### Continuation checkpoint (3 Dec 2026, after Class 11 Biology Chapters 1-3)
@@ -71,6 +72,14 @@ Batches 16-22 are complete. Class 9 Social Science has all 15 chapters live (450
 - Checks: all 13 CI commands passed; page parity passed on a UTF-8 rerun (the first Windows run used the wrong default encoding); Wrangler dry-run passed. Live production pages, canonicals, hub links, sitemap and robots returned expected results; the three quiz rounds each served 20 and answer checks matched the source bank for sampled bank questions. The Worker also appends its existing valid science canary questions to some Biology rounds. Raw bank URLs return 404. `workers.dev` includes `X-Robots-Tag: noindex, nofollow`; production pages have no noindex header.
 - Playwright checks for all three new pages passed at 390px and 1366px: ten sample questions visible, answer reveal works, and no horizontal overflow. The repository's separate `browser_smoke.py` still failed on its pre-existing Simple Interest fixture before reaching NCERT; the new-page smoke was run separately and passed.
 - For each next batch: verify official chapter text and edition; write roughly 30 original paraphrased questions per chapter; validate all answer keys/options and dedupe against the existing bank; build, run CI/parity, dry-run, commit, fast-forward `main`, deploy through Wrangler, and test live routes/API before recording exact Worker IDs.
+
+### Continuation checkpoint (3 Dec 2026, after Class 11 Biology Chapters 4-6)
+
+- Batch 23 is live: Animal Kingdom, Morphology of Flowering Plants and Anatomy of Flowering Plants, with 30 original paraphrased questions each (90 total), based on the official NCERT Class XI Biology Reprint 2026-27 PDFs `kebo104.pdf` to `kebo106.pdf`. Existing Class 11 Biology hub and prior pages/content are preserved; only the chapter-list block grew.
+- New routes: `/ncert/biology/class11/animal-kingdom/`, `/morphology-of-flowering-plants/`, and `/anatomy-of-flowering-plants/`. Search index, canonical pages, sitemap and interactive Worker quiz bank were updated. No Redis/Supabase writes.
+- Content commit: `3605b27c0`. Worker: `86424af1-c34e-4932-89ab-42215d82cf5c`. Previous active Worker for rollback: `8a7e7b95-7732-4ad1-bfcd-06900d8cf1b9`.
+- All 13 CI/parity checks passed (including page parity: 114 changed pages, 55 question cards, no lost content); `build-search-index.cjs --check`, structural bank validation and Wrangler dry-run passed. Live: all three routes 200 with correct canonical and indexable directives; each API round served 20 and answer-check succeeded; hub links and sitemap entries present; direct bank URL 404; workers.dev returns `X-Robots-Tag: noindex, nofollow`.
+- Local sitemap has 1,799 URLs; the search index is 46.3 KB gzip. Continue with official Biology Chapters 7-19 (`kebo107.pdf` to `kebo119.pdf`), verifying current titles against the Class XI Biology contents page before drafting; then inventory current Class 11-12 subject books.
 
 ### Historical checkpoint (3 Dec 2026)
 

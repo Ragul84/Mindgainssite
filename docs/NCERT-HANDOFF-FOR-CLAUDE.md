@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
 Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
-Last update: Batch 22 (Class 11 Biology Chapters 1-3) is live. Source commit `50b2a877d`; Worker `0a9df1e9-0544-4d38-a833-286b39a75002`; pre-batch rollback Worker `599cb52d-f4b7-4361-806a-1168cbdc4fb8`.
+Last update: Batch 23 (Class 11 Biology Chapters 4-6) is live. Content commit `3605b27c0`; Worker `86424af1-c34e-4932-89ab-42215d82cf5c`; pre-batch rollback Worker `8a7e7b95-7732-4ad1-bfcd-06900d8cf1b9`.
 Read fully before touching anything.
 
 ## Goal
@@ -102,11 +102,12 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 20 | Class 10 History, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess301-jess305; live 2026-12-03; Worker 16f0d076-1e87-4546-88e3-74f79801129a) | 5 | 150 |
 | 21 | Class 10 Political Science, Chapters 1-5 (30 original MCQs each based on official PDFs jess401-jess405; live 2026-12-03; Worker 935dbd72-9036-4df4-b9c2-ee70ce90d704) | 5 | 150 |
 | 22 | Class 11 Biology, Chapters 1-3 (30 original MCQs per chapter from official PDFs kebo101-kebo103; live 2026-12-03; Worker 0a9df1e9-0544-4d38-a833-286b39a75002; rollback 599cb52d-f4b7-4361-806a-1168cbdc4fb8) | 3 | 90 |
+| 23 | Class 11 Biology (Chapters 4-6: Animal Kingdom, Morphology of Flowering Plants, Anatomy of Flowering Plants; 30 original MCQs each; official reprint PDFs kebo104-kebo106; live 2026-12-03; Worker 86424af1-c34e-4932-89ab-42215d82cf5c; rollback 8a7e7b95-7732-4ad1-bfcd-06900d8cf1b9) | 3 | 90 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 11 Biology Chapters 1-3 are live (90 questions). Continue with Chapters 4-19, confirming each current official chapter PDF and title; the Reprint 2026-27 contents page lists 19 chapters. Next inventory current Class 11-12 books in supported subjects. See docs/ncert-chapter-rollout.md.
+1. Class 11 Biology Chapters 1-6 are live (180 questions). Continue with Chapters 7-19, confirming each current official chapter PDF and title against the Reprint 2026-27 contents page. Then inventory current Class 11-12 books in supported subjects. See docs/ncert-chapter-rollout.md.
 2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
