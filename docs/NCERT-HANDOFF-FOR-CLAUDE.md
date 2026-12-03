@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
 Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
-Last update: Batch 18 (Class 10 Geography) push. Latest deployed commit/worker: see `git log` and the last row of docs/ncert-chapter-rollout.md.
+Last update: Batch 21 (Class 10 Political Science) is live. Source commit `10f6227a3`; active Worker `935dbd72-9036-4df4-b9c2-ee70ce90d704`; rollback Worker `16f0d076-1e87-4546-88e3-74f79801129a`.
 Read fully before touching anything.
 
 ## Goal
@@ -100,16 +100,17 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 18 | Class 10 Geography, Contemporary India-II Chapters 1-7 (NCERT 2026-27; 30 original questions each checked against official PDFs jess101-jess107; live 2026-12-03; Worker 535e4af1-fd90-4f94-bff7-469a490d35b8) | 7 | 210 |
 | 19 | Class 10 Economics, Chapters 1-5 (NCERT 2026-27; 30 original questions each checked against official PDFs jess201-jess205; live 2026-12-03; Worker 6ba61da7-9e40-418a-9ab3-63b5c00ce77f) | 5 | 150 |
 | 20 | Class 10 History, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess301-jess305; live 2026-12-03; Worker 16f0d076-1e87-4546-88e3-74f79801129a) | 5 | 150 |
+| 21 | Class 10 Political Science, Chapters 1-5 (30 original MCQs each based on official PDFs jess401-jess405; live 2026-12-03; Worker 935dbd72-9036-4df4-b9c2-ee70ce90d704) | 5 | 150 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Finish Class 10 Social Science: Geography 1-7, Economics 1-5 and History 1-5 are live; 5 chapters remain (Political Science 5). Verify each official PDF and title before drafting; preserve existing hubs and SEO content. Source pattern: Political Science jess4. See the latest continuation checkpoint in docs/ncert-chapter-rollout.md.
-2. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics, subject to current official book and chapter inventory verification.
+1. Class 10 Social Science is complete: 22 chapter pages / 660 questions across Geography, Economics, History and Political Science. See the latest continuation checkpoint in docs/ncert-chapter-rollout.md.
+2. Continue with an evidence-based inventory of current official Classes 11-12 books and chapters across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics. Only add a chapter when its official text, current title and existing product fit have been verified.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
    Before 11-12 Part II books (e.g. kegp2/legp2/leph2...) verify chapter numbering from book text.
-3. Per batch: git pull -> build -> 13 CI + parity -> screenshots -> push -> deploy -> live check
+3. Per batch: fetch/fast-forward main -> build -> full CI + parity -> dry-run -> commit -> fast-forward push -> deploy -> live check
    (hub 200 + chapter list, 2 chapter pages 200, sitemap count, a round returns 20, search index 200).
 4. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
 

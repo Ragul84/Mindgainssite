@@ -54,10 +54,23 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 17i | Class 10 English Footprints without Feet Chapter 8 - Bholi (30 original MCQs; live 2026-12-03; Worker fb09bc14-542d-48b7-a4df-62a2560818d7; official PDF jefp108 had embedded-font extraction errors, so the narrative was checked against an accessible chapter rendering) | 1 | 30 |
 | 17j | Class 10 English Footprints without Feet Chapter 9 - The Book That Saved the Earth (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp109; live 2026-12-03; Worker ee36350f-a1e4-4369-a796-900dab721844) | 1 | 30 |
 | 18 | Class 10 Geography, Contemporary India-II Chapters 1-7 (NCERT Reprint 2026-27; 30 original questions per chapter checked against official PDFs jess101-jess107; live 2026-12-03; Worker 535e4af1-fd90-4f94-bff7-469a490d35b8) | 7 | 210 |
+| 19 | Class 10 Economics, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess201-jess205; live 2026-12-03; Worker 6ba61da7-9e40-418a-9ab3-63b5c00ce77f) | 5 | 150 |
+| 20 | Class 10 History, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess301-jess305; live 2026-12-03; Worker 16f0d076-1e87-4546-88e3-74f79801129a) | 5 | 150 |
+| 21 | Class 10 Political Science, Chapters 1-5 (NCERT 2026-27; 30 original questions each based on official PDFs jess401-jess405; live 2026-12-03; Worker 935dbd72-9036-4df4-b9c2-ee70ce90d704) | 5 | 150 |
 
-Batches 16-20 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Geography has 7 chapters (210 questions); Economics has 5 chapters (150 questions); and History has 5 chapters (150 questions). Remaining Class 10 Social Science: Political Science 5 chapters, then eligible Classes 11-12 books.
+Batches 16-21 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Class 10 Social Science has 22 chapters live (660 questions). Next, inventory current official NCERT Classes 11-12 books and only build chapters supported by current official source texts and the existing URL architecture.
 
-### Continuation checkpoint (3 Dec 2026)
+
+### Continuation checkpoint (3 Dec 2026, after Class 10 Political Science)
+
+- Completed and live: Classes 6-8 Social Science, Science, Maths and English; Class 9 Science, Maths, English and all 15 Social Science chapters; Class 10 Science, Maths, English and all 22 Social Science chapters.
+- Class 10 Social Science totals 22 chapters and 660 questions across Geography (7), Economics (5), History (5) and Political Science (5). Batch 21 added 150 original, chapter-grounded questions.
+- Latest source commit: `10f6227a3` (Class 10 Political Science). Active Worker: `935dbd72-9036-4df4-b9c2-ee70ce90d704`. Previous Worker for rollback: `16f0d076-1e87-4546-88e3-74f79801129a`. Builder reports 288 chapter pages; generated sitemap has 1,793 URLs, while live sitemap has 1,785 after the Worker filters eight redirected legacy URLs.
+- Batch 21 checks: the CI/parity suite passed; Wrangler dry-run passed; five chapter pages returned 200 with expected canonicals and no noindex; each quiz round served 20 questions and answer checking matched its local bank; hub links, all five sitemap entries and search index were present; direct bank-file URLs returned 404. Mobile layout was not separately device-emulated in this batch.
+- Next: reconcile eligible Classes 11-12 subjects against current official NCERT editions, chapter lists, available hubs, existing content and licensing constraints. Add missing hubs only when there is a verified set of eligible chapters and preserve existing hub URLs and SEO copy. Do not rely on the old 535-chapter inventory without reconciliation.
+- For each batch: verify official book/chapter text first; create roughly 30 original paraphrased questions per chapter; script-check all computable Maths keys; check other answers against chapter text; build, run the full CI/parity suite, dry-run, commit, fast-forward `main`, deploy through the established Wrangler configuration and live-test before recording exact Worker and rollback versions.
+
+### Historical checkpoint (3 Dec 2026)
 
 - Completed and live: Classes 6–8 in Social Science, Science, Maths and English; Class 9 in Science, Maths and English; Class 10 in Science and Maths, plus English First Flight Units 1-9 and all nine Footprints without Feet chapters.
 - Completed: Class 9 Social Science, all 15 chapters live (450 questions); Class 10 First Flight, all 9 units live (270 questions); and Footprints without Feet all nine chapters (270 questions). Pages use the existing hubs and interactive `/api/quiz/round` flow.
