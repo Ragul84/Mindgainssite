@@ -109,15 +109,16 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 27 | Class 11 Biology (Chapters 16-19: Excretory Products and Their Elimination, Locomotion and Movement, Neural Control and Coordination, Chemical Coordination and Integration; 30 original paraphrased MCQs each; official Reprint 2026-27 PDFs kebo116-kebo119; live 2026-12-03; source commit 03f9892c48f5bee914b4673d64cea37f848b67fb; active Worker 238735ea-e93f-447f-a487-69732a9ea371; rollback cbd1b755-6c2e-4c17-8056-a98a2bc16a00) | 4 | 120 |
 | 28 | Class 11 Physics (Chapters 1-3: Units and Measurements; Motion in a Straight Line; Motion in a Plane; 30 original paraphrased MCQs each from official 2026-27 reprint PDFs keph101-keph103; live 2026-12-04; commit dce2307c69d22fa5b7ab7915f33c926441e0c9e7; Worker b1b0e200-1598-42e7-9c09-4756ed0a125f; rollback aa935f9e-8345-4d18-982f-424bbfb84c04) | 3 | 90 |
 | 29 | Class 11 Physics (Chapters 4-6: Laws of Motion; Work, Energy and Power; Systems of Particles and Rotational Motion; 30 original paraphrased MCQs each from official 2026-27 reprint PDFs keph104-keph106; live 2026-12-04; commit 48d8db2bd; Worker 6b6856b1-3a52-4b7a-85da-2de1858df4df; rollback 9301984f-fc40-480a-a216-2576bc31a1ff) | 3 | 90 |
+| 30 | Class 11 Physics (Chapters 7-9: Gravitation; Mechanical Properties of Solids; Mechanical Properties of Fluids; 30 original paraphrased MCQs each from official 2026-27 PDFs keph107, keph201-keph202; live 2026-12-04; commit a89e2fc9e; Worker e5f2e38c-ba5a-4ee3-ac0c-349bbd49841c; rollback 89395556-14b8-451f-94fb-fd9ed8184dba) | 3 | 90 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 11 Biology Chapters 1-19 are complete (570 questions). Class 11 Physics Chapters 1-6 are live (180 questions). Continue reconciling current Class 11-12 books against official reprint editions; Physics Chapter 7 (Gravitation) is next, followed by Part II Chapters 8-14. See docs/ncert-chapter-rollout.md.
+1. Class 11 Biology Chapters 1-19 are complete (570 questions). Class 11 Physics Chapters 1-9 are live (270 questions; five Physics chapters remain). Continue with Part II Chapters 10-14 after official PDF/title verification, then reconcile other current Class 11-12 books. See docs/ncert-chapter-rollout.md.
 2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
-   Physics Class 11 chapters 1-6 are live; verify Chapter 7 and subsequent Physics Part II titles from official PDF text before preparing the next batch. Before 11-12 Part II books (e.g. kegp2/legp2/leph2...) verify chapter numbering from book text.
+   Physics Class 11 Chapters 1-9 are live; verify Part II Chapters 10-14 and current reprint metadata from official PDF text before preparing the next batch. Before 11-12 Part II books (e.g. kegp2/legp2/leph2...) verify chapter numbering from book text.
 3. Per batch: fetch/fast-forward main -> build -> full CI + parity -> dry-run -> commit -> fast-forward push -> deploy -> live check
    (hub 200 + chapter list, 2 chapter pages 200, sitemap count, a round returns 20, search index 200).
 4. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
