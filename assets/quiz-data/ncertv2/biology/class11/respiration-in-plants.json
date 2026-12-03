@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Respiration in Plants",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Respiration in Plants",
+  "chapter": 12,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch12-respiration-in-plants",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 12 (Respiration in Plants; official PDF https://ncert.nic.in/textbook/pdf/kebo112.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_57f88c028b2c",
+      "question": "What is cellular respiration?",
+      "options": [
+        "The synthesis of glucose using light",
+        "The intake of air into lungs only",
+        "The movement of water through xylem",
+        "The breakdown of food molecules in cells to release energy and capture it as ATP"
+      ],
+      "answer_index": 3,
+      "explanation": "Cellular respiration oxidises substrates and conserves part of the released energy in ATP.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc26752384ef",
+      "question": "Where does glycolysis occur in a eukaryotic cell?",
+      "options": [
+        "In the mitochondrial matrix",
+        "On the inner mitochondrial membrane",
+        "In the cytoplasm",
+        "In the chloroplast stroma"
+      ],
+      "answer_index": 2,
+      "explanation": "Glycolysis takes place in the cytoplasm.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8ece08ea03c",
+      "question": "What is the net ATP gain from glycolysis per glucose molecule?",
+      "options": [
+        "Thirty ATP",
+        "Two ATP",
+        "One ATP",
+        "Four ATP net"
+      ],
+      "answer_index": 1,
+      "explanation": "Four ATP are formed and two consumed, giving a net gain of two ATP.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0ffe67d28d62",
+      "question": "What are the principal end products of glycolysis from one glucose molecule?",
+      "options": [
+        "One acetyl-CoA molecule",
+        "Two pyruvate molecules",
+        "Two citrate molecules",
+        "One lactate molecule in every organism"
+      ],
+      "answer_index": 1,
+      "explanation": "Glycolysis converts one six-carbon glucose into two three-carbon pyruvate molecules.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c6ce830ca9a2",
+      "question": "Which reduced coenzyme is produced during glycolysis?",
+      "options": [
+        "NADPH only",
+        "NADH",
+        "FADH2 only",
+        "FMNH2 only"
+      ],
+      "answer_index": 1,
+      "explanation": "Oxidation steps in glycolysis reduce NAD+ to NADH.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca0405411df3",
+      "question": "What happens to pyruvate during alcoholic fermentation?",
+      "options": [
+        "It becomes citrate directly",
+        "It is converted to oxygen and water",
+        "It is converted to ethanol and carbon dioxide",
+        "It yields acetyl-CoA with oxygen consumption"
+      ],
+      "answer_index": 2,
+      "explanation": "In yeast, pyruvate is decarboxylated and reduced to ethanol under anaerobic conditions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2ad66bb4446c",
+      "question": "What is produced when pyruvate undergoes lactic acid fermentation?",
+      "options": [
+        "Citrate and water",
+        "Acetyl-CoA and oxygen",
+        "Lactate",
+        "Ethanol and carbon dioxide"
+      ],
+      "answer_index": 2,
+      "explanation": "Some cells and microorganisms reduce pyruvate to lactate, regenerating NAD+.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ae28ae2b27d9",
+      "question": "Why is fermentation described as incomplete oxidation?",
+      "options": [
+        "It completely converts substrate into carbon dioxide and water",
+        "The end products still contain considerable chemical energy",
+        "It uses more oxygen than aerobic respiration",
+        "It releases no carbon-containing products"
+      ],
+      "answer_index": 1,
+      "explanation": "Ethanol or lactate retains much of the original substrate energy.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4fa96858fa0",
+      "question": "Where does oxidative decarboxylation of pyruvate occur in eukaryotic cells?",
+      "options": [
+        "In the intermembrane space",
+        "In the chloroplast lumen",
+        "In the cytosol",
+        "In the mitochondrial matrix"
+      ],
+      "answer_index": 3,
+      "explanation": "Pyruvate enters the mitochondrial matrix and is converted to acetyl-CoA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7cd5239314ba",
+      "question": "What products arise when one pyruvate is converted to acetyl-CoA?",
+      "options": [
+        "Glucose, NADPH and water",
+        "Acetyl-CoA, carbon dioxide and NADH",
+        "Lactate, ATP and oxygen",
+        "Citrate, FADH2 and two ATP"
+      ],
+      "answer_index": 1,
+      "explanation": "The link reaction releases CO2 and reduces NAD+ while forming acetyl-CoA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2680a0989664",
+      "question": "Where does the Krebs cycle occur in eukaryotic cells?",
+      "options": [
+        "In the outer mitochondrial membrane",
+        "In the thylakoid lumen",
+        "In the mitochondrial matrix",
+        "In the cytoplasm"
+      ],
+      "answer_index": 2,
+      "explanation": "Most Krebs-cycle enzymes are located in the mitochondrial matrix.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_141e549003b2",
+      "question": "What is the two-carbon molecule that enters the Krebs cycle?",
+      "options": [
+        "Pyruvate phosphate",
+        "Oxaloacetate alone",
+        "Acetyl-CoA",
+        "Lactate"
+      ],
+      "answer_index": 2,
+      "explanation": "Acetyl-CoA condenses with oxaloacetate to begin the cycle.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1008e337d3f3",
+      "question": "What is regenerated at the end of each turn of the Krebs cycle?",
+      "options": [
+        "Pyruvate",
+        "Glucose",
+        "Acetyl-CoA",
+        "Oxaloacetate"
+      ],
+      "answer_index": 3,
+      "explanation": "Oxaloacetate accepts another acetyl group, allowing the cycle to repeat.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_44fd93034642",
+      "question": "Which reduced coenzymes are formed in the Krebs cycle?",
+      "options": [
+        "ATP and oxygen only",
+        "NAD+ and FAD only",
+        "NADPH and FMNH2 only",
+        "NADH and FADH2"
+      ],
+      "answer_index": 3,
+      "explanation": "Dehydrogenation reactions reduce NAD+ and FAD to NADH and FADH2.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9ee9065a52d2",
+      "question": "Where is the mitochondrial electron transport system located?",
+      "options": [
+        "In the outer membrane only",
+        "In the inner mitochondrial membrane",
+        "In the matrix fluid only",
+        "In the cytoplasm"
+      ],
+      "answer_index": 1,
+      "explanation": "Electron carriers and ATP synthase are embedded in the inner membrane.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b28aaf99112c",
+      "question": "What is the terminal electron acceptor in aerobic respiration?",
+      "options": [
+        "NAD+",
+        "Oxygen",
+        "Pyruvate",
+        "Carbon dioxide"
+      ],
+      "answer_index": 1,
+      "explanation": "Oxygen accepts electrons and protons at the end of the respiratory chain, forming water.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ac2b2b297908",
+      "question": "What directly powers ATP synthase during oxidative phosphorylation?",
+      "options": [
+        "Direct oxidation of glucose at the enzyme",
+        "Carbon dioxide binding to ATP",
+        "A proton gradient across the inner mitochondrial membrane",
+        "Movement of pyruvate through the matrix"
+      ],
+      "answer_index": 2,
+      "explanation": "Electron transport pumps protons, and their return through ATP synthase drives phosphorylation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9ee3c897f99a",
+      "question": "What happens to protons during mitochondrial electron transport?",
+      "options": [
+        "They leave the mitochondrion as oxygen",
+        "They are pumped from the matrix to the intermembrane space",
+        "They are converted into glucose",
+        "They are pumped from the intermembrane space into the matrix by the chain"
+      ],
+      "answer_index": 1,
+      "explanation": "Respiratory complexes create a proton gradient by moving protons across the inner membrane.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_20256a3cae2d",
+      "question": "What does substrate-level phosphorylation mean?",
+      "options": [
+        "The breakdown of ATP into AMP",
+        "ATP formation by direct transfer of a phosphate from a substrate to ADP",
+        "ATP formation by sunlight",
+        "ATP formation only through ATP synthase"
+      ],
+      "answer_index": 1,
+      "explanation": "Some ATP in glycolysis and the Krebs cycle forms through direct phosphate transfer.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0570045ea157",
+      "question": "Why is the respiratory balance sheet described as theoretical?",
+      "options": [
+        "It excludes glycolysis entirely",
+        "It assumes ideal conditions and complete transfer of all intermediates through the pathway",
+        "It assumes oxygen is never available",
+        "It measures only fermentation in yeast"
+      ],
+      "answer_index": 1,
+      "explanation": "The textbook balance sheet assumes pathways operate sequentially without diversion or inefficiency.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee5fc76e14f0",
+      "question": "What is the respiratory quotient (RQ)?",
+      "options": [
+        "The ratio of ATP formed to glucose used",
+        "The ratio of carbon dioxide evolved to oxygen consumed",
+        "The ratio of NADH to NAD+",
+        "The ratio of oxygen evolved to carbon dioxide absorbed"
+      ],
+      "answer_index": 1,
+      "explanation": "RQ is calculated as CO2 released divided by O2 consumed.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1d7fd1d736c0",
+      "question": "What is the approximate RQ when carbohydrate is the respiratory substrate?",
+      "options": [
+        "About 0.7",
+        "About 2.5",
+        "About 1",
+        "About 0.1"
+      ],
+      "answer_index": 2,
+      "explanation": "Complete oxidation of carbohydrate typically consumes and releases equal molar amounts of oxygen and carbon dioxide.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_dc325f372281",
+      "question": "Why is the RQ for fats generally below 1?",
+      "options": [
+        "Fat oxidation produces oxygen",
+        "Fats release no carbon dioxide",
+        "Fat oxidation consumes proportionally more oxygen than the carbon dioxide released",
+        "Fats do not require oxygen"
+      ],
+      "answer_index": 2,
+      "explanation": "Fats are more reduced than carbohydrates, so their complete oxidation requires more oxygen per CO2 formed.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_73a8d40704e8",
+      "question": "What is the approximate RQ for proteins given in the chapter?",
+      "options": [
+        "Exactly 0",
+        "About 1.7",
+        "About 0.9",
+        "About 3"
+      ],
+      "answer_index": 2,
+      "explanation": "The chapter gives protein RQ as approximately 0.9, with variation by substrate composition.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b6483472812f",
+      "question": "Why is respiration called an amphibolic pathway?",
+      "options": [
+        "It occurs only in plants and fungi",
+        "It participates in both breakdown and biosynthetic use of intermediates",
+        "It alternates between light and dark reactions",
+        "It uses both oxygen and carbon dioxide as fuels"
+      ],
+      "answer_index": 1,
+      "explanation": "Respiratory intermediates can be withdrawn for biosynthesis and other molecules can enter for oxidation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9291b9c17052",
+      "question": "Which pathway supplies pyruvate to aerobic respiration from glucose?",
+      "options": [
+        "Glycolysis",
+        "Beta oxidation only",
+        "Urea cycle",
+        "Calvin cycle"
+      ],
+      "answer_index": 0,
+      "explanation": "Glycolysis converts glucose to pyruvate, which can enter aerobic pathways when oxygen is available.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_97ece6865e0b",
+      "question": "What is the fate of NADH produced in glycolysis under aerobic conditions?",
+      "options": [
+        "It is converted directly into glucose",
+        "Its electrons can be transferred to mitochondrial electron transport",
+        "It is permanently stored in the nucleus",
+        "It becomes the terminal electron acceptor"
+      ],
+      "answer_index": 1,
+      "explanation": "Reducing equivalents are ultimately used by the respiratory chain; shuttle systems transfer cytosolic reducing power.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d558a6147aa",
+      "question": "What happens to carbon atoms from glucose during complete aerobic respiration?",
+      "options": [
+        "They are ultimately released as carbon dioxide",
+        "They are all incorporated into oxygen",
+        "They become nitrogen gas",
+        "They remain in pyruvate indefinitely"
+      ],
+      "answer_index": 0,
+      "explanation": "Carbon is released as CO2 during pyruvate oxidation and the Krebs cycle.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3ce8df309678",
+      "question": "Why does fermentation allow glycolysis to continue without oxygen?",
+      "options": [
+        "It regenerates NAD+ from NADH",
+        "It converts ATP directly into glucose",
+        "It creates a proton gradient in mitochondria",
+        "It produces oxygen for glycolysis"
+      ],
+      "answer_index": 0,
+      "explanation": "Regenerating NAD+ permits glycolytic oxidation to continue when the electron transport chain cannot oxidise NADH.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6fba55505109",
+      "question": "Which statement correctly compares aerobic respiration and fermentation?",
+      "options": [
+        "Both require oxygen as terminal acceptor",
+        "Fermentation yields more ATP per glucose in all cases",
+        "Aerobic respiration completely oxidises substrate using oxygen as final acceptor; fermentation is incomplete and regenerates NAD+ internally",
+        "Aerobic respiration occurs only in the cytoplasm"
+      ],
+      "answer_index": 2,
+      "explanation": "Aerobic respiration uses the electron transport chain and oxygen; fermentation yields much less ATP and uses organic intermediates to reoxidise NADH.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

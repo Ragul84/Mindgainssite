@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Cell Cycle and Cell Division",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Cell Cycle and Cell Division",
+  "chapter": 10,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch10-cell-cycle-and-cell-division",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 10 (Cell Cycle and Cell Division; official PDF https://ncert.nic.in/textbook/pdf/kebo110.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_40f15a2f459f",
+      "question": "What does the cell cycle describe?",
+      "options": [
+        "The sequence from genome duplication and cell growth to cell division",
+        "Only the separation of chromosomes during mitosis",
+        "The conversion of a gamete into an embryo",
+        "The movement of substances across a membrane"
+      ],
+      "answer_index": 0,
+      "explanation": "The cell cycle coordinates genome duplication, synthesis of cell constituents, growth and division.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_aa98546d95b0",
+      "question": "Which two broad phases make up a typical eukaryotic cell cycle?",
+      "options": [
+        "Cytokinesis and fertilisation",
+        "G1 phase and S phase only",
+        "Meiosis I and meiosis II",
+        "Interphase and M phase"
+      ],
+      "answer_index": 3,
+      "explanation": "Interphase and M phase are the two basic phases.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5312c83f6db8",
+      "question": "During which cell-cycle phase does DNA synthesis occur?",
+      "options": [
+        "G1 phase",
+        "M phase",
+        "G2 phase",
+        "S phase"
+      ],
+      "answer_index": 3,
+      "explanation": "DNA replication takes place during the synthesis (S) phase of interphase.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5673e11d806d",
+      "question": "What is a key event of G1 phase?",
+      "options": [
+        "Homologous chromosomes pair",
+        "The cell grows and synthesises RNA and proteins",
+        "DNA is replicated",
+        "Sister chromatids separate"
+      ],
+      "answer_index": 1,
+      "explanation": "G1 follows mitosis; the cell is metabolically active and grows before DNA replication.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5f74497002d5",
+      "question": "What happens to DNA content during S phase?",
+      "options": [
+        "It remains unchanged while chromosomes disappear",
+        "It quadruples because the cell divides twice",
+        "It halves as homologues separate",
+        "It doubles because DNA is replicated"
+      ],
+      "answer_index": 3,
+      "explanation": "DNA replication doubles the DNA amount, while chromosome number does not yet double.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b2f4fbe536f9",
+      "question": "What is a major role of G2 phase?",
+      "options": [
+        "Replication of the genome for the first time",
+        "Further cell growth and preparation for mitosis",
+        "Pairing of homologous chromosomes",
+        "Division of the cytoplasm"
+      ],
+      "answer_index": 1,
+      "explanation": "G2 follows DNA synthesis and prepares the cell for mitosis.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_80fca004cf35",
+      "question": "What does the G0 state describe?",
+      "options": [
+        "A quiescent state in which a cell exits the active cycle",
+        "The final stage of cytokinesis",
+        "The separation of chromatids",
+        "The stage when DNA is copied"
+      ],
+      "answer_index": 0,
+      "explanation": "Some cells leave G1 and remain metabolically active but do not proliferate.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_abd7ef9d2889",
+      "question": "What is the main event of prophase in mitosis?",
+      "options": [
+        "Sister chromatids reach opposite poles",
+        "Chromatin condenses into visible chromosomes",
+        "The cell plate is completed",
+        "Chromosomes align at the equator"
+      ],
+      "answer_index": 1,
+      "explanation": "During prophase chromosomes become distinct as chromatin condenses; spindle formation begins.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b9af6b84a93d",
+      "question": "What happens to the nuclear envelope during prometaphase?",
+      "options": [
+        "It becomes the cell plate",
+        "It reforms around each chromosome",
+        "It breaks down, allowing spindle fibres to interact with chromosomes",
+        "It replicates the DNA"
+      ],
+      "answer_index": 2,
+      "explanation": "Breakdown of the nuclear envelope allows spindle microtubules to access chromosomes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2c54a1b8b104",
+      "question": "Where do chromosomes align during metaphase?",
+      "options": [
+        "At the equatorial plane of the cell",
+        "At one spindle pole",
+        "Along the cell wall only",
+        "Inside the nucleolus"
+      ],
+      "answer_index": 0,
+      "explanation": "Metaphase chromosomes align at the cell equator.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4b16e3c173e7",
+      "question": "What separates during anaphase of mitosis?",
+      "options": [
+        "Centrosomes from the cell",
+        "Homologous chromosome pairs while chromatids remain joined",
+        "Sister chromatids",
+        "Nuclear envelopes"
+      ],
+      "answer_index": 2,
+      "explanation": "Centromeres divide and sister chromatids move to opposite poles in mitotic anaphase.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_697c0cb66fff",
+      "question": "What is characteristic of telophase?",
+      "options": [
+        "Homologues pair and cross over",
+        "Chromosomes arrive at poles and new nuclear envelopes form",
+        "The metaphase plate first forms",
+        "DNA replication begins"
+      ],
+      "answer_index": 1,
+      "explanation": "Telophase reverses many prophase events as chromosomes decondense and nuclei re-form.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_82021de33fb8",
+      "question": "What does cytokinesis divide?",
+      "options": [
+        "The cytoplasm to produce separate daughter cells",
+        "Homologous chromosomes during synapsis",
+        "The spindle apparatus into centrioles",
+        "The DNA during S phase"
+      ],
+      "answer_index": 0,
+      "explanation": "Cytokinesis partitions cytoplasm after nuclear division.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0edef2a4c5df",
+      "question": "How does cytokinesis usually occur in an animal cell?",
+      "options": [
+        "A septum forms from a new cell wall",
+        "A cleavage furrow constricts inward",
+        "A cell plate grows outward from the wall",
+        "The nucleus buds into two cells"
+      ],
+      "answer_index": 1,
+      "explanation": "Animal cells divide by constriction of a cleavage furrow.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_42d347d9f33f",
+      "question": "How does a plant cell typically complete cytokinesis?",
+      "options": [
+        "A cleavage furrow cuts through the cell wall",
+        "A cell plate forms between the daughter nuclei",
+        "The two nuclei fuse",
+        "The cell membrane dissolves completely"
+      ],
+      "answer_index": 1,
+      "explanation": "Golgi-derived vesicles form a cell plate that develops into the separating wall.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b4412287763a",
+      "question": "What is synapsis?",
+      "options": [
+        "Division of cytoplasm in a plant cell",
+        "Pairing of homologous chromosomes during prophase I",
+        "Separation of sister chromatids in mitosis",
+        "Replication of DNA in S phase"
+      ],
+      "answer_index": 1,
+      "explanation": "Homologous chromosomes pair during zygotene of meiosis I.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3d744b9755a9",
+      "question": "During which meiotic substage does crossing over occur?",
+      "options": [
+        "Pachytene",
+        "Leptotene",
+        "Telophase I",
+        "Diakinesis"
+      ],
+      "answer_index": 0,
+      "explanation": "Crossing over between non-sister chromatids occurs in pachytene.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5b51685a4f88",
+      "question": "What is a bivalent in meiosis?",
+      "options": [
+        "A chromosome with two centromeres",
+        "Two unrelated chromatids",
+        "A paired set of homologous chromosomes",
+        "Two daughter cells after cytokinesis"
+      ],
+      "answer_index": 2,
+      "explanation": "Synapsed homologues form a bivalent, containing four chromatids.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d4390ceba03",
+      "question": "What is a chiasma?",
+      "options": [
+        "A newly formed nuclear envelope",
+        "A visible site associated with exchange between homologous chromatids",
+        "The point where spindle fibres originate",
+        "The cell plate in plant cytokinesis"
+      ],
+      "answer_index": 1,
+      "explanation": "Chiasmata mark crossover sites and become visible as homologues begin separating.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_81ab6490443a",
+      "question": "What separates during anaphase I of meiosis?",
+      "options": [
+        "Sister chromatids at each centromere",
+        "DNA strands during replication",
+        "Homologous chromosomes",
+        "The two daughter nuclei"
+      ],
+      "answer_index": 2,
+      "explanation": "Homologues move to opposite poles in anaphase I; centromeres do not divide then.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_aa49368efba8",
+      "question": "What separates during anaphase II?",
+      "options": [
+        "The cytoplasm into two halves",
+        "Homologous pairs with centromeres intact",
+        "Bivalents during synapsis",
+        "Sister chromatids"
+      ],
+      "answer_index": 3,
+      "explanation": "Meiosis II resembles mitosis: centromeres divide and sister chromatids separate.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1fbd444b9499",
+      "question": "What is interkinesis?",
+      "options": [
+        "The interval between meiosis I and meiosis II",
+        "The fusion of gametes",
+        "The period between G1 and S",
+        "A stage of mitotic metaphase"
+      ],
+      "answer_index": 0,
+      "explanation": "Interkinesis separates the two meiotic divisions and is not followed by DNA replication.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_65e81b034d6f",
+      "question": "Why does meiosis reduce chromosome number?",
+      "options": [
+        "Cytokinesis doubles every chromosome",
+        "Sister chromatids separate twice before DNA replication",
+        "Crossing over removes half the genes",
+        "Homologues separate in meiosis I without prior replication between the divisions"
+      ],
+      "answer_index": 3,
+      "explanation": "The reductional division separates homologues, producing haploid nuclei.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_685efc49e2d2",
+      "question": "What is a key outcome of mitosis in a typical diploid cell?",
+      "options": [
+        "Four haploid cells with different chromosome numbers",
+        "Four genetically unique gametes",
+        "Two daughter cells with chromosome number maintained",
+        "One cell with twice the DNA permanently"
+      ],
+      "answer_index": 2,
+      "explanation": "Mitosis supports growth while generally maintaining chromosome number.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_96ac6b7236e2",
+      "question": "Which process creates new combinations of alleles through exchange between homologues?",
+      "options": [
+        "Crossing over during meiosis",
+        "Chromosome condensation in prophase",
+        "DNA synthesis in G1",
+        "Cytokinesis in mitosis"
+      ],
+      "answer_index": 0,
+      "explanation": "Crossing over recombines genetic material between non-sister chromatids.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_95d1a01d84b6",
+      "question": "Why is chromosome alignment important at metaphase?",
+      "options": [
+        "It prevents DNA replication permanently",
+        "It forms the cell plate in animal cells",
+        "It initiates RNA translation",
+        "It supports accurate distribution of chromosomes to daughter cells"
+      ],
+      "answer_index": 3,
+      "explanation": "The spindle checkpoint monitors attachment and alignment before chromosome separation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_70a212ba38dc",
+      "question": "Which structure attaches spindle microtubules to a chromosome?",
+      "options": [
+        "The nucleolus",
+        "The nuclear pore",
+        "The kinetochore at the centromere",
+        "The cell plate"
+      ],
+      "answer_index": 2,
+      "explanation": "Spindle fibres attach to kinetochores assembled at centromeric regions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_55f77d9be98a",
+      "question": "What is the chromosome number after meiosis in a normal gamete relative to the parent cell?",
+      "options": [
+        "The same as the diploid parent",
+        "Twice the diploid number",
+        "Half the diploid number",
+        "One quarter of the diploid number"
+      ],
+      "answer_index": 2,
+      "explanation": "Meiosis produces haploid cells from diploid precursors.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d324a49a0371",
+      "question": "Which statement distinguishes meiosis I from meiosis II?",
+      "options": [
+        "Meiosis I separates homologues; meiosis II separates sister chromatids",
+        "Meiosis I separates chromatids; meiosis II replicates DNA",
+        "Meiosis II occurs before meiosis I",
+        "Both divisions separate homologues"
+      ],
+      "answer_index": 0,
+      "explanation": "The first division is reductional and the second is equational.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ef9cad63e5b2",
+      "question": "What is one biological significance of meiosis?",
+      "options": [
+        "It makes all body cells genetically identical by DNA repair",
+        "It helps maintain chromosome number across sexual generations and generates variation",
+        "It prevents formation of gametes",
+        "It doubles chromosome number in every generation"
+      ],
+      "answer_index": 1,
+      "explanation": "Meiosis halves ploidy for gamete formation and contributes variation through recombination and assortment.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Biology: Photosynthesis in Higher Plants",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Photosynthesis in Higher Plants",
+  "chapter": 11,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:biology:class11:ch11-photosynthesis-in-higher-plants",
+  "source": "MindGains original practice questions based on NCERT Biology, Class XI, Reprint 2026-27, Chapter 11 (Photosynthesis in Higher Plants; official PDF https://ncert.nic.in/textbook/pdf/kebo111.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_c5bbe7c7cf20",
+      "question": "Where does the light reaction take place in a chloroplast?",
+      "options": [
+        "In the stroma only",
+        "In the cytosol",
+        "On the thylakoid membranes",
+        "In the outer envelope"
+      ],
+      "answer_index": 2,
+      "explanation": "Photosystems and electron carriers of the light reaction are embedded in thylakoid membranes.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b70d8ee1b31",
+      "question": "What is the reaction-centre chlorophyll of Photosystem I called?",
+      "options": [
+        "P680",
+        "P600",
+        "P750",
+        "P700"
+      ],
+      "answer_index": 3,
+      "explanation": "The PSI reaction centre is P700, named for its absorption peak near 700 nm.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_24290a0f4df6",
+      "question": "What is the reaction-centre chlorophyll of Photosystem II called?",
+      "options": [
+        "P720",
+        "P680",
+        "P700",
+        "P500"
+      ],
+      "answer_index": 1,
+      "explanation": "The PSII reaction centre is P680.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d2e52ef28930",
+      "question": "Which photosystem acts first in the usual non-cyclic electron flow?",
+      "options": [
+        "Both start simultaneously at the same point",
+        "Photosystem II",
+        "Photosystem I",
+        "Neither photosystem participates"
+      ],
+      "answer_index": 1,
+      "explanation": "In non-cyclic flow, electrons originate from water at PSII and pass onward to PSI.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_bf9b16c65b69",
+      "question": "What is photolysis of water?",
+      "options": [
+        "Reduction of carbon dioxide to glucose",
+        "Oxidation of glucose in the stroma",
+        "Splitting of ATP into ADP and phosphate",
+        "Light-driven splitting of water that releases electrons, protons and oxygen"
+      ],
+      "answer_index": 3,
+      "explanation": "The oxygen-evolving complex of PSII splits water, replacing electrons and releasing oxygen and protons.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7d3871c0af90",
+      "question": "What is the terminal electron acceptor in non-cyclic photophosphorylation?",
+      "options": [
+        "ADP",
+        "NADP+",
+        "Carbon dioxide",
+        "Oxygen"
+      ],
+      "answer_index": 1,
+      "explanation": "Electrons ultimately reduce NADP+ to NADPH.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1d924e53ea8",
+      "question": "Which products are formed by the light reactions and used in carbon fixation?",
+      "options": [
+        "Glucose and oxygen only",
+        "Pyruvate and NAD+",
+        "ATP and NADPH",
+        "RuBP and carbon dioxide"
+      ],
+      "answer_index": 2,
+      "explanation": "Light reactions convert light energy into ATP and reducing power as NADPH.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_227d520a931b",
+      "question": "What is photophosphorylation?",
+      "options": [
+        "Formation of ATP using light-driven electron transport",
+        "Replication of chloroplast DNA",
+        "Hydrolysis of ATP in darkness",
+        "Formation of glucose by fermentation"
+      ],
+      "answer_index": 0,
+      "explanation": "Photophosphorylation couples electron transport to ATP synthesis in chloroplasts.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d8c85acf12d2",
+      "question": "What is a key product of cyclic electron flow around PSI?",
+      "options": [
+        "Glucose directly",
+        "Carbon dioxide and water",
+        "NADPH and oxygen, but no ATP",
+        "ATP without net NADPH formation or oxygen evolution"
+      ],
+      "answer_index": 3,
+      "explanation": "Cyclic flow returns electrons to PSI and supports ATP production without water splitting.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3de05d567a2d",
+      "question": "What drives ATP synthesis in the chemiosmotic model?",
+      "options": [
+        "Carbon dioxide diffusion into the stroma",
+        "A proton gradient across the thylakoid membrane",
+        "A sodium gradient across the chloroplast envelope",
+        "Direct transfer of phosphate from chlorophyll"
+      ],
+      "answer_index": 1,
+      "explanation": "Proton accumulation in the lumen creates a gradient that powers ATP synthase.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c6aed7cebf18",
+      "question": "In which direction do protons flow through chloroplast ATP synthase during ATP formation?",
+      "options": [
+        "From the thylakoid lumen to the stroma",
+        "Across the outer envelope into the lumen",
+        "From the stroma into the lumen only",
+        "From the cytosol into the chloroplast"
+      ],
+      "answer_index": 0,
+      "explanation": "Protons flow down their electrochemical gradient from lumen to stroma through CF0-CF1 ATP synthase.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7cd7f5c3fc21",
+      "question": "Where does the Calvin cycle occur?",
+      "options": [
+        "In the mitochondrial matrix",
+        "In the chloroplast stroma",
+        "In the cytosol of every plant cell",
+        "In the thylakoid lumen"
+      ],
+      "answer_index": 1,
+      "explanation": "The enzymes of carbon fixation, including RuBisCO, operate in the stroma.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3967a358a019",
+      "question": "What is the first stable product of carbon fixation in the Calvin cycle?",
+      "options": [
+        "Pyruvate",
+        "Oxaloacetate",
+        "Acetyl-CoA",
+        "3-phosphoglycerate"
+      ],
+      "answer_index": 3,
+      "explanation": "RuBisCO fixes CO2 to RuBP, producing an unstable intermediate that splits into 3-PGA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ef0ddfe2612",
+      "question": "Which enzyme catalyses carboxylation of RuBP in the Calvin cycle?",
+      "options": [
+        "RuBisCO",
+        "PEP carboxylase",
+        "Catalase",
+        "ATP synthase"
+      ],
+      "answer_index": 0,
+      "explanation": "RuBisCO catalyses the addition of carbon dioxide to ribulose bisphosphate.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8184249ba8a0",
+      "question": "Which sequence best represents the major phases of the Calvin cycle?",
+      "options": [
+        "Photolysis, translation and replication",
+        "Diffusion, transpiration and absorption",
+        "Carboxylation, reduction and regeneration",
+        "Glycolysis, oxidation and fermentation"
+      ],
+      "answer_index": 2,
+      "explanation": "The Calvin cycle fixes carbon, reduces intermediates using ATP/NADPH, then regenerates RuBP.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a962684db74c",
+      "question": "What is regenerated in the final phase of the Calvin cycle?",
+      "options": [
+        "P680",
+        "Oxygen",
+        "RuBP",
+        "NADP+ only"
+      ],
+      "answer_index": 2,
+      "explanation": "Regeneration restores the CO2 acceptor RuBP so the cycle can continue.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_22734c6a9f3e",
+      "question": "What molecule initially accepts CO2 in the C4 pathway?",
+      "options": [
+        "Glucose",
+        "PEP",
+        "3-phosphoglycerate",
+        "RuBP"
+      ],
+      "answer_index": 1,
+      "explanation": "PEP carboxylase fixes bicarbonate to PEP, producing a four-carbon compound.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5f9ad59ffc2a",
+      "question": "What is the first stable product formed by PEP carboxylation in C4 plants?",
+      "options": [
+        "Acetyl-CoA",
+        "RuBP",
+        "3-phosphoglycerate",
+        "Oxaloacetate"
+      ],
+      "answer_index": 3,
+      "explanation": "The initial four-carbon product is oxaloacetate, which may be converted to malate or aspartate.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_041c599215ae",
+      "question": "Where does the Calvin cycle occur in a typical C4 leaf?",
+      "options": [
+        "In bundle-sheath cells",
+        "Only in epidermal cells",
+        "In xylem vessels",
+        "Only in guard cells"
+      ],
+      "answer_index": 0,
+      "explanation": "C4 acids deliver concentrated CO2 to bundle-sheath cells where the Calvin cycle operates.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_21a0f0c7ef71",
+      "question": "Which enzyme is prominent in the initial carbon fixation of C4 plants?",
+      "options": [
+        "RuBisCO only",
+        "DNA polymerase",
+        "PEP carboxylase",
+        "ATP synthase"
+      ],
+      "answer_index": 2,
+      "explanation": "PEP carboxylase initially fixes CO2-derived bicarbonate and has high affinity for it.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1a29f901ddd0",
+      "question": "Why does C4 anatomy reduce photorespiration?",
+      "options": [
+        "It concentrates carbon dioxide around RuBisCO in bundle-sheath cells",
+        "It prevents light absorption by chlorophyll",
+        "It stops the Calvin cycle",
+        "It removes all oxygen from the leaf"
+      ],
+      "answer_index": 0,
+      "explanation": "Concentrating CO2 near RuBisCO favours carboxylation over oxygenation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5f6bbc7ecd55",
+      "question": "What is photorespiration associated with?",
+      "options": [
+        "RuBisCO acting as an oxygenase and oxygenating RuBP",
+        "ATP synthase forming ATP",
+        "PEP carboxylase fixing bicarbonate",
+        "Chlorophyll absorbing red light"
+      ],
+      "answer_index": 0,
+      "explanation": "When oxygenation occurs, photorespiration consumes energy and releases previously fixed carbon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_35e22783d809",
+      "question": "Which environmental condition can increase photorespiration in C3 plants?",
+      "options": [
+        "Very high CO2 concentration around RuBisCO",
+        "Abundant water with stomata fully open",
+        "Complete darkness at low temperature only",
+        "High temperature with a lower internal CO2-to-O2 ratio"
+      ],
+      "answer_index": 3,
+      "explanation": "Hot conditions and reduced internal CO2 favour RuBisCO oxygenase activity.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7bb7c02da113",
+      "question": "What is the role of accessory pigments?",
+      "options": [
+        "They broaden light absorption and transfer energy to reaction-centre chlorophyll",
+        "They fix carbon dioxide directly",
+        "They split glucose into pyruvate",
+        "They form the thylakoid membrane gradient alone"
+      ],
+      "answer_index": 0,
+      "explanation": "Accessory pigments capture additional wavelengths and pass excitation energy to reaction centres.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c818db24a97b",
+      "question": "Which pigment is the primary photosynthetic pigment in higher plants?",
+      "options": [
+        "Xanthophyll only",
+        "Carotene only",
+        "Chlorophyll a",
+        "Chlorophyll b only"
+      ],
+      "answer_index": 2,
+      "explanation": "Chlorophyll a is the reaction-centre pigment; other pigments assist in harvesting light.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fbf641c4ca3a",
+      "question": "What is Blackman’s law of limiting factors used to explain?",
+      "options": [
+        "The rate is constrained by the factor in shortest supply relative to need",
+        "All factors always affect rate equally",
+        "Light is the only factor affecting photosynthesis",
+        "Photosynthesis stops whenever one factor rises"
+      ],
+      "answer_index": 0,
+      "explanation": "The limiting factor principle states that the factor nearest its minimum can limit the overall process.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5c0138e32254",
+      "question": "Why can increasing light intensity stop increasing photosynthesis beyond a point?",
+      "options": [
+        "Another factor such as carbon dioxide or temperature becomes limiting",
+        "The Calvin cycle becomes independent of enzymes",
+        "Chlorophyll disappears immediately",
+        "Water is no longer split"
+      ],
+      "answer_index": 0,
+      "explanation": "Once light is no longer limiting, another required factor constrains the rate.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3e10e230aab1",
+      "question": "Which statement about oxygen released during photosynthesis is correct?",
+      "options": [
+        "It originates from carbon dioxide in the Calvin cycle",
+        "It is produced when glucose is respired",
+        "It is released by RuBisCO directly",
+        "It originates from water split during the light reaction"
+      ],
+      "answer_index": 3,
+      "explanation": "Isotope tracing shows the released oxygen comes from water photolysis.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2f856b6fef64",
+      "question": "What is the main role of NADPH in carbon fixation?",
+      "options": [
+        "It supplies reducing power for the reduction steps",
+        "It forms the carbon skeleton of RuBP",
+        "It accepts light directly at P680",
+        "It splits water in the lumen"
+      ],
+      "answer_index": 0,
+      "explanation": "NADPH provides electrons and hydrogen equivalents used in the Calvin-cycle reduction phase.",
+      "difficulty": "easy",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_475b469835e0",
+      "question": "Which statement distinguishes non-cyclic from cyclic electron flow?",
+      "options": [
+        "Non-cyclic flow occurs only in darkness",
+        "Only cyclic flow produces ATP",
+        "Non-cyclic flow involves both photosystems and reduces NADP+; cyclic flow returns electrons to PSI",
+        "Cyclic flow splits water while non-cyclic does not"
+      ],
+      "answer_index": 2,
+      "explanation": "Non-cyclic transport transfers electrons from water through PSII and PSI to NADP+; cyclic transport loops around PSI.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}
