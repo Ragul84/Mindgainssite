@@ -48,6 +48,48 @@
         "Cations are usually smaller and anions usually larger than their neutral parent atoms.",
         "Periodic trends have exceptions arising from subshell energies and electron configurations."
       ]
-    }
+    },
+  {
+      "n": 4,
+      "slug": "chemical-bonding-and-molecular-structure",
+      "title": "Chemical Bonding and Molecular Structure",
+      "summary": "This unit explains ionic and covalent bonding through electron arrangements and electrostatic interactions. It develops Lewis structures, formal charge, resonance, VSEPR shapes, bond polarity, hybridisation and molecular-orbital ideas.",
+      "facts": [
+          "Ionic bonding involves electrostatic attraction between oppositely charged ions.",
+          "Lewis structures track valence electrons; formal charge helps compare plausible structures.",
+          "VSEPR predicts molecular shape from repulsions among electron domains around a central atom.",
+          "A double bond contains one sigma and one pi bond; a triple bond contains one sigma and two pi bonds.",
+          "Molecular polarity depends on both bond dipoles and three-dimensional geometry.",
+          "Resonance represents electron delocalisation; the actual structure is a hybrid of contributing forms."
+      ]
+  },
+  {
+      "n": 5,
+      "slug": "thermodynamics",
+      "title": "Thermodynamics",
+      "summary": "This unit studies energy changes accompanying chemical and physical processes. It defines system properties, applies the first law and enthalpy, and introduces calorimetry, Hess law, entropy, Gibbs energy and criteria for spontaneity.",
+      "facts": [
+          "Internal energy, enthalpy, entropy and Gibbs energy are state functions.",
+          "Heat and work depend on the path; chemistry convention writes delta U = q + w.",
+          "At constant volume with only pressure-volume work, qv equals delta U; at constant pressure, qp equals delta H.",
+          "Hess law follows from enthalpy being a state function.",
+          "At constant temperature and pressure, negative delta G indicates spontaneous change in the forward direction.",
+          "The relation delta G = delta H - T delta S shows how temperature and entropy affect spontaneity."
+      ]
+  },
+  {
+      "n": 6,
+      "slug": "equilibrium",
+      "title": "Equilibrium",
+      "summary": "This unit describes dynamic chemical equilibrium and its quantitative treatment. It covers equilibrium constants, reaction quotients, Le Chatelier responses, acid-base systems, buffers and solubility equilibria.",
+      "facts": [
+          "At dynamic equilibrium, forward and reverse rates are equal while concentrations remain constant.",
+          "Equilibrium expressions use stoichiometric powers and omit pure solids and liquids.",
+          "Reaction quotient Q predicts direction: Q below K shifts forward; Q above K shifts backward.",
+          "Changing temperature can change the equilibrium constant; a catalyst does not change K.",
+          "Br?nsted acids donate protons and bases accept protons; pH expresses hydrogen-ion activity.",
+          "For a sparingly soluble salt, compare the ionic product with Ksp to assess precipitation."
+      ]
+  }
   ]
 }

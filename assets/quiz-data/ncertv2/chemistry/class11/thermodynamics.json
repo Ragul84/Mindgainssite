@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Chemistry: Thermodynamics",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Thermodynamics",
+  "chapter": 5,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:chemistry:class11:ch5-thermodynamics",
+  "source": "MindGains original practice questions based on NCERT Chemistry, Class XI, Reprint 2026-27, Unit 5 (Thermodynamics; official PDF https://ncert.nic.in/textbook/pdf/kech105.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_5b05c9310cb5",
+      "question": "In thermodynamics, the system is the part of the universe:",
+      "options": [
+        "Consisting only of the surroundings",
+        "Chosen for study",
+        "That can never exchange energy",
+        "Outside the boundary only"
+      ],
+      "answer_index": 1,
+      "explanation": "The system is the defined matter or region under investigation.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_87bac1544334",
+      "question": "An open thermodynamic system can exchange:",
+      "options": [
+        "Matter but never energy",
+        "Neither matter nor energy",
+        "Matter and energy with surroundings",
+        "Energy but never matter"
+      ],
+      "answer_index": 2,
+      "explanation": "An open system permits both matter and energy transfer.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ba26558705c1",
+      "question": "A closed system can exchange energy but not:",
+      "options": [
+        "Work",
+        "Radiation",
+        "Matter",
+        "Heat"
+      ],
+      "answer_index": 2,
+      "explanation": "A closed system has fixed matter while energy may cross its boundary.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b2b4aaa5bd41",
+      "question": "An isolated system exchanges with its surroundings:",
+      "options": [
+        "Neither matter nor energy",
+        "Matter only",
+        "Energy only",
+        "Heat only"
+      ],
+      "answer_index": 0,
+      "explanation": "An isolated system has no matter or energy exchange.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f8deec3312cf",
+      "question": "Temperature is an example of an:",
+      "options": [
+        "Amount-dependent property",
+        "Path function",
+        "Intensive property",
+        "Extensive property"
+      ],
+      "answer_index": 2,
+      "explanation": "Temperature does not scale with the amount of sample.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1f4ea312afc2",
+      "question": "Volume is generally an:",
+      "options": [
+        "Intensive property",
+        "Path function",
+        "Chemical species",
+        "Extensive property"
+      ],
+      "answer_index": 3,
+      "explanation": "Extensive properties scale with system size.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee8473ad23d3",
+      "question": "Internal energy is a:",
+      "options": [
+        "Quantity defined only for gases",
+        "Quantity that is always zero",
+        "State function",
+        "Path function"
+      ],
+      "answer_index": 2,
+      "explanation": "Internal energy depends on the state, not the path used to reach it.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6a7029e6106b",
+      "question": "Heat and work are commonly classified as:",
+      "options": [
+        "Path functions",
+        "State functions",
+        "Intensive properties only",
+        "Chemical formulas"
+      ],
+      "answer_index": 0,
+      "explanation": "Their values depend on the process path between states.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_375eee619595",
+      "question": "Using chemistry sign convention, the first law is:",
+      "options": [
+        "Delta U = q - w",
+        "Delta U = qw",
+        "Delta U = q/w",
+        "Delta U = q + w"
+      ],
+      "answer_index": 3,
+      "explanation": "Heat q and work w entering the system are positive in this convention.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_37808fccf119",
+      "question": "In chemistry convention, expansion work at constant external pressure is:",
+      "options": [
+        "w = delta V/Pexternal",
+        "w = zero for all expansion",
+        "w = -Pexternal times delta V",
+        "w = Pexternal times delta V"
+      ],
+      "answer_index": 2,
+      "explanation": "Expansion makes delta V positive and work on the system negative.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_61dcf7915d39",
+      "question": "At constant volume with only pressure-volume work, heat qv equals:",
+      "options": [
+        "Zero in every case",
+        "Delta U",
+        "Delta H",
+        "-Delta U"
+      ],
+      "answer_index": 1,
+      "explanation": "No volume change means pressure-volume work is zero, so qv=Delta U.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a4c6473c7155",
+      "question": "At constant pressure with only pressure-volume work, heat qp equals:",
+      "options": [
+        "-Delta H",
+        "Work only",
+        "Delta H",
+        "Delta U in all cases"
+      ],
+      "answer_index": 2,
+      "explanation": "The enthalpy change equals heat transfer at constant pressure under these conditions.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2bf39c4562aa",
+      "question": "Enthalpy is defined as:",
+      "options": [
+        "H = U times P",
+        "H = U + PV",
+        "H = U - PV",
+        "H = P/V"
+      ],
+      "answer_index": 1,
+      "explanation": "Enthalpy combines internal energy with pressure-volume contribution.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e4980ee49dce",
+      "question": "Standard enthalpy of formation refers to formation of one mole of a compound from:",
+      "options": [
+        "Its isotopes",
+        "Its elements in their standard states",
+        "Any two compounds",
+        "Ions in solution only"
+      ],
+      "answer_index": 1,
+      "explanation": "The standard formation reaction starts from elements in their standard states.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1a6419ef4e1",
+      "question": "Hess law follows because enthalpy is a:",
+      "options": [
+        "Intensive property",
+        "State function",
+        "Path function",
+        "Vector quantity"
+      ],
+      "answer_index": 1,
+      "explanation": "The net enthalpy change depends only on initial and final states.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ba5c28757f34",
+      "question": "Bond enthalpy is commonly defined for breaking a bond in:",
+      "options": [
+        "Aqueous ions only",
+        "A metal crystal only",
+        "Liquid water only",
+        "Gaseous molecules"
+      ],
+      "answer_index": 3,
+      "explanation": "Tabulated bond enthalpies usually refer to gas-phase bond dissociation.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0033bc07abc6",
+      "question": "Heat absorbed for a temperature change is calculated as:",
+      "options": [
+        "q = m/c delta T",
+        "q = c/(m delta T)",
+        "q = m c/T",
+        "q = m c delta T"
+      ],
+      "answer_index": 3,
+      "explanation": "Specific heat relation is q=mc delta T.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8f8df9c2d24c",
+      "question": "An exothermic reaction has reaction enthalpy that is generally:",
+      "options": [
+        "Negative",
+        "Positive",
+        "Always zero",
+        "Equal to temperature"
+      ],
+      "answer_index": 0,
+      "explanation": "Heat release by the system corresponds to negative reaction enthalpy.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e4ad03d88d8e",
+      "question": "An endothermic reaction has reaction enthalpy that is generally:",
+      "options": [
+        "Always zero",
+        "Equal to pressure",
+        "Positive",
+        "Negative"
+      ],
+      "answer_index": 2,
+      "explanation": "Heat absorption by the system corresponds to positive reaction enthalpy.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_65a2503ae838",
+      "question": "Entropy is a thermodynamic:",
+      "options": [
+        "State function",
+        "Path function only",
+        "Chemical element",
+        "Unit of pressure"
+      ],
+      "answer_index": 0,
+      "explanation": "Entropy is a state function.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3051b1008723",
+      "question": "For a reversible isothermal heat transfer, entropy change is:",
+      "options": [
+        "T divided by qrev",
+        "Always zero",
+        "qrev divided by T",
+        "qrev times T"
+      ],
+      "answer_index": 2,
+      "explanation": "For a reversible transfer at constant temperature, Delta S=qrev/T.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_55bba1eff902",
+      "question": "A spontaneous process in an isolated universe has total entropy change that is:",
+      "options": [
+        "Positive",
+        "Negative",
+        "Always zero",
+        "Undefined for every process"
+      ],
+      "answer_index": 0,
+      "explanation": "The second law requires positive total entropy change for a spontaneous irreversible process.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_783852713a81",
+      "question": "Gibbs energy is defined as:",
+      "options": [
+        "G = U - P V",
+        "G = T/H",
+        "G = H - T S",
+        "G = H + T S"
+      ],
+      "answer_index": 2,
+      "explanation": "At fixed temperature, Gibbs energy is enthalpy minus temperature times entropy.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4d79d099fe0",
+      "question": "At constant temperature and pressure, a process is spontaneous in the forward direction when:",
+      "options": [
+        "Delta H is zero only",
+        "Delta G is negative",
+        "Delta G is positive",
+        "Delta G is always zero"
+      ],
+      "answer_index": 1,
+      "explanation": "A negative Gibbs-energy change signals spontaneous forward change at constant T and P.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_576a2963f396",
+      "question": "For a system at equilibrium under constant T and P, reaction Gibbs energy change is:",
+      "options": [
+        "Always negative",
+        "Equal to enthalpy",
+        "Zero",
+        "Always positive"
+      ],
+      "answer_index": 2,
+      "explanation": "At equilibrium there is no net driving force in either direction.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9804f565b0dd",
+      "question": "If Delta H is negative and Delta S is positive, Delta G is:",
+      "options": [
+        "Zero at all temperatures",
+        "Dependent only on pressure",
+        "Negative at all positive temperatures",
+        "Positive at all temperatures"
+      ],
+      "answer_index": 2,
+      "explanation": "Both terms make Delta G=Delta H-TDeltaS negative for T>0.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9b1ebf0f6102",
+      "question": "If Delta H is positive and Delta S is negative, the process is:",
+      "options": [
+        "Spontaneous only at high temperature",
+        "Nonspontaneous at all positive temperatures",
+        "Spontaneous at all temperatures",
+        "At equilibrium at all temperatures"
+      ],
+      "answer_index": 1,
+      "explanation": "Both contributions make Delta G positive for T>0.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_08c06447b9ae",
+      "question": "If Delta H and Delta S are both positive, increasing temperature makes Delta G:",
+      "options": [
+        "Exactly unchanged",
+        "Equal to zero always",
+        "More likely to become negative",
+        "More positive"
+      ],
+      "answer_index": 2,
+      "explanation": "The negative TDeltaS term grows with temperature and can outweigh positive DeltaH.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9caec169b334",
+      "question": "If Delta H and Delta S are both negative, lowering temperature makes Delta G:",
+      "options": [
+        "More likely to be negative",
+        "More positive in every case",
+        "Independent of temperature",
+        "Equal to enthalpy only"
+      ],
+      "answer_index": 0,
+      "explanation": "At low T the negative enthalpy term can dominate the positive -TDeltaS term.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d9f466d14508",
+      "question": "A 0.20 kg sample with specific heat 500 J kg^-1 K^-1 warms by 10 K. Heat absorbed:",
+      "options": [
+        "500 J",
+        "10,000 J",
+        "100 J",
+        "1000 J"
+      ],
+      "answer_index": 3,
+      "explanation": "q=0.20 times 500 times 10=1000 J.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

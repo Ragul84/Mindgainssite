@@ -76,6 +76,9 @@ const cases = [
   ['some basic concepts of chemistry class 11', { top: ['/ncert/chemistry/class11/some-basic-concepts-of-chemistry/'] }],
   ['structure of atom class 11 chemistry', { top: ['/ncert/chemistry/class11/structure-of-atom/'] }],
   ['classification of elements and periodicity in properties class 11', { top: ['/ncert/chemistry/class11/classification-of-elements-and-periodicity-in-properties/'] }],
+  ['chemical bonding and molecular structure class 11 chemistry', { top: ['/ncert/chemistry/class11/chemical-bonding-and-molecular-structure/'] }],
+  ['class 11 chemistry thermodynamics', { top: ['/ncert/chemistry/class11/thermodynamics/'] }],
+  ['chemical equilibrium class 11 chemistry', { in: ['/ncert/chemistry/class11/equilibrium/', '/ncert/chemistry/class11/'], n: 2 }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

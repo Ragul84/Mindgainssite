@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Chemistry: Equilibrium",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Equilibrium",
+  "chapter": 6,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:chemistry:class11:ch6-equilibrium",
+  "source": "MindGains original practice questions based on NCERT Chemistry, Class XI, Reprint 2026-27, Unit 6 (Equilibrium; official PDF https://ncert.nic.in/textbook/pdf/kech106.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_1a504e81ce7c",
+      "question": "At dynamic chemical equilibrium in a closed system, forward and reverse reaction rates are:",
+      "options": [
+        "Equal",
+        "Both zero",
+        "Always increasing",
+        "Unrelated"
+      ],
+      "answer_index": 0,
+      "explanation": "Concentrations stay constant because opposing rates are equal.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_52dd430c0d2f",
+      "question": "A homogeneous equilibrium has reactants and products in:",
+      "options": [
+        "Different phases only",
+        "The solid phase only",
+        "The gas phase only",
+        "The same phase"
+      ],
+      "answer_index": 3,
+      "explanation": "All species in a homogeneous equilibrium share one phase.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_90c0c5fda4e8",
+      "question": "For aA + bB reversible to cC + dD, Kc is:",
+      "options": [
+        "[A]^a[B]^b divided by [C]^c[D]^d",
+        "The sum of all concentrations",
+        "The product of coefficients",
+        "[C]^c[D]^d divided by [A]^a[B]^b"
+      ],
+      "answer_index": 3,
+      "explanation": "Equilibrium concentrations are raised to their stoichiometric powers.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_230d4bdcb779",
+      "question": "Pure solids and pure liquids are omitted from the usual equilibrium constant expression because their:",
+      "options": [
+        "Concentrations are infinite",
+        "Moles are always zero",
+        "Mass changes continuously",
+        "Activities are treated as constant"
+      ],
+      "answer_index": 3,
+      "explanation": "Their constant activities are incorporated into the equilibrium constant.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_99930f681148",
+      "question": "A very large Kc generally indicates that equilibrium favours:",
+      "options": [
+        "Equal concentrations in every case",
+        "No reaction possible",
+        "Products",
+        "Reactants"
+      ],
+      "answer_index": 2,
+      "explanation": "A large product-to-reactant ratio indicates product-favoured equilibrium.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2a19b901a20a",
+      "question": "A catalyst added to a reversible reaction changes the equilibrium constant:",
+      "options": [
+        "It makes K zero",
+        "No; it speeds both directions without changing K",
+        "It always increases K",
+        "It always decreases K"
+      ],
+      "answer_index": 1,
+      "explanation": "A catalyst changes rates, not equilibrium composition at fixed temperature.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_532a04465334",
+      "question": "If reaction quotient Q is less than K, the reaction proceeds initially:",
+      "options": [
+        "Backward toward reactants",
+        "At equilibrium already",
+        "Only by changing temperature",
+        "Forward toward products"
+      ],
+      "answer_index": 3,
+      "explanation": "Q<K means product-to-reactant ratio is below its equilibrium value.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0105458c93f7",
+      "question": "If Q is greater than K, the reaction shifts initially:",
+      "options": [
+        "Toward more products",
+        "Backward toward reactants",
+        "Forward toward products",
+        "Nowhere because K changes"
+      ],
+      "answer_index": 1,
+      "explanation": "Q>K means the mixture has excess products relative to equilibrium.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_485b994dee1b",
+      "question": "Increasing pressure by decreasing volume favours the side with:",
+      "options": [
+        "More solid particles",
+        "Fewer moles of gas",
+        "More moles of gas",
+        "More dissolved ions only"
+      ],
+      "answer_index": 1,
+      "explanation": "The shift reduces the number of gas molecules when the sides differ.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ff9ec4ddb7bd",
+      "question": "Adding a reactant to an equilibrium mixture usually shifts it:",
+      "options": [
+        "Nowhere in every case",
+        "Toward fewer solid particles",
+        "Toward products",
+        "Toward reactants"
+      ],
+      "answer_index": 2,
+      "explanation": "The system consumes added reactant by shifting forward.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d28db970ad38",
+      "question": "Changing temperature can change the equilibrium constant because temperature affects:",
+      "options": [
+        "Atomic numbers",
+        "The reaction equation coefficients",
+        "The thermodynamic balance of the reaction",
+        "Only the catalyst surface"
+      ],
+      "answer_index": 2,
+      "explanation": "Unlike pressure or concentration changes, temperature changes K.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d5832c6ce6b3",
+      "question": "For an exothermic forward reaction, heat can be treated as:",
+      "options": [
+        "A catalyst",
+        "An inert gas",
+        "A product",
+        "A reactant"
+      ],
+      "answer_index": 2,
+      "explanation": "The forward reaction releases heat.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_666a06c1412c",
+      "question": "For an exothermic forward reaction, increasing temperature shifts equilibrium generally:",
+      "options": [
+        "Toward products",
+        "Nowhere while K rises",
+        "Toward a catalyst",
+        "Toward reactants"
+      ],
+      "answer_index": 3,
+      "explanation": "Added heat favours the reverse, endothermic direction.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7f83aa389a68",
+      "question": "For an endothermic forward reaction, increasing temperature shifts equilibrium generally:",
+      "options": [
+        "Toward reactants",
+        "Nowhere while K falls",
+        "Toward solids only",
+        "Toward products"
+      ],
+      "answer_index": 3,
+      "explanation": "Added heat favours the forward direction that absorbs heat.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8bf866c5aaf4",
+      "question": "For gaseous reactions, Kp and Kc are related by:",
+      "options": [
+        "Kp = Kc(RT)^Delta n gas",
+        "Kp = Kc/(RT)",
+        "Kp = Kc + RT",
+        "Kp = Kc squared"
+      ],
+      "answer_index": 0,
+      "explanation": "Delta n gas is gaseous product moles minus gaseous reactant moles.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_87ddf5e12fa9",
+      "question": "For H2(g)+I2(g) reversible to 2HI(g), Delta n gas is:",
+      "options": [
+        "2",
+        "0",
+        "1",
+        "minus one"
+      ],
+      "answer_index": 1,
+      "explanation": "There are two gaseous moles on each side.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_491830c0fe14",
+      "question": "The pH of an aqueous solution is defined as:",
+      "options": [
+        "Minus logarithm base ten of hydrogen-ion activity",
+        "Logarithm of hydroxide concentration",
+        "Hydrogen concentration times ten",
+        "Minus concentration in mol/L"
+      ],
+      "answer_index": 0,
+      "explanation": "pH is minus log10 of hydrogen-ion activity; dilute solutions often use concentration.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ea5e18cd4bfc",
+      "question": "If hydrogen-ion concentration is 0.001 mol/L in a dilute solution, approximate pH is:",
+      "options": [
+        "11",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer_index": 1,
+      "explanation": "-log10(10^-3)=3.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9b5617d335b6",
+      "question": "A Br?nsted-Lowry acid is a proton:",
+      "options": [
+        "Electron-pair donor only",
+        "Donor",
+        "Acceptor",
+        "Neutron donor"
+      ],
+      "answer_index": 1,
+      "explanation": "A Br?nsted acid donates a proton.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_924e4585dfd3",
+      "question": "A Br?nsted-Lowry base is a proton:",
+      "options": [
+        "Neutron acceptor",
+        "Electron-pair acceptor only",
+        "Acceptor",
+        "Donor"
+      ],
+      "answer_index": 2,
+      "explanation": "A Br?nsted base accepts a proton.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9726cf0c76ed",
+      "question": "A conjugate acid-base pair differs by:",
+      "options": [
+        "One electron shell",
+        "One oxygen atom always",
+        "One proton",
+        "One neutron"
+      ],
+      "answer_index": 2,
+      "explanation": "Conjugate partners differ by transfer of one proton.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c52ce39c97df",
+      "question": "A buffer solution resists large changes in:",
+      "options": [
+        "Mass when weighed",
+        "pH when small acid or base is added",
+        "Temperature when heated",
+        "Volume when stirred"
+      ],
+      "answer_index": 1,
+      "explanation": "A buffer moderates pH changes for small additions.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_73ca9fe42c58",
+      "question": "For a sparingly soluble salt AB(s) reversible to A+(aq)+B-(aq), Ksp is:",
+      "options": [
+        "[A+]+[B-]",
+        "[A+] squared[B-]",
+        "[A+][B-]",
+        "[AB]/[A+][B-]"
+      ],
+      "answer_index": 2,
+      "explanation": "The pure solid is omitted; each dissolved ion has power one.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_59939276b901",
+      "question": "For AB with molar solubility s in pure water, Ksp equals:",
+      "options": [
+        "s squared",
+        "twice s",
+        "s to the first power",
+        "4s cubed"
+      ],
+      "answer_index": 0,
+      "explanation": "Both ion concentrations equal s, so the product is s squared.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2822b4088cc8",
+      "question": "If ionic product exceeds Ksp, the solution is:",
+      "options": [
+        "Supersaturated and precipitation is favoured",
+        "Unsaturated and more solute dissolves",
+        "At equilibrium in every case",
+        "Free of ions"
+      ],
+      "answer_index": 0,
+      "explanation": "Ion product above Ksp favours precipitation until equilibrium is restored.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ac13b39c1524",
+      "question": "The common-ion effect generally decreases the solubility of a sparingly soluble salt by:",
+      "options": [
+        "Removing all ions from solution",
+        "Changing the salt identity",
+        "Increasing Ksp at fixed temperature",
+        "Shifting dissolution equilibrium toward the solid"
+      ],
+      "answer_index": 3,
+      "explanation": "Adding a common ion shifts the dissolution equilibrium toward undissolved salt.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5c6de5277fac",
+      "question": "At 25 C, the ionic product of water is approximately:",
+      "options": [
+        "1.0 times 10 to the 14",
+        "1.0 times 10 to the minus 14",
+        "1.0 times 10 to the minus 7",
+        "14"
+      ],
+      "answer_index": 1,
+      "explanation": "Kw=[H+][OH-] is approximately 10^-14 at 25 C.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c756c7b1e7d6",
+      "question": "For a strong monoprotic acid at concentration 0.01 mol/L, approximate pH is:",
+      "options": [
+        "1",
+        "12",
+        "7",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "Assuming full dissociation, [H+]=10^-2 mol/L and pH=2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f8a83c57b015",
+      "question": "If pH is 5 in a dilute aqueous solution, approximate hydrogen-ion concentration is:",
+      "options": [
+        "1.0 times 10 to the minus 5 mol/L",
+        "1.0 times 10 to the minus 9 mol/L",
+        "5 mol/L",
+        "1.0 times 10 to the 5 mol/L"
+      ],
+      "answer_index": 0,
+      "explanation": "By definition, [H+] is approximately 10^-pH in a dilute solution.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fe912dd5816b",
+      "question": "Le Chatelier principle predicts that an equilibrium system responds to a disturbance by:",
+      "options": [
+        "Changing atomic numbers",
+        "Removing the catalyst",
+        "Shifting to oppose the disturbance",
+        "Stopping both reactions permanently"
+      ],
+      "answer_index": 2,
+      "explanation": "The system shifts in the direction that partially counteracts the imposed change.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}
