@@ -86,20 +86,19 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 8-11 | Maths Class 6, 7, 8, 9 | 53 | 1,592 |
 | 12-14 | English Class 6, 7, 8 | 46 | 1,180 |
 | 15 | English Class 9 (Kaveri iebe1; chapter page also covers the unit's companion story/poem) | 8 | 213 |
+| 16 | Social Science Class 9 (Part I chapters 1-9 + Part II chapters 1-6; all live) | 15 | 450 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 9 Social Science (iest1 ch 1-9 + iest2 ch 10-15; hub exists; create scripts/data/ncert-chapters/social-science-class9.json
-   with alsoHubs for history/geography/polity/economics class9).
-2. Class 10 English (18 chapters in table) + Class 10 Social Science (22 chapters in table).
-3. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics.
+1. Class 10 English and Social Science: first verify the current official book editions, chapter lists, and hub routes; the previously noted 18/22 chapter counts are unverified.
+2. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics, subject to current official book and chapter inventory verification.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
    Before 11-12 Part II books (e.g. kegp2/legp2/leph2...) verify chapter numbering from book text.
-4. Per batch: git pull -> build -> 13 CI + parity -> screenshots -> push -> deploy -> live check
+3. Per batch: git pull -> build -> 13 CI + parity -> screenshots -> push -> deploy -> live check
    (hub 200 + chapter list, 2 chapter pages 200, sitemap count, a round returns 20, search index 200).
-5. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
+4. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
 
 ## Box-only working files (Grok's computer; NOT in the repo, NOT on the PC)
 /workspace/mg-quiz-audit/: phase1/ (chapter table, extracted chapter text), phase3/newq/*.py (per-chapter question
