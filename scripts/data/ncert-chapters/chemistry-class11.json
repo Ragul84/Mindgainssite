@@ -49,47 +49,89 @@
         "Periodic trends have exceptions arising from subshell energies and electron configurations."
       ]
     },
-  {
+    {
       "n": 4,
       "slug": "chemical-bonding-and-molecular-structure",
       "title": "Chemical Bonding and Molecular Structure",
       "summary": "This unit explains ionic and covalent bonding through electron arrangements and electrostatic interactions. It develops Lewis structures, formal charge, resonance, VSEPR shapes, bond polarity, hybridisation and molecular-orbital ideas.",
       "facts": [
-          "Ionic bonding involves electrostatic attraction between oppositely charged ions.",
-          "Lewis structures track valence electrons; formal charge helps compare plausible structures.",
-          "VSEPR predicts molecular shape from repulsions among electron domains around a central atom.",
-          "A double bond contains one sigma and one pi bond; a triple bond contains one sigma and two pi bonds.",
-          "Molecular polarity depends on both bond dipoles and three-dimensional geometry.",
-          "Resonance represents electron delocalisation; the actual structure is a hybrid of contributing forms."
+        "Ionic bonding involves electrostatic attraction between oppositely charged ions.",
+        "Lewis structures track valence electrons; formal charge helps compare plausible structures.",
+        "VSEPR predicts molecular shape from repulsions among electron domains around a central atom.",
+        "A double bond contains one sigma and one pi bond; a triple bond contains one sigma and two pi bonds.",
+        "Molecular polarity depends on both bond dipoles and three-dimensional geometry.",
+        "Resonance represents electron delocalisation; the actual structure is a hybrid of contributing forms."
       ]
-  },
-  {
+    },
+    {
       "n": 5,
       "slug": "thermodynamics",
       "title": "Thermodynamics",
       "summary": "This unit studies energy changes accompanying chemical and physical processes. It defines system properties, applies the first law and enthalpy, and introduces calorimetry, Hess law, entropy, Gibbs energy and criteria for spontaneity.",
       "facts": [
-          "Internal energy, enthalpy, entropy and Gibbs energy are state functions.",
-          "Heat and work depend on the path; chemistry convention writes delta U = q + w.",
-          "At constant volume with only pressure-volume work, qv equals delta U; at constant pressure, qp equals delta H.",
-          "Hess law follows from enthalpy being a state function.",
-          "At constant temperature and pressure, negative delta G indicates spontaneous change in the forward direction.",
-          "The relation delta G = delta H - T delta S shows how temperature and entropy affect spontaneity."
+        "Internal energy, enthalpy, entropy and Gibbs energy are state functions.",
+        "Heat and work depend on the path; chemistry convention writes delta U = q + w.",
+        "At constant volume with only pressure-volume work, qv equals delta U; at constant pressure, qp equals delta H.",
+        "Hess law follows from enthalpy being a state function.",
+        "At constant temperature and pressure, negative delta G indicates spontaneous change in the forward direction.",
+        "The relation delta G = delta H - T delta S shows how temperature and entropy affect spontaneity."
       ]
-  },
-  {
+    },
+    {
       "n": 6,
       "slug": "equilibrium",
       "title": "Equilibrium",
       "summary": "This unit describes dynamic chemical equilibrium and its quantitative treatment. It covers equilibrium constants, reaction quotients, Le Chatelier responses, acid-base systems, buffers and solubility equilibria.",
       "facts": [
-          "At dynamic equilibrium, forward and reverse rates are equal while concentrations remain constant.",
-          "Equilibrium expressions use stoichiometric powers and omit pure solids and liquids.",
-          "Reaction quotient Q predicts direction: Q below K shifts forward; Q above K shifts backward.",
-          "Changing temperature can change the equilibrium constant; a catalyst does not change K.",
-          "Br?nsted acids donate protons and bases accept protons; pH expresses hydrogen-ion activity.",
-          "For a sparingly soluble salt, compare the ionic product with Ksp to assess precipitation."
+        "At dynamic equilibrium, forward and reverse rates are equal while concentrations remain constant.",
+        "Equilibrium expressions use stoichiometric powers and omit pure solids and liquids.",
+        "Reaction quotient Q predicts direction: Q below K shifts forward; Q above K shifts backward.",
+        "Changing temperature can change the equilibrium constant; a catalyst does not change K.",
+        "Br?nsted acids donate protons and bases accept protons; pH expresses hydrogen-ion activity.",
+        "For a sparingly soluble salt, compare the ionic product with Ksp to assess precipitation."
       ]
-  }
+    },
+    {
+      "n": 7,
+      "unit": true,
+      "slug": "redox-reactions",
+      "title": "Redox Reactions",
+      "summary": "This unit develops oxidation and reduction through electron transfer and oxidation numbers. It covers redox agents, balancing reactions in acidic and basic media, and the role of redox processes in electrochemistry.",
+      "facts": [
+        "Oxidation is electron loss or an increase in oxidation number; reduction is electron gain or a decrease.",
+        "An oxidising agent accepts electrons and is itself reduced; a reducing agent donates electrons and is itself oxidised.",
+        "The sum of oxidation numbers is zero in a neutral compound and equals the net charge in an ion.",
+        "Redox equations conserve both atoms and total charge.",
+        "In a galvanic cell, oxidation occurs at the anode and reduction at the cathode."
+      ]
+    },
+    {
+      "n": 8,
+      "unit": true,
+      "slug": "organic-chemistry-some-basic-principles-and-techniques",
+      "title": "Organic Chemistry: Some Basic Principles and Techniques",
+      "summary": "This unit introduces carbon bonding, structural representation, functional groups, nomenclature, isomerism and electronic effects. It also covers organic compound purification and qualitative and quantitative analysis.",
+      "facts": [
+        "Carbon tetravalency and carbon-carbon catenation allow many stable structures.",
+        "Functional groups help organise compounds by characteristic chemical behaviour.",
+        "Structural isomers share a molecular formula but have different atom connectivity.",
+        "Homologous-series members have the same functional group and successive members differ by CH2.",
+        "Chromatography separates components through different movement between stationary and mobile phases."
+      ]
+    },
+    {
+      "n": 9,
+      "unit": true,
+      "slug": "hydrocarbons",
+      "title": "Hydrocarbons",
+      "summary": "This unit classifies alkanes, alkenes, alkynes and aromatic hydrocarbons. It compares their structures, nomenclature, preparation and characteristic reactions, including addition to unsaturated bonds and substitution in benzene.",
+      "facts": [
+        "Acyclic alkanes have the formula CnH2n+2; monoalkenes CnH2n; and monoalkynes CnH2n-2.",
+        "A carbon-carbon double bond contains one sigma and one pi bond; a triple bond contains one sigma and two pi bonds.",
+        "Alkenes undergo characteristic addition reactions; ozonolysis can help locate a double bond.",
+        "Terminal alkynes have a hydrogen attached to an sp-hybridised carbon and show weak acidic character.",
+        "Benzene commonly undergoes electrophilic substitution while retaining its aromatic ring."
+      ]
+    }
   ]
 }

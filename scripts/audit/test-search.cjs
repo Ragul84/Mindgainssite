@@ -79,6 +79,9 @@ const cases = [
   ['chemical bonding and molecular structure class 11 chemistry', { top: ['/ncert/chemistry/class11/chemical-bonding-and-molecular-structure/'] }],
   ['class 11 chemistry thermodynamics', { top: ['/ncert/chemistry/class11/thermodynamics/'] }],
   ['chemical equilibrium class 11 chemistry', { in: ['/ncert/chemistry/class11/equilibrium/', '/ncert/chemistry/class11/'], n: 2 }],
+  ['redox reactions class 11 chemistry', { top: ['/ncert/chemistry/class11/redox-reactions/'] }],
+  ['organic chemistry basic principles class 11', { top: ['/ncert/chemistry/class11/organic-chemistry-some-basic-principles-and-techniques/'] }],
+  ['hydrocarbons class 11 chemistry', { top: ['/ncert/chemistry/class11/hydrocarbons/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

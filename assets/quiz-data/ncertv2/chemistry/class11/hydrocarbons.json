@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Chemistry: Hydrocarbons",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Hydrocarbons",
+  "chapter": 9,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:chemistry:class11:ch9-hydrocarbons",
+  "source": "MindGains original practice questions based on NCERT Chemistry, Class XI, Reprint 2026-27, Unit 9 (Hydrocarbons; official PDF https://ncert.nic.in/textbook/pdf/kech203.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_d69350b8bfe9",
+      "question": "Hydrocarbons are compounds containing only:",
+      "options": [
+        "Carbon, hydrogen and oxygen",
+        "Carbon and oxygen",
+        "Hydrogen and nitrogen",
+        "Carbon and hydrogen"
+      ],
+      "answer_index": 3,
+      "explanation": "The defining elements in hydrocarbons are carbon and hydrogen only.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b5afdeae477",
+      "question": "An open-chain saturated hydrocarbon is called an:",
+      "options": [
+        "Arene",
+        "Alkane",
+        "Alkene",
+        "Alkyne"
+      ],
+      "answer_index": 1,
+      "explanation": "Alkanes have only carbon-carbon single bonds in acyclic structures.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8e1c265a5b8a",
+      "question": "The general formula of an acyclic alkane is:",
+      "options": [
+        "CnH2n",
+        "CnH2n+2",
+        "CnHn",
+        "CnH2n−2"
+      ],
+      "answer_index": 1,
+      "explanation": "For an open-chain saturated hydrocarbon, the formula is CnH2n+2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_04fddb7e8f03",
+      "question": "The general formula of an acyclic hydrocarbon with one double bond is:",
+      "options": [
+        "CnHn+2",
+        "CnH2n+2",
+        "CnH2n",
+        "CnH2n−2"
+      ],
+      "answer_index": 2,
+      "explanation": "An acyclic monoalkene has two fewer hydrogen atoms than the corresponding alkane: CnH2n.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e98279e7bedb",
+      "question": "The general formula of an acyclic hydrocarbon with one triple bond is:",
+      "options": [
+        "CnH2n",
+        "CnH2n−2",
+        "CnH2n+2",
+        "CnHn"
+      ],
+      "answer_index": 1,
+      "explanation": "One triple bond corresponds to two degrees of unsaturation, giving CnH2n−2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_40e226f913dd",
+      "question": "The simplest alkane is:",
+      "options": [
+        "Butane",
+        "Methane",
+        "Propane",
+        "Ethane"
+      ],
+      "answer_index": 1,
+      "explanation": "Methane has one carbon atom and formula CH4.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a11723865485",
+      "question": "The carbon atoms in ethene are approximately:",
+      "options": [
+        "Trigonal planar around each carbon",
+        "Tetrahedral with only single bonds",
+        "Square planar",
+        "Linear at both ends"
+      ],
+      "answer_index": 0,
+      "explanation": "Each alkene carbon is sp2-hybridised with trigonal planar geometry.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5f19558818e0",
+      "question": "The carbon atoms in ethyne are approximately:",
+      "options": [
+        "Bent at 90 degrees",
+        "Trigonal pyramidal",
+        "Tetrahedral",
+        "Linear"
+      ],
+      "answer_index": 3,
+      "explanation": "Each alkyne carbon is sp-hybridised, producing a linear arrangement.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a980af3f82bd",
+      "question": "A carbon-carbon double bond consists of:",
+      "options": [
+        "Two pi bonds only",
+        "One sigma bond and one pi bond",
+        "Two sigma bonds only",
+        "One ionic bond and one sigma bond"
+      ],
+      "answer_index": 1,
+      "explanation": "The first bond is sigma; the second is a pi bond formed by lateral p-orbital overlap.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6d53b3941df0",
+      "question": "Free rotation around a carbon-carbon double bond is restricted mainly by the:",
+      "options": [
+        "Ionic attraction",
+        "Sigma bond alone",
+        "Hydrogen bond",
+        "Pi bond"
+      ],
+      "answer_index": 3,
+      "explanation": "Rotation would disrupt the sideways overlap that forms the pi bond.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_08d40fffc992",
+      "question": "Geometrical isomerism in an alkene requires each double-bond carbon to have:",
+      "options": [
+        "Two identical substituents",
+        "No hydrogen atoms",
+        "Two different substituents",
+        "A triple bond"
+      ],
+      "answer_index": 2,
+      "explanation": "Restricted rotation and two different groups on each alkene carbon allow distinct arrangements.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9fb0c77d9f4d",
+      "question": "Which reagent is commonly used to test unsaturation by decolourisation?",
+      "options": [
+        "Limewater",
+        "Bromine solution",
+        "Copper sulphate crystals",
+        "Sodium chloride solution"
+      ],
+      "answer_index": 1,
+      "explanation": "Alkenes and alkynes add bromine, decolourising its solution under the test conditions.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_59e5e13344e6",
+      "question": "Addition of hydrogen to an alkene in the presence of a catalyst is:",
+      "options": [
+        "Hydration",
+        "Halogenation",
+        "Hydrogenation",
+        "Polymerisation only"
+      ],
+      "answer_index": 2,
+      "explanation": "Hydrogen adds across the carbon-carbon double bond, typically with Ni, Pd or Pt catalyst.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_809d8d1db766",
+      "question": "In Markovnikov addition of HX to an unsymmetrical alkene, hydrogen generally attaches to the carbon that already has:",
+      "options": [
+        "More halogen atoms",
+        "The greater atomic mass",
+        "More hydrogen atoms",
+        "Fewer hydrogen atoms"
+      ],
+      "answer_index": 2,
+      "explanation": "The rule predicts orientation based on hydrogen substitution; the more substituted carbocation pathway is favoured.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5204b504def1",
+      "question": "The peroxide effect is characteristically observed in the addition of:",
+      "options": [
+        "HI to benzene",
+        "Water to methane",
+        "HCl to every alkane",
+        "HBr to certain alkenes"
+      ],
+      "answer_index": 3,
+      "explanation": "Peroxides can change HBr addition to a free-radical anti-Markovnikov pathway.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_12d02c2ee27a",
+      "question": "Ozonolysis of an alkene is useful for locating the:",
+      "options": [
+        "Mass of the nucleus",
+        "Position of the carbon-carbon double bond",
+        "Boiling point of an alkane",
+        "Number of neutrons only"
+      ],
+      "answer_index": 1,
+      "explanation": "Ozonolysis cleaves the double bond; carbonyl products help infer its original position.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_563527465a5a",
+      "question": "A terminal alkyne has a hydrogen attached directly to an:",
+      "options": [
+        "Ionic metal centre",
+        "sp3 oxygen",
+        "sp-hybridised carbon",
+        "sp2 nitrogen"
+      ],
+      "answer_index": 2,
+      "explanation": "A terminal alkyne has the structure R–C≡C–H, with the terminal carbon sp hybridised.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cdccbea55c26",
+      "question": "Terminal alkynes show weak acidic character because the conjugate base places charge on:",
+      "options": [
+        "An sp3 oxygen",
+        "An sp-hybridised carbon",
+        "A carbonyl oxygen",
+        "A hydrogen nucleus"
+      ],
+      "answer_index": 1,
+      "explanation": "Greater s-character in an sp orbital stabilises the negative charge relative to less s-rich carbon orbitals.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1cd3e63ee9a9",
+      "question": "Complete combustion of a hydrocarbon produces principally:",
+      "options": [
+        "Carbon dioxide and water",
+        "Carbon and hydrogen only",
+        "Methane and oxygen",
+        "Carbon monoxide and nitrogen"
+      ],
+      "answer_index": 0,
+      "explanation": "With sufficient oxygen, carbon and hydrogen are oxidised to CO2 and H2O.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c8dcd434a28",
+      "question": "Incomplete combustion of a hydrocarbon can produce poisonous:",
+      "options": [
+        "Carbon monoxide",
+        "Ozone only",
+        "Helium",
+        "Sodium hydroxide"
+      ],
+      "answer_index": 0,
+      "explanation": "Insufficient oxygen can produce CO, which is toxic because it binds strongly to haemoglobin.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e8d0e2e1c4d7",
+      "question": "Benzene is classified as:",
+      "options": [
+        "A saturated alcohol",
+        "An aromatic hydrocarbon",
+        "An aliphatic alkyne",
+        "An acyclic alkane"
+      ],
+      "answer_index": 1,
+      "explanation": "Benzene is the prototypical aromatic ring with a delocalised pi-electron system.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_196d23854729",
+      "question": "The carbon atoms in benzene are each approximately:",
+      "options": [
+        "sp2-hybridised",
+        "Unhybridised s-only",
+        "sp3-hybridised",
+        "sp-hybridised"
+      ],
+      "answer_index": 0,
+      "explanation": "Each benzene carbon is sp2 hybridised; unhybridised p orbitals participate in delocalisation.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ae707b22c890",
+      "question": "Benzene commonly undergoes substitution rather than addition because substitution:",
+      "options": [
+        "Makes all bonds ionic",
+        "Requires no reaction conditions",
+        "Preserves aromatic stabilisation",
+        "Removes every hydrogen at once"
+      ],
+      "answer_index": 2,
+      "explanation": "Electrophilic substitution replaces hydrogen while retaining the aromatic ring system.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_95ac61151e68",
+      "question": "Nitration of benzene uses a mixture that generates the electrophile:",
+      "options": [
+        "Carbide ion",
+        "Nitronium ion",
+        "Hydride ion",
+        "Hydroxide ion"
+      ],
+      "answer_index": 1,
+      "explanation": "Concentrated nitric and sulphuric acids generate NO2+, the electrophile in nitration.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8965796c61a9",
+      "question": "The activating effect of an alkyl group on a benzene ring is associated mainly with:",
+      "options": [
+        "Creating a permanent ionic bond",
+        "Breaking the aromatic ring",
+        "Complete withdrawal of all pi electrons",
+        "Electron donation toward the ring"
+      ],
+      "answer_index": 3,
+      "explanation": "Alkyl groups donate electron density by inductive and hyperconjugative effects and are ortho/para directing.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_984316818223",
+      "question": "In electrophilic substitution, a halogen substituent is generally:",
+      "options": [
+        "Deactivating but ortho/para directing",
+        "Deactivating and meta directing in all cases",
+        "Neutral and non-directing",
+        "Activating and meta directing"
+      ],
+      "answer_index": 0,
+      "explanation": "Halogens withdraw inductively, deactivating the ring, but lone-pair resonance directs substitution ortho/para.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cbf2c270a67b",
+      "question": "The molecular formula of benzene is:",
+      "options": [
+        "C6H12",
+        "C5H6",
+        "C6H10",
+        "C6H6"
+      ],
+      "answer_index": 3,
+      "explanation": "Benzene contains six carbon and six hydrogen atoms.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b70cc0a16094",
+      "question": "The number of pi electrons delocalised in the benzene ring is:",
+      "options": [
+        "Eight",
+        "Four",
+        "Six",
+        "Two"
+      ],
+      "answer_index": 2,
+      "explanation": "Each of the six sp2 carbon atoms contributes one electron to the delocalised pi system.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4828060a1530",
+      "question": "Which conformation of ethane has the lowest torsional strain?",
+      "options": [
+        "Eclipsed conformation",
+        "A planar ionic conformation",
+        "Staggered conformation",
+        "A conformation with a carbon-carbon triple bond"
+      ],
+      "answer_index": 2,
+      "explanation": "In the staggered conformation, bonds on adjacent carbons are farthest apart in the Newman projection, so torsional repulsion is minimized.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_86a0c3324931",
+      "question": "Which hydrocarbon can show chain isomerism?",
+      "options": [
+        "Methane",
+        "Propane",
+        "Butane",
+        "Ethane"
+      ],
+      "answer_index": 2,
+      "explanation": "C4H10 has straight-chain and branched-chain forms; smaller alkanes do not have chain isomers.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

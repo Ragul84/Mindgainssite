@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Chemistry: Redox Reactions",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Redox Reactions",
+  "chapter": 7,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:chemistry:class11:ch7-redox-reactions",
+  "source": "MindGains original practice questions based on NCERT Chemistry, Class XI, Reprint 2026-27, Unit 7 (Redox Reactions; official PDF https://ncert.nic.in/textbook/pdf/kech201.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_bdfe64c16563",
+      "question": "Oxidation, in the electron-transfer description, is the process of:",
+      "options": [
+        "sharing a proton",
+        "losing electrons",
+        "forming a precipitate",
+        "gaining electrons"
+      ],
+      "answer_index": 1,
+      "explanation": "Oxidation is loss of electrons; reduction is gain of electrons.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_665dd2992b67",
+      "question": "Reduction corresponds to which change in oxidation number?",
+      "options": [
+        "No possible change",
+        "A change only in physical state",
+        "A decrease",
+        "An increase"
+      ],
+      "answer_index": 2,
+      "explanation": "Reduction lowers the oxidation number of the reduced species.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_00de03473902",
+      "question": "The oxidation number of an element in its uncombined form is:",
+      "options": [
+        "Plus one",
+        "Minus one",
+        "Zero",
+        "Equal to its group number"
+      ],
+      "answer_index": 2,
+      "explanation": "An element in its free, uncombined form has oxidation number zero.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_698d8648092e",
+      "question": "What is the oxidation number of oxygen in most compounds?",
+      "options": [
+        "Plus two",
+        "Minus one",
+        "Zero",
+        "Minus two"
+      ],
+      "answer_index": 3,
+      "explanation": "Oxygen is usually assigned −2, with known exceptions such as peroxides and OF2.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b7c4c363eab4",
+      "question": "What is the oxidation number of hydrogen in most compounds with non-metals?",
+      "options": [
+        "Minus one",
+        "Zero",
+        "Plus one",
+        "Plus two"
+      ],
+      "answer_index": 2,
+      "explanation": "Hydrogen is generally +1 with non-metals; in metal hydrides it is −1.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_69a8274e9c3d",
+      "question": "The sum of oxidation numbers in a neutral molecule is:",
+      "options": [
+        "Plus one",
+        "The number of atoms",
+        "Zero",
+        "Minus one"
+      ],
+      "answer_index": 2,
+      "explanation": "For a neutral compound, the algebraic sum of oxidation numbers is zero.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e9ddeb08423",
+      "question": "In a monatomic ion, the oxidation number equals the ion’s:",
+      "options": [
+        "Atomic number",
+        "Mass number",
+        "Number of occupied shells",
+        "Charge"
+      ],
+      "answer_index": 3,
+      "explanation": "A monatomic ion has oxidation number equal to its ionic charge.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a455a765160f",
+      "question": "What is the oxidation number of sulphur in H2SO4?",
+      "options": [
+        "Plus six",
+        "Plus two",
+        "Minus two",
+        "Plus four"
+      ],
+      "answer_index": 0,
+      "explanation": "Two H atoms contribute +2 and four O atoms −8, so sulphur must be +6.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6d0688c4c530",
+      "question": "What is the oxidation number of manganese in MnO4−?",
+      "options": [
+        "Plus four",
+        "Plus two",
+        "Plus six",
+        "Plus seven"
+      ],
+      "answer_index": 3,
+      "explanation": "Let Mn be x: x + 4(−2) = −1, giving x = +7.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3997806b4770",
+      "question": "What is the oxidation number of chromium in Cr2O7^2−?",
+      "options": [
+        "Plus six",
+        "Plus seven",
+        "Plus three",
+        "Plus two"
+      ],
+      "answer_index": 0,
+      "explanation": "For 2Cr + 7(−2) = −2, each chromium is +6.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fbb748ced746",
+      "question": "In H2O2, the oxidation number of each oxygen atom is:",
+      "options": [
+        "Plus one",
+        "Minus two",
+        "Minus one",
+        "Zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Hydrogen peroxide is a peroxide, where oxygen has oxidation number −1.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9fb430a05afb",
+      "question": "In OF2, the oxidation number of oxygen is:",
+      "options": [
+        "Minus two",
+        "Zero",
+        "Minus one",
+        "Plus two"
+      ],
+      "answer_index": 3,
+      "explanation": "Fluorine is −1; neutrality requires oxygen to be +2 in OF2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c66e533e4cf0",
+      "question": "Which species is oxidised in Zn + Cu2+ → Zn2+ + Cu?",
+      "options": [
+        "Copper(II) ion",
+        "Zinc metal",
+        "Both zinc and copper(II) are reduced",
+        "Copper metal"
+      ],
+      "answer_index": 1,
+      "explanation": "Zinc loses two electrons and its oxidation number rises from 0 to +2.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9e85a8adc150",
+      "question": "In Zn + Cu2+ → Zn2+ + Cu, Cu2+ acts as the:",
+      "options": [
+        "Spectator solvent",
+        "Catalyst only",
+        "Oxidising agent",
+        "Reducing agent"
+      ],
+      "answer_index": 2,
+      "explanation": "Cu2+ accepts electrons, causing zinc to be oxidised; it is the oxidising agent.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4cc401f2dfdb",
+      "question": "A reducing agent is the reactant that:",
+      "options": [
+        "Always contains oxygen",
+        "Is itself oxidised",
+        "Is itself reduced",
+        "Cannot transfer electrons"
+      ],
+      "answer_index": 1,
+      "explanation": "The reducing agent donates electrons and is oxidised in the process.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_66d968988346",
+      "question": "A reaction in which the same element is oxidised and reduced is called:",
+      "options": [
+        "Polymerisation",
+        "Neutralisation",
+        "Precipitation",
+        "Disproportionation"
+      ],
+      "answer_index": 3,
+      "explanation": "Disproportionation produces forms of an element at higher and lower oxidation states.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0e28d800d9c0",
+      "question": "Which change represents oxidation?",
+      "options": [
+        "Cl2 → 2Cl−",
+        "Cu2+ → Cu",
+        "O2 → O2−",
+        "Fe2+ → Fe3+"
+      ],
+      "answer_index": 3,
+      "explanation": "Iron loses an electron as its charge and oxidation number increase.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9be5aeb96f56",
+      "question": "Which change represents reduction?",
+      "options": [
+        "Fe2+ → Fe3+",
+        "Sn2+ → Sn4+",
+        "Cl2 → 2Cl−",
+        "Mg → Mg2+"
+      ],
+      "answer_index": 2,
+      "explanation": "Each chlorine atom gains an electron and its oxidation number falls from 0 to −1.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b562ba3d0c2",
+      "question": "The oxidation number of nitrogen in NH4+ is:",
+      "options": [
+        "Plus three",
+        "Minus three",
+        "Minus one",
+        "Plus five"
+      ],
+      "answer_index": 1,
+      "explanation": "Let N be x: x + 4(+1) = +1, so x = −3.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1f268382e523",
+      "question": "The oxidation number of chlorine in ClO3− is:",
+      "options": [
+        "Plus three",
+        "Plus five",
+        "Minus one",
+        "Plus seven"
+      ],
+      "answer_index": 1,
+      "explanation": "For x + 3(−2) = −1, chlorine is +5.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a2fda559e339",
+      "question": "The oxidation number of carbon in CO2 is:",
+      "options": [
+        "Zero",
+        "Minus four",
+        "Plus four",
+        "Plus two"
+      ],
+      "answer_index": 2,
+      "explanation": "Two oxygen atoms contribute −4, requiring carbon to be +4.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_457e3259749b",
+      "question": "The oxidation number of carbon in CH4 is:",
+      "options": [
+        "Zero",
+        "Minus four",
+        "Minus two",
+        "Plus four"
+      ],
+      "answer_index": 1,
+      "explanation": "Four hydrogen atoms contribute +4; carbon is −4 in neutral methane.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_87e95de39250",
+      "question": "In the ion Fe(CN)6^4−, the oxidation number of iron is:",
+      "options": [
+        "Plus four",
+        "Plus three",
+        "Plus two",
+        "Zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Each CN group is −1; x − 6 = −4, so iron is +2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b2fb04c1c8f",
+      "question": "The oxidation-number method balances redox equations by conserving:",
+      "options": [
+        "Only the number of molecules",
+        "Only oxygen atoms",
+        "Only electrons in the final equation",
+        "Atoms and total charge"
+      ],
+      "answer_index": 3,
+      "explanation": "A balanced equation conserves each element and net charge.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_16c729135a16",
+      "question": "In acidic-medium balancing, oxygen atoms are commonly balanced by adding:",
+      "options": [
+        "Water molecules",
+        "Hydroxide ions only",
+        "Hydrogen gas",
+        "Oxygen gas in every case"
+      ],
+      "answer_index": 0,
+      "explanation": "Water is used to balance oxygen; H+ then balances hydrogen in acidic solution.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_82bc2b7b8bb4",
+      "question": "In acidic-medium balancing, hydrogen atoms are commonly balanced using:",
+      "options": [
+        "Electrons only",
+        "H+ ions",
+        "OH− ions only",
+        "Metal atoms"
+      ],
+      "answer_index": 1,
+      "explanation": "After balancing oxygen with water, H+ balances hydrogen in an acidic medium.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3611366df013",
+      "question": "When an acidic redox equation is converted to basic medium, added H+ can be removed by adding:",
+      "options": [
+        "O2 to both sides",
+        "A catalyst",
+        "Equal OH− to both sides",
+        "Equal electrons to both sides"
+      ],
+      "answer_index": 2,
+      "explanation": "OH− combines with H+ to form water; excess water is then cancelled.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_81d91c5b0e19",
+      "question": "The equivalent mass of an oxidising or reducing agent depends on its:",
+      "options": [
+        "Electrons exchanged per formula unit",
+        "Atomic number only",
+        "Colour in solution",
+        "Physical state"
+      ],
+      "answer_index": 0,
+      "explanation": "For a redox change, the n-factor is tied to electrons gained or lost per formula unit.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_04539d5f0464",
+      "question": "In a galvanic cell, oxidation takes place at the:",
+      "options": [
+        "Anode",
+        "Salt bridge",
+        "Cathode",
+        "External voltmeter"
+      ],
+      "answer_index": 0,
+      "explanation": "Oxidation occurs at the anode in both galvanic and electrolytic cells.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fd800ca28a6b",
+      "question": "In a galvanic cell, electrons move through the external circuit from:",
+      "options": [
+        "Cathode to anode",
+        "Electrolyte to salt bridge only",
+        "Anode to cathode",
+        "Salt bridge to anode"
+      ],
+      "answer_index": 2,
+      "explanation": "Electrons released by oxidation at the anode travel to the cathode, where reduction occurs.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}
