@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Mechanical Properties of Solids",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Mechanical Properties of Solids",
+  "chapter": 8,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch08-mechanical-properties-of-solids",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 8 (Mechanical Properties of Solids; official PDF https://ncert.nic.in/textbook/pdf/keph201.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_88e06d7fdb1b",
+      "question": "Stress in a wire under tension is defined as:",
+      "options": [
+        "Extension divided by original length",
+        "Force times length",
+        "Tensile force divided by cross-sectional area",
+        "Mass divided by volume"
+      ],
+      "answer_index": 2,
+      "explanation": "Stress is internal restoring force per unit area.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_77856743a11b",
+      "question": "Longitudinal strain in a stretched wire is:",
+      "options": [
+        "Change in area divided by force",
+        "Change in length divided by original length",
+        "Original length divided by change in length",
+        "Force divided by area"
+      ],
+      "answer_index": 1,
+      "explanation": "Strain compares length change with initial length.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e96cc2dd4fbe",
+      "question": "The SI unit of Young modulus is:",
+      "options": [
+        "Pascal",
+        "Metre",
+        "Newton metre",
+        "Joule"
+      ],
+      "answer_index": 0,
+      "explanation": "Young modulus is stress divided by dimensionless strain, so its unit is pascal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f428edafe8ca",
+      "question": "Within the proportional limit, Young modulus equals:",
+      "options": [
+        "Strain divided by stress",
+        "Force divided by extension only",
+        "Energy divided by volume squared",
+        "Longitudinal stress divided by longitudinal strain"
+      ],
+      "answer_index": 3,
+      "explanation": "This ratio defines Young modulus in the linear elastic region.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_693d5bbcf937",
+      "question": "A 100 N pull acts on a wire with area 2 times 10^-4 m^2. Tensile stress is:",
+      "options": [
+        "2 times 10^6 Pa",
+        "5 times 10^5 Pa",
+        "200 Pa",
+        "5 times 10^-3 Pa"
+      ],
+      "answer_index": 1,
+      "explanation": "Stress=F/A=100/(2 times 10^-4)=5 times 10^5 Pa.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d0abf5542d23",
+      "question": "A 2 m wire extends by 1 mm. Its longitudinal strain is:",
+      "options": [
+        "5 times 10^-3",
+        "5 times 10^-4",
+        "0.5",
+        "2 times 10^3"
+      ],
+      "answer_index": 1,
+      "explanation": "Strain=0.001/2=0.0005=5 times 10^-4.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9333efbeccf8",
+      "question": "Stress is 2 times 10^8 Pa and strain is 1 times 10^-3. Young modulus is:",
+      "options": [
+        "2 times 10^-11 Pa",
+        "2 times 10^5 Pa",
+        "2 times 10^8 Pa",
+        "2 times 10^11 Pa"
+      ],
+      "answer_index": 3,
+      "explanation": "Y=stress/strain=(2 times 10^8)/(10^-3)=2 times 10^11 Pa.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f39b84f5e9be",
+      "question": "For the same material and length, doubling a wire radius changes its extension under the same force to:",
+      "options": [
+        "Twice as much",
+        "Four times as much",
+        "Half as much",
+        "One quarter as much"
+      ],
+      "answer_index": 3,
+      "explanation": "Extension is inversely proportional to area; doubling radius makes area four times larger.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_20a60a9aa7ea",
+      "question": "A 1 m wire of area 1 mm^2 and Young modulus 2 times 10^11 Pa is pulled by 200 N. Extension is:",
+      "options": [
+        "1 mm",
+        "2 mm",
+        "10 mm",
+        "0.1 mm"
+      ],
+      "answer_index": 0,
+      "explanation": "Extension=FL/(AY)=200/(10^-6 times 2 times 10^11)=0.001 m=1 mm.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0a8da5dab71",
+      "question": "Bulk modulus relates pressure change to:",
+      "options": [
+        "Longitudinal strain only",
+        "Shear angle only",
+        "Fractional volume change",
+        "Mass density change per unit length"
+      ],
+      "answer_index": 2,
+      "explanation": "Bulk modulus is pressure change divided by negative fractional volume change.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_225d6930944f",
+      "question": "A positive pressure increase compresses a material, so its volume change is:",
+      "options": [
+        "Independent of pressure",
+        "Positive",
+        "Zero in every case",
+        "Negative"
+      ],
+      "answer_index": 3,
+      "explanation": "Compression reduces volume, making the volume change negative.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3df37facde06",
+      "question": "Shear strain for a small deformation is approximately:",
+      "options": [
+        "Change in length divided by area",
+        "Angular change in radians",
+        "Pressure divided by volume",
+        "Force per unit volume"
+      ],
+      "answer_index": 1,
+      "explanation": "For small angles, shear strain is the angle in radians.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_66867231e915",
+      "question": "A tangential force on the top face of a block fixed at its base mainly produces:",
+      "options": [
+        "Only longitudinal extension",
+        "No deformation",
+        "Shear deformation",
+        "Only uniform volume change"
+      ],
+      "answer_index": 2,
+      "explanation": "Opposite tangential forces displace adjacent layers, producing shear.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a30f53029093",
+      "question": "The elastic limit marks the greatest stress for which a material:",
+      "options": [
+        "Has stress independent of strain",
+        "Must break immediately",
+        "Has zero strain",
+        "Returns to its original form after unloading"
+      ],
+      "answer_index": 3,
+      "explanation": "Below the elastic limit, deformation is recoverable after removing the load.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a397d590d603",
+      "question": "Beyond the elastic limit, a material may:",
+      "options": [
+        "Have no strain",
+        "Retain permanent deformation",
+        "Always return perfectly to its original shape",
+        "Lose all mass"
+      ],
+      "answer_index": 1,
+      "explanation": "Plastic deformation remains after the load is removed.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_40fe2158cf06",
+      "question": "Area under a stress-strain curve up to a given strain represents energy stored per:",
+      "options": [
+        "Unit length",
+        "Unit area",
+        "Unit volume",
+        "Unit mass"
+      ],
+      "answer_index": 2,
+      "explanation": "Work per unit volume is the integral of stress with respect to strain.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_98d2578446ad",
+      "question": "For linear elastic deformation, energy density is:",
+      "options": [
+        "Stress divided by strain",
+        "One half times stress times strain",
+        "Stress times strain squared",
+        "Twice stress times strain"
+      ],
+      "answer_index": 1,
+      "explanation": "The stress-strain graph is a triangle from zero, so its area is one-half stress times strain.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0ab4035cf9b8",
+      "question": "Two wires of the same material and area are in series and carry the same tension. Which has greater extension?",
+      "options": [
+        "They have equal extension regardless of length",
+        "The shorter wire",
+        "The longer wire",
+        "The one with greater mass only"
+      ],
+      "answer_index": 2,
+      "explanation": "Extension is proportional to original length when force, area and Young modulus match.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7cfb8aaf015e",
+      "question": "A wire is replaced by one of the same length and material but twice the area. Under the same force its extension is:",
+      "options": [
+        "Four times as large",
+        "Doubled",
+        "Unchanged",
+        "Halved"
+      ],
+      "answer_index": 3,
+      "explanation": "Extension FL/(AY) is inversely proportional to area.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a506d98ef426",
+      "question": "If the same wire is pulled with twice the force while still linear, its extension is:",
+      "options": [
+        "Unchanged",
+        "Four times as large",
+        "Halved",
+        "Doubled"
+      ],
+      "answer_index": 3,
+      "explanation": "In the proportional regime, extension is proportional to applied force.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aa06f6eca239",
+      "question": "A 4 mm sample shortens by 0.02 mm. Magnitude of longitudinal strain is:",
+      "options": [
+        "0.005",
+        "0.05",
+        "200",
+        "0.0005"
+      ],
+      "answer_index": 0,
+      "explanation": "Magnitude of strain=0.02/4=0.005.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1a5d42ab5580",
+      "question": "A 50 mm^2 face experiences a 100 N normal force. Stress magnitude is:",
+      "options": [
+        "5 times 10^6 Pa",
+        "2 times 10^3 Pa",
+        "2 times 10^6 Pa",
+        "5 times 10^3 Pa"
+      ],
+      "answer_index": 2,
+      "explanation": "Area=50 times 10^-6 m^2; stress=100/(50 times 10^-6)=2 times 10^6 Pa.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_177e42e9a576",
+      "question": "A material with larger Young modulus is, for the same stress, generally:",
+      "options": [
+        "More strained",
+        "Less strained",
+        "Less dense by definition",
+        "Already beyond its elastic limit"
+      ],
+      "answer_index": 1,
+      "explanation": "Strain=stress/Y; larger Y means smaller strain for a fixed stress.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ccb8230647a9",
+      "question": "A spring obeys Hooke law over a range. Its extension is proportional to:",
+      "options": [
+        "Applied force within that range",
+        "Inverse force",
+        "Temperature only",
+        "Applied force squared"
+      ],
+      "answer_index": 0,
+      "explanation": "Hooke law gives force proportional to extension in the linear regime.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fdf09031ddbb",
+      "question": "Which statement distinguishes elasticity from plasticity?",
+      "options": [
+        "Plastic deformation occurs only without force",
+        "They mean the same response",
+        "Elastic deformation always breaks the material",
+        "Elastic deformation is recoverable; plastic deformation is not fully recovered"
+      ],
+      "answer_index": 3,
+      "explanation": "Elastic response is reversible on unloading; plastic response leaves permanent change.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d33369594b1f",
+      "question": "The dimensions of stress are the same as those of:",
+      "options": [
+        "Momentum",
+        "Power",
+        "Pressure",
+        "Energy"
+      ],
+      "answer_index": 2,
+      "explanation": "Both stress and pressure are force per area.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_36291388e9f3",
+      "question": "A 5 N tangential force acts on area 0.01 m^2. Shear stress is:",
+      "options": [
+        "500 Pa",
+        "0.05 Pa",
+        "5000 Pa",
+        "50 Pa"
+      ],
+      "answer_index": 0,
+      "explanation": "Shear stress=force/area=5/0.01=500 Pa.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_db07fc12b8e5",
+      "question": "A cube has side 0.1 m and volume decreases by 3 times 10^-5 m^3. Magnitude of volume strain is:",
+      "options": [
+        "0.3",
+        "0.03",
+        "3",
+        "0.003"
+      ],
+      "answer_index": 1,
+      "explanation": "Initial volume is 0.001 m^3; fractional change=3 times 10^-5/10^-3=0.03.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e7af552f5f7d",
+      "question": "An ideal perfectly rigid body under finite stress has strain approaching:",
+      "options": [
+        "Zero",
+        "One",
+        "Infinite",
+        "The same value as stress"
+      ],
+      "answer_index": 0,
+      "explanation": "Rigidity corresponds to ideal infinite modulus, hence vanishing strain for finite stress.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e8d2ad8a52cd",
+      "question": "A force-extension graph is a straight line through the origin. Its slope for a wire is:",
+      "options": [
+        "Young modulus directly in all geometries",
+        "Strain per unit stress",
+        "Force per unit extension for that wire",
+        "Energy per unit volume"
+      ],
+      "answer_index": 2,
+      "explanation": "The slope is wire stiffness; geometry is needed to infer Young modulus.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

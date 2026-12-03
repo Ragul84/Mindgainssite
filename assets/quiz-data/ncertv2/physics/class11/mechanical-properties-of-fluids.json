@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Mechanical Properties of Fluids",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Mechanical Properties of Fluids",
+  "chapter": 9,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch09-mechanical-properties-of-fluids",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 9 (Mechanical Properties of Fluids; official PDF https://ncert.nic.in/textbook/pdf/keph202.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_e1de42c5df08",
+      "question": "Pressure at depth h in a stationary liquid of density rho exceeds surface pressure by:",
+      "options": [
+        "g*h/rho",
+        "rho*h/g",
+        "rho*g*h",
+        "rho*g/h"
+      ],
+      "answer_index": 2,
+      "explanation": "Hydrostatic pressure difference is density times gravity times depth.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_34586f01b334",
+      "question": "At 2 m depth in water (density 1000 kg/m^3, g=10 m/s^2), gauge pressure is:",
+      "options": [
+        "2,000 Pa",
+        "200,000 Pa",
+        "200 Pa",
+        "20,000 Pa"
+      ],
+      "answer_index": 3,
+      "explanation": "Gauge pressure=rho times g times h=1000 times 10 times 2=20,000 Pa.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_674b930b671a",
+      "question": "Pascal law says an applied pressure change in an enclosed fluid is:",
+      "options": [
+        "Transmitted throughout the fluid",
+        "Converted entirely to speed",
+        "Lost before reaching the piston",
+        "Only transmitted downward"
+      ],
+      "answer_index": 0,
+      "explanation": "A pressure change in a confined fluid is transmitted undiminished throughout the fluid.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_590a23624ef0",
+      "question": "Hydraulic press input area is 0.01 m^2, output area 0.5 m^2 and input force 20 N. Ideal output force is:",
+      "options": [
+        "1000 N",
+        "10 N",
+        "500 N",
+        "40 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Equal pressure gives output force=input force times area ratio=20 times 50=1000 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c686cad44975",
+      "question": "Buoyant force on an immersed object equals:",
+      "options": [
+        "Object weight in every case",
+        "Mass of displaced fluid",
+        "Pressure at the bottom only",
+        "Weight of fluid displaced"
+      ],
+      "answer_index": 3,
+      "explanation": "Archimedes principle equates buoyant force to the displaced-fluid weight.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fe2645f53e84",
+      "question": "An object floats at rest in a liquid. Its average density is:",
+      "options": [
+        "Always greater than liquid density",
+        "Independent of liquid density",
+        "Less than or equal to the liquid density",
+        "Always zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Floating equilibrium balances object weight with displaced-fluid weight.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_688892916541",
+      "question": "A 0.002 m^3 object is fully submerged in water (rho=1000 kg/m^3, g=10 m/s^2). Buoyant force is:",
+      "options": [
+        "2 N",
+        "20 N",
+        "0.02 N",
+        "200 N"
+      ],
+      "answer_index": 1,
+      "explanation": "Buoyant force=rho times g times volume=1000 times 10 times 0.002=20 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8e4066dec7dc",
+      "question": "For steady incompressible flow in a pipe, area times flow speed is:",
+      "options": [
+        "Always equal to density",
+        "Zero in a narrow section",
+        "Proportional to pressure only",
+        "Constant along the pipe"
+      ],
+      "answer_index": 3,
+      "explanation": "Continuity gives A times v=constant for incompressible steady flow.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8bc101bf486e",
+      "question": "Water flows from area 4 cm^2 at 2 m/s into area 1 cm^2. Speed in the narrow section is:",
+      "options": [
+        "8 m/s",
+        "4 m/s",
+        "2 m/s",
+        "0.5 m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "Continuity gives A1 times v1=A2 times v2, so v2=4 times 2/1=8 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c9fe1068c2cf",
+      "question": "For ideal steady flow at the same height, where speed is greater, static pressure is generally:",
+      "options": [
+        "Zero",
+        "Always atmospheric",
+        "Lower",
+        "Higher"
+      ],
+      "answer_index": 2,
+      "explanation": "Bernoulli relation at equal heights means higher speed corresponds to lower pressure.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f98cf9f9975e",
+      "question": "Bernoulli equation applies most directly to flow that is:",
+      "options": [
+        "Turbulent and strongly viscous",
+        "Compressible with large density changes",
+        "Steady, incompressible and non-viscous along a streamline",
+        "At rest only"
+      ],
+      "answer_index": 2,
+      "explanation": "These are the ideal-fluid conditions used in the Bernoulli derivation.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ccb2e69c627e",
+      "question": "Liquid rises in a narrow capillary tube mainly because of:",
+      "options": [
+        "Atmospheric pressure being absent",
+        "Surface tension and wetting interaction",
+        "Viscosity alone",
+        "Density becoming zero"
+      ],
+      "answer_index": 1,
+      "explanation": "Surface tension at the meniscus and adhesion to the tube produce capillary rise.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_dabc594662ca",
+      "question": "The SI unit of surface tension is:",
+      "options": [
+        "Pa s",
+        "N m",
+        "N/m",
+        "kg/m^3"
+      ],
+      "answer_index": 2,
+      "explanation": "Surface tension is force per unit length.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_48b1f5b7a7d9",
+      "question": "If surface tension is 0.07 N/m, force along a 0.2 m liquid boundary is:",
+      "options": [
+        "0.27 N",
+        "0.014 N",
+        "1.4 N",
+        "0.35 N"
+      ],
+      "answer_index": 1,
+      "explanation": "Force=surface tension times boundary length=0.07 times 0.2=0.014 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_585b4904df79",
+      "question": "Viscosity describes a fluid resistance to:",
+      "options": [
+        "Surface evaporation",
+        "Relative motion between adjacent layers",
+        "Gravitational attraction",
+        "Compression only"
+      ],
+      "answer_index": 1,
+      "explanation": "Viscous stress resists velocity gradients between fluid layers.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b6b0f73172aa",
+      "question": "The SI unit of dynamic viscosity is:",
+      "options": [
+        "Pa/s",
+        "N/m",
+        "Pa s",
+        "m^2/s^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Dynamic viscosity has units of pascal second.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_57be2a2b416a",
+      "question": "A small sphere falling through a viscous fluid reaches terminal speed when:",
+      "options": [
+        "Net force becomes zero",
+        "Buoyant force is zero",
+        "Acceleration equals g",
+        "Gravity disappears"
+      ],
+      "answer_index": 0,
+      "explanation": "At terminal speed, weight is balanced by buoyancy and viscous drag.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6037809f96e8",
+      "question": "For Stokes drag on a small sphere at low Reynolds number, drag is proportional to:",
+      "options": [
+        "Speed squared and inverse radius",
+        "Fluid depth only",
+        "Mass squared",
+        "Sphere radius and speed"
+      ],
+      "answer_index": 3,
+      "explanation": "Stokes law gives drag=6 times pi times viscosity times radius times speed.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_87c59f58a80a",
+      "question": "When a horizontal pipe narrows in steady incompressible flow, speed in the narrow section:",
+      "options": [
+        "Becomes zero",
+        "Remains fixed regardless of area",
+        "Decreases",
+        "Increases"
+      ],
+      "answer_index": 3,
+      "explanation": "Continuity requires area times speed to remain constant.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_901eae16997d",
+      "question": "Bernoulli energy terms per unit volume include:",
+      "options": [
+        "Density, force and time",
+        "Pressure, one half rho v squared, and rho g h",
+        "Mass times acceleration",
+        "Speed, viscosity and area only"
+      ],
+      "answer_index": 1,
+      "explanation": "Bernoulli equation sums pressure, dynamic pressure and hydrostatic pressure.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_88ef65025064",
+      "question": "A 0.5 m^2 piston experiences pressure 2000 Pa. Force on it is:",
+      "options": [
+        "1000 N",
+        "400 N",
+        "1000 Pa",
+        "4000 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Force=pressure times area=2000 times 0.5=1000 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1adf05b5efad",
+      "question": "A 0.01 m^3 volume of water is displaced (rho=1000 kg/m^3, g=10 m/s^2). Displaced-fluid weight is:",
+      "options": [
+        "10 N",
+        "1000 N",
+        "100 N",
+        "0.1 N"
+      ],
+      "answer_index": 2,
+      "explanation": "Displaced mass is 10 kg and its weight is 100 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_30d3c103a43d",
+      "question": "A 0.003 m^3 body is submerged in liquid of density 800 kg/m^3 (g=10 m/s^2). Buoyant force is:",
+      "options": [
+        "30 N",
+        "2.4 N",
+        "240 N",
+        "24 N"
+      ],
+      "answer_index": 3,
+      "explanation": "Buoyant force=800 times 10 times 0.003=24 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_095ffe3e3349",
+      "question": "For a soap film with two surfaces, surface energy change when area increases by delta A is:",
+      "options": [
+        "One half surface tension times delta A",
+        "2 times surface tension times delta A",
+        "Zero",
+        "Surface tension divided by delta A"
+      ],
+      "answer_index": 1,
+      "explanation": "A film has two liquid-air surfaces, so energy change is two times T times delta A.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_faaf78682fad",
+      "question": "In steady streamline flow, fluid velocity at a fixed point:",
+      "options": [
+        "Has changing density every instant",
+        "Has random direction each instant",
+        "Does not change over time",
+        "Is zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Steady flow means velocity at each fixed point is time-independent.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_33ae0c58e482",
+      "question": "At rest, pressure in a fluid at a point acts:",
+      "options": [
+        "Only along the container wall",
+        "Only downward",
+        "Equally in all directions",
+        "Only upward"
+      ],
+      "answer_index": 2,
+      "explanation": "Fluid pressure at rest is isotropic at a point.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8a147f5d35f",
+      "question": "A liquid of density 800 kg/m^3 is at depth 5 m (g=10 m/s^2). Gauge pressure is:",
+      "options": [
+        "4,000 Pa",
+        "80,000 Pa",
+        "40,000 Pa",
+        "400 Pa"
+      ],
+      "answer_index": 2,
+      "explanation": "p=rho times g times h=800 times 10 times 5=40,000 Pa.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_372099f5de83",
+      "question": "Ideal liquid efflux speed from a tank hole increases with depth because:",
+      "options": [
+        "Liquid density increases with depth",
+        "Atmospheric pressure is larger at the hole",
+        "More gravitational potential energy per unit mass becomes kinetic energy",
+        "Viscosity becomes zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Torricelli result v=sqrt(2gh) increases with depth h.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_18b434a5c5e6",
+      "question": "Drag on a body moving through a viscous fluid generally acts:",
+      "options": [
+        "Along its velocity",
+        "Upward in every motion",
+        "Toward the fluid source",
+        "Opposite to its velocity relative to the fluid"
+      ],
+      "answer_index": 3,
+      "explanation": "Viscous drag opposes relative motion between body and fluid.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0d5db26ea3f1",
+      "question": "A liquid flows at 2 m/s where pipe area is 3 cm^2. If speed becomes 6 m/s, new area is:",
+      "options": [
+        "1 cm^2",
+        "9 cm^2",
+        "2 cm^2",
+        "18 cm^2"
+      ],
+      "answer_index": 0,
+      "explanation": "Continuity gives A1 times v1=A2 times v2, so A2=3 times 2/6=1 cm^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

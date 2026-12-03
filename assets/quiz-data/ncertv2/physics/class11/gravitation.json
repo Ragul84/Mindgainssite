@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Gravitation",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Gravitation",
+  "chapter": 7,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch07-gravitation",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 7 (Gravitation; official PDF https://ncert.nic.in/textbook/pdf/keph107.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_193bac0267e5",
+      "question": "If distance between two point masses doubles, gravitational force becomes:",
+      "options": [
+        "One half as large",
+        "Twice as large",
+        "One quarter as large",
+        "Four times as large"
+      ],
+      "answer_index": 2,
+      "explanation": "The force varies inversely as distance squared, so doubling distance divides force by four.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_efa2c1768b2f",
+      "question": "If one of two point masses is tripled while separation stays fixed, gravitational force becomes:",
+      "options": [
+        "One third as large",
+        "Nine times as large",
+        "Three times as large",
+        "Unchanged"
+      ],
+      "answer_index": 2,
+      "explanation": "Gravitational force is directly proportional to the product of the two masses.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8279d0d99b1",
+      "question": "The SI unit of the universal gravitational constant G is:",
+      "options": [
+        "N m kg^-1",
+        "N m^2 kg^-2",
+        "kg m s^-1",
+        "N kg^2 m^-2"
+      ],
+      "answer_index": 1,
+      "explanation": "From F=Gm1m2/r^2, G has units N m^2 kg^-2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_df39860713fe",
+      "question": "For a circular orbit around a central body, orbital speed at radius r is:",
+      "options": [
+        "GM/r^2",
+        "G/r",
+        "sqrt(GM/r)",
+        "sqrt(GMr)"
+      ],
+      "answer_index": 2,
+      "explanation": "Equating gravitational force to centripetal force gives v^2=GM/r.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f8d4495cc20e",
+      "question": "If a planet orbits at four times another planet orbital radius around the same star, its period ratio is:",
+      "options": [
+        "16",
+        "2",
+        "8",
+        "4"
+      ],
+      "answer_index": 2,
+      "explanation": "Kepler third law gives T proportional to r^(3/2); 4^(3/2)=8.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c45443254ee",
+      "question": "A satellite moves to twice its original orbital radius. Its period changes by a factor of:",
+      "options": [
+        "sqrt(2)",
+        "2",
+        "2 sqrt(2)",
+        "4"
+      ],
+      "answer_index": 2,
+      "explanation": "Kepler third law gives T proportional to r^(3/2); 2^(3/2)=2 sqrt(2).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_786b52416f55",
+      "question": "Outside a spherically symmetric planet, its gravitational field is calculated as if:",
+      "options": [
+        "Only the nearest layer exerted force",
+        "All mass were on the near surface",
+        "Its mass were concentrated at the centre",
+        "The planet had no radius"
+      ],
+      "answer_index": 2,
+      "explanation": "For an external point, spherical symmetry gives the same field as a point mass at the centre.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e178e135a98",
+      "question": "At radial distance 2R from Earth centre, local gravitational acceleration is:",
+      "options": [
+        "2 times surface g",
+        "surface g divided by 2",
+        "surface g divided by 4",
+        "4 times surface g"
+      ],
+      "answer_index": 2,
+      "explanation": "The distance from Earth centre doubles, so gravitational acceleration falls by a factor of four.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e95b4daefc8",
+      "question": "For a uniform-density Earth and depth d much smaller than R, g at that depth is approximately:",
+      "options": [
+        "surface g",
+        "g(1+d/R)",
+        "g(1-d/R)",
+        "gR/d"
+      ],
+      "answer_index": 2,
+      "explanation": "For a uniform-density Earth, g decreases linearly with depth: g_d=g(1-d/R).",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1fa9754a395b",
+      "question": "What is the net gravitational field at the centre of a uniform spherical Earth?",
+      "options": [
+        "Zero",
+        "g/2",
+        "Infinite",
+        "surface g"
+      ],
+      "answer_index": 0,
+      "explanation": "Contributions cancel by spherical symmetry at the centre.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7d313963ed70",
+      "question": "For Earth mass M and radius R, surface acceleration due to gravity is:",
+      "options": [
+        "GMR^2",
+        "GR^2/M",
+        "GM/R",
+        "GM/R^2"
+      ],
+      "answer_index": 3,
+      "explanation": "Set mg equal to GMm/R^2 and cancel the test mass.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1bf53a98a07f",
+      "question": "For small height h compared with Earth radius, change in gravitational potential energy is approximately:",
+      "options": [
+        "mgR",
+        "GMm/h",
+        "mgh",
+        "GMm/R^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Near the surface the field is nearly constant, giving potential-energy change mgh.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_22d749ca18e5",
+      "question": "Taking gravitational potential energy zero at infinite separation, its value for two masses at finite separation is:",
+      "options": [
+        "Negative",
+        "Always zero",
+        "Equal to kinetic energy",
+        "Positive"
+      ],
+      "answer_index": 0,
+      "explanation": "Gravity is attractive; bringing masses together lowers potential energy below its zero at infinity.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9b8012faa304",
+      "question": "A body is raised through height h where g is constant. Work done against gravity is:",
+      "options": [
+        "gh/m",
+        "mg/h",
+        "mgh^2",
+        "mgh"
+      ],
+      "answer_index": 3,
+      "explanation": "The opposing force is mg through displacement h, so work is mgh.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_516d1c18195c",
+      "question": "Escape speed from a planet of mass M and radius R is:",
+      "options": [
+        "2GM/R",
+        "sqrt(GM/R)",
+        "sqrt(2GM/R)",
+        "GM/R^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Equating launch kinetic energy to gravitational binding energy gives v_escape=sqrt(2GM/R).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1d74605728ef",
+      "question": "If projectile mass doubles but planet properties stay fixed, escape speed:",
+      "options": [
+        "Does not change",
+        "Halves",
+        "Doubles",
+        "Becomes four times"
+      ],
+      "answer_index": 0,
+      "explanation": "Projectile mass cancels when balancing kinetic and gravitational potential energy.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_787beba91c41",
+      "question": "For a circular satellite orbit, total mechanical energy is:",
+      "options": [
+        "Zero",
+        "-GMm/r",
+        "GMm/r",
+        "-GMm/(2r)"
+      ],
+      "answer_index": 3,
+      "explanation": "Kinetic energy is GMm/(2r), potential energy is -GMm/r, so their sum is -GMm/(2r).",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e87fc02edc5",
+      "question": "A satellite on circular orbit radius r and period T has orbital speed:",
+      "options": [
+        "T/(2 pi r)",
+        "2 pi r/T",
+        "pi r/T",
+        "2 pi T/r"
+      ],
+      "answer_index": 1,
+      "explanation": "One orbit covers circumference 2 pi r in time T.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fcf37620d0bb",
+      "question": "An astronaut orbiting Earth appears weightless mainly because:",
+      "options": [
+        "The astronaut mass vanishes",
+        "Gravity is zero there",
+        "The spacecraft shields gravity",
+        "The astronaut and spacecraft are in continuous free fall together"
+      ],
+      "answer_index": 3,
+      "explanation": "Both accelerate under gravity together, so there is no support force between them.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1bd5b40663a",
+      "question": "For central gravitational force, torque about the force centre is:",
+      "options": [
+        "Zero",
+        "Along the radius",
+        "GMm/r^2",
+        "Maximum"
+      ],
+      "answer_index": 0,
+      "explanation": "The force is along the radius, so its moment arm about the centre is zero.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d9c45fe00da",
+      "question": "A planet sweeps equal areas in equal times because its:",
+      "options": [
+        "Linear speed is constant",
+        "Gravitational force is zero",
+        "Orbit must be circular",
+        "Angular momentum about the Sun is conserved"
+      ],
+      "answer_index": 3,
+      "explanation": "A central force has zero torque about its centre, conserving angular momentum and areal velocity.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_19fdf41b676a",
+      "question": "If product of two masses is 12 kg^2 and separation is 3 m, F/G equals:",
+      "options": [
+        "4/3 kg^2 m^-2",
+        "4 kg^2 m^-2",
+        "36 kg^2 m^-2",
+        "108 kg^2 m^-2"
+      ],
+      "answer_index": 0,
+      "explanation": "F/G=m1m2/r^2=12/9=4/3 kg^2 m^-2.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0de496636785",
+      "question": "Each interacting mass is doubled and their separation is doubled. The new force compared with F is:",
+      "options": [
+        "Four times F",
+        "Half of F",
+        "Original F",
+        "Twice F"
+      ],
+      "answer_index": 2,
+      "explanation": "The mass product gains a factor four; inverse-square distance contributes one quarter, so net force is unchanged.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_75cb87fe4e64",
+      "question": "An object weighs 100 N at Earth surface. At height R above the surface its weight is approximately:",
+      "options": [
+        "25 N",
+        "100 N",
+        "400 N",
+        "50 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance from Earth centre doubles, so gravitational force is one quarter.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f486fedf1335",
+      "question": "Gravitational potential at distance r from point mass M, zero at infinity, is:",
+      "options": [
+        "-GMr",
+        "-GM/r",
+        "GM/r",
+        "GM/r^2"
+      ],
+      "answer_index": 1,
+      "explanation": "Potential is potential energy per unit mass: -GM/r.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9538ba3d6976",
+      "question": "A planet in an elliptical orbit is fastest when it is:",
+      "options": [
+        "At the same speed everywhere",
+        "Closest to the Sun",
+        "Farthest from the Sun",
+        "Where force is zero"
+      ],
+      "answer_index": 1,
+      "explanation": "Equal areas in equal times require greater speed nearer the Sun.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_92d2c55d778f",
+      "question": "A geostationary satellite orbit must lie in a plane:",
+      "options": [
+        "Perpendicular to Earth axis",
+        "Through both poles",
+        "Containing Earth equator",
+        "At any inclination"
+      ],
+      "answer_index": 2,
+      "explanation": "To stay above one longitude while matching Earth rotation, its orbit is equatorial and prograde.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5e587b7c4914",
+      "question": "If satellite orbital radius increases, circular orbital speed:",
+      "options": [
+        "Stays constant",
+        "Increases",
+        "Becomes zero immediately",
+        "Decreases"
+      ],
+      "answer_index": 3,
+      "explanation": "v=sqrt(GM/r), so increasing r lowers orbital speed.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7814e280a28d",
+      "question": "At height h above Earth, g in terms of surface g and radius R is:",
+      "options": [
+        "g((R+h)/R)^2",
+        "gR/(R+h)",
+        "g(R/(R+h))^2",
+        "g(R+h)/R"
+      ],
+      "answer_index": 2,
+      "explanation": "The distance from Earth centre is R+h and field varies inversely as its square.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5922659ef926",
+      "question": "If satellite mass doubles without changing its orbit, its circular orbital speed:",
+      "options": [
+        "Quadruples",
+        "Does not change",
+        "Halves",
+        "Doubles"
+      ],
+      "answer_index": 1,
+      "explanation": "Orbital speed depends on central-body mass and orbit radius, not satellite mass.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

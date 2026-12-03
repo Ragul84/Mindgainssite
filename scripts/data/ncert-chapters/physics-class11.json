@@ -90,6 +90,48 @@
         "Moment of inertia depends on mass distribution relative to the axis.",
         "For rolling without slipping, centre speed equals radius times angular speed."
       ]
+    },
+    {
+      "n": 7,
+      "slug": "gravitation",
+      "title": "Gravitation",
+      "summary": "This chapter explains universal gravitation, planetary motion and Kepler laws, variation of gravitational acceleration, potential energy, escape speed and satellite motion.",
+      "facts": [
+        "Every pair of masses attracts with a force proportional to their product and inversely proportional to separation squared.",
+        "Kepler second law follows from angular momentum conservation for a central force.",
+        "Outside a spherical mass, gravitational acceleration is GM/r squared.",
+        "Near Earth, mgh approximates gravitational potential-energy change for small height.",
+        "Escape speed depends on the source body and launch radius, not projectile mass.",
+        "An orbiting satellite is in free fall; apparent weightlessness does not mean gravity is absent."
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "mechanical-properties-of-solids",
+      "title": "Mechanical Properties of Solids",
+      "summary": "This chapter describes elastic behaviour of solids using stress, strain and elastic moduli. It relates deformation to applied forces, explains elastic limits and plastic response, and considers elastic energy.",
+      "facts": [
+        "Stress is restoring force per unit area and has the dimensions of pressure.",
+        "Longitudinal strain is change in length divided by original length and is dimensionless.",
+        "Within the proportional limit, stress is proportional to strain; Young modulus is their ratio.",
+        "Bulk modulus relates pressure change to fractional volume change with a negative sign for compression.",
+        "Shear modulus relates tangential stress to shear strain.",
+        "Elastic energy density in a linearly elastic material is one-half stress times strain."
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "mechanical-properties-of-fluids",
+      "title": "Mechanical Properties of Fluids",
+      "summary": "This chapter studies pressure in fluids, Pascal law, buoyancy and flow. It introduces continuity and Bernoulli principles for ideal flow, along with viscosity, terminal speed and surface tension.",
+      "facts": [
+        "Fluid pressure at depth depends on density, gravitational acceleration and depth.",
+        "Pascal law transmits an applied pressure change throughout an enclosed fluid.",
+        "Buoyant force equals the weight of displaced fluid.",
+        "For steady incompressible flow, volume flow rate is conserved along a tube.",
+        "Bernoulli equation relates pressure, speed and height for ideal steady flow along a streamline.",
+        "Viscosity resists relative motion between fluid layers; surface tension arises from cohesive forces at a liquid surface."
+      ]
     }
   ]
 }

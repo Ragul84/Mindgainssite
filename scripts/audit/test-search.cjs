@@ -65,6 +65,9 @@ const cases = [
   ['laws of motion class 11 physics', { top: ['/ncert/physics/class11/laws-of-motion/'] }],
   ['work energy and power class 11 physics', { top: ['/ncert/physics/class11/work-energy-and-power/'] }],
   ['rotational motion class 11 physics', { top: ['/ncert/physics/class11/systems-of-particles-and-rotational-motion/'] }],
+  ['gravitation class 11 physics', { top: ['/ncert/physics/class11/gravitation/'] }],
+  ['mechanical properties of solids class 11 physics', { top: ['/ncert/physics/class11/mechanical-properties-of-solids/'] }],
+  ['mechanical properties of fluids class 11 physics', { top: ['/ncert/physics/class11/mechanical-properties-of-fluids/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)
