@@ -48,6 +48,48 @@
         "In uniform circular motion, speed can remain constant while velocity changes direction.",
         "Centripetal acceleration points toward the circle’s centre and has magnitude v²/r."
       ]
+    },
+    {
+      "n": 4,
+      "slug": "laws-of-motion",
+      "title": "Laws of Motion",
+      "summary": "This chapter connects force with changes in motion through Newton laws. It develops momentum and impulse, free-body reasoning, friction, tension, normal force, and centripetal force in circular motion.",
+      "facts": [
+        "Newton first law describes inertia: motion stays unchanged when the net external force is zero.",
+        "Linear momentum is mass multiplied by velocity and has the direction of velocity.",
+        "For constant mass, Newton second law gives net force F=m*a.",
+        "Action and reaction act on different bodies and do not cancel on one body free-body diagram.",
+        "Impulse equals the change in momentum and the area under a force-time graph.",
+        "Static friction adjusts up to a limiting value; kinetic friction acts during sliding."
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "work-energy-and-power",
+      "title": "Work, Energy and Power",
+      "summary": "This chapter defines work through the component of force along displacement and connects work to kinetic energy. It treats variable forces, potential energy, conservation of mechanical energy, spring energy, power and collisions.",
+      "facts": [
+        "For a constant force, work is the dot product of force and displacement.",
+        "The work-energy theorem states that net work equals change in kinetic energy.",
+        "A conservative force has path-independent work and an associated potential energy.",
+        "Mechanical energy is conserved when only conservative forces do work.",
+        "Elastic potential energy of a spring stretched by x is one-half k*x squared.",
+        "Power is the rate of doing work; instantaneous power is force dotted with velocity."
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "systems-of-particles-and-rotational-motion",
+      "title": "Systems of Particles and Rotational Motion",
+      "summary": "This chapter describes centre of mass and the motion of a particle system, then develops rotational kinematics and dynamics. It connects torque, angular momentum, moment of inertia, equilibrium and rolling motion.",
+      "facts": [
+        "The centre of mass is the mass-weighted average position of a system.",
+        "Internal forces cancel in pairs in the net momentum change of an isolated system.",
+        "Torque depends on force, lever arm and the angle between them.",
+        "Angular momentum about a fixed axis relates moment of inertia and angular velocity.",
+        "Moment of inertia depends on mass distribution relative to the axis.",
+        "For rolling without slipping, centre speed equals radius times angular speed."
+      ]
     }
   ]
 }

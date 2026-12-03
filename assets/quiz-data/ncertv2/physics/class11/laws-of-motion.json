@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Laws of Motion",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Laws of Motion",
+  "chapter": 4,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch04-laws-of-motion",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 4 (Laws of Motion; official PDF https://ncert.nic.in/textbook/pdf/keph104.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_edfe44eb9f67",
+      "question": "A puck glides at constant velocity on a level, frictionless surface. What is the net horizontal force on it?",
+      "options": [
+        "Equal to its weight",
+        "Equal to its momentum",
+        "Zero",
+        "Increasing with its speed"
+      ],
+      "answer_index": 2,
+      "explanation": "Constant velocity means zero acceleration, so the net force is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ab85207a34e7",
+      "question": "Which quantity measures an object's resistance to a change in its translational motion?",
+      "options": [
+        "Acceleration",
+        "Mass",
+        "Velocity",
+        "Impulse"
+      ],
+      "answer_index": 1,
+      "explanation": "Inertial mass quantifies resistance to acceleration.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6662917353b5",
+      "question": "A book rests on a table. Which pair is a Newton's third-law pair?",
+      "options": [
+        "The book's weight and Earth's pull on the book",
+        "The book's weight and the table's normal force",
+        "The table's normal force and the book's acceleration",
+        "The book pushes down on the table; the table pushes up on the book"
+      ],
+      "answer_index": 3,
+      "explanation": "The interaction forces act on different bodies: one on the table and one on the book.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_985d1d783ae4",
+      "question": "A 2 kg body has acceleration 3 m/s^2. What is its net force?",
+      "options": [
+        "6 N",
+        "9 N",
+        "1.5 N",
+        "5 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Newton second law: F = m times a = 2 times 3 = 6 N.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_941a7e91e35a",
+      "question": "A 4 kg trolley is pulled with 20 N on a frictionless track. Its acceleration is:",
+      "options": [
+        "80 m/s^2",
+        "0.2 m/s^2",
+        "16 m/s^2",
+        "5 m/s^2"
+      ],
+      "answer_index": 3,
+      "explanation": "a = F/m = 20/4 = 5 m/s^2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6efa605a483c",
+      "question": "A 0.20 kg ball changes velocity from 10 m/s east to 5 m/s west. The magnitude of its momentum change is:",
+      "options": [
+        "2 kg m/s",
+        "3 kg m/s",
+        "15 kg m/s",
+        "1 kg m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Take east as positive. Change in momentum = 0.20 times (-5-10) = -3 kg m/s; its magnitude is 3 kg m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_89f558a31140",
+      "question": "A constant 12 N force acts for 0.5 s. What impulse does it deliver?",
+      "options": [
+        "12.5 N s",
+        "6 N s",
+        "0.24 N s",
+        "24 N s"
+      ],
+      "answer_index": 1,
+      "explanation": "Impulse J = F times dt = 12 times 0.5 = 6 N s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_199fe75b6a23",
+      "question": "Why does a passenger tend to move forward when a bus stops suddenly?",
+      "options": [
+        "The passenger's mass decreases",
+        "The body tends to retain its state of motion",
+        "The seat exerts a forward force",
+        "Gravity briefly reverses"
+      ],
+      "answer_index": 1,
+      "explanation": "Inertia tends to preserve the passenger's forward velocity until an external force changes it.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ff809e5681ce",
+      "question": "A 5 kg object is in a lift accelerating upward at 2 m/s^2. Using g = 10 m/s^2, the normal force is:",
+      "options": [
+        "40 N",
+        "50 N",
+        "10 N",
+        "60 N"
+      ],
+      "answer_index": 3,
+      "explanation": "For upward acceleration, N - mg = ma. Thus N = m(g+a) = 5 times (10+2) = 60 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_457fe429723c",
+      "question": "A 3 kg object is in free fall with air resistance neglected. Its apparent weight is:",
+      "options": [
+        "Zero",
+        "30 N",
+        "3 N",
+        "30 kg"
+      ],
+      "answer_index": 0,
+      "explanation": "In free fall, the support force is zero; an apparent-weight scale reads zero.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7682b31bdb7d",
+      "question": "A 10 kg block is pulled horizontally by 30 N on a smooth floor. Its acceleration is:",
+      "options": [
+        "300 m/s^2",
+        "20 m/s^2",
+        "0.3 m/s^2",
+        "3 m/s^2"
+      ],
+      "answer_index": 3,
+      "explanation": "a = 30/10 = 3 m/s^2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9c930ce9d60",
+      "question": "Two blocks of 2 kg and 3 kg move together on a frictionless floor under a 10 N force. Their common acceleration is:",
+      "options": [
+        "5 m/s^2",
+        "3.33 m/s^2",
+        "2 m/s^2",
+        "10 m/s^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Treat the blocks as one 5 kg system: a = 10/5 = 2 m/s^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2618c48e2f6f",
+      "question": "For the two blocks in the previous setup, if the 10 N force pulls the 2 kg block and the 3 kg block follows, the contact force on the 3 kg block is:",
+      "options": [
+        "10 N",
+        "6 N",
+        "15 N",
+        "4 N"
+      ],
+      "answer_index": 1,
+      "explanation": "The following 3 kg block has acceleration 2 m/s^2, so its contact force is m times a = 3 times 2 = 6 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_109e7e7c67c8",
+      "question": "A 5 kg block is pulled by 20 N while kinetic friction is 5 N. The acceleration is:",
+      "options": [
+        "5 m/s^2",
+        "3 m/s^2",
+        "4 m/s^2",
+        "1 m/s^2"
+      ],
+      "answer_index": 1,
+      "explanation": "Net force is 20-5 = 15 N. Therefore a = 15/5 = 3 m/s^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1e33e51506fc",
+      "question": "A block remains at rest on a rough incline. The static friction force is best described as:",
+      "options": [
+        "It is always equal to mu times N",
+        "It is always zero at rest",
+        "It always points down the plane",
+        "It adjusts to balance the downslope tendency, up to a maximum"
+      ],
+      "answer_index": 3,
+      "explanation": "Static friction is self-adjusting and opposes impending relative motion, within its limiting value.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ea3c5220aec",
+      "question": "A 2 kg stone moves in a circle of radius 4 m at 6 m/s. Its centripetal force is:",
+      "options": [
+        "18 N",
+        "3 N",
+        "12 N",
+        "72 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Centripetal force magnitude is m times v^2/r = 2 times 6^2/4 = 18 N, toward the centre.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_958b1be940e5",
+      "question": "A car moves around a level circular track at steady speed. Which statement is correct?",
+      "options": [
+        "Its velocity changes direction, so it accelerates",
+        "Its acceleration is zero because speed is constant",
+        "Its net force points outward",
+        "Its momentum is constant as a vector"
+      ],
+      "answer_index": 0,
+      "explanation": "Changing direction changes velocity even when speed is constant, requiring centripetal acceleration.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1227880a73cf",
+      "question": "A 0.5 kg ball moving at 8 m/s is brought to rest. The magnitude of its momentum change is:",
+      "options": [
+        "0.5 kg m/s",
+        "4 kg m/s",
+        "8 kg m/s",
+        "16 kg m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Initial momentum is 0.5 times 8 = 4 kg m/s and final momentum is zero, so the magnitude of the change is 4 kg m/s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_53a0049533ac",
+      "question": "A 2 kg body initially at rest experiences a 4 N net force for 3 s. Its final speed is:",
+      "options": [
+        "1.5 m/s",
+        "2 m/s",
+        "6 m/s",
+        "12 m/s"
+      ],
+      "answer_index": 2,
+      "explanation": "Acceleration is F/m = 4/2 = 2 m/s^2. From rest, v = a times t = 2 times 3 = 6 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e28ab52214af",
+      "question": "A 1000 kg car has centripetal acceleration 4 m/s^2 on a bend. Required inward net force is:",
+      "options": [
+        "1004 N",
+        "400 N",
+        "4000 N",
+        "250 N"
+      ],
+      "answer_index": 2,
+      "explanation": "The required inward net force is m times a = 1000 times 4 = 4000 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b376188b02c5",
+      "question": "A 1 kg object is acted on by equal and opposite forces of 8 N and 8 N. Its acceleration is:",
+      "options": [
+        "1 m/s^2",
+        "Zero",
+        "8 m/s^2",
+        "16 m/s^2"
+      ],
+      "answer_index": 1,
+      "explanation": "The vector sum of the forces is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_31bbd62558b4",
+      "question": "A 0.1 kg ball's momentum changes by 2 kg m/s in 0.05 s. Average force magnitude is:",
+      "options": [
+        "4 N",
+        "100 N",
+        "0.1 N",
+        "40 N"
+      ],
+      "answer_index": 3,
+      "explanation": "Favg = change in momentum/time interval = 2/0.05 = 40 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ddd3def75b4",
+      "question": "A person pushes a wall with 50 N. The force exerted by the wall on the person is:",
+      "options": [
+        "Depends on the person's mass",
+        "50 N in the opposite direction",
+        "Zero because the wall does not move",
+        "50 N in the same direction"
+      ],
+      "answer_index": 1,
+      "explanation": "Newton's third law gives an equal and opposite interaction force.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9e50616181ea",
+      "question": "For a body of constant mass, the direction of acceleration is the direction of:",
+      "options": [
+        "The momentum change's opposite",
+        "The largest individual force regardless of others",
+        "The net force",
+        "The velocity in every case"
+      ],
+      "answer_index": 2,
+      "explanation": "Newton's second law makes acceleration parallel to net force.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bee87f1eb3ce",
+      "question": "A 4 kg block is pulled by 18 N; friction is 2 N. The block starts from rest. Its speed after 4 s is:",
+      "options": [
+        "18 m/s",
+        "16 m/s",
+        "20 m/s",
+        "4 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Net force is 18-2 = 16 N, giving acceleration 16/4 = 4 m/s^2. From rest after 4 s, speed is 16 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_95ac9fa51182",
+      "question": "A 0.02 kg bullet moving at 200 m/s embeds in a stationary 1.98 kg block. Their common speed immediately after impact is:",
+      "options": [
+        "20 m/s",
+        "200 m/s",
+        "100 m/s",
+        "2 m/s"
+      ],
+      "answer_index": 3,
+      "explanation": "Conservation of momentum gives 0.02 times 200 = (0.02+1.98) times v; hence v = 2 m/s.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a4802b457b2a",
+      "question": "A force-time graph is a rectangle of height 5 N and width 2 s. Its impulse is:",
+      "options": [
+        "0 N s",
+        "10 N s",
+        "7 N s",
+        "2.5 N s"
+      ],
+      "answer_index": 1,
+      "explanation": "Impulse is the area under the force-time graph: 5 times 2 = 10 N s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6f7f477d5b74",
+      "question": "A 0.5 kg ball moving east at 4 m/s rebounds west at 4 m/s. The magnitude of its momentum change is:",
+      "options": [
+        "8 kg m/s",
+        "2 kg m/s",
+        "0 kg m/s",
+        "4 kg m/s"
+      ],
+      "answer_index": 3,
+      "explanation": "Take east positive. Change in momentum = 0.5 times (-4-4) = -4 kg m/s, so its magnitude is 4 kg m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d3d14cd0ef17",
+      "question": "A 10 kg load hangs at rest from a light vertical rope. With g = 9.8 m/s^2, the rope tension is:",
+      "options": [
+        "9.8 N",
+        "108 N",
+        "10 N",
+        "98 N"
+      ],
+      "answer_index": 3,
+      "explanation": "At rest, tension balances weight: T = mg = 10 times 9.8 = 98 N.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ecfa1787e045",
+      "question": "A 2 kg block on a smooth 30 degree incline has g = 10 m/s^2. Its acceleration down the incline is:",
+      "options": [
+        "10 m/s^2",
+        "5 m/s^2",
+        "8.66 m/s^2",
+        "2.5 m/s^2"
+      ],
+      "answer_index": 1,
+      "explanation": "The component of gravity along the plane gives a = g sin 30 degrees = 5 m/s^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

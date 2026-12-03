@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Systems of Particles and Rotational Motion",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Systems of Particles and Rotational Motion",
+  "chapter": 6,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch06-systems-of-particles-and-rotational-motion",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 6 (Systems of Particles and Rotational Motion; official PDF https://ncert.nic.in/textbook/pdf/keph106.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_836de3bdee18",
+      "question": "Two equal masses are at x=0 m and x=4 m. Where is their centre of mass?",
+      "options": [
+        "4 m",
+        "1 m",
+        "2 m",
+        "3 m"
+      ],
+      "answer_index": 2,
+      "explanation": "For equal masses, the centre of mass is the midpoint: (0+4)/2 = 2 m.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_986748f9c811",
+      "question": "A 1 kg mass is at x=0 and a 3 kg mass at x=4 m. Find the centre of mass coordinate.",
+      "options": [
+        "4 m",
+        "2 m",
+        "3 m",
+        "1 m"
+      ],
+      "answer_index": 2,
+      "explanation": "xCM=(1 times 0+3 times 4)/(1+3)=3 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c24a125f62d1",
+      "question": "The centre of mass of a system has constant velocity when its net external force is:",
+      "options": [
+        "Always perpendicular to velocity",
+        "An internal force",
+        "Equal to its total mass",
+        "Zero"
+      ],
+      "answer_index": 3,
+      "explanation": "For a system, M times aCM equals the net external force.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b0aaef0441b",
+      "question": "Why is total linear momentum conserved for an isolated system?",
+      "options": [
+        "The centre of mass is at the origin",
+        "All internal forces are absent",
+        "The net external force is zero",
+        "Every particle has constant velocity"
+      ],
+      "answer_index": 2,
+      "explanation": "Internal forces cancel pairwise in the system balance; with no external resultant, momentum is constant.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b4bc98cdde39",
+      "question": "A 10 N force acts perpendicular to a lever arm of 0.5 m. Find the torque magnitude.",
+      "options": [
+        "5 N m",
+        "0 N m",
+        "20 N m",
+        "10.5 N m"
+      ],
+      "answer_index": 0,
+      "explanation": "Torque magnitude is r times F times sin(90 degrees)=0.5 times 10=5 N m.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d32b53bbc442",
+      "question": "A force acts along the line from a pivot to its application point. Its torque about the pivot is:",
+      "options": [
+        "Equal to the object weight",
+        "Zero",
+        "Always maximum",
+        "10 N m"
+      ],
+      "answer_index": 1,
+      "explanation": "The perpendicular lever arm is zero, so torque is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b7436d42d22b",
+      "question": "A 2 kg point mass is 3 m from a rotation axis. Its moment of inertia is:",
+      "options": [
+        "9 kg m^2",
+        "6 kg m^2",
+        "18 kg m^2",
+        "12 kg m^2"
+      ],
+      "answer_index": 2,
+      "explanation": "For a point mass, I=m times r^2=2 times 9=18 kg m^2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_765c2e14d949",
+      "question": "A body has moment of inertia 4 kg m^2 and angular acceleration 3 rad/s^2. Net torque is:",
+      "options": [
+        "12 N m",
+        "7 N m",
+        "1.33 N m",
+        "24 N m"
+      ],
+      "answer_index": 0,
+      "explanation": "For fixed-axis rotation, torque equals I times alpha=4 times 3=12 N m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e732b59db5d4",
+      "question": "Angular speed changes uniformly from 2 to 10 rad/s in 4 s. Find angular acceleration.",
+      "options": [
+        "8 rad/s^2",
+        "2 rad/s^2",
+        "3 rad/s^2",
+        "0.5 rad/s^2"
+      ],
+      "answer_index": 1,
+      "explanation": "alpha=(10-2)/4=2 rad/s^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7223181f6c8a",
+      "question": "A point on a wheel of radius 0.5 m rotates at 4 rad/s. Its tangential speed is:",
+      "options": [
+        "8 m/s",
+        "2 m/s",
+        "0.125 m/s",
+        "4.5 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "v=r times omega=0.5 times 4=2 m/s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ffc111fa4d15",
+      "question": "A wheel rolls without slipping with radius 0.4 m and centre speed 3 m/s. Find its angular speed.",
+      "options": [
+        "1.2 rad/s",
+        "7.5 rad/s",
+        "12 rad/s",
+        "3.4 rad/s"
+      ],
+      "answer_index": 1,
+      "explanation": "For rolling without slipping, v=R times omega, so omega=3/0.4=7.5 rad/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d4dcba4cf869",
+      "question": "For a rigid body rotating about a fixed axis, angular momentum along the axis is:",
+      "options": [
+        "torque/omega",
+        "I times alpha",
+        "mass times omega",
+        "I times omega"
+      ],
+      "answer_index": 3,
+      "explanation": "The fixed-axis relation is L=I times omega.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1f758448db5c",
+      "question": "A constant torque of 6 N m acts for 2 s. Find the angular momentum change.",
+      "options": [
+        "0 kg m^2/s",
+        "12 kg m^2/s",
+        "3 kg m^2/s",
+        "8 kg m^2/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Angular impulse gives change in L = torque times time = 6 times 2 = 12 kg m^2/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cb4973aa91a5",
+      "question": "A rigid body is in static equilibrium only if:",
+      "options": [
+        "Net force is zero only",
+        "Its centre of mass is at the origin",
+        "Net torque is zero only",
+        "Net force and net torque are both zero"
+      ],
+      "answer_index": 3,
+      "explanation": "Both translational and rotational equilibrium conditions must hold.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_57b257f5eda3",
+      "question": "A uniform metre rule is supported at its centre. Its weight creates what torque about the support?",
+      "options": [
+        "Zero",
+        "Torque equal to its mass",
+        "Maximum clockwise torque",
+        "Maximum anticlockwise torque"
+      ],
+      "answer_index": 0,
+      "explanation": "The weight line passes through the support, so the lever arm is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_385d26db9d89",
+      "question": "Where should you push a door to produce the greatest torque for a given force?",
+      "options": [
+        "Perpendicular but close to the hinge",
+        "At the hinge",
+        "Perpendicular to the door, far from the hinge",
+        "Along the door toward the hinge"
+      ],
+      "answer_index": 2,
+      "explanation": "A perpendicular force at the largest radius maximises torque.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2cfaa7160ca1",
+      "question": "A uniform disc has mass M and radius R. Its central-axis moment of inertia is:",
+      "options": [
+        "(1/2) times M times R^2",
+        "(2/5) times M times R^2",
+        "(2/3) times M times R^2",
+        "M times R^2"
+      ],
+      "answer_index": 0,
+      "explanation": "The standard result for a uniform disc about its symmetry axis is I=(1/2)MR^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5200857d48db",
+      "question": "A thin ring has mass M and radius R. Its moment of inertia about the central perpendicular axis is:",
+      "options": [
+        "(2/5) times M times R^2",
+        "(1/2) times M times R^2",
+        "M times R^2",
+        "(1/4) times M times R^2"
+      ],
+      "answer_index": 2,
+      "explanation": "Every ring element lies at radius R, so the sum m_i times R^2 equals M times R^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_132a36f3fc42",
+      "question": "A solid sphere and a thin spherical shell have the same mass and radius. Which has smaller moment of inertia about a diameter?",
+      "options": [
+        "The solid sphere",
+        "They are equal",
+        "The thin shell",
+        "It depends only on angular speed"
+      ],
+      "answer_index": 0,
+      "explanation": "The solid sphere has 2/5 MR^2; the thin shell has 2/3 MR^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_289a3afa83c0",
+      "question": "A 2 kg particle moves at 3 m/s perpendicular to a position vector of length 4 m. Find angular momentum magnitude.",
+      "options": [
+        "6 kg m^2/s",
+        "9 kg m^2/s",
+        "12 kg m^2/s",
+        "24 kg m^2/s"
+      ],
+      "answer_index": 3,
+      "explanation": "L=r times p=4 times (2 times 3)=24 kg m^2/s because the angle is 90 degrees.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_797c8ef87abd",
+      "question": "A 5 N force acts 2 m from a pivot at 30 degrees to the radius. Torque magnitude is:",
+      "options": [
+        "0 N m",
+        "10 N m",
+        "5 N m",
+        "2.5 N m"
+      ],
+      "answer_index": 2,
+      "explanation": "Torque=2 times 5 times sin(30 degrees)=5 N m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_148c4e197e71",
+      "question": "A wheel starts from rest with angular acceleration 2 rad/s^2 for 3 s. Angular displacement is:",
+      "options": [
+        "6 rad",
+        "9 rad",
+        "3 rad",
+        "18 rad"
+      ],
+      "answer_index": 1,
+      "explanation": "theta=(1/2) times alpha times t^2=0.5 times 2 times 9=9 rad.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f07781073fe",
+      "question": "A rotating body has I=2 kg m^2 and omega=5 rad/s. Its rotational kinetic energy is:",
+      "options": [
+        "10 J",
+        "5 J",
+        "25 J",
+        "50 J"
+      ],
+      "answer_index": 2,
+      "explanation": "K=(1/2) times I times omega^2=0.5 times 2 times 25=25 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d9eaea842be1",
+      "question": "A wheel at 10 rad/s slows uniformly to rest in 5 s. Its angular acceleration is:",
+      "options": [
+        "2 rad/s^2",
+        "-5 rad/s^2",
+        "-0.5 rad/s^2",
+        "-2 rad/s^2"
+      ],
+      "answer_index": 3,
+      "explanation": "alpha=(0-10)/5=-2 rad/s^2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b509f0f5fcf9",
+      "question": "For rolling without slipping, the point instantaneously touching the ground has ground-frame velocity:",
+      "options": [
+        "Twice the centre speed",
+        "Zero",
+        "The centre speed backward",
+        "The centre speed forward"
+      ],
+      "answer_index": 1,
+      "explanation": "At contact, rotational and translational velocities cancel instantaneously.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_309450aed406",
+      "question": "Two equal opposite parallel forces separated by distance d form a couple. Its torque magnitude is:",
+      "options": [
+        "2 times F/d",
+        "F/d",
+        "F times d",
+        "Zero"
+      ],
+      "answer_index": 2,
+      "explanation": "The net force is zero, while their moments combine to give torque F times d.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cfd50aa3dec8",
+      "question": "A 4 kg system has centre-of-mass acceleration 2 m/s^2. Net external force is:",
+      "options": [
+        "6 N",
+        "8 N",
+        "2 N",
+        "16 N"
+      ],
+      "answer_index": 1,
+      "explanation": "Fexternal=M times aCM=4 times 2=8 N.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f3f89c2891c1",
+      "question": "A 3 kg mass is at x=0 and a 1 kg mass is at x=6 m. Find their centre of mass.",
+      "options": [
+        "4.5 m",
+        "6 m",
+        "1.5 m",
+        "3 m"
+      ],
+      "answer_index": 2,
+      "explanation": "xCM=(3 times 0+1 times 6)/(3+1)=1.5 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4aa6b03198f8",
+      "question": "If net external torque about an axis is zero, total angular momentum about that axis:",
+      "options": [
+        "Changes at a constant rate",
+        "Must increase",
+        "Remains constant",
+        "Must be zero"
+      ],
+      "answer_index": 2,
+      "explanation": "The angular momentum principle is dL/dt=external torque.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ccea51959df5",
+      "question": "A rigid body turns through 2 times pi radians. This is:",
+      "options": [
+        "A quarter revolution",
+        "Two revolutions",
+        "One complete revolution",
+        "Half a revolution"
+      ],
+      "answer_index": 2,
+      "explanation": "One full turn is 360 degrees, equal to 2 times pi radians.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

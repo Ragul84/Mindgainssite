@@ -62,9 +62,9 @@ const cases = [
   ['units and measurements class 11 physics', { top: ['/ncert/physics/class11/units-and-measurements/'] }],
   ['motion in a straight line class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-straight-line/'] }],
   ['motion in a plane class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-plane/'] }],
-  ['units and measurements class 11 physics', { top: ['/ncert/physics/class11/units-and-measurements/'] }],
-  ['motion in a straight line class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-straight-line/'] }],
-  ['motion in a plane class 11 physics', { top: ['/ncert/physics/class11/motion-in-a-plane/'] }],
+  ['laws of motion class 11 physics', { top: ['/ncert/physics/class11/laws-of-motion/'] }],
+  ['work energy and power class 11 physics', { top: ['/ncert/physics/class11/work-energy-and-power/'] }],
+  ['rotational motion class 11 physics', { top: ['/ncert/physics/class11/systems-of-particles-and-rotational-motion/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

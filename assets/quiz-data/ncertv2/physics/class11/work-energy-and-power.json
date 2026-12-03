@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Work, Energy and Power",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Work, Energy and Power",
+  "chapter": 5,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch05-work-energy-and-power",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 5 (Work, Energy and Power; official PDF https://ncert.nic.in/textbook/pdf/keph105.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_2c86451148c0",
+      "question": "A 10 N force acts along a displacement of 3 m in the same direction. Work done is:",
+      "options": [
+        "30 J",
+        "7 J",
+        "13 J",
+        "0 J"
+      ],
+      "answer_index": 0,
+      "explanation": "Work is F times s times cos(theta). Here theta is 0 degrees, so W = 10 times 3 = 30 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e5d0cc448153",
+      "question": "A 10 N force is perpendicular to a 4 m displacement. Its work is:",
+      "options": [
+        "-40 J",
+        "14 J",
+        "40 J",
+        "0 J"
+      ],
+      "answer_index": 3,
+      "explanation": "W = Fs cos 90 degrees = 0.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3553ca8b8ad8",
+      "question": "A 20 N force acts opposite to a 2 m displacement. Work done by that force is:",
+      "options": [
+        "40 J",
+        "-22 J",
+        "-40 J",
+        "10 J"
+      ],
+      "answer_index": 2,
+      "explanation": "The force is opposite displacement: W = 20 times 2 times cos(180 degrees) = -40 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8100bf4d39c3",
+      "question": "A 2 kg object speeds up from 3 m/s to 5 m/s. Net work done is:",
+      "options": [
+        "8 J",
+        "34 J",
+        "25 J",
+        "16 J"
+      ],
+      "answer_index": 3,
+      "explanation": "Net work equals change in kinetic energy: 0.5 times 2 times (5^2-3^2) = 16 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_945f47728298",
+      "question": "A 4 kg object moves at 3 m/s. Its kinetic energy is:",
+      "options": [
+        "12 J",
+        "18 J",
+        "6 J",
+        "36 J"
+      ],
+      "answer_index": 1,
+      "explanation": "Kinetic energy is 0.5 times m times v^2 = 0.5 times 4 times 3^2 = 18 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8f6323bc2506",
+      "question": "A 2 kg object is raised by 5 m near Earth, with g = 10 m/s^2. Its gain in gravitational potential energy is:",
+      "options": [
+        "50 J",
+        "20 J",
+        "250 J",
+        "100 J"
+      ],
+      "answer_index": 3,
+      "explanation": "The potential-energy gain is m times g times h = 2 times 10 times 5 = 100 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d17ae4b99e7",
+      "question": "A 100 N force moves an object 2 m at 60 degrees to the displacement. Work is:",
+      "options": [
+        "50 J",
+        "0 J",
+        "100 J",
+        "200 J"
+      ],
+      "answer_index": 2,
+      "explanation": "W = F times s times cos(60 degrees) = 100 times 2 times 0.5 = 100 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_74e875414a89",
+      "question": "A spring of constant 200 N/m is stretched 0.10 m. Stored elastic energy is:",
+      "options": [
+        "2 J",
+        "0.1 J",
+        "1 J",
+        "10 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Spring energy is 0.5 times k times x^2 = 0.5 times 200 times 0.10^2 = 1 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_33c0c742e238",
+      "question": "A 2 kg object falls from rest through 5 m; ignore air resistance and use g = 10 m/s^2. Its speed just before impact is:",
+      "options": [
+        "sqrt(5) m/s",
+        "5 m/s",
+        "10 m/s",
+        "50 m/s"
+      ],
+      "answer_index": 2,
+      "explanation": "Energy conservation gives m times g times h = 0.5 times m times v^2; v = sqrt(2 times 10 times 5) = 10 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b49ffd651b8",
+      "question": "A machine does 600 J of work in 3 s. Its average power is:",
+      "options": [
+        "20 W",
+        "603 W",
+        "200 W",
+        "1800 W"
+      ],
+      "answer_index": 2,
+      "explanation": "P = W/t = 600/3 = 200 W.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9c6dfcfa8c24",
+      "question": "A 50 N force moves a body at 4 m/s in the force direction. Instantaneous power is:",
+      "options": [
+        "200 W",
+        "54 W",
+        "0 W",
+        "12.5 W"
+      ],
+      "answer_index": 0,
+      "explanation": "Power in the direction of motion is F times v = 50 times 4 = 200 W.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_610fc69e38fa",
+      "question": "A 1 kg body moving at 10 m/s is stopped by a constant opposing force over 5 m. The force magnitude is:",
+      "options": [
+        "10 N",
+        "50 N",
+        "2 N",
+        "20 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Initial kinetic energy is 0.5 times 1 times 10^2 = 50 J. The opposing work magnitude is F times 5, so F = 10 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4e243577ff4",
+      "question": "A 2 kg object has speed 4 m/s. Its kinetic energy is:",
+      "options": [
+        "16 J",
+        "32 J",
+        "4 J",
+        "8 J"
+      ],
+      "answer_index": 0,
+      "explanation": "Kinetic energy is 0.5 times 2 times 4^2 = 16 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8c806ae6f2b0",
+      "question": "A force varies with position as F = 3x N along x from 0 to 2 m. Work is:",
+      "options": [
+        "1.5 J",
+        "3 J",
+        "12 J",
+        "6 J"
+      ],
+      "answer_index": 3,
+      "explanation": "Work is the integral of 3x from 0 to 2: 1.5 times (2^2) = 6 J.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1ab3289ff052",
+      "question": "A 5 kg object is lifted vertically at constant speed through 2 m, with g = 10 m/s^2. Work done by the lifting force is:",
+      "options": [
+        "0 J",
+        "100 J",
+        "-100 J",
+        "50 J"
+      ],
+      "answer_index": 1,
+      "explanation": "At constant speed, the lifting force equals weight. Work = m times g times h = 5 times 10 times 2 = 100 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_03f140939171",
+      "question": "If friction is the only force doing nonzero work on a sliding object, its mechanical energy generally:",
+      "options": [
+        "Increases by the same amount",
+        "Remains constant",
+        "Becomes zero immediately",
+        "Decreases"
+      ],
+      "answer_index": 3,
+      "explanation": "Kinetic energy is transferred to thermal/internal energy by friction, so mechanical energy decreases.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_facc542c5485",
+      "question": "For a conservative force, work between two fixed points is:",
+      "options": [
+        "Always zero",
+        "Independent of the path",
+        "Proportional to path length",
+        "Different on every path"
+      ],
+      "answer_index": 1,
+      "explanation": "Path independence is the defining property of conservative work.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b4035dd0427e",
+      "question": "A 1 kg ball is thrown vertically upward at 20 m/s. With g = 10 m/s^2 and no air resistance, maximum height is:",
+      "options": [
+        "10 m",
+        "2 m",
+        "40 m",
+        "20 m"
+      ],
+      "answer_index": 3,
+      "explanation": "At the highest point, 0.5 times m times v^2 = m times g times h; h = 20^2/(2 times 10) = 20 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c1074534a0a9",
+      "question": "A 1000 kg car moving at 10 m/s is brought to rest. The braking work on it is:",
+      "options": [
+        "50,000 J",
+        "-50,000 J",
+        "-10,000 J",
+        "-100,000 J"
+      ],
+      "answer_index": 1,
+      "explanation": "Change in kinetic energy is 0 - 0.5 times 1000 times 10^2 = -50,000 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c2f09221337b",
+      "question": "A 2 kg body initially at rest receives 25 J net work. Its final speed is:",
+      "options": [
+        "2.5 m/s",
+        "5 m/s",
+        "sqrt(25) m/s",
+        "10 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "25 J = 0.5 times 2 times v^2, so v = 5 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_229beffd1dfb",
+      "question": "A 60 W lamp operates for 10 s. Energy transferred is:",
+      "options": [
+        "6000 J",
+        "6 J",
+        "60 J",
+        "600 J"
+      ],
+      "answer_index": 3,
+      "explanation": "Energy is power times time: 60 times 10 = 600 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_da288e3bbfb4",
+      "question": "A 2 kg body moves at 3 m/s. If its speed doubles, its kinetic energy becomes:",
+      "options": [
+        "Three times as large",
+        "Twice as large",
+        "Four times as large",
+        "Eight times as large"
+      ],
+      "answer_index": 2,
+      "explanation": "Kinetic energy is proportional to speed squared; doubling speed makes it four times larger.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d74ad183bf40",
+      "question": "A spring with k = 100 N/m is compressed 0.20 m. The restoring force magnitude at that instant is:",
+      "options": [
+        "100 N",
+        "20 N",
+        "0.2 N",
+        "5 N"
+      ],
+      "answer_index": 1,
+      "explanation": "Hooke law gives force magnitude k times x = 100 times 0.20 = 20 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3756457720bd",
+      "question": "A 2 kg body falls 3 m. Taking g = 10 m/s^2, the magnitude of work done by gravity is:",
+      "options": [
+        "6 J",
+        "-60 J",
+        "60 J",
+        "30 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Gravity and displacement have the same direction, so work = m times g times h = 2 times 10 times 3 = 60 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c90d04308b47",
+      "question": "A 0.5 kg ball moving at 6 m/s collides elastically head-on with an identical stationary ball. Their speeds after collision are:",
+      "options": [
+        "3 m/s and 3 m/s",
+        "0 m/s and 6 m/s",
+        "6 m/s and 0 m/s in the same order",
+        "-6 m/s and 0 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "For equal masses in a one-dimensional elastic collision, the velocities are exchanged.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d621d167f72c",
+      "question": "A 2 kg body moving at 4 m/s sticks to a 2 kg body at rest. Common speed after collision is:",
+      "options": [
+        "4 m/s",
+        "1 m/s",
+        "8 m/s",
+        "2 m/s"
+      ],
+      "answer_index": 3,
+      "explanation": "Momentum conservation gives 2 times 4 = (2+2) times v, hence v = 2 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_96acf925aec6",
+      "question": "A 10 kg bucket is raised 4 m in 2 s at steady speed, with g = 10 m/s^2. Average power is:",
+      "options": [
+        "400 W",
+        "20 W",
+        "200 W",
+        "50 W"
+      ],
+      "answer_index": 2,
+      "explanation": "Work = mgh = 400 J; power = 400/2 = 200 W.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b5aeb7b90174",
+      "question": "A force of 5 N acts through 3 m at 120 degrees to displacement. Work is:",
+      "options": [
+        "-15 J",
+        "15 J",
+        "-7.5 J",
+        "7.5 J"
+      ],
+      "answer_index": 2,
+      "explanation": "W = 5 times 3 times cos(120 degrees) = 15 times (-0.5) = -7.5 J.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9834644ece3d",
+      "question": "A 1 kg object moving at 8 m/s experiences 24 J of negative net work. Its final speed is:",
+      "options": [
+        "2 m/s",
+        "sqrt(40) m/s",
+        "4 m/s",
+        "8 m/s"
+      ],
+      "answer_index": 2,
+      "explanation": "Initial kinetic energy is 0.5 times 1 times 8^2 = 32 J. Final kinetic energy is 32-24 = 8 J, giving v = sqrt(2 times 8/1) = 4 m/s.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ae07e1894c64",
+      "question": "A 500 W motor runs for 2 minutes. Energy output at that power is:",
+      "options": [
+        "1000 J",
+        "60,000 J",
+        "120,000 J",
+        "15,000 J"
+      ],
+      "answer_index": 1,
+      "explanation": "Two minutes is 120 s. Energy = power times time = 500 times 120 = 60,000 J.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}
