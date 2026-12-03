@@ -112,11 +112,12 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 30 | Class 11 Physics (Chapters 7-9: Gravitation; Mechanical Properties of Solids; Mechanical Properties of Fluids; 30 original paraphrased MCQs each from official 2026-27 PDFs keph107, keph201-keph202; live 2026-12-04; commit a89e2fc9e; Worker e5f2e38c-ba5a-4ee3-ac0c-349bbd49841c; rollback 89395556-14b8-451f-94fb-fd9ed8184dba) | 3 | 90 |
 | 31 | Class 11 Physics (Chapters 10-12: Thermal Properties of Matter; Thermodynamics; Kinetic Theory; 30 original paraphrased questions each from official 2026-27 PDFs keph203-keph205; live 2026-12-04; commit cca48563d8c446a0c1cc781a66bdd54b1be9d3e7; Worker 3b39fa47-ede3-4051-b51c-b447349e5d7c; rollback 0a2b0e37-3d74-43bd-82f3-ad9a88416212) | 3 | 90 |
 | 32 | Class 11 Physics (Chapters 13-14: Oscillations; Waves; 30 original paraphrased questions each from official 2026-27 PDFs keph206-keph207; live 2026-12-04; commit 13bcd36979f40b0544c2ff1391a6bf380f74ae2f; Worker 8c0e2777-b96f-49bb-8e10-37f653ddaba4; rollback e01c4cb0-482f-46f2-9517-119609d4d955) | 2 | 60 |
+| 33 | Class 11 Chemistry (Units 1-3: Some Basic Concepts of Chemistry; Structure of Atom; Classification of Elements and Periodicity in Properties; 30 original paraphrased questions each from official 2026-27 PDFs kech101-kech103; live 2026-12-04; commit 6650c8d75c06895958db3c4a405d3055ef3c3318; Worker 0c822c7d-7885-4aba-a45f-a26be96da59b; rollback d9b8128f-a81e-4aea-b9cf-81ca719dce53) | 3 | 90 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 11 Biology Chapters 1-19 are complete (570 questions). Class 11 Physics Chapters 1-14 are live (420 questions). Reconcile other current Class 11-12 books next. See docs/ncert-chapter-rollout.md.
+1. Class 11 Biology Chapters 1-19 are complete (570 questions). Class 11 Physics Chapters 1-14 are live (420 questions). Class 11 Chemistry Units 1-3 are live (90 questions). Continue reconciling the remaining current Class 11-12 book chapters. See docs/ncert-chapter-rollout.md.
 2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
