@@ -132,6 +132,48 @@
         "Bernoulli equation relates pressure, speed and height for ideal steady flow along a streamline.",
         "Viscosity resists relative motion between fluid layers; surface tension arises from cohesive forces at a liquid surface."
       ]
-    }
+    },
+  {
+      "n": 10,
+      "slug": "thermal-properties-of-matter",
+      "title": "Thermal Properties of Matter",
+      "summary": "This chapter studies temperature and heat, thermal expansion, specific heat capacity and latent heat. It compares conduction, convection and radiation, then applies thermal properties to heat transfer, blackbody emission and cooling.",
+      "facts": [
+          "A temperature interval of one kelvin equals an interval of one degree Celsius.",
+          "For a small temperature change, linear expansion is delta L = alpha L delta T; volume expansion of an isotropic solid is approximately three times its linear coefficient.",
+          "Heat for a temperature change is Q = mc delta T; a phase change at fixed pressure uses latent heat without an ideal temperature change.",
+          "Steady one-dimensional conduction through a uniform slab follows H = kA delta T/L.",
+          "Thermal radiation can travel through a vacuum; blackbody power per unit area is proportional to the fourth power of absolute temperature.",
+          "Newton law of cooling is an approximation for relatively small temperature differences from the surroundings."
+      ]
+  },
+  {
+      "n": 11,
+      "slug": "thermodynamics",
+      "title": "Thermodynamics",
+      "summary": "This chapter applies energy conservation and the laws of thermodynamics to systems undergoing changes in pressure, volume and temperature. It examines thermodynamic processes, cyclic engines, refrigerators and the limits imposed by the second law.",
+      "facts": [
+          "The zeroth law makes temperature comparison possible through thermal equilibrium.",
+          "Using the convention that work done by the gas is positive, the first law is delta Q = delta U + delta W.",
+          "For an ideal gas, internal energy depends only on temperature; in an isochoric process boundary work is zero.",
+          "For a quasistatic process, gas work is the area under the path on a pressure-volume diagram.",
+          "A cyclic engine cannot convert all heat taken from one reservoir into work; some heat must be rejected.",
+          "For a refrigerator, coefficient of performance is heat removed from the cold space divided by work input."
+      ]
+  },
+  {
+      "n": 12,
+      "slug": "kinetic-theory",
+      "title": "Kinetic Theory",
+      "summary": "This chapter connects the microscopic motion of gas molecules with macroscopic pressure and temperature. It develops the ideal-gas model, mean square and rms speed, equipartition of energy, heat capacities, Brownian motion and mean free path.",
+      "facts": [
+          "The ideal-gas model treats molecules as moving randomly with negligible intermolecular forces except during brief collisions.",
+          "Kinetic theory gives PV = one third Nm times mean square speed, where N is molecule count and m is molecular mass.",
+          "The mean translational kinetic energy per molecule is three halves kT, so it depends on absolute temperature.",
+          "RMS speed varies as the square root of absolute temperature and inversely as the square root of molecular mass.",
+          "Equipartition assigns one half kT per independent quadratic degree of freedom in the classical model.",
+          "Brownian motion and mean free path help describe consequences of molecular motion and collisions."
+      ]
+  }
   ]
 }

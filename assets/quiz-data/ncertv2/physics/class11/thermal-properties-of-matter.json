@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Thermal Properties of Matter",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Thermal Properties of Matter",
+  "chapter": 10,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch10-thermal-properties-of-matter",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 10 (Thermal Properties of Matter; official PDF https://ncert.nic.in/textbook/pdf/keph203.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_d1e20821a32b",
+      "question": "For a body warmed without a phase change, heat depends on mass, specific heat and:",
+      "options": [
+        "Pressure only",
+        "Surface area only",
+        "Temperature change",
+        "Initial volume only"
+      ],
+      "answer_index": 2,
+      "explanation": "The relation is Q=m c deltaT.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1912495628de",
+      "question": "A 2 kg sample with specific heat 500 J kg^-1 K^-1 warms by 4 K. Heat absorbed is:",
+      "options": [
+        "1000 J",
+        "4000 J",
+        "250 J",
+        "8000 J"
+      ],
+      "answer_index": 1,
+      "explanation": "Q=2 times 500 times 4=4000 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2117efb66431",
+      "question": "A 0.5 kg metal piece receives 1000 J and warms by 10 K. Its specific heat is:",
+      "options": [
+        "500 J kg^-1 K^-1",
+        "20,000 J kg^-1 K^-1",
+        "20 J kg^-1 K^-1",
+        "200 J kg^-1 K^-1"
+      ],
+      "answer_index": 3,
+      "explanation": "c=Q/(m deltaT)=1000/(0.5 times 10)=200 J kg^-1 K^-1.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2cc9c02d307c",
+      "question": "A temperature rise of 1 degree Celsius equals a rise of:",
+      "options": [
+        "1/273 kelvin",
+        "273 kelvin",
+        "1 kelvin",
+        "32 kelvin"
+      ],
+      "answer_index": 2,
+      "explanation": "Celsius and kelvin intervals have the same size.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_96a391900b4a",
+      "question": "A 2 m rod has linear expansion coefficient 1 times 10^-5 K^-1. For a 50 K rise, its length increase is:",
+      "options": [
+        "0.001 m",
+        "0.1 m",
+        "0.0001 m",
+        "0.01 m"
+      ],
+      "answer_index": 0,
+      "explanation": "DeltaL=alpha L deltaT=10^-5 times 2 times 50=0.001 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4789664f9cf9",
+      "question": "For a small uniform expansion of an isotropic solid, volume expansion coefficient is approximately:",
+      "options": [
+        "Half its linear coefficient",
+        "Equal to its linear coefficient",
+        "Nine times its linear coefficient",
+        "Three times its linear coefficient"
+      ],
+      "answer_index": 3,
+      "explanation": "Three perpendicular dimensions each expand by alpha, so beta is approximately 3 alpha.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_acf8e18407c2",
+      "question": "A 1 m rod with alpha=2 times 10^-5 K^-1 is heated by 100 K. Extension is:",
+      "options": [
+        "0.0002 m",
+        "0.002 m",
+        "0.02 m",
+        "2 m"
+      ],
+      "answer_index": 1,
+      "explanation": "DeltaL=2 times 10^-5 times 1 times 100=0.002 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_39bfd0f5c2e4",
+      "question": "Small gaps between railway rails mainly allow for:",
+      "options": [
+        "Electrical resistance",
+        "Thermal expansion",
+        "Sound insulation",
+        "Magnetic attraction"
+      ],
+      "answer_index": 1,
+      "explanation": "The gaps reduce the risk of buckling as the rails expand in heat.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f2336fad236",
+      "question": "A 0.2 kg substance absorbs 6000 J and warms by 30 K. Specific heat is:",
+      "options": [
+        "100 J kg^-1 K^-1",
+        "600 J kg^-1 K^-1",
+        "900 J kg^-1 K^-1",
+        "1000 J kg^-1 K^-1"
+      ],
+      "answer_index": 3,
+      "explanation": "c=6000/(0.2 times 30)=1000 J kg^-1 K^-1.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4a8433c43724",
+      "question": "Latent heat of fusion is heat per unit mass needed to:",
+      "options": [
+        "Change solid to liquid at its melting point",
+        "Condense gas at any temperature",
+        "Expand a solid by one unit",
+        "Raise liquid temperature by one degree"
+      ],
+      "answer_index": 0,
+      "explanation": "Fusion is the solid-to-liquid phase change; temperature stays fixed during it.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9b4117ca292e",
+      "question": "A 0.1 kg ice sample melts with latent heat 3.3 times 10^5 J/kg. Heat required is:",
+      "options": [
+        "3300 J",
+        "3.3 times 10^6 J",
+        "33,000 J",
+        "330 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Q=mL=0.1 times 3.3 times 10^5=33,000 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_86a71250b607",
+      "question": "While pure ice melts at fixed pressure, its temperature ideally:",
+      "options": [
+        "Falls steadily",
+        "Rises steadily",
+        "Remains constant until melting is complete",
+        "Equals its mass"
+      ],
+      "answer_index": 2,
+      "explanation": "Energy goes into the phase change rather than a temperature rise.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_99019baa02b6",
+      "question": "Heat conduction through a slab increases when its:",
+      "options": [
+        "Temperature difference decreases",
+        "Area or temperature difference increases",
+        "Thickness increases",
+        "Thermal conductivity decreases"
+      ],
+      "answer_index": 1,
+      "explanation": "Conductive heat rate increases with area and temperature gradient.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e913e30dec1f",
+      "question": "For steady conduction through a slab, heat current equals:",
+      "options": [
+        "Temperature divided by conductivity",
+        "Thickness times area",
+        "Mass times specific heat only",
+        "k times area times temperature difference divided by thickness"
+      ],
+      "answer_index": 3,
+      "explanation": "Fourier law is H=k A deltaT/L.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_479bde4cc4a3",
+      "question": "A slab has k=2 W m^-1 K^-1, area 1 m^2, thickness 0.5 m and temperature difference 10 K. Heat current is:",
+      "options": [
+        "10 W",
+        "20 W",
+        "80 W",
+        "40 W"
+      ],
+      "answer_index": 3,
+      "explanation": "H=2 times 1 times 10/0.5=40 W.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f99e9bdb4563",
+      "question": "Convection transfers heat mainly through:",
+      "options": [
+        "Bulk motion of a fluid",
+        "Photon emission only",
+        "Electron flow in solids only",
+        "Molecular vibration without fluid motion"
+      ],
+      "answer_index": 0,
+      "explanation": "Moving fluid carries energy from one region to another.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_119fdd795872",
+      "question": "Thermal radiation can cross a vacuum because it is carried by:",
+      "options": [
+        "Sound waves",
+        "Electromagnetic waves",
+        "Fluid circulation",
+        "Molecular collisions"
+      ],
+      "answer_index": 1,
+      "explanation": "Electromagnetic waves need no material medium.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_dd8760376f23",
+      "question": "A good absorber of thermal radiation is generally also a good:",
+      "options": [
+        "Sound conductor",
+        "Emitter at the same temperature",
+        "Reflector only",
+        "Thermal insulator by definition"
+      ],
+      "answer_index": 1,
+      "explanation": "At thermal equilibrium, absorptivity and emissivity are related.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_de93f5a155f2",
+      "question": "For a blackbody, emitted power per unit area varies with absolute temperature as:",
+      "options": [
+        "Inverse temperature",
+        "Temperature",
+        "Temperature squared",
+        "Temperature to the fourth power"
+      ],
+      "answer_index": 3,
+      "explanation": "Stefan-Boltzmann law gives emission proportional to T^4.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a252840ab447",
+      "question": "If a blackbody absolute temperature doubles, emitted power per unit area changes by:",
+      "options": [
+        "8 times",
+        "2 times",
+        "4 times",
+        "16 times"
+      ],
+      "answer_index": 3,
+      "explanation": "Emission scales as T^4, so doubling gives a factor 16.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7ae9c8b8da04",
+      "question": "Newton law of cooling is most accurate when body-to-surroundings temperature difference is:",
+      "options": [
+        "Exactly zero only",
+        "Arbitrarily large",
+        "Greater than absolute temperature",
+        "Small compared with absolute temperatures"
+      ],
+      "answer_index": 3,
+      "explanation": "For modest excess temperature, cooling rate is approximately proportional to the excess.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_118c84606f91",
+      "question": "A hot object initially cools faster mainly because:",
+      "options": [
+        "Its mass increases",
+        "Its specific heat becomes zero",
+        "The surroundings instantly cool",
+        "Its temperature difference from surroundings is larger"
+      ],
+      "answer_index": 3,
+      "explanation": "Newton cooling approximation makes rate depend on temperature excess.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fd8b56a555ef",
+      "question": "A 1 kg liquid with specific heat 4000 J kg^-1 K^-1 cools by 2 K. Heat released is:",
+      "options": [
+        "8000 J",
+        "4000 J",
+        "2000 J",
+        "16,000 J"
+      ],
+      "answer_index": 0,
+      "explanation": "Magnitude of Q=m c deltaT=1 times 4000 times 2=8000 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ec7a5314919a",
+      "question": "For small temperature changes, fractional length change is:",
+      "options": [
+        "Expansion coefficient times temperature change",
+        "Independent of coefficient",
+        "Coefficient divided by length",
+        "Temperature change divided by expansion coefficient"
+      ],
+      "answer_index": 0,
+      "explanation": "DeltaL/L=alpha deltaT.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_526885fe2297",
+      "question": "A bimetallic strip bends on heating because its two metals have different:",
+      "options": [
+        "Masses only",
+        "Melting points only",
+        "Thermal expansion coefficients",
+        "Electrical charges"
+      ],
+      "answer_index": 2,
+      "explanation": "Different expansion strains in bonded layers make the strip curve.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e3e6c46e229b",
+      "question": "300 K is approximately what Celsius temperature?",
+      "options": [
+        "-27 degrees Celsius",
+        "573 degrees Celsius",
+        "300 degrees Celsius",
+        "27 degrees Celsius"
+      ],
+      "answer_index": 3,
+      "explanation": "Celsius temperature is kelvin minus 273, so 300 K is about 27 degrees Celsius.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_55190fe0eb06",
+      "question": "A 0.25 kg material with specific heat 800 J kg^-1 K^-1 warms by 20 K. Heat supplied is:",
+      "options": [
+        "8000 J",
+        "4000 J",
+        "1600 J",
+        "1000 J"
+      ],
+      "answer_index": 1,
+      "explanation": "Q=0.25 times 800 times 20=4000 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cd46e735aa11",
+      "question": "A 0.4 kg sample needs 20,000 J to melt. Its latent heat of fusion is:",
+      "options": [
+        "5000 J/kg",
+        "8000 J/kg",
+        "80,000 J/kg",
+        "50,000 J/kg"
+      ],
+      "answer_index": 3,
+      "explanation": "L=Q/m=20,000/0.4=50,000 J/kg.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc520c4d70a4",
+      "question": "A slab has area 0.5 m^2, thickness 0.2 m, k=4 W m^-1 K^-1 and face temperature difference 8 K. Heat current is:",
+      "options": [
+        "160 W",
+        "40 W",
+        "20 W",
+        "80 W"
+      ],
+      "answer_index": 3,
+      "explanation": "H=4 times 0.5 times 8/0.2=80 W.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4f14d8d41a59",
+      "question": "On a temperature-time graph during boiling of a pure substance, the phase-change segment is ideally:",
+      "options": [
+        "Vertical",
+        "Sloping upward",
+        "Horizontal",
+        "Curving downward"
+      ],
+      "answer_index": 2,
+      "explanation": "At fixed pressure, temperature stays at boiling point while latent heat is absorbed.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

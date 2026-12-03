@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Kinetic Theory",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Kinetic Theory",
+  "chapter": 12,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch12-kinetic-theory",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 12 (Kinetic Theory; official PDF https://ncert.nic.in/textbook/pdf/keph205.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_677b45bdfac6",
+      "question": "For an ideal gas, the kinetic theory relates pressure to the mean translational kinetic energy because pressure arises from:",
+      "options": [
+        "Molecular impacts on the container walls",
+        "Gravitational attraction between molecules",
+        "Chemical reactions at the walls",
+        "The colour of the gas"
+      ],
+      "answer_index": 0,
+      "explanation": "Molecules transfer momentum to the walls during collisions.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e0da0b95471d",
+      "question": "For N molecules of mass m in volume V, the kinetic-theory pressure relation is:",
+      "options": [
+        "P V = (1/3) N m times mean(v^2)",
+        "P V = N m times mean(v^2)",
+        "P V = (2/3) N m times mean(v^2)",
+        "P V = (1/2) N m times mean(v^2)"
+      ],
+      "answer_index": 0,
+      "explanation": "The pressure relation is P V=(1/3)Nm times mean square speed.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_68a6497c8fd2",
+      "question": "For a gas at absolute temperature T, the mean translational kinetic energy per molecule is:",
+      "options": [
+        "k times T",
+        "(3/2) times kT",
+        "(1/2) times kT",
+        "3 times kT"
+      ],
+      "answer_index": 1,
+      "explanation": "Equipartition gives one half kT for each of three translational degrees of freedom.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0ac52e0e0bb3",
+      "question": "If the absolute temperature of an ideal gas becomes four times as large, its rms speed becomes:",
+      "options": [
+        "Four times",
+        "Half",
+        "Twice",
+        "Unchanged"
+      ],
+      "answer_index": 2,
+      "explanation": "RMS speed is proportional to the square root of absolute temperature.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6576962ea32a",
+      "question": "At the same temperature, hydrogen molecules and oxygen molecules have rms speeds in ratio vH2/vO2. Using molar masses 2 and 32, the ratio is:",
+      "options": [
+        "4",
+        "16",
+        "1/4",
+        "2"
+      ],
+      "answer_index": 0,
+      "explanation": "At equal temperature rms speed varies as inverse square root of molar mass; sqrt(32/2)=4.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ba707c6dd51",
+      "question": "A gas has rms speed 300 m/s at 300 K. At 1200 K, its rms speed is:",
+      "options": [
+        "600 m/s",
+        "1200 m/s",
+        "150 m/s",
+        "300 m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "The temperature is four times greater, so rms speed doubles.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_882c58c30857",
+      "question": "For an ideal gas, the average translational kinetic energy depends directly on:",
+      "options": [
+        "Absolute temperature",
+        "Gas pressure alone",
+        "Container shape",
+        "Molecular diameter alone"
+      ],
+      "answer_index": 0,
+      "explanation": "The mean translational kinetic energy per molecule is (3/2)kT.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_54312289fc13",
+      "question": "The ideal-gas equation written for N molecules is:",
+      "options": [
+        "P V = N k T",
+        "P V = N T/k",
+        "P V = kT/N",
+        "P V = N k/T"
+      ],
+      "answer_index": 0,
+      "explanation": "Boltzmann constant k gives the molecular form of the ideal-gas equation.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1cff24e165c6",
+      "question": "A container holds 2 mol of ideal gas at 300 K. Taking R=8.3 J mol^-1 K^-1, nRT is approximately:",
+      "options": [
+        "4980 J",
+        "2490 J",
+        "830 J",
+        "16,600 J"
+      ],
+      "answer_index": 0,
+      "explanation": "nRT=2 times 8.3 times 300=4980 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ab6eb8f81528",
+      "question": "For a fixed amount of ideal gas at constant volume, doubling its absolute temperature makes its pressure:",
+      "options": [
+        "Double",
+        "Half",
+        "Four times",
+        "Unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "At fixed volume, P/T is constant for a fixed amount of ideal gas.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_eeda8288e781",
+      "question": "For an ideal gas, internal energy is determined by:",
+      "options": [
+        "Temperature and the amount of gas",
+        "Container colour only",
+        "Pressure independent of temperature",
+        "The gas container material"
+      ],
+      "answer_index": 0,
+      "explanation": "For a fixed amount of ideal gas, internal energy depends only on temperature.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9f366c4d3639",
+      "question": "The equipartition theorem assigns each independent quadratic degree of freedom an average energy of:",
+      "options": [
+        "(1/2) times kT",
+        "k times T",
+        "(3/2) times kT",
+        "2 times kT"
+      ],
+      "answer_index": 0,
+      "explanation": "Each independent quadratic degree of freedom contributes one half kT per molecule.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f6c4ae72b1e3",
+      "question": "A monatomic ideal gas has three translational degrees of freedom. Its molar internal energy is:",
+      "options": [
+        "(3/2) times RT",
+        "(5/2) times RT",
+        "3 times RT",
+        "R times T"
+      ],
+      "answer_index": 0,
+      "explanation": "Three translational degrees contribute 3/2 RT per mole.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fb13f01f681e",
+      "question": "For a classical diatomic ideal gas at ordinary temperatures, neglecting vibration, the active degrees of freedom are usually:",
+      "options": [
+        "Five: three translational and two rotational",
+        "Three, all translational",
+        "Six: three translational and three rotational",
+        "Seven including vibration"
+      ],
+      "answer_index": 0,
+      "explanation": "At ordinary temperatures, a diatomic molecule has three translational and two rotational active degrees of freedom.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a6896c90883d",
+      "question": "For one mole of a monatomic ideal gas, the heat capacity at constant volume is:",
+      "options": [
+        "(3/2) times R",
+        "(5/2) times R",
+        "R times 1",
+        "3 times R"
+      ],
+      "answer_index": 0,
+      "explanation": "U=(3/2)nRT, so molar Cv=(1/n)(dU/dT)V=3R/2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bdf46ba1e24f",
+      "question": "For an ideal gas, Mayer relation between molar heat capacities is:",
+      "options": [
+        "Cp - Cv = R",
+        "Cp + Cv = R",
+        "Cv - Cp = R",
+        "Cp/Cv = R"
+      ],
+      "answer_index": 0,
+      "explanation": "For one mole of an ideal gas, Cp-Cv=R.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6f8384f1316c",
+      "question": "A monatomic ideal gas has gamma=Cp/Cv equal to:",
+      "options": [
+        "5/3",
+        "7/5",
+        "4/3",
+        "3/2"
+      ],
+      "answer_index": 0,
+      "explanation": "With Cv=3R/2 and Cp=5R/2, gamma=(5R/2)/(3R/2)=5/3.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d68deb32592c",
+      "question": "The random zigzag motion of tiny particles suspended in a fluid is called:",
+      "options": [
+        "Brownian motion",
+        "Diffraction",
+        "Convection",
+        "Polarisation"
+      ],
+      "answer_index": 0,
+      "explanation": "Irregular impacts from rapidly moving fluid molecules cause Brownian motion.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cff67f1e3367",
+      "question": "Brownian motion provides evidence for:",
+      "options": [
+        "Molecular motion in fluids",
+        "A perfectly still fluid at all scales",
+        "The absence of intermolecular collisions",
+        "Only gravitational motion"
+      ],
+      "answer_index": 0,
+      "explanation": "The observed irregular motion is explained by molecular impacts that are not balanced at each instant.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_59364f90b471",
+      "question": "For an ideal gas, the mean free path is the:",
+      "options": [
+        "Average distance travelled between successive molecular collisions",
+        "Distance travelled in one second",
+        "Diameter of the container",
+        "Distance from a molecule to the nearest wall"
+      ],
+      "answer_index": 0,
+      "explanation": "Mean free path is the average distance between consecutive collisions.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a8de6fb1bf8b",
+      "question": "At fixed temperature, increasing gas pressure generally makes the mean free path:",
+      "options": [
+        "Shorter",
+        "Longer",
+        "Exactly unchanged under all conditions",
+        "Equal to the molecular diameter"
+      ],
+      "answer_index": 0,
+      "explanation": "Higher pressure at the same temperature means greater number density and more frequent collisions.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b67346505ef3",
+      "question": "In the kinetic model of an ideal gas, the molecules are assumed to occupy:",
+      "options": [
+        "Negligible volume compared with the container",
+        "Most of the container volume",
+        "A fixed lattice of sites",
+        "Only the container walls"
+      ],
+      "answer_index": 0,
+      "explanation": "The ideal model treats molecular size as negligible relative to macroscopic volume.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9c952b0320c7",
+      "question": "In the ideal-gas model, intermolecular forces are assumed negligible except during:",
+      "options": [
+        "Collisions",
+        "Uniform motion between collisions",
+        "Thermal expansion",
+        "Measurement"
+      ],
+      "answer_index": 0,
+      "explanation": "The ideal model assumes no force between molecules except for brief collision intervals.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8213f826d233",
+      "question": "Between collisions in the ideal kinetic model, a gas molecule moves:",
+      "options": [
+        "In a straight line at constant velocity",
+        "In a circle at constant speed",
+        "With constant acceleration",
+        "At rest"
+      ],
+      "answer_index": 0,
+      "explanation": "With negligible intermolecular forces between collisions, motion is uniform and rectilinear.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_550dbd990e7a",
+      "question": "A gas contains N molecules, each of mass m, with rms speed vrms. Its total translational kinetic energy is:",
+      "options": [
+        "(1/2)N m vrms^2",
+        "N m vrms",
+        "(3/2)N m vrms",
+        "N m vrms^2"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum is N times the mean kinetic energy; mean(v^2)=vrms squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1b5576662e25",
+      "question": "For a fixed ideal gas sample at fixed temperature, pressure increases when volume:",
+      "options": [
+        "Decreases",
+        "Increases",
+        "Doubles",
+        "Is replaced by a wider container at same volume"
+      ],
+      "answer_index": 0,
+      "explanation": "Boyle law gives P proportional to inverse volume at fixed temperature and amount.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_258f616766a7",
+      "question": "Two ideal gases at the same temperature have equal:",
+      "options": [
+        "Mean translational kinetic energy per molecule",
+        "RMS speed regardless of molecular mass",
+        "Molecular mass",
+        "Number density at any pressure"
+      ],
+      "answer_index": 0,
+      "explanation": "Mean translational kinetic energy is set by temperature, independent of molecular species.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_26cb5008d374",
+      "question": "The SI unit of Boltzmann constant k is:",
+      "options": [
+        "J K^-1",
+        "J mol^-1",
+        "Pa m^-3",
+        "kg K"
+      ],
+      "answer_index": 0,
+      "explanation": "From energy per molecule proportional to kT, k has units joule per kelvin.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f2effa9b6de",
+      "question": "If the absolute temperature of a gas is reduced to one quarter while its molecular mass is unchanged, rms speed becomes:",
+      "options": [
+        "One half",
+        "One quarter",
+        "Twice",
+        "Unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "RMS speed scales as square root of temperature, so sqrt(1/4)=1/2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_94240a921180",
+      "question": "For an ideal gas, the pressure can be written in terms of number density n=N/V and mean square speed as:",
+      "options": [
+        "P=(1/3)n m mean(v^2)",
+        "P=n m mean(v^2)",
+        "P=(2/3)n m mean(v^2)",
+        "P=(1/2)n m mean(v^2)"
+      ],
+      "answer_index": 0,
+      "explanation": "Divide P V=(1/3)Nm mean(v^2) by V and use n=N/V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

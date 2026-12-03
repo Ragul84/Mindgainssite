@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Thermodynamics",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Thermodynamics",
+  "chapter": 11,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch11-thermodynamics",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 11 (Thermodynamics; official PDF https://ncert.nic.in/textbook/pdf/keph204.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_7c2c9c244ede",
+      "question": "The zeroth law establishes the transitive nature of:",
+      "options": [
+        "Thermal equilibrium",
+        "Chemical bonding",
+        "Electrical neutrality",
+        "Mechanical equilibrium"
+      ],
+      "answer_index": 0,
+      "explanation": "If A is in thermal equilibrium with B and B with C, A is in equilibrium with C.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a55caa6e5c9c",
+      "question": "With deltaQ=deltaU+deltaW, deltaW denotes:",
+      "options": [
+        "Work done on the system",
+        "Change in mass",
+        "Change in pressure",
+        "Work done by the system"
+      ],
+      "answer_index": 3,
+      "explanation": "This convention takes work done by the gas as positive.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b795b04fc079",
+      "question": "A gas absorbs 500 J heat and does 200 J work. Its internal energy change is:",
+      "options": [
+        "300 J",
+        "700 J",
+        "-700 J",
+        "-300 J"
+      ],
+      "answer_index": 0,
+      "explanation": "First law gives deltaU=Q-W=500-200=300 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e17e9c9ecd7d",
+      "question": "A gas loses 100 J heat while 40 J work is done on it. Its internal energy change is:",
+      "options": [
+        "-60 J",
+        "-140 J",
+        "60 J",
+        "140 J"
+      ],
+      "answer_index": 0,
+      "explanation": "Q=-100 J and work by gas=-40 J, so deltaU=Q-W=-60 J.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee724859c2bf",
+      "question": "For an isochoric process, boundary work done by the gas is:",
+      "options": [
+        "Equal to heat supplied",
+        "Positive in every case",
+        "Zero",
+        "Negative in every case"
+      ],
+      "answer_index": 2,
+      "explanation": "Volume does not change, so integral P dV is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6cb3fb5b4f8a",
+      "question": "An ideal gas undergoes an isothermal process. Its internal energy change is:",
+      "options": [
+        "Always positive",
+        "Equal to pressure change",
+        "Always negative",
+        "Zero"
+      ],
+      "answer_index": 3,
+      "explanation": "For an ideal gas, internal energy depends only on temperature, which is fixed.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e96d0735e8c7",
+      "question": "In an adiabatic process, heat exchange with surroundings is:",
+      "options": [
+        "Zero",
+        "Always negative",
+        "Always positive",
+        "Equal to work in every process"
+      ],
+      "answer_index": 0,
+      "explanation": "Adiabatic means no heat enters or leaves the system.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a4f8e3add34f",
+      "question": "A gas expands at constant pressure 2 times 10^5 Pa by 0.003 m^3. Work done is:",
+      "options": [
+        "600 J",
+        "200 J",
+        "6 times 10^7 J",
+        "60 J"
+      ],
+      "answer_index": 0,
+      "explanation": "W=P deltaV=2 times 10^5 times 0.003=600 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc01af7f755b",
+      "question": "On a pressure-volume diagram, work in a quasistatic process is represented by:",
+      "options": [
+        "Slope of the path",
+        "Area under the path",
+        "Area above the pressure axis only",
+        "Change in temperature alone"
+      ],
+      "answer_index": 1,
+      "explanation": "Work is the integral of pressure with respect to volume.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0fd067bbf4b2",
+      "question": "For a cyclic thermodynamic process, net internal energy change is:",
+      "options": [
+        "Positive",
+        "Equal to net heat regardless of work",
+        "Zero",
+        "Negative"
+      ],
+      "answer_index": 2,
+      "explanation": "Internal energy is a state function; a cycle returns to the initial state.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_86d15a6a02eb",
+      "question": "A gas completes a cycle and receives net heat 120 J. Net work done by the gas is:",
+      "options": [
+        "240 J",
+        "120 J",
+        "Zero",
+        "-120 J"
+      ],
+      "answer_index": 1,
+      "explanation": "Over a cycle deltaU=0, so net heat equals net work.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_473622c02815",
+      "question": "At constant volume, an ideal gas absorbs heat Q. The first law implies:",
+      "options": [
+        "Its pressure stays fixed",
+        "Its internal energy increases by Q",
+        "Its internal energy stays fixed",
+        "It does work Q"
+      ],
+      "answer_index": 1,
+      "explanation": "No boundary work occurs at fixed volume, so deltaU=Q.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2ea3cfbc5287",
+      "question": "During isothermal expansion of an ideal gas, heat supplied is used to:",
+      "options": [
+        "Increase mass",
+        "Do work while internal energy stays unchanged",
+        "Decrease temperature",
+        "Increase internal energy only"
+      ],
+      "answer_index": 1,
+      "explanation": "For an ideal gas deltaU=0, hence heat supplied equals work done.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3d43c84c6a9d",
+      "question": "An ideal gas is compressed adiabatically and work is done on it. Its temperature generally:",
+      "options": [
+        "Increases",
+        "Stays constant",
+        "Becomes zero",
+        "Decreases"
+      ],
+      "answer_index": 0,
+      "explanation": "With no heat exchange, work on the gas raises internal energy and temperature.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0d1ebf0d4c6c",
+      "question": "A heat engine absorbs 800 J and rejects 500 J each cycle. Work output is:",
+      "options": [
+        "800 J",
+        "500 J",
+        "300 J",
+        "1300 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Work equals absorbed heat minus rejected heat: 800-500=300 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ef8c9e1b5a8",
+      "question": "For the engine in the previous question, thermal efficiency is:",
+      "options": [
+        "0.3",
+        "0.625",
+        "0.375",
+        "0.5"
+      ],
+      "answer_index": 2,
+      "explanation": "Efficiency=work/input heat=300/800=0.375.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_43789d400088",
+      "question": "A cyclic engine absorbs 1000 J and produces 250 J work. Heat rejected is:",
+      "options": [
+        "1000 J",
+        "1250 J",
+        "750 J",
+        "250 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Energy balance gives rejected heat=input heat-work=750 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_477fc711e7fe",
+      "question": "Which idealised process keeps pressure constant?",
+      "options": [
+        "Isochoric",
+        "Isobaric",
+        "Adiabatic",
+        "Isothermal"
+      ],
+      "answer_index": 1,
+      "explanation": "Isobaric means constant pressure.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b07bd63d4fbc",
+      "question": "Which idealised process keeps volume constant?",
+      "options": [
+        "Isochoric",
+        "Isothermal",
+        "Isobaric",
+        "Adiabatic"
+      ],
+      "answer_index": 0,
+      "explanation": "Isochoric means constant volume.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_afe0b6817d7b",
+      "question": "Which statement about internal energy is correct?",
+      "options": [
+        "It is a state function",
+        "It is always zero for a gas",
+        "It is always equal to heat",
+        "It depends only on path"
+      ],
+      "answer_index": 0,
+      "explanation": "Internal energy is determined by the state, not by the path used to reach it.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_09a800bfca73",
+      "question": "A refrigerator removes 400 J heat from its cold space and requires 100 J work. Heat rejected is:",
+      "options": [
+        "100 J",
+        "400 J",
+        "500 J",
+        "300 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Energy balance gives Qhot=Qcold+work=500 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ce0ea7dd8356",
+      "question": "For the refrigerator above, coefficient of performance is:",
+      "options": [
+        "4",
+        "0.25",
+        "0.8",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "COP=heat removed/work input=400/100=4.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_05d8097f4614",
+      "question": "The second law rules out a cyclic engine that:",
+      "options": [
+        "Operates between two temperatures",
+        "Converts heat from one reservoir completely into work",
+        "Absorbs heat and rejects some heat",
+        "Rejects heat to a cooler reservoir"
+      ],
+      "answer_index": 1,
+      "explanation": "A cyclic engine cannot take heat from one reservoir and convert it entirely to work.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_838836d665e9",
+      "question": "A system returns to its original temperature, pressure and volume. Its internal-energy change is:",
+      "options": [
+        "Always positive",
+        "Equal to work done",
+        "Equal to heat absorbed",
+        "Zero"
+      ],
+      "answer_index": 3,
+      "explanation": "The initial and final states match, so the state function U has no net change.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_75340a6f272d",
+      "question": "A gas expands from 1 L to 3 L at constant pressure 100 kPa. Work done is:",
+      "options": [
+        "200 J",
+        "300 J",
+        "2 J",
+        "100 J"
+      ],
+      "answer_index": 0,
+      "explanation": "DeltaV=0.002 m^3, so W=100,000 times 0.002=200 J.",
+      "difficulty": "hard",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5834f5483910",
+      "question": "If 250 J heat is supplied and internal energy rises by 90 J, work done by gas is:",
+      "options": [
+        "160 J",
+        "340 J",
+        "90 J",
+        "-160 J"
+      ],
+      "answer_index": 0,
+      "explanation": "First law gives W=Q-deltaU=250-90=160 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_04093f7269a2",
+      "question": "An ideal-gas isothermal expansion has positive work by the gas. Heat transfer to it is:",
+      "options": [
+        "Zero",
+        "Equal to a positive internal-energy change",
+        "Negative",
+        "Positive and equal to the work"
+      ],
+      "answer_index": 3,
+      "explanation": "For an isothermal ideal gas deltaU=0, hence Q=W>0.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_16a162071dc7",
+      "question": "A gas is compressed at constant pressure. Its volume change is negative, so work by the gas is:",
+      "options": [
+        "Positive",
+        "Undefined",
+        "Negative",
+        "Zero"
+      ],
+      "answer_index": 2,
+      "explanation": "W=P deltaV; positive pressure times negative volume change is negative.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_39109479c5fe",
+      "question": "A body cannot spontaneously transfer heat from colder to hotter without:",
+      "options": [
+        "A temperature difference",
+        "Gravity",
+        "Any change in surroundings",
+        "External work or another compensating change"
+      ],
+      "answer_index": 3,
+      "explanation": "The second law requires a compensating effect for heat transfer from cold to hot.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9ad857c2141",
+      "question": "An ideal heat engine works between hot and cold reservoirs. Its efficiency is necessarily:",
+      "options": [
+        "Less than 1",
+        "Greater than 1",
+        "Zero in every case",
+        "Exactly 1"
+      ],
+      "answer_index": 0,
+      "explanation": "The second law requires rejection of some heat; full conversion to work is impossible.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}
