@@ -43,6 +43,9 @@ const cases = [
   ['the living world class 11', { top: ['/ncert/biology/class11/the-living-world/'] }],
   ['biological classification class 11', { top: ['/ncert/biology/class11/biological-classification/'] }],
   ['plant kingdom class 11', { top: ['/ncert/biology/class11/plant-kingdom/'] }],
+  ['animal kingdom class 11', { top: ['/ncert/biology/class11/animal-kingdom/'] }],
+  ['morphology of flowering plants class 11', { top: ['/ncert/biology/class11/morphology-of-flowering-plants/'] }],
+  ['anatomy of flowering plants class 11', { top: ['/ncert/biology/class11/anatomy-of-flowering-plants/'] }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)
