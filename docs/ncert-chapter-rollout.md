@@ -28,6 +28,9 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 13 | Class 7 English (Poorvi gepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 385 |
 | 14 | Class 8 English (Poorvi hepr1; 5 unit PDFs split into 15 lessons, numbered 1–15 in unit order; second pass against lesson text; 0 legacy items kept) | 15 | 388 |
 | 15 | Class 9 English (Kaveri iebe1 ch 1–8; each chapter page also covers its unit's companion story/poem; second pass against chapter text; 0 legacy items kept) | 8 | 213 |
+| 16a | Class 9 Social Science, Part I, Chapter 1 — Understanding Social Science (NCERT 2026 textbook; original questions grounded in chapter text) | 1 | 30 |
+
+Batch 16 is in progress. The current Class 9 Social Science textbook has Part I (9 chapters) and Part II (6 chapters); 14 chapters remain after 16a. Complete each remaining chapter at approximately 30 original questions, validate answers against the textbook, and add a rollout row after its checks and live verification.
 
 ## Part II books (verified 2 Dec 2026)
 
