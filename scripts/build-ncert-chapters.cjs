@@ -52,7 +52,7 @@ body.inner-v2 .py .quiz-player{margin:24px 0 0}
 </style>`;
 
 // Part II books (e.g. Class 7 SS gees2) restart chapter numbering at 1: such chapters carry part + pn (number printed in the book); n stays a unique running order.
-const CL = (c) => (c.part ? `Part ${c.part}, Chapter ${c.pn}` : `Chapter ${c.n}`);
+const CL = (c) => (c.part ? `Part ${c.part}, Chapter ${c.pn}` : c.unit ? `Unit ${c.n}` : `Chapter ${c.n}`);
 const CS = (c) => (c.part ? `Part ${c.part} Ch ${c.pn}` : `Ch ${c.n}`);
 function qcard(q, i, lvl) {
   const ok = q.answer_index;
