@@ -55,7 +55,7 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 | 17j | Class 10 English Footprints without Feet Chapter 9 - The Book That Saved the Earth (NCERT 2026-27, 30 original MCQs checked against official chapter PDF jefp109; live 2026-12-03; Worker ee36350f-a1e4-4369-a796-900dab721844) | 1 | 30 |
 | 18 | Class 10 Geography, Contemporary India-II Chapters 1-7 (NCERT Reprint 2026-27; 30 original questions per chapter checked against official PDFs jess101-jess107; live 2026-12-03; Worker 535e4af1-fd90-4f94-bff7-469a490d35b8) | 7 | 210 |
 
-Batches 16-19 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Geography has 7 chapters (210 questions); and Economics has 5 chapters (150 questions). Remaining Class 10 Social Science: History 5 and Political Science 5 chapters (10 total), then eligible Classes 11-12 books.
+Batches 16-20 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Geography has 7 chapters (210 questions); Economics has 5 chapters (150 questions); and History has 5 chapters (150 questions). Remaining Class 10 Social Science: Political Science 5 chapters, then eligible Classes 11-12 books.
 
 ### Continuation checkpoint (3 Dec 2026)
 
@@ -98,10 +98,19 @@ search) and cached by content hash.
 - At this checkpoint, Class 10 Economics, History and Political Science were still outstanding. See the latest checkpoint below for current status.
 
 
-## Continuation checkpoint (3 Dec 2026, after Class 10 Economics)
+## Historical checkpoint (3 Dec 2026, after Class 10 Economics)
 
 - Batch 19 is live: Economics Chapters 1-5 (Development; Sectors of the Indian Economy; Money and Credit; Globalisation and the Indian Economy; Consumer Rights), 30 original paraphrased questions each (150 total), grounded in NCERT Class 10 Understanding Economic Development Reprint 2026-27 PDFs `jess201.pdf` to `jess205.pdf`. The Consumer Rights set describes the 1986 Act as historical chapter context, not current legal advice.
 - New routes are under `/ncert/economics/class10/<chapter>/`; the existing hub `/ncert/economics/class10/` keeps its canonical and gains only the chapter list. Questions are served/scored through the existing Worker API; direct bank access remains blocked.
 - Commit: `a390c99ef`; deployed Worker: `6ba61da7-9e40-418a-9ab3-63b5c00ce77f`; previous production Worker for rollback: `eb39caf7-a7fe-4144-98ee-35c0d197a5e6`.
 - Validation: all 14 CI/parity checks passed; full site asset dry-run passed. Five live routes returned 200; five quiz rounds returned 20 questions and answer checks matched the local banks; private bank URL returned 404. The current sitemap has 1,783 committed entries and 1,775 live entries (8 legacy redirect URLs filtered).
-- Next: Class 10 History Chapters 1-5 (`jess301.pdf` to `jess305.pdf`) and Political Science Chapters 1-5 (`jess401.pdf` to `jess405.pdf`). Then verify the current Class 11-12 official book/chapter inventory before drafting.
+- At this checkpoint, Class 10 History and Political Science were still outstanding. See the latest checkpoint below for current status.
+
+
+## Continuation checkpoint (3 Dec 2026, after Class 10 History)
+
+- Batch 20 is live: Class 10 History Chapters 1-5 (The Rise of Nationalism in Europe; Nationalism in India; The Making of a Global World; The Age of Industrialisation; Print Culture and the Modern World), 30 original questions per chapter (150 total), based on official NCERT India and the Contemporary World - II Reprint 2026-27 PDFs `jess301.pdf` to `jess305.pdf`.
+- The five chapter routes use the existing `/ncert/history/class10/` hub, which retains its canonical URL and existing content. Practice loads through the existing Worker round/check API; raw bank files remain blocked.
+- Commit: `887e5da64a2d899a723bbdc5a84e42e1275c8703`; Worker version: `16f0d076-1e87-4546-88e3-74f79801129a`; previous active Worker for rollback: `ec3cf13f-4861-41e9-a478-a5cc82d9b04a`.
+- All 14 CI/parity checks passed; question structure and duplicate checks passed; Wrangler dry-run passed. Live: all five pages 200 and canonical; rounds returned 20 questions, answer checks matched all five local banks; hub links and sitemap entries present; direct bank URL 404; search index 200. Local sitemap has 1,788 URLs; live filtered sitemap has 1,780.
+- Next: Class 10 Political Science Chapters 1-5 (`jess401.pdf` to `jess405.pdf`). After that, inventory current Classes 11-12 NCERT books and chapter lists before writing.
