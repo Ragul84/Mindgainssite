@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
 Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
-Last update: Batch 25 (Class 11 Biology Chapters 10-12) is live. Content commit `31c07e2876665caaeb5b022ecb87e94afd84c8e8`; manual Worker `2b903784-7397-404a-9e3a-ca7c267e1a06`; active Worker after source sync `800f81fc-b0ff-4da0-a962-4664792ddfa6`; pre-batch rollback Worker `35b6b094-3f59-46fc-9e93-a31b00a83be3`.
+Last update: Batch 26 (Class 11 Biology Chapters 13-15) is live. Content commit `fe2e4ed2b4f93173b1befdc5c92185f8c26b7536`; manual Worker `32950f2c-fd71-4d9d-9f7f-f0638a9ef820`; active Worker after source sync `cbd1b755-6c2e-4c17-8056-a98a2bc16a00`; pre-batch rollback Worker `ec4d33dd-8529-4171-8e9f-250e657096c5`.
 Read fully before touching anything.
 
 ## Goal
@@ -105,11 +105,12 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 23 | Class 11 Biology (Chapters 4-6: Animal Kingdom, Morphology of Flowering Plants, Anatomy of Flowering Plants; 30 original MCQs each; official reprint PDFs kebo104-kebo106; live 2026-12-03; Worker 86424af1-c34e-4932-89ab-42215d82cf5c; rollback 8a7e7b95-7732-4ad1-bfcd-06900d8cf1b9) | 3 | 90 |
 | 24 | Class 11 Biology (Chapters 7-9: Structural Organisation in Animals, Cell: The Unit of Life, Biomolecules; 30 original MCQs each; official reprint PDFs kebo107-kebo109; live 2026-12-03; active Worker 446e8672-bff2-43b8-993f-b64931641eb6; rollback d029ed25-65ea-42f8-bf4f-1e04e649092f) | 3 | 90 |
 | 25 | Class 11 Biology (Chapters 10-12: Cell Cycle and Cell Division, Photosynthesis in Higher Plants, Respiration in Plants; 30 original paraphrased MCQs each; official Reprint 2026-27 PDFs kebo110-kebo112; live 2026-12-03; source commit 31c07e2876665caaeb5b022ecb87e94afd84c8e8; active Worker 800f81fc-b0ff-4da0-a962-4664792ddfa6; rollback 35b6b094-3f59-46fc-9e93-a31b00a83be3) | 3 | 90 |
+| 26 | Class 11 Biology (Chapters 13-15: Plant Growth and Development, Breathing and Exchange of Gases, Body Fluids and Circulation; 30 original paraphrased MCQs each; official Reprint 2026-27 PDFs kebo113-kebo115; live 2026-12-03; source commit fe2e4ed2b4f93173b1befdc5c92185f8c26b7536; active Worker cbd1b755-6c2e-4c17-8056-a98a2bc16a00; rollback ec4d33dd-8529-4171-8e9f-250e657096c5) | 3 | 90 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 11 Biology Chapters 1-12 are live (360 questions). Continue with Chapters 13-19, confirming each current official chapter PDF and title against the Reprint 2026-27 contents page. Then inventory current Class 11-12 books in supported subjects. See docs/ncert-chapter-rollout.md.
+1. Class 11 Biology Chapters 1-15 are live (450 questions). Continue with Chapters 16-19, confirming each current official chapter PDF and title against the Reprint 2026-27 contents page. Then inventory current Class 11-12 books in supported subjects. See docs/ncert-chapter-rollout.md.
 2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.

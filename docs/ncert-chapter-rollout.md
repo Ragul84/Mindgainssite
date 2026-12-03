@@ -156,3 +156,12 @@ search) and cached by content hash.
 - Deployment: source commit `31c07e2876665caaeb5b022ecb87e94afd84c8e8`; manual Worker `2b903784-7397-404a-9e3a-ca7c267e1a06`; Cloudflare source-sync active Worker `800f81fc-b0ff-4da0-a962-4664792ddfa6`; pre-batch rollback Worker `35b6b094-3f59-46fc-9e93-a31b00a83be3`.
 - Live checks on the active Worker: all 3 pages returned 200 with their canonical URL and no noindex; each round returned 20 questions; answer checks matched the local bank and returned explanations; direct bank URLs returned 404. Hub links, all 3 sitemap entries, robots sitemap directive, search index URL and live sitemap (1,797 URLs) verified. Local sitemap has 1,805 URLs.
 - Remaining scope: Class 11 Biology Chapters 13-19; then reconcile current Class 11-12 editions and chapter inventories for the supported subjects.
+
+
+## Batch 26 — Class 11 Biology Chapters 13-15 (3 Dec 2026)
+
+- Added Plant Growth and Development, Breathing and Exchange of Gases, and Body Fluids and Circulation from official Class XI Biology Reprint 2026-27 PDFs `kebo113.pdf` to `kebo115.pdf`. Each chapter has 30 original paraphrased MCQs with explanations (90 total), a six-point chapter summary, its canonical page, hub entry, sitemap route and search regression case. Existing hub SEO content and URLs remain unchanged.
+- Validation: 30/30 usable questions per bank; question IDs/options/indexes/explanations structurally checked. Search tests: 167 passed. All 13 repository integrity/parity commands exited 0; parity covered 111 pages with no content/link/metadata losses. Wrangler production-equivalent dry-run passed (1,213.04 KiB; 262.51 KiB gzip). Browser checks passed on all 3 pages at 390px and 1366px, including interactive answer reveal and no horizontal overflow.
+- Deployment: source commit `fe2e4ed2b4f93173b1befdc5c92185f8c26b7536`; manual Worker `32950f2c-fd71-4d9d-9f7f-f0638a9ef820`; active Cloudflare source-sync Worker `cbd1b755-6c2e-4c17-8056-a98a2bc16a00`; pre-batch rollback Worker `ec4d33dd-8529-4171-8e9f-250e657096c5`.
+- Live smoke on the active Worker: each page is 200, canonical and indexable; hub/sitemap links and robots sitemap directive are present; each quiz round returns 20 questions; answer checks match the local bank and return explanations; raw bank URLs return 404; search index is available. Live sitemap has 1,800 URLs; local sitemap has 1,808.
+- Next: Class 11 Biology Chapters 16-19 (`kebo116.pdf` through `kebo119.pdf`), then reconcile the next supported current Class 11-12 textbook/subject inventory.
