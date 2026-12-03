@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Waves",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Waves",
+  "chapter": 14,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch14-waves",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 14 (Waves; official PDF https://ncert.nic.in/textbook/pdf/keph207.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_50c48b5377f1",
+      "question": "A mechanical wave transfers energy through a medium while the medium particles generally:",
+      "options": [
+        "Oscillate about their equilibrium positions",
+        "Travel with the wave over long distances",
+        "Remain permanently displaced",
+        "Move only in circles"
+      ],
+      "answer_index": 0,
+      "explanation": "In a mechanical wave, the disturbance and energy propagate; the medium as a whole does not travel with it.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca6e993a5120",
+      "question": "In a transverse wave, the particle oscillations are:",
+      "options": [
+        "Perpendicular to the direction of wave travel",
+        "Parallel to the direction of wave travel",
+        "Always circular",
+        "Absent"
+      ],
+      "answer_index": 0,
+      "explanation": "Transverse means the oscillation direction is at right angles to propagation.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_73ca6ec50090",
+      "question": "In a longitudinal mechanical wave, the medium particles oscillate:",
+      "options": [
+        "Parallel to the direction of propagation",
+        "Perpendicular to propagation",
+        "Only at the source",
+        "Without any compression"
+      ],
+      "answer_index": 0,
+      "explanation": "Longitudinal waves involve compressions and rarefactions along the propagation direction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_60ff2e3b3756",
+      "question": "The relation among wave speed v, frequency f and wavelength lambda is:",
+      "options": [
+        "v=f lambda",
+        "v=f/lambda",
+        "v=lambda/f",
+        "v=f+lambda"
+      ],
+      "answer_index": 0,
+      "explanation": "A wave advances one wavelength during each period, so v=lambda/T=f lambda.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1206f4607448",
+      "question": "A wave has frequency 10 Hz and wavelength 0.4 m. Its speed is:",
+      "options": [
+        "4 m/s",
+        "25 m/s",
+        "0.04 m/s",
+        "10.4 m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "v=f lambda=10 times 0.4=4 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4f63c8a00614",
+      "question": "The wavelength is the distance between two nearest points that have the same:",
+      "options": [
+        "Phase",
+        "Displacement magnitude only",
+        "Speed only",
+        "Mass"
+      ],
+      "answer_index": 0,
+      "explanation": "Wavelength is the shortest spatial separation between points in the same phase.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_76a86e617911",
+      "question": "For y=a sin(kx-omega t), the wave travels in the:",
+      "options": [
+        "Positive x direction",
+        "Negative x direction",
+        "Positive y direction",
+        "Negative y direction"
+      ],
+      "answer_index": 0,
+      "explanation": "A constant phase requires x to increase as t increases for kx-omega t.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_96ac3dfbc6a3",
+      "question": "For a sinusoidal travelling wave, angular wave number k and wavelength lambda obey:",
+      "options": [
+        "k lambda=2 pi",
+        "k lambda=pi",
+        "k=lambda squared",
+        "k/lambda=2 pi"
+      ],
+      "answer_index": 0,
+      "explanation": "One wavelength corresponds to a phase increase of 2pi, hence k=2pi/lambda.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cae22ea97f88",
+      "question": "For a sinusoidal wave, angular frequency omega and frequency f obey:",
+      "options": [
+        "omega=2 pi f",
+        "omega=f/2 pi",
+        "omega=pi f",
+        "omega=2 f squared"
+      ],
+      "answer_index": 0,
+      "explanation": "One oscillation is 2pi radians and occurs f times each second.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b871bf78805c",
+      "question": "A travelling wave has angular frequency 20 rad/s and wave number 4 rad/m. Its speed is:",
+      "options": [
+        "5 m/s",
+        "80 m/s",
+        "0.2 m/s",
+        "16 m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "Wave speed omega/k=20/4=5 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0d63035ba228",
+      "question": "A wave is described by y=0.02 sin(4x-20t), with SI units. Its amplitude is:",
+      "options": [
+        "0.02 m",
+        "4 m",
+        "20 m",
+        "5 m"
+      ],
+      "answer_index": 0,
+      "explanation": "The coefficient multiplying the sine function is the amplitude.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8e307612411",
+      "question": "For y=0.02 sin(4x-20t), the wavelength is:",
+      "options": [
+        "pi/2 m",
+        "2 pi m",
+        "4 pi m",
+        "pi/4 m"
+      ],
+      "answer_index": 0,
+      "explanation": "k=4 rad/m and lambda=2pi/k=pi/2 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc52813aa982",
+      "question": "For y=0.02 sin(4x-20t), the frequency is:",
+      "options": [
+        "10/pi Hz",
+        "20 Hz",
+        "pi/10 Hz",
+        "4/pi Hz"
+      ],
+      "answer_index": 0,
+      "explanation": "f=omega/(2pi)=20/(2pi)=10/pi Hz.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_93161f31ef94",
+      "question": "For y=0.02 sin(4x-20t), the propagation speed is:",
+      "options": [
+        "5 m/s",
+        "10 m/s",
+        "20 m/s",
+        "80 m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "v=omega/k=20/4=5 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_78eb1954a151",
+      "question": "The speed of a transverse wave on a stretched string depends on tension F and linear mass density mu as:",
+      "options": [
+        "Square root of F/mu",
+        "Square root of mu/F",
+        "F times mu",
+        "F/mu squared"
+      ],
+      "answer_index": 0,
+      "explanation": "For an ideal stretched string, wave speed is the square root of tension divided by mass per unit length.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6c4eb9bcdb2e",
+      "question": "Increasing the tension in a stretched string while keeping its linear density fixed makes wave speed:",
+      "options": [
+        "Increase",
+        "Decrease",
+        "Remain unchanged",
+        "Become zero"
+      ],
+      "answer_index": 0,
+      "explanation": "String wave speed varies as the square root of tension.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_377c7ee3fb98",
+      "question": "The principle of superposition states that overlapping disturbances produce a resultant displacement equal to:",
+      "options": [
+        "The algebraic sum of their individual displacements",
+        "The product of their frequencies",
+        "The larger amplitude only",
+        "Zero in every case"
+      ],
+      "answer_index": 0,
+      "explanation": "For a linear medium, the net displacement is the sum of the displacements due to each wave.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f7a14011c547",
+      "question": "A standing wave can be formed by two waves of the same frequency and amplitude travelling:",
+      "options": [
+        "In opposite directions",
+        "In the same direction at different speeds",
+        "At right angles in separate media",
+        "Only through a vacuum"
+      ],
+      "answer_index": 0,
+      "explanation": "Oppositely travelling coherent waves superpose to form a stationary pattern.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_741dd6e65382",
+      "question": "In a standing wave, a node is a point where displacement amplitude is:",
+      "options": [
+        "Zero",
+        "Maximum",
+        "Equal to wavelength",
+        "Always increasing"
+      ],
+      "answer_index": 0,
+      "explanation": "Destructive interference keeps the displacement zero at a node.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_49dbf085070c",
+      "question": "In a standing wave, an antinode is a point where displacement amplitude is:",
+      "options": [
+        "Maximum",
+        "Zero",
+        "Half the wave speed",
+        "Equal to the period"
+      ],
+      "answer_index": 0,
+      "explanation": "Constructive interference gives maximum oscillation amplitude at an antinode.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5e95b63c5c73",
+      "question": "The distance between adjacent nodes in a standing wave is:",
+      "options": [
+        "One half wavelength",
+        "One wavelength",
+        "One quarter wavelength",
+        "Two wavelengths"
+      ],
+      "answer_index": 0,
+      "explanation": "Successive nodes are separated by lambda/2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_95a1c8c694c6",
+      "question": "A string fixed at both ends supports standing waves. Each fixed end is a displacement:",
+      "options": [
+        "Node",
+        "Antinode",
+        "Crest only",
+        "Source"
+      ],
+      "answer_index": 0,
+      "explanation": "A fixed boundary cannot move transversely, so displacement there is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_540dee0f3d29",
+      "question": "A wave reflecting from a rigidly fixed end of a string undergoes a phase change of:",
+      "options": [
+        "pi radians",
+        "Zero radians",
+        "pi/2 radians",
+        "2 pi radians"
+      ],
+      "answer_index": 0,
+      "explanation": "Reflection at a fixed end reverses the displacement phase.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e7e176751ce0",
+      "question": "The beat frequency produced by two close frequencies f1 and f2 is:",
+      "options": [
+        "The absolute difference between f1 and f2",
+        "Their sum",
+        "Their product",
+        "Their average"
+      ],
+      "answer_index": 0,
+      "explanation": "The amplitude envelope repeats at the absolute difference in frequencies.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a868b46ea61f",
+      "question": "Two sound waves have frequencies 256 Hz and 260 Hz. Their beat frequency is:",
+      "options": [
+        "4 Hz",
+        "516 Hz",
+        "2 Hz",
+        "64 Hz"
+      ],
+      "answer_index": 0,
+      "explanation": "Beat frequency is the frequency difference: 260-256=4 Hz.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8303ac2397f6",
+      "question": "Sound in air is a mechanical wave and therefore:",
+      "options": [
+        "Requires a material medium",
+        "Travels through vacuum",
+        "Is always transverse in air",
+        "Carries air permanently from source to listener"
+      ],
+      "answer_index": 0,
+      "explanation": "Sound propagates through pressure variations in matter and cannot travel through vacuum.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e9b410819c7e",
+      "question": "In an open pipe, the air displacement at an open end is approximately an:",
+      "options": [
+        "Antinode",
+        "Node",
+        "Unmoving boundary",
+        "Pressure source"
+      ],
+      "answer_index": 0,
+      "explanation": "An open end is approximately a displacement antinode and pressure node.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5776a8b95df1",
+      "question": "For a pipe closed at one end and open at the other, the closed end is approximately a displacement:",
+      "options": [
+        "Node",
+        "Antinode",
+        "Crest",
+        "None of these"
+      ],
+      "answer_index": 0,
+      "explanation": "The air at the closed end cannot oscillate longitudinally, making a displacement node.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a3533667788b",
+      "question": "A sound wave travels at 340 m/s and has frequency 170 Hz. Its wavelength is:",
+      "options": [
+        "2 m",
+        "0.5 m",
+        "510 m",
+        "57.8 m"
+      ],
+      "answer_index": 0,
+      "explanation": "lambda=v/f=340/170=2 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1276dec9020f",
+      "question": "A string of length 0.8 m is fixed at both ends and vibrates in its fundamental mode. Its wavelength is:",
+      "options": [
+        "1.6 m",
+        "0.8 m",
+        "0.4 m",
+        "3.2 m"
+      ],
+      "answer_index": 0,
+      "explanation": "The fundamental has half a wavelength along the string, so lambda=2L=1.6 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

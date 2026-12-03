@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Physics: Oscillations",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Oscillations",
+  "chapter": 13,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:physics:class11:ch13-oscillations",
+  "source": "MindGains original practice questions based on NCERT Physics, Class XI, Reprint 2026-27, Chapter 13 (Oscillations; official PDF https://ncert.nic.in/textbook/pdf/keph206.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_28127940f8b9",
+      "question": "A motion is periodic when it:",
+      "options": [
+        "Repeats after equal intervals of time",
+        "Moves only in a straight line",
+        "Has constant speed at every point",
+        "Has zero acceleration"
+      ],
+      "answer_index": 0,
+      "explanation": "Periodicity means the state of motion repeats after a fixed time interval.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6f09fdc301ed",
+      "question": "The frequency of an oscillation is the:",
+      "options": [
+        "Number of cycles per unit time",
+        "Time for one cycle",
+        "Maximum displacement",
+        "Time between two turning points only"
+      ],
+      "answer_index": 0,
+      "explanation": "Frequency is cycles per unit time and is the reciprocal of period.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_83dc7b99b48e",
+      "question": "A particle executes SHM when its acceleration is:",
+      "options": [
+        "Proportional to displacement and directed toward the mean position",
+        "Constant and directed away from the mean position",
+        "Proportional to velocity",
+        "Zero at every position"
+      ],
+      "answer_index": 0,
+      "explanation": "In SHM, acceleration equals minus omega squared times displacement.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2a8865604011",
+      "question": "For x=A cos(omega t + phi), the amplitude is:",
+      "options": [
+        "Amplitude A",
+        "Angular frequency omega",
+        "Initial phase phi",
+        "Twice pi times amplitude"
+      ],
+      "answer_index": 0,
+      "explanation": "Amplitude is the maximum magnitude of displacement from equilibrium.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ea34537d6da8",
+      "question": "The angular frequency omega and period T are related by:",
+      "options": [
+        "omega T = 2 pi",
+        "omega T = pi",
+        "omega = T squared",
+        "omega + T = 2 pi"
+      ],
+      "answer_index": 0,
+      "explanation": "One full cycle spans 2 pi radians, so omega=2pi/T.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3323158840ea",
+      "question": "A particle in SHM is at a turning point. Its instantaneous velocity is:",
+      "options": [
+        "Zero",
+        "Maximum",
+        "Equal to omega times amplitude",
+        "Always negative"
+      ],
+      "answer_index": 0,
+      "explanation": "At either extreme, displacement is momentarily stationary before reversing direction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca462e657809",
+      "question": "In SHM, acceleration at displacement x is:",
+      "options": [
+        "-omega squared times x",
+        "omega times x",
+        "-x/omega",
+        "A times omega"
+      ],
+      "answer_index": 0,
+      "explanation": "The restoring acceleration is opposite to displacement and proportional to it.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_585d9cd8c9df",
+      "question": "For SHM of amplitude A and angular frequency omega, maximum speed is:",
+      "options": [
+        "omega A",
+        "omega squared A",
+        "A/omega",
+        "2 pi omega A"
+      ],
+      "answer_index": 0,
+      "explanation": "Differentiating sinusoidal displacement gives a maximum speed of omega A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_693f0fb2fa87",
+      "question": "For SHM of amplitude A and angular frequency omega, maximum acceleration magnitude is:",
+      "options": [
+        "omega squared A",
+        "omega A",
+        "A/omega squared",
+        "2 omega A"
+      ],
+      "answer_index": 0,
+      "explanation": "The acceleration amplitude of SHM is omega squared times the displacement amplitude.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d0b6e129003f",
+      "question": "The period of an ideal mass-spring oscillator is:",
+      "options": [
+        "2 pi times square root of m/k",
+        "2 pi times square root of k/m",
+        "m/k",
+        "2 pi times m k"
+      ],
+      "answer_index": 0,
+      "explanation": "For a spring-mass system, omega=square root(k/m), hence T=2pi square root(m/k).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2dbc9b58654e",
+      "question": "A 0.5 kg mass is attached to a spring of constant 200 N/m. Its angular frequency is:",
+      "options": [
+        "20 rad/s",
+        "10 rad/s",
+        "400 rad/s",
+        "5 rad/s"
+      ],
+      "answer_index": 0,
+      "explanation": "omega=square root(k/m)=square root(200/0.5)=square root(400)=20 rad/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d1a1fa770513",
+      "question": "For a simple pendulum undergoing small oscillations, the period is:",
+      "options": [
+        "2 pi times square root of l/g",
+        "2 pi times square root of g/l",
+        "l/g",
+        "2 pi times l g"
+      ],
+      "answer_index": 0,
+      "explanation": "For small angular displacement, the pendulum period is 2pi square root(l/g).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c98fb96718d7",
+      "question": "For small oscillations, a simple pendulum period depends on:",
+      "options": [
+        "Its length and local gravitational acceleration",
+        "The bob mass only",
+        "The bob colour",
+        "The amplitude squared only"
+      ],
+      "answer_index": 0,
+      "explanation": "The small-angle period is independent of bob mass and depends on length and g.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9a2ba5d8253f",
+      "question": "If a simple pendulum length becomes four times as large, its small-angle period becomes:",
+      "options": [
+        "Twice as large",
+        "Four times as large",
+        "Half as large",
+        "Unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "Period varies as square root of length, so multiplying length by four doubles T.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cbe74103ce65",
+      "question": "In ideal SHM, total mechanical energy is:",
+      "options": [
+        "Constant",
+        "Zero at the mean position",
+        "Maximum only at the extremes",
+        "Proportional to velocity"
+      ],
+      "answer_index": 0,
+      "explanation": "With no dissipative force, kinetic and potential energy exchange while their sum stays fixed.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_caefaa6ec14f",
+      "question": "For a spring oscillator with amplitude A and spring constant k, total energy is:",
+      "options": [
+        "One half k A squared",
+        "k A",
+        "One half m A squared",
+        "k divided by A"
+      ],
+      "answer_index": 0,
+      "explanation": "At an extreme the speed is zero and the energy is spring potential energy one half kA squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_18a2bb931202",
+      "question": "At the mean position of ideal SHM, the oscillator has:",
+      "options": [
+        "Maximum kinetic energy",
+        "Maximum spring potential energy",
+        "Zero speed",
+        "Maximum magnitude of acceleration"
+      ],
+      "answer_index": 0,
+      "explanation": "At equilibrium the displacement and restoring-force magnitude are zero, while speed is greatest.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7bfe4074d845",
+      "question": "At a turning point of ideal SHM, the oscillator has:",
+      "options": [
+        "Maximum potential energy and zero kinetic energy",
+        "Maximum kinetic energy and zero potential energy",
+        "Zero total energy",
+        "Equal kinetic and potential energy in every case"
+      ],
+      "answer_index": 0,
+      "explanation": "At the extreme, velocity is zero and the displacement-dependent potential energy is greatest.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5f1583c69b87",
+      "question": "For a mass-spring oscillator, doubling the mass while keeping k fixed changes the period by a factor of:",
+      "options": [
+        "Square root of 2",
+        "2",
+        "One half",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "T is proportional to square root of m when spring constant is fixed.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b775e217c63e",
+      "question": "For a mass-spring oscillator, making the spring constant four times larger changes its period to:",
+      "options": [
+        "One half the original period",
+        "Twice the original period",
+        "Four times the original period",
+        "The same period"
+      ],
+      "answer_index": 0,
+      "explanation": "T is proportional to inverse square root of k, so quadrupling k halves T.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0131080773ee",
+      "question": "A particle has period 0.5 s. Its frequency is:",
+      "options": [
+        "2 Hz",
+        "0.5 Hz",
+        "4 Hz",
+        "1 Hz"
+      ],
+      "answer_index": 0,
+      "explanation": "Frequency f=1/T=1/0.5=2 Hz.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_22efd351f46c",
+      "question": "An oscillator completes 20 cycles in 10 s. Its frequency is:",
+      "options": [
+        "2 Hz",
+        "0.5 Hz",
+        "10 Hz",
+        "200 Hz"
+      ],
+      "answer_index": 0,
+      "explanation": "Frequency is cycle count divided by elapsed time: 20/10=2 Hz.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d7cc50f4e0f1",
+      "question": "An SHM has amplitude 0.10 m and angular frequency 5 rad/s. Its maximum speed is:",
+      "options": [
+        "0.50 m/s",
+        "2.0 m/s",
+        "0.05 m/s",
+        "25 m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "vmax=omega A=5 times 0.10=0.50 m/s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_29dd1e182504",
+      "question": "An SHM has amplitude 0.20 m and angular frequency 3 rad/s. Its maximum acceleration magnitude is:",
+      "options": [
+        "1.8 m/s squared",
+        "0.6 m/s squared",
+        "3.2 m/s squared",
+        "9 m/s squared"
+      ],
+      "answer_index": 0,
+      "explanation": "amax=omega squared A=9 times 0.20=1.8 m/s squared.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_58744987bfe3",
+      "question": "A spring of constant 50 N/m is stretched 0.20 m from equilibrium. Its spring potential energy is:",
+      "options": [
+        "1 J",
+        "5 J",
+        "10 J",
+        "0.5 J"
+      ],
+      "answer_index": 0,
+      "explanation": "U=one half kx squared=0.5 times 50 times 0.04=1 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d3ce23ee69e3",
+      "question": "For x=A cos(omega t), the particle starts at t=0 at:",
+      "options": [
+        "The positive extreme",
+        "The mean position moving positive",
+        "The negative extreme",
+        "A point with zero displacement"
+      ],
+      "answer_index": 0,
+      "explanation": "At t=0, cos(0)=1, so x=A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_be3dfc4a5911",
+      "question": "The phase difference between displacement and acceleration in SHM is:",
+      "options": [
+        "pi radians",
+        "pi/2 radians",
+        "Zero",
+        "pi/4 radians"
+      ],
+      "answer_index": 0,
+      "explanation": "Acceleration is minus omega squared times displacement, so the two are opposite in phase.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d6a6ab191962",
+      "question": "The projection of uniform circular motion on a diameter executes:",
+      "options": [
+        "Simple harmonic motion",
+        "Uniform rectilinear motion",
+        "Random motion",
+        "Constant acceleration motion"
+      ],
+      "answer_index": 0,
+      "explanation": "The projection varies sinusoidally with time and is a standard model of SHM.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d063d6b46531",
+      "question": "For small oscillations, a simple pendulum bob has mass 0.2 kg, length 1 m and g=10 m/s squared. The period is approximately:",
+      "options": [
+        "2.0 s",
+        "0.63 s",
+        "6.3 s",
+        "1.0 s"
+      ],
+      "answer_index": 0,
+      "explanation": "T=2pi square root(1/10), about 1.99 s; the bob mass does not enter.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_960237c4a9ae",
+      "question": "A spring-mass system has m=1 kg and k=100 N/m. Its period is approximately:",
+      "options": [
+        "0.63 s",
+        "6.28 s",
+        "0.10 s",
+        "1.0 s"
+      ],
+      "answer_index": 0,
+      "explanation": "T=2pi square root(1/100)=0.2pi, approximately 0.63 s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

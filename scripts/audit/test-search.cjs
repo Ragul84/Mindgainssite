@@ -71,6 +71,8 @@ const cases = [
   ['thermal properties of matter class 11 physics', { top: ['/ncert/physics/class11/thermal-properties-of-matter/'] }],
   ['thermodynamics class 11 physics', { top: ['/ncert/physics/class11/thermodynamics/'] }],
   ['kinetic theory class 11 physics', { top: ['/ncert/physics/class11/kinetic-theory/'] }],
+  ['oscillations class 11 physics', { top: ['/ncert/physics/class11/oscillations/'] }],
+  ['waves class 11 physics', { in: ['/ncert/physics/class11/waves/', '/ncert/physics/class11/'], n: 2 }],
   ['class 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['class 10 maths', { only: (e) => e.c === 10 || e.k === 's' }],
   // 2 class-10 maths hubs + 14 NCERT chapter practice pages (and any subject hubs)

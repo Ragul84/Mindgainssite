@@ -174,6 +174,34 @@
           "Equipartition assigns one half kT per independent quadratic degree of freedom in the classical model.",
           "Brownian motion and mean free path help describe consequences of molecular motion and collisions."
       ]
+  },
+  {
+      "n": 13,
+      "slug": "oscillations",
+      "title": "Oscillations",
+      "summary": "This chapter develops periodic and oscillatory motion, with simple harmonic motion as a central model. It relates displacement, velocity and acceleration, studies energy exchange, and applies the model to spring-mass systems and the small-angle simple pendulum.",
+      "facts": [
+          "Periodic motion repeats after a fixed time; frequency is the reciprocal of period.",
+          "In SHM, acceleration is directed toward equilibrium and equals minus omega squared times displacement.",
+          "For x=A cos(omega t + phase), maximum speed is omega A and maximum acceleration magnitude is omega squared A.",
+          "An ideal mass-spring oscillator has period 2 pi times the square root of mass divided by spring constant.",
+          "For small angular oscillations, a simple pendulum period is 2 pi times the square root of length divided by local gravitational acceleration.",
+          "In ideal SHM, kinetic and potential energy vary while total mechanical energy stays constant."
+      ]
+  },
+  {
+      "n": 14,
+      "slug": "waves",
+      "title": "Waves",
+      "summary": "This chapter explains how disturbances propagate through media and transfer energy. It distinguishes transverse and longitudinal waves, derives travelling-wave properties, and studies superposition, standing waves, sound, resonant air columns and beats.",
+      "facts": [
+          "A mechanical wave transfers energy through a material medium while particles oscillate around equilibrium.",
+          "Transverse particle motion is perpendicular to propagation; longitudinal particle motion is parallel to it.",
+          "Wave speed is frequency times wavelength; for y=a sin(kx-omega t), speed is omega/k.",
+          "For a stretched string, transverse wave speed is the square root of tension divided by linear mass density.",
+          "A standing wave has nodes of zero displacement amplitude and antinodes of maximum displacement amplitude; adjacent nodes are half a wavelength apart.",
+          "Beat frequency is the absolute difference between two close frequencies; sound requires a material medium."
+      ]
   }
   ]
 }
