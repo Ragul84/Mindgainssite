@@ -88,11 +88,12 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 15 | English Class 9 (Kaveri iebe1; chapter page also covers the unit's companion story/poem) | 8 | 213 |
 | 16 | Social Science Class 9 (Part I chapters 1-9 + Part II chapters 1-6; all live) | 15 | 450 |
 | 17a | Class 10 English First Flight (Units 1-9; companion poems included; all live) | 9 | 270 |
+| 17b | Class 10 English Footprints without Feet Chapter 1 - A Triumph of Surgery (30 original MCQs; live 2026-12-03; Worker 25224c53-d1d3-4eb6-98ef-3d701ba12540) | 1 | 30 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 10 English Footprints without Feet (official 2026-27 reprint; 9 chapters). Then Class 10 Social Science (official 2026-27 reprints; Geography 7, Economics 5, History 5, Political Science 5 = 22 chapters). Existing canonical hubs are present.
+1. Class 10 English Footprints without Feet Chapters 2-9 (8 remaining; Chapter 1 is live). Then Class 10 Social Science (official 2026-27 reprints; Geography 7, Economics 5, History 5, Political Science 5 = 22 chapters). Existing canonical hubs are present.
 2. Classes 11-12: physics, chemistry, biology, maths, english, history, geography, polity, economics, subject to current official book and chapter inventory verification.
    Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
    /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
