@@ -38,6 +38,7 @@ jobs:
       - run: node scripts/audit/test-ncert-class12-physics-13-14.cjs
       - run: node scripts/audit/test-ncert-class12-chemistry-1-3.cjs
       - run: node scripts/audit/test-ncert-class12-chemistry-4-6.cjs
+      - run: node scripts/audit/test-ncert-class12-chemistry-7-10.cjs
       - run: node scripts/audit/test-ncert-chapter-url-inventory.cjs
       - run: node scripts/audit/test-ncert-canaries.cjs
       - run: python3 scripts/audit/test_math.py

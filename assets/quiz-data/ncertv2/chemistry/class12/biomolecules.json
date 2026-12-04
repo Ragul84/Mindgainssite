@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Biomolecules",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Biomolecules",
+  "chapter": 10,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch10-biomolecules",
+  "source": "MindGains original practice questions based on the official NCERT Chemistry Part II, Class XII, Unit 10: Biomolecules PDF https://ncert.nic.in/textbook/pdf/lech205.pdf. Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part II, Class XII, Unit 10: Biomolecules",
+  "questions": [
+    {
+      "id": "ncq_de278b9c6be6",
+      "question": "Which description best fits a carbohydrate in the NCERT definition?",
+      "options": [
+        "A molecule that must contain nitrogen and phosphorus",
+        "A compound that contains no oxygen",
+        "A polyhydroxy aldehyde or ketone, or a compound that yields one on hydrolysis",
+        "A polymer made only of amino acids"
+      ],
+      "answer_index": 2,
+      "explanation": "Carbohydrates include polyhydroxy aldehydes and ketones and substances that yield these on hydrolysis.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9d19fe830ba7",
+      "question": "How is glucose classified by its carbonyl group and carbon count?",
+      "options": [
+        "A ketohexose",
+        "An aldopentose",
+        "A ketotriose",
+        "An aldohexose"
+      ],
+      "answer_index": 3,
+      "explanation": "Glucose contains an aldehyde functional group in its open-chain form and six carbon atoms.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d6a85e97b971",
+      "question": "How is fructose classified by its carbonyl group and carbon count?",
+      "options": [
+        "A ketopentose",
+        "An aldopentose",
+        "A ketohexose",
+        "An aldohexose"
+      ],
+      "answer_index": 2,
+      "explanation": "Fructose is a six-carbon monosaccharide with a ketone group in its open-chain form.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_82c5425c803b",
+      "question": "What does hydrolysis of sucrose produce?",
+      "options": [
+        "Glucose and galactose",
+        "Fructose and ribose",
+        "Glucose and fructose",
+        "Two glucose molecules"
+      ],
+      "answer_index": 2,
+      "explanation": "Sucrose breaks into glucose and fructose on hydrolysis.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c8b7dccd006b",
+      "question": "Why is sucrose classified as a non-reducing sugar?",
+      "options": [
+        "Its anomeric centres are involved in the glycosidic linkage",
+        "It contains no oxygen atoms",
+        "It cannot dissolve in water",
+        "It is a polysaccharide"
+      ],
+      "answer_index": 0,
+      "explanation": "Both anomeric carbons are engaged in the bond, so the ring cannot open to provide a free reducing group.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_29dde0009a5a",
+      "question": "What monosaccharides are produced by hydrolysis of lactose?",
+      "options": [
+        "Glucose and fructose",
+        "Two fructose molecules",
+        "Ribose and glucose",
+        "Glucose and galactose"
+      ],
+      "answer_index": 3,
+      "explanation": "Lactose is a disaccharide composed of glucose and galactose.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e25bb6ba452e",
+      "question": "What monosaccharides are produced by hydrolysis of maltose?",
+      "options": [
+        "Glucose and galactose",
+        "Two ribose molecules",
+        "Two glucose molecules",
+        "Glucose and fructose"
+      ],
+      "answer_index": 2,
+      "explanation": "Maltose consists of two glucose units joined by a glycosidic linkage.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_21ddd296a04d",
+      "question": "Which carbohydrate is commonly called animal starch?",
+      "options": [
+        "Cellulose",
+        "Sucrose",
+        "Ribose",
+        "Glycogen"
+      ],
+      "answer_index": 3,
+      "explanation": "Glycogen is the principal storage polysaccharide in animals and is structurally related to starch.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ae330a3f7a35",
+      "question": "What is the main structural difference between cellulose and starch?",
+      "options": [
+        "Starch contains no glucose",
+        "Cellulose is a disaccharide and starch is a vitamin",
+        "Cellulose has beta-linked glucose chains, while starch uses alpha-linked glucose units",
+        "Cellulose contains amino acids"
+      ],
+      "answer_index": 2,
+      "explanation": "Cellulose has beta-1,4 linkages; starch is built from alpha-linked glucose in amylose and amylopectin.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a83f9e7ad51b",
+      "question": "What bond joins amino acids in a protein chain?",
+      "options": [
+        "A peptide bond",
+        "A glycosidic bond",
+        "A phosphodiester bond",
+        "A metallic bond"
+      ],
+      "answer_index": 0,
+      "explanation": "The carboxyl group of one amino acid links to the amino group of another through a peptide linkage.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bfd64e3469f2",
+      "question": "What structural feature defines the primary structure of a protein?",
+      "options": [
+        "The order of DNA bases only",
+        "The amino-acid sequence",
+        "The number of water molecules around it",
+        "Its vitamin content"
+      ],
+      "answer_index": 1,
+      "explanation": "Primary structure is the specific sequence of amino-acid residues in the polypeptide.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f573a91d8f82",
+      "question": "Which interactions commonly stabilise an alpha helix?",
+      "options": [
+        "Peptide bonds between separate proteins only",
+        "Glycosidic bonds",
+        "Phosphodiester bonds",
+        "Hydrogen bonds along the polypeptide backbone"
+      ],
+      "answer_index": 3,
+      "explanation": "Intrachain hydrogen bonding stabilises the regular alpha-helical secondary structure.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8e9ce86cc9c",
+      "question": "What can denaturation do to a protein?",
+      "options": [
+        "Disrupt its higher-order structure and biological activity without usually breaking the primary sequence",
+        "Convert every peptide bond to DNA",
+        "Change its amino-acid sequence into glucose",
+        "Remove all carbon atoms"
+      ],
+      "answer_index": 0,
+      "explanation": "Heat or chemicals can disrupt secondary and tertiary organisation, often destroying activity while leaving peptide bonds intact.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0c61f2da8464",
+      "question": "What is the main role of an enzyme?",
+      "options": [
+        "Catalysing a biochemical reaction",
+        "Serving as the hereditary base sequence",
+        "Storing all body fat",
+        "Forming a carbohydrate polymer directly"
+      ],
+      "answer_index": 0,
+      "explanation": "Enzymes accelerate biochemical reactions by lowering activation energy and are often substrate-specific.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b34a4e551e0d",
+      "question": "How are vitamins A, D, E and K commonly classified?",
+      "options": [
+        "Nucleic acids",
+        "Fat-soluble vitamins",
+        "Water-soluble vitamins only",
+        "Proteins"
+      ],
+      "answer_index": 1,
+      "explanation": "Vitamins A, D, E and K are the fat-soluble group; B-complex and C are water soluble.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f56e14f34861",
+      "question": "Which vitamins are generally water soluble?",
+      "options": [
+        "Vitamins A and D only",
+        "Vitamins E and K only",
+        "All vitamins are fat soluble",
+        "Vitamin C and B-complex vitamins"
+      ],
+      "answer_index": 3,
+      "explanation": "The B-complex group and vitamin C are water soluble.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d65489006d5a",
+      "question": "Which deficiency disease is associated with vitamin C deficiency?",
+      "options": [
+        "Night blindness",
+        "Beri-beri",
+        "Scurvy",
+        "Rickets"
+      ],
+      "answer_index": 2,
+      "explanation": "Vitamin C deficiency causes scurvy, which can include bleeding gums and impaired connective tissue.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_887c095ddd4c",
+      "question": "Which vitamin deficiency is associated with rickets in children?",
+      "options": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin B1",
+        "Vitamin K"
+      ],
+      "answer_index": 0,
+      "explanation": "Vitamin D supports calcium and phosphate balance; deficiency can cause rickets.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4f0dac9a9624",
+      "question": "What two components form a nucleoside?",
+      "options": [
+        "A fatty acid and glycerol",
+        "A nitrogenous base and a sugar",
+        "A base, sugar and phosphate",
+        "Two sugars and an amino acid"
+      ],
+      "answer_index": 1,
+      "explanation": "A nucleoside contains a nitrogenous base attached to a pentose sugar.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2df6835e09d2",
+      "question": "How does a nucleotide differ from a nucleoside?",
+      "options": [
+        "A nucleotide has no sugar",
+        "A nucleoside contains a peptide bond instead",
+        "A nucleotide contains only a nitrogenous base",
+        "A nucleotide also contains one or more phosphate groups"
+      ],
+      "answer_index": 3,
+      "explanation": "Adding phosphate to a nucleoside gives a nucleotide.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9656b7ff68f",
+      "question": "Which sugar is present in DNA?",
+      "options": [
+        "Ribose",
+        "Glucose",
+        "Fructose",
+        "2-deoxyribose"
+      ],
+      "answer_index": 3,
+      "explanation": "DNA contains 2-deoxyribose, while RNA contains ribose.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_56070813fa7a",
+      "question": "Which nitrogenous base occurs in RNA in place of thymine?",
+      "options": [
+        "Guanine",
+        "Adenine",
+        "Uracil",
+        "Cytosine"
+      ],
+      "answer_index": 2,
+      "explanation": "RNA uses uracil where DNA uses thymine.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_80809a7816d8",
+      "question": "In double-stranded DNA, which base pairs with adenine?",
+      "options": [
+        "Thymine",
+        "Guanine",
+        "Cytosine",
+        "Uracil"
+      ],
+      "answer_index": 0,
+      "explanation": "Adenine pairs with thymine in DNA through complementary base pairing.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d30dbcf846d5",
+      "question": "In double-stranded DNA, which base pairs with guanine?",
+      "options": [
+        "Uracil",
+        "Cytosine",
+        "Thymine",
+        "Adenine"
+      ],
+      "answer_index": 1,
+      "explanation": "Guanine pairs with cytosine in DNA.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8b66dddc6545",
+      "question": "What linkage connects successive nucleotides in a nucleic-acid strand?",
+      "options": [
+        "A glycosidic bond between proteins",
+        "A phosphodiester linkage",
+        "A peptide linkage",
+        "An ester linkage between amino acids"
+      ],
+      "answer_index": 1,
+      "explanation": "The phosphate group joins sugar units of neighbouring nucleotides through phosphodiester bonds.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_eb857cd68265",
+      "question": "What is a principal biological role of DNA?",
+      "options": [
+        "Transporting oxygen in all organisms",
+        "Storing and transmitting hereditary information",
+        "Catalysing every metabolic reaction directly",
+        "Building cell walls from cellulose only"
+      ],
+      "answer_index": 1,
+      "explanation": "DNA stores hereditary information and can replicate so it is passed during cell division and reproduction.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c2f2f956b549",
+      "question": "What is the general function of RNA in cells?",
+      "options": [
+        "Storing long-term energy as a polysaccharide",
+        "Forming the cell membrane bilayer alone",
+        "Participating in the expression of genetic information and protein synthesis",
+        "Replacing all cellular enzymes"
+      ],
+      "answer_index": 2,
+      "explanation": "Different RNAs help carry, translate and regulate genetic information, including in protein synthesis.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_de5708f6c5f7",
+      "question": "What are hormones in the context of biomolecules?",
+      "options": [
+        "A type of nucleic-acid base",
+        "The peptide bond itself",
+        "Chemical messengers that regulate physiological processes",
+        "Storage polysaccharides only"
+      ],
+      "answer_index": 2,
+      "explanation": "Hormones act as chemical messengers that regulate functions in the body.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d6ffbb8741ee",
+      "question": "What is the main difference between globular and fibrous proteins?",
+      "options": [
+        "Globular proteins contain only glucose",
+        "They differ only in their number of nitrogen atoms",
+        "Globular proteins are compact and often soluble; fibrous proteins are elongated and structural",
+        "Fibrous proteins contain no peptide bonds"
+      ],
+      "answer_index": 2,
+      "explanation": "Globular proteins often have compact shapes and functional roles, while fibrous proteins provide structural support.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_12c2f2ea9234",
+      "question": "How does amylopectin differ structurally from amylose?",
+      "options": [
+        "Amylose contains nitrogenous bases",
+        "Amylose is the animal storage polysaccharide",
+        "Amylopectin has branched chains, whereas amylose is largely unbranched",
+        "Amylopectin is made of amino acids"
+      ],
+      "answer_index": 2,
+      "explanation": "Amylopectin is the branched component of starch; amylose is mainly an unbranched alpha-glucose polymer.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Alcohols, Phenols and Ethers",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Alcohols, Phenols and Ethers",
+  "chapter": 7,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch07-alcohols-phenols-and-ethers",
+  "source": "MindGains original practice questions based on the official NCERT Chemistry Part II, Class XII, Unit 7: Alcohols, Phenols and Ethers PDF https://ncert.nic.in/textbook/pdf/lech202.pdf. Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part II, Class XII, Unit 7: Alcohols, Phenols and Ethers",
+  "questions": [
+    {
+      "id": "ncq_d930bb0e711d",
+      "question": "In a phenol molecule, how is the hydroxyl group attached?",
+      "options": [
+        "To a carbon in an alkyl side chain only",
+        "To a nitrogen atom",
+        "To a carbonyl carbon",
+        "Directly to an aromatic ring carbon"
+      ],
+      "answer_index": 3,
+      "explanation": "Phenols have the oxygen of the hydroxyl group bonded directly to an aromatic-ring carbon.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b33cd5a996e3",
+      "question": "How is a typical alcohol classified as primary, secondary or tertiary?",
+      "options": [
+        "By its boiling point",
+        "By the number of carbon groups attached to the carbon bearing OH",
+        "By the total number of oxygen atoms",
+        "By the number of hydrogen atoms in the whole molecule"
+      ],
+      "answer_index": 1,
+      "explanation": "The degree of an alcohol depends on how many carbon groups are attached to the hydroxyl-bearing carbon.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a92964a121b1",
+      "question": "Why is phenol more acidic than ethanol?",
+      "options": [
+        "The ethoxide ion has more resonance forms",
+        "Phenol contains a carboxyl group",
+        "Ethanol has no O-H bond",
+        "The phenoxide ion is stabilised by resonance"
+      ],
+      "answer_index": 3,
+      "explanation": "Delocalisation of negative charge stabilises phenoxide more than an alkoxide ion.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_079d38ea4dcc",
+      "question": "Which reagent distinguishes phenol from ethanol by forming a salt readily?",
+      "options": [
+        "Neutral water",
+        "Aqueous sodium hydroxide",
+        "Aqueous sodium chloride",
+        "Dilute sodium bicarbonate only"
+      ],
+      "answer_index": 1,
+      "explanation": "Phenol reacts with aqueous NaOH to form sodium phenoxide, whereas ethanol is not acidic enough for this reaction.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1252faabbbcd",
+      "question": "What gas is released when a typical alcohol reacts with sodium metal?",
+      "options": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen",
+        "Oxygen"
+      ],
+      "answer_index": 2,
+      "explanation": "Sodium replaces the hydroxyl hydrogen, forming an alkoxide and releasing hydrogen gas.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_dd279ff97056",
+      "question": "What intermolecular interaction helps explain the relatively high boiling points of alcohols?",
+      "options": [
+        "Metallic bonding",
+        "Ionic bonding between alcohol molecules",
+        "Covalent bonds between separate molecules",
+        "Hydrogen bonding between molecules"
+      ],
+      "answer_index": 3,
+      "explanation": "Hydroxyl groups allow intermolecular hydrogen bonding, which requires energy to overcome during boiling.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ff43e2261569",
+      "question": "Why does the water solubility of alcohols generally decrease as the alkyl chain grows longer?",
+      "options": [
+        "The molecules lose all hydrogen-bonding ability",
+        "The larger nonpolar part increasingly outweighs the hydroxyl group’s effect",
+        "The O-H bond disappears",
+        "Longer chains become ionic"
+      ],
+      "answer_index": 1,
+      "explanation": "A larger hydrophobic alkyl group reduces the influence of the polar hydroxyl group on solubility.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_128d8c18cee4",
+      "question": "At about 443 K, what is the major product when ethanol is heated with concentrated sulphuric acid?",
+      "options": [
+        "Ethanal",
+        "Ethanoic acid",
+        "Ethene",
+        "Ethane"
+      ],
+      "answer_index": 2,
+      "explanation": "At about 443 K, ethanol undergoes intramolecular dehydration to form ethene.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5f8295dc7608",
+      "question": "Under suitable lower-temperature acidic conditions, what can ethanol form by intermolecular dehydration?",
+      "options": [
+        "Methanol",
+        "Diethyl ether",
+        "Ethene only",
+        "Ethanoic acid"
+      ],
+      "answer_index": 1,
+      "explanation": "At about 413 K with concentrated sulphuric acid, two ethanol molecules can form diethyl ether and water.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_94dc75e5342f",
+      "question": "What is the usual oxidation product of a secondary alcohol?",
+      "options": [
+        "A ketone",
+        "An aldehyde only",
+        "A carboxylic acid directly",
+        "An ether"
+      ],
+      "answer_index": 0,
+      "explanation": "Oxidation of a secondary alcohol converts the carbon bearing OH into a carbonyl carbon of a ketone.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_94dbf6ae4ba2",
+      "question": "What is the initial oxidation product of a primary alcohol under controlled conditions?",
+      "options": [
+        "An aldehyde",
+        "A ketone",
+        "An ether",
+        "An alkene only"
+      ],
+      "answer_index": 0,
+      "explanation": "Controlled oxidation of a primary alcohol gives an aldehyde; stronger conditions can oxidise it further.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_86626e77a8cc",
+      "question": "What product class forms when a tertiary alcohol is treated with a mild oxidising agent?",
+      "options": [
+        "A ketone without breaking a carbon-carbon bond",
+        "A carboxylic acid in every case",
+        "It is generally resistant to oxidation under those conditions",
+        "An aldehyde in one step"
+      ],
+      "answer_index": 2,
+      "explanation": "The hydroxyl-bearing carbon has no hydrogen, so ordinary oxidation to a carbonyl cannot occur without bond cleavage.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b63d266bcd2",
+      "question": "What is formed when phenol reacts with bromine water?",
+      "options": [
+        "Cyclohexanol",
+        "A white precipitate of 2,4,6-tribromophenol",
+        "Bromobenzene only",
+        "A blue solution of phenoxide"
+      ],
+      "answer_index": 1,
+      "explanation": "The activated phenol ring undergoes substitution at the two ortho and para positions, giving a pale precipitate.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ec43de8d15f7",
+      "question": "Which positions are favoured in electrophilic substitution on phenol?",
+      "options": [
+        "Ortho and para positions",
+        "Meta positions only",
+        "All positions equally",
+        "Only the carbon bearing oxygen"
+      ],
+      "answer_index": 0,
+      "explanation": "The hydroxyl group donates electron density by resonance, activating and directing the ring to ortho and para positions.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bb39cd6673c0",
+      "question": "What is the principal product of the Kolbe reaction of sodium phenoxide followed by acidification?",
+      "options": [
+        "Benzaldehyde",
+        "Salicylic acid",
+        "Benzoic acid",
+        "Anisole"
+      ],
+      "answer_index": 1,
+      "explanation": "Carboxylation of sodium phenoxide followed by acidification gives mainly o-hydroxybenzoic acid, salicylic acid.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_48a306e2b89a",
+      "question": "What named reaction converts phenol to salicylaldehyde using chloroform and alkali?",
+      "options": [
+        "Reimer-Tiemann reaction",
+        "Williamson synthesis",
+        "Kolbe electrolysis",
+        "Cannizzaro reaction"
+      ],
+      "answer_index": 0,
+      "explanation": "The Reimer-Tiemann reaction introduces a formyl group mainly at the ortho position of phenol.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a65dc3c2a0e3",
+      "question": "What happens when phenol reacts with dilute nitric acid?",
+      "options": [
+        "The ring is completely hydrogenated",
+        "Only benzoic acid forms",
+        "A mixture of ortho- and para-nitrophenol can form",
+        "Only m-nitrophenol forms"
+      ],
+      "answer_index": 2,
+      "explanation": "The activated phenol ring undergoes nitration at ortho and para positions under dilute conditions.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b97ad67863db",
+      "question": "What is the common name of benzene-1,2-diol?",
+      "options": [
+        "Resorcinol",
+        "Hydroquinone",
+        "Glycerol",
+        "Catechol"
+      ],
+      "answer_index": 3,
+      "explanation": "Benzene-1,2-diol is catechol; the 1,3- and 1,4-isomers are resorcinol and hydroquinone.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_56b6e84abad5",
+      "question": "What is the IUPAC name of dimethyl ether?",
+      "options": [
+        "Ethoxyethane",
+        "Ethanol",
+        "Methoxymethane",
+        "Methoxyethane"
+      ],
+      "answer_index": 2,
+      "explanation": "The two methyl groups in the ether are named as methoxy attached to methane.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ae4866142de",
+      "question": "Which pair of reactants is used in Williamson ether synthesis?",
+      "options": [
+        "A phenol and a ketone only",
+        "An alkene and hydrogen gas",
+        "An alkoxide ion and a suitable primary haloalkane",
+        "A carboxylate and an aldehyde"
+      ],
+      "answer_index": 2,
+      "explanation": "An alkoxide displaces halide from a suitable primary haloalkane by nucleophilic substitution to form an ether.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6119cf13aa03",
+      "question": "Why are primary haloalkanes usually preferred in Williamson ether synthesis?",
+      "options": [
+        "They cannot undergo nucleophilic substitution",
+        "They contain no leaving group",
+        "They make the alkoxide non-nucleophilic",
+        "They favour substitution and reduce competing elimination"
+      ],
+      "answer_index": 3,
+      "explanation": "A primary substrate is less hindered for substitution; more substituted substrates can undergo elimination.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_852ce763beb1",
+      "question": "What is commonly produced when an ether is heated with excess hydrogen iodide?",
+      "options": [
+        "Only an alkene and oxygen",
+        "A carboxylic acid",
+        "A phenoxide salt only",
+        "Alkyl iodide products after cleavage of the C-O bonds"
+      ],
+      "answer_index": 3,
+      "explanation": "HI protonates the ether oxygen and iodide cleaves the C-O bond; excess HI can convert the alcohol product too.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_af1c6a6b650a",
+      "question": "Which bond is generally broken first when an unsymmetrical ether reacts with HI and one side is tertiary?",
+      "options": [
+        "The O-H bond of water",
+        "The C-O bond on the tertiary side can cleave through a stable carbocation pathway",
+        "The bond between the two carbon atoms",
+        "An aromatic C-C bond in every case"
+      ],
+      "answer_index": 1,
+      "explanation": "After protonation, cleavage can proceed by an SN1 pathway when a stable tertiary carbocation can form.",
+      "difficulty": "hard",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1e698a5cec24",
+      "question": "What is the usual broad effect of an electron-withdrawing substituent on phenol acidity?",
+      "options": [
+        "It makes phenoxide less stable in every position",
+        "It prevents ionisation completely",
+        "It can increase acidity by stabilising the phenoxide ion",
+        "It always removes the hydroxyl group"
+      ],
+      "answer_index": 2,
+      "explanation": "Electron-withdrawing groups can stabilise negative charge and increase phenol acidity, with effects depending on position.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_24f1a50ff94d",
+      "question": "How does the boiling point of comparable alcohols generally change with increasing molecular size?",
+      "options": [
+        "It generally increases",
+        "It always falls to zero",
+        "It is fixed for all alcohols",
+        "It depends only on the colour"
+      ],
+      "answer_index": 0,
+      "explanation": "Greater molecular size usually strengthens dispersion forces, raising boiling points within comparable series.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_40178a4c5ead",
+      "question": "Which class of compounds has an oxygen atom bonded to two carbon groups?",
+      "options": [
+        "Ethers",
+        "Aldehydes",
+        "Carboxylic acids",
+        "Amines"
+      ],
+      "answer_index": 0,
+      "explanation": "An ether has the general linkage R-O-R′, with oxygen joining two carbon-containing groups.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bbb322d84f97",
+      "question": "What is the product when ethanol is treated with excess oxidising agent under aqueous conditions?",
+      "options": [
+        "Ethene only",
+        "Ethanoic acid",
+        "Propanone",
+        "Methoxyethane"
+      ],
+      "answer_index": 1,
+      "explanation": "A primary alcohol can first form an aldehyde and then oxidise further to the carboxylic acid.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3330df2b13f0",
+      "question": "Which alcohol is oxidised to propanone?",
+      "options": [
+        "Methanol",
+        "Propan-2-ol",
+        "Propan-1-ol",
+        "2-methylpropan-2-ol"
+      ],
+      "answer_index": 1,
+      "explanation": "Propan-2-ol is a secondary alcohol and oxidation converts its OH-bearing carbon into the ketone carbonyl.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b7fc2b50ff2e",
+      "question": "What does esterification of an alcohol with a carboxylic acid typically produce?",
+      "options": [
+        "An amine and water",
+        "An ester and water",
+        "An ether and hydrogen",
+        "An alkene and carbon dioxide"
+      ],
+      "answer_index": 1,
+      "explanation": "Acid-catalysed condensation of an alcohol and carboxylic acid forms an ester and water.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc01d65df186",
+      "question": "Which statement best distinguishes phenols from ordinary alcohols?",
+      "options": [
+        "Phenols have the OH group directly attached to an aromatic carbon",
+        "Phenols contain no oxygen",
+        "Alcohols always contain a benzene ring",
+        "Phenols are ethers with two alkyl groups"
+      ],
+      "answer_index": 0,
+      "explanation": "The point of attachment of the hydroxyl group determines whether the compound is a phenol or an alcohol.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Aldehydes, Ketones and Carboxylic Acids",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Aldehydes, Ketones and Carboxylic Acids",
+  "chapter": 8,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch08-aldehydes-ketones-and-carboxylic-acids",
+  "source": "MindGains original practice questions based on the official NCERT Chemistry Part II, Class XII, Unit 8: Aldehydes, Ketones and Carboxylic Acids PDF https://ncert.nic.in/textbook/pdf/lech203.pdf. Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part II, Class XII, Unit 8: Aldehydes, Ketones and Carboxylic Acids",
+  "questions": [
+    {
+      "id": "ncq_bd8f6c0223a0",
+      "question": "Which atom of a carbonyl group is the main electrophilic site?",
+      "options": [
+        "The oxygen nucleus",
+        "A hydrogen on every carbon",
+        "The carbonyl oxygen only",
+        "The carbonyl carbon"
+      ],
+      "answer_index": 3,
+      "explanation": "The C=O bond is polarised toward oxygen, leaving the carbonyl carbon partially positive.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a454351e5193",
+      "question": "What is the functional group of an aldehyde?",
+      "options": [
+        "A terminal -CHO group",
+        "A carbon bonded to two oxygen atoms only",
+        "An -OH group directly attached to an aromatic ring",
+        "An R-O-R linkage"
+      ],
+      "answer_index": 0,
+      "explanation": "An aldehyde contains a carbonyl carbon bonded to hydrogen and a carbon-containing group.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d76d8e7e77fd",
+      "question": "How does a ketone carbonyl differ structurally from an aldehyde carbonyl?",
+      "options": [
+        "It is bonded to two hydroxyl groups",
+        "The carbonyl carbon is bonded to two carbon groups",
+        "It is bonded to hydrogen and oxygen only",
+        "It contains no C=O bond"
+      ],
+      "answer_index": 1,
+      "explanation": "Ketones have two carbon groups attached to the carbonyl carbon, whereas aldehydes have at least one hydrogen.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_abb524076634",
+      "question": "Which class is generally oxidised more readily to a carboxylic acid?",
+      "options": [
+        "Alkanes",
+        "Aldehydes",
+        "Ketones under every mild condition",
+        "Ethers"
+      ],
+      "answer_index": 1,
+      "explanation": "Aldehydes are readily oxidised because the carbonyl carbon bears hydrogen; ketones resist mild oxidation.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b17ff5813e98",
+      "question": "What is the usual product when an aldehyde is oxidised?",
+      "options": [
+        "An ether",
+        "An amine",
+        "An alkane with one fewer carbon",
+        "A carboxylic acid"
+      ],
+      "answer_index": 3,
+      "explanation": "Oxidation of an aldehyde converts its -CHO group to a carboxyl group.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1475f47e0dc6",
+      "question": "What visible result can a positive Tollens test produce?",
+      "options": [
+        "A silver mirror or deposited silver",
+        "A purple precipitate of iodine",
+        "A blue flame only",
+        "A white precipitate of sodium chloride"
+      ],
+      "answer_index": 0,
+      "explanation": "Aldehydes reduce the diamminesilver(I) complex to metallic silver under the test conditions.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d49665b2dce",
+      "question": "Which common aldehydes can reduce Fehling solution to brick-red copper(I) oxide?",
+      "options": [
+        "All ketones",
+        "All ethers",
+        "Only aromatic hydrocarbons",
+        "Many aliphatic aldehydes"
+      ],
+      "answer_index": 3,
+      "explanation": "Aliphatic aldehydes commonly reduce alkaline Cu(II) in Fehling solution to brick-red Cu2O.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d9799d48ee50",
+      "question": "Which structural feature is required for the aldol reaction of a carbonyl compound?",
+      "options": [
+        "A halogen attached to the carbonyl oxygen",
+        "A carboxylate ion only",
+        "A triple bond next to nitrogen",
+        "At least one alpha hydrogen"
+      ],
+      "answer_index": 3,
+      "explanation": "An enolate or related nucleophile forms by removal of an alpha hydrogen in the aldol reaction.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_55c89d5893a1",
+      "question": "What is the initial product class of an aldol addition?",
+      "options": [
+        "A beta-amino acid",
+        "An ether",
+        "An alkyl halide",
+        "A beta-hydroxy aldehyde or ketone"
+      ],
+      "answer_index": 3,
+      "explanation": "The carbon-carbon bond-forming addition yields a beta-hydroxy carbonyl compound, which may dehydrate on heating.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d66cfaced65",
+      "question": "Which aldehydes undergo the Cannizzaro reaction in concentrated alkali?",
+      "options": [
+        "Every ketone",
+        "Only aldehydes with two alpha hydrogens",
+        "All carboxylic acids",
+        "Aldehydes without an alpha hydrogen"
+      ],
+      "answer_index": 3,
+      "explanation": "Without an alpha hydrogen, an aldehyde cannot undergo aldol chemistry and can disproportionate in strong base.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_88cefbc6625a",
+      "question": "What pair of product classes forms in the Cannizzaro reaction?",
+      "options": [
+        "An alcohol and a carboxylate salt",
+        "Two aldehydes only",
+        "A ketone and an alkene",
+        "An ester and an amine"
+      ],
+      "answer_index": 0,
+      "explanation": "One aldehyde molecule is reduced to an alcohol while another is oxidised to a carboxylate.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cb2990d97910",
+      "question": "Which reagent set carries out Clemmensen reduction of a carbonyl group?",
+      "options": [
+        "Tollens reagent",
+        "Zinc amalgam in hydrochloric acid",
+        "Hydrazine with strong base only",
+        "Dilute sodium bicarbonate"
+      ],
+      "answer_index": 1,
+      "explanation": "Clemmensen reduction uses Zn(Hg) and concentrated HCl to reduce a carbonyl group to a methylene group.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_78f5d5a1bd11",
+      "question": "Which reagent set is used in Wolff-Kishner reduction?",
+      "options": [
+        "Hydrazine and strong base with heat",
+        "Silver nitrate in ammonia",
+        "Sodium borohydride in water only",
+        "Bromine water"
+      ],
+      "answer_index": 0,
+      "explanation": "Hydrazone formation followed by base-induced loss of nitrogen reduces the carbonyl group.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d99a6f7a3e2",
+      "question": "What is the main product when a methyl ketone gives the iodoform reaction?",
+      "options": [
+        "A silver mirror",
+        "A green gas",
+        "A white precipitate of phenol",
+        "A yellow precipitate of triiodomethane"
+      ],
+      "answer_index": 3,
+      "explanation": "Methyl ketones form yellow iodoform, CHI3, with iodine and base.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_dc6993694556",
+      "question": "Which ketone contains the structural unit needed for a positive iodoform test?",
+      "options": [
+        "A ketone with a CH3CO- group",
+        "A ketone with no methyl group beside the carbonyl",
+        "A cyclic ether",
+        "A carboxylic acid only"
+      ],
+      "answer_index": 0,
+      "explanation": "The methyl carbon adjacent to the carbonyl is successively iodinated and cleaved during the haloform reaction.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_dad7458c663a",
+      "question": "What is produced when an aldehyde reacts with hydrogen cyanide by nucleophilic addition?",
+      "options": [
+        "An alkene only",
+        "A diazonium salt",
+        "A cyanohydrin",
+        "An ether only"
+      ],
+      "answer_index": 2,
+      "explanation": "Cyanide adds to the carbonyl carbon and protonation of the oxygen gives a cyanohydrin.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bd4ad5d971ba",
+      "question": "What is the product when a carbonyl compound is reduced with sodium borohydride?",
+      "options": [
+        "A carboxylic acid in every case",
+        "An alkyl halide",
+        "An amine",
+        "An alcohol"
+      ],
+      "answer_index": 3,
+      "explanation": "Sodium borohydride reduces aldehydes to primary alcohols and ketones to secondary alcohols.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_14b62349a152",
+      "question": "What is obtained by Rosenmund reduction of an acid chloride?",
+      "options": [
+        "An aldehyde",
+        "A ketone with two alkyl groups",
+        "A tertiary alcohol",
+        "An alkane"
+      ],
+      "answer_index": 0,
+      "explanation": "Hydrogenation of an acid chloride with a poisoned palladium catalyst stops at the aldehyde stage.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9eac15979182",
+      "question": "What is the purpose of poisoning the palladium catalyst in Rosenmund reduction?",
+      "options": [
+        "To add a carbon atom",
+        "To convert hydrogen into chlorine",
+        "To prevent further reduction of the aldehyde product",
+        "To oxidise the acid chloride"
+      ],
+      "answer_index": 2,
+      "explanation": "A less active poisoned catalyst limits reduction so the aldehyde is not reduced further to an alcohol.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6a315e430b7c",
+      "question": "Why is the carboxylate ion relatively stable?",
+      "options": [
+        "Its carbon atom carries all charge without bonding",
+        "It is stabilised by a carbon-carbon triple bond",
+        "Its negative charge is delocalised over two oxygen atoms",
+        "It has no electrons"
+      ],
+      "answer_index": 2,
+      "explanation": "The two resonance contributors distribute negative charge across both oxygen atoms.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_091b00db01be",
+      "question": "Which is generally more acidic, ethanoic acid or ethanol?",
+      "options": [
+        "Ethanol",
+        "They have identical acidity",
+        "Neither can donate a proton",
+        "Ethanoic acid"
+      ],
+      "answer_index": 3,
+      "explanation": "The conjugate base of ethanoic acid is resonance stabilised, unlike ethoxide.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5505b78586e7",
+      "question": "What reaction occurs when a carboxylic acid reacts with an alcohol in acid?",
+      "options": [
+        "Cannizzaro disproportionation",
+        "Diazotisation",
+        "Wurtz coupling",
+        "Esterification"
+      ],
+      "answer_index": 3,
+      "explanation": "An acid-catalysed reaction of a carboxylic acid with an alcohol forms an ester and water.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_01ec26e993e3",
+      "question": "What does the Hell-Volhard-Zelinsky reaction introduce into a carboxylic acid?",
+      "options": [
+        "A nitro group at the carbonyl carbon",
+        "A hydroxyl group on the aromatic ring",
+        "A second carboxyl group at the terminal carbon",
+        "A halogen at the alpha carbon"
+      ],
+      "answer_index": 3,
+      "explanation": "The reaction halogenates the alpha position of a carboxylic acid that has an alpha hydrogen.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0303a983c976",
+      "question": "What is the effect of heating a sodium carboxylate with soda lime?",
+      "options": [
+        "Oxidation to an aldehyde",
+        "Decarboxylation to an alkane with one fewer carbon",
+        "Addition of one carbon atom",
+        "Formation of a diazonium salt"
+      ],
+      "answer_index": 1,
+      "explanation": "Soda-lime decarboxylation removes the carboxyl carbon as carbonate, giving a shorter alkane.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6ab299bc9ba7",
+      "question": "What is the main product when an aldehyde reacts with one equivalent of an alcohol under acid catalysis?",
+      "options": [
+        "An amide",
+        "An alkene",
+        "A hemiacetal",
+        "A carboxylate only"
+      ],
+      "answer_index": 2,
+      "explanation": "Alcohol addition to an aldehyde first forms a hemiacetal; further reaction can give an acetal.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9530aa984f5e",
+      "question": "What is the product class when a ketone reacts with a Grignard reagent followed by hydrolysis?",
+      "options": [
+        "A primary amine",
+        "A carboxylic acid only",
+        "An ether",
+        "A tertiary alcohol"
+      ],
+      "answer_index": 3,
+      "explanation": "Addition of the Grignard carbon group to a ketone gives a tertiary alkoxide that becomes a tertiary alcohol after hydrolysis.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8e69fd1b51fa",
+      "question": "What is the product of catalytic hydrogenation of an aldehyde?",
+      "options": [
+        "A carboxylate salt",
+        "An ether",
+        "A primary alcohol",
+        "A secondary alcohol"
+      ],
+      "answer_index": 2,
+      "explanation": "Reduction of an aldehyde adds hydrogen across the carbonyl to give a primary alcohol.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_07fd95931f38",
+      "question": "How does the boiling point of many carboxylic acids compare with similar-mass aldehydes?",
+      "options": [
+        "It is unrelated to intermolecular forces",
+        "It is higher because acid molecules form hydrogen-bonded dimers",
+        "It is lower because acids cannot interact",
+        "It is exactly the same"
+      ],
+      "answer_index": 1,
+      "explanation": "Carboxylic acids can associate as hydrogen-bonded dimers, raising their boiling points.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_40848e9e852f",
+      "question": "Which reagent is commonly used to reduce a carboxylic acid to a primary alcohol?",
+      "options": [
+        "Lithium aluminium hydride",
+        "Tollens reagent",
+        "Bromine water",
+        "Sodium bicarbonate"
+      ],
+      "answer_index": 0,
+      "explanation": "A strong hydride reagent such as LiAlH4 reduces carboxylic acids to primary alcohols.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_25512a17a975",
+      "question": "Which type of nucleophile adds to a carbonyl carbon in nucleophilic addition?",
+      "options": [
+        "An electron-pair acceptor only",
+        "A proton donor with no electron pair",
+        "A neutral noble gas atom",
+        "An electron-pair donor"
+      ],
+      "answer_index": 3,
+      "explanation": "The partially positive carbonyl carbon is attacked by a nucleophile that donates an electron pair.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}
