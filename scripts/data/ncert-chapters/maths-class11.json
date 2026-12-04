@@ -92,6 +92,45 @@
         "The number of arrangements changes when repetition is allowed.",
         "For pair-counting problems such as handshakes, each unordered pair is counted once."
       ]
+    },
+    {
+      "n": 7,
+      "slug": "binomial-theorem",
+      "title": "Binomial Theorem",
+      "summary": "Use combinations to find terms and coefficients in positive-integral binomial expansions, and apply coefficient-sum shortcuts by evaluating at selected values.",
+      "facts": [
+        "The expansion of (a+b)^n for a positive integer n contains n+1 terms.",
+        "The term indexed r+1 contains the factor nCr a^(n-r)b^r.",
+        "The coefficient of a selected power follows by matching exponents in the general term.",
+        "The sum of coefficients is obtained by setting each variable to 1.",
+        "Alternating coefficient sums can be obtained by evaluating the expansion at -1."
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "sequences-and-series",
+      "title": "Sequences and Series",
+      "summary": "Recognise arithmetic and geometric progressions, calculate their general terms and finite sums, and distinguish a sequence from its associated series.",
+      "facts": [
+        "A sequence is an ordered list of terms; a series is the sum of terms in a sequence.",
+        "For an AP, a_n = a+(n-1)d and S_n = n/2[2a+(n-1)d].",
+        "For a GP, a_n = ar^(n-1); when r is not 1, S_n = a(r^n-1)/(r-1).",
+        "The arithmetic mean of a and b is (a+b)/2; for positive values the geometric mean is √(ab).",
+        "A recurrence rule can define a sequence without a single closed-form expression."
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "straight-lines",
+      "title": "Straight Lines",
+      "summary": "Connect coordinate geometry with line equations through slope, intercepts, midpoint and section formulae, then use slope relationships to compare lines.",
+      "facts": [
+        "The slope through distinct x-coordinates is (y2-y1)/(x2-x1); a vertical line has undefined slope.",
+        "A horizontal line has slope zero.",
+        "The midpoint averages the two x-coordinates and the two y-coordinates.",
+        "The internal section formula weights each endpoint by the opposite ratio term.",
+        "Distinct parallel non-vertical lines have equal slopes; perpendicular non-vertical lines have slopes whose product is -1."
+      ]
     }
   ]
 }

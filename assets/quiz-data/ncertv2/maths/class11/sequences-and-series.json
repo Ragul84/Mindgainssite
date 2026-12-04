@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Sequences and Series",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Sequences and Series",
+  "chapter": 8,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch08-sequences-and-series",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 8 (Sequences and Series; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh108.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "An arithmetic progression starts with 3 and has common difference 4. Find its 8th term.",
+      "options": [
+        "31",
+        "35",
+        "39",
+        "32"
+      ],
+      "answer_index": 0,
+      "explanation": "Use a_n = a + (n-1)d: 3 + (8-1)(4) = 31.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1028fb9f6056"
+    },
+    {
+      "question": "An arithmetic progression starts with 12 and has common difference -2. Find its 6th term.",
+      "options": [
+        "-2 (negative two)",
+        "-12",
+        "2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "Use a_n = a + (n-1)d: 12 + (6-1)(-2) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4e23c8272dd2"
+    },
+    {
+      "question": "An arithmetic progression starts with -5 and has common difference 3. Find its 9th term.",
+      "options": [
+        "19",
+        "22",
+        "25",
+        "27"
+      ],
+      "answer_index": 0,
+      "explanation": "Use a_n = a + (n-1)d: -5 + (9-1)(3) = 19.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fc3b9ff8e659"
+    },
+    {
+      "question": "An arithmetic progression starts with 7 and has common difference 5. Find its 12th term.",
+      "options": [
+        "72",
+        "60",
+        "62",
+        "67"
+      ],
+      "answer_index": 2,
+      "explanation": "Use a_n = a + (n-1)d: 7 + (12-1)(5) = 62.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2690327e0178"
+    },
+    {
+      "question": "An arithmetic progression starts with 20 and has common difference -3. Find its 7th term.",
+      "options": [
+        "-1 (negative one)",
+        "-4 (negative four)",
+        "-21",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "Use a_n = a + (n-1)d: 20 + (7-1)(-3) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e90036d209d0"
+    },
+    {
+      "question": "An arithmetic progression starts with 2 and has common difference 7. Find its 10th term.",
+      "options": [
+        "65",
+        "72",
+        "79",
+        "70"
+      ],
+      "answer_index": 0,
+      "explanation": "Use a_n = a + (n-1)d: 2 + (10-1)(7) = 65.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_803eb154fb8b"
+    },
+    {
+      "question": "An arithmetic progression starts with 15 and has common difference 2. Find its 14th term.",
+      "options": [
+        "43",
+        "45",
+        "28",
+        "41"
+      ],
+      "answer_index": 3,
+      "explanation": "Use a_n = a + (n-1)d: 15 + (14-1)(2) = 41.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_dd5995aecc33"
+    },
+    {
+      "question": "An arithmetic progression starts with 9 and has common difference -4. Find its 5th term.",
+      "options": [
+        "-20",
+        "-7 (negative seven)",
+        "-11",
+        "-15"
+      ],
+      "answer_index": 1,
+      "explanation": "Use a_n = a + (n-1)d: 9 + (5-1)(-4) = -7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5faec1d49653"
+    },
+    {
+      "question": "Find the sum of the first 10 terms of the arithmetic progression with first term 2 and common difference 3.",
+      "options": [
+        "155",
+        "290",
+        "50",
+        "158"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 10/2[2(2)+(10-1)(3)] = 155.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a0fc189d6b49"
+    },
+    {
+      "question": "Find the sum of the first 12 terms of the arithmetic progression with first term 5 and common difference 2.",
+      "options": [
+        "194",
+        "192",
+        "324",
+        "84"
+      ],
+      "answer_index": 1,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 12/2[2(5)+(12-1)(2)] = 192.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6f7e61797bc3"
+    },
+    {
+      "question": "Find the sum of the first 9 terms of the arithmetic progression with first term -4 and common difference 4.",
+      "options": [
+        "252",
+        "0",
+        "112",
+        "108"
+      ],
+      "answer_index": 3,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 9/2[2(-4)+(9-1)(4)] = 108.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2daab8796fd4"
+    },
+    {
+      "question": "Find the sum of the first 8 terms of the arithmetic progression with first term 18 and common difference -2.",
+      "options": [
+        "86",
+        "88",
+        "32",
+        "128"
+      ],
+      "answer_index": 1,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 8/2[2(18)+(8-1)(-2)] = 88.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ef4a5d2fd790"
+    },
+    {
+      "question": "Find the sum of the first 11 terms of the arithmetic progression with first term 7 and common difference 5.",
+      "options": [
+        "352",
+        "627",
+        "132",
+        "357"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 11/2[2(7)+(11-1)(5)] = 352.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f0ec6f6b7ad0"
+    },
+    {
+      "question": "Find the sum of the first 7 terms of the arithmetic progression with first term 3 and common difference 6.",
+      "options": [
+        "273",
+        "63",
+        "153",
+        "147"
+      ],
+      "answer_index": 3,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 7/2[2(3)+(7-1)(6)] = 147.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_451f0904b262"
+    },
+    {
+      "question": "Find the sum of the first 10 terms of the arithmetic progression with first term 20 and common difference -3.",
+      "options": [
+        "65",
+        "-70",
+        "170",
+        "62"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 10/2[2(20)+(10-1)(-3)] = 65.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f0aa560fc522"
+    },
+    {
+      "question": "Find the sum of the first 20 terms of the arithmetic progression with first term 1 and common difference 2.",
+      "options": [
+        "780",
+        "60",
+        "402",
+        "400"
+      ],
+      "answer_index": 3,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 20/2[2(1)+(20-1)(2)] = 400.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ed3041f15852"
+    },
+    {
+      "question": "An arithmetic progression has first term 4 and 10th term 31. What is its common difference?",
+      "options": [
+        "3",
+        "27",
+        "2.7",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "a_n = a + (n-1)d, so d = (31 - 4)/(10-1) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a482ac75cb27"
+    },
+    {
+      "question": "An arithmetic progression has first term 7 and 8th term 42. What is its common difference?",
+      "options": [
+        "4.375",
+        "6",
+        "5",
+        "35"
+      ],
+      "answer_index": 2,
+      "explanation": "a_n = a + (n-1)d, so d = (42 - 7)/(8-1) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fa2dd178f0e9"
+    },
+    {
+      "question": "An arithmetic progression has first term 2 and 10th term 38. What is its common difference?",
+      "options": [
+        "5",
+        "4",
+        "36",
+        "3.6"
+      ],
+      "answer_index": 1,
+      "explanation": "a_n = a + (n-1)d, so d = (38 - 2)/(10-1) = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a7c2166f8b07"
+    },
+    {
+      "question": "An arithmetic progression has first term 11 and 8th term -3. What is its common difference?",
+      "options": [
+        "-1.75",
+        "-1 (negative one)",
+        "-2 (negative two)",
+        "-14"
+      ],
+      "answer_index": 2,
+      "explanation": "a_n = a + (n-1)d, so d = (-3 - 11)/(8-1) = -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a2745794c777"
+    },
+    {
+      "question": "A geometric progression has first term 2 and common ratio 3. Find its 6th term.",
+      "options": [
+        "162",
+        "486",
+        "36",
+        "1458"
+      ],
+      "answer_index": 1,
+      "explanation": "For a GP, a_n = ar^(n-1) = 2 × (3)^5 = 486.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_33450e3bd25f"
+    },
+    {
+      "question": "A geometric progression has first term 5 and common ratio 2. Find its 7th term.",
+      "options": [
+        "640",
+        "160",
+        "320",
+        "70"
+      ],
+      "answer_index": 2,
+      "explanation": "For a GP, a_n = ar^(n-1) = 5 × (2)^6 = 320.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f2b64e8e46c8"
+    },
+    {
+      "question": "A geometric progression has first term 3 and common ratio 4. Find its 5th term.",
+      "options": [
+        "768",
+        "60",
+        "3072",
+        "192"
+      ],
+      "answer_index": 0,
+      "explanation": "For a GP, a_n = ar^(n-1) = 3 × (4)^4 = 768.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2815e38bc9e2"
+    },
+    {
+      "question": "A geometric progression has first term 64 and common ratio 0.5. Find its 5th term.",
+      "options": [
+        "4",
+        "160",
+        "2",
+        "8"
+      ],
+      "answer_index": 0,
+      "explanation": "For a GP, a_n = ar^(n-1) = 64 × (0.5)^4 = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_48d8af6667a6"
+    },
+    {
+      "question": "Find the sum of the first 5 terms of a GP with first term 2 and common ratio 2.",
+      "options": [
+        "63",
+        "65",
+        "62",
+        "64"
+      ],
+      "answer_index": 2,
+      "explanation": "S_n = a(r^n-1)/(r-1) = 2(2^5-1)/(2-1) = 62.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2ef86b28c7ab"
+    },
+    {
+      "question": "Find the sum of the first 4 terms of a GP with first term 3 and common ratio 3.",
+      "options": [
+        "120",
+        "243",
+        "240",
+        "123"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = a(r^n-1)/(r-1) = 3(3^4-1)/(3-1) = 120.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_3c76284ba68d"
+    },
+    {
+      "question": "Find the sum of the first 6 terms of a GP with first term 5 and common ratio 2.",
+      "options": [
+        "317",
+        "315",
+        "320",
+        "316"
+      ],
+      "answer_index": 1,
+      "explanation": "S_n = a(r^n-1)/(r-1) = 5(2^6-1)/(2-1) = 315.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_67bbbf919128"
+    },
+    {
+      "question": "For the positive numbers 4 and 16, what is their arithmetic mean?",
+      "options": [
+        "10",
+        "8",
+        "20",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "The arithmetic mean is (4+16)/2 = 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d8ca27627279"
+    },
+    {
+      "question": "For the positive numbers 6 and 24, what is their arithmetic mean?",
+      "options": [
+        "15",
+        "12",
+        "30",
+        "18"
+      ],
+      "answer_index": 0,
+      "explanation": "The arithmetic mean is (6+24)/2 = 15.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_88801ea76cba"
+    },
+    {
+      "question": "For the positive numbers 8 and 18, what is their arithmetic mean?",
+      "options": [
+        "26",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "The arithmetic mean is (8+18)/2 = 13.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c2bdbd0b9a20"
+    }
+  ]
+}

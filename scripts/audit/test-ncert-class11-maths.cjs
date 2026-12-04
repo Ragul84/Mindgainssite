@@ -8,6 +8,7 @@ const dir = path.resolve(__dirname, '../../assets/quiz-data/ncertv2/maths/class1
 const expected = [
   'sets.json', 'relations-and-functions.json', 'trigonometric-functions.json',
   'complex-numbers-and-quadratic-equations.json', 'linear-inequalities.json', 'permutations-and-combinations.json',
+  'binomial-theorem.json', 'sequences-and-series.json', 'straight-lines.json',
 ];
 const failures = [];
 for (const file of expected) {
@@ -38,10 +39,19 @@ const checks = [
   ['linear-inequalities.json', 'Does (2, 1) satisfy 3x + 2y ≤ 8?', 'Yes, it satisfies the inequality'],
   ['permutations-and-combinations.json', 'How many ordered arrangements of 2 objects can be chosen from 5 distinct objects', '20'],
   ['permutations-and-combinations.json', 'How many groups of 3 can be selected from 7 distinct objects', '35'],
+  ['binomial-theorem.json', 'In the expansion of (x + 1)^4', '4'],
+  ['sequences-and-series.json', 'An arithmetic progression starts with 3 and has common difference 4', '31'],
+  ['straight-lines.json', 'Find the slope of the line through (1, 2) and (5, 10)', '2'],
+  ['straight-lines.json', 'On the line y = 2x + 3, find y when x = 4', '11'],
+  ['binomial-theorem.json', 'Find the coefficient of x^2 in (2x + 1)^4.', '24'],
+  ['sequences-and-series.json', 'Find the sum of the first 10 terms of the arithmetic progression', '155'],
+  ['sequences-and-series.json', 'A geometric progression has first term 2 and common ratio 3', '486'],
+  ['straight-lines.json', 'Find the distance between (0, 0) and (3, 4)', '5'],
+  ['straight-lines.json', 'For the line 2x + 3y = 12, what are the x- and y-intercepts?', '6 and 4'],
 ];
 for (const [file, prefix, answer] of checks) {
   const q = byStem(file, prefix);
   if (!q || q.options[q.answer_index] !== answer) failures.push(`${file}: deterministic answer check failed for ${prefix}`);
 }
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
-console.log('Class 11 Maths: 180/180 structurally eligible; uniqueness, provenance and deterministic key checks passed.');
+console.log('Class 11 Maths: 270/270 structurally eligible; uniqueness, provenance and deterministic key checks passed.');

@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Straight Lines",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Straight Lines",
+  "chapter": 9,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch09-straight-lines",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 9 (Straight Lines; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh109.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "Find the slope of the line through (1, 2) and (5, 10).",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "m = (y2-y1)/(x2-x1) = (10-2)/(5-1) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c67664086211"
+    },
+    {
+      "question": "Find the slope of the line through (-2, 4) and (4, -8).",
+      "options": [
+        "-2 (negative two)",
+        "-1 (negative one)",
+        "-3 (negative three)",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "m = (y2-y1)/(x2-x1) = (-8-4)/(4--2) = -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a8b5cf18499a"
+    },
+    {
+      "question": "Find the slope of the line through (3, -1) and (7, 7).",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "m = (y2-y1)/(x2-x1) = (7--1)/(7-3) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_975a5311c243"
+    },
+    {
+      "question": "Find the slope of the line through (0, 5) and (2, 1).",
+      "options": [
+        "-2 (negative two)",
+        "-1 (negative one)",
+        "-3 (negative three)",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "m = (y2-y1)/(x2-x1) = (1-5)/(2-0) = -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e0a6146cae34"
+    },
+    {
+      "question": "Find the slope of the line through (2, 3) and (2, 9).",
+      "options": [
+        "slope of one",
+        "x-coordinate",
+        "undefined",
+        "zero slope"
+      ],
+      "answer_index": 2,
+      "explanation": "The x-coordinates are equal, so the line is vertical and its slope is undefined.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4e9c430f5b88"
+    },
+    {
+      "question": "Find the slope of the line through (-3, -2) and (1, 6).",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "m = (y2-y1)/(x2-x1) = (6--2)/(1--3) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_20adf04a841a"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (1, 3) and (5, 7).",
+      "options": [
+        "(4, 4)",
+        "(3, 5)",
+        "(6, 10)",
+        "(3, -4)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average the x-coordinates and y-coordinates: ((1+5)/2, (3+7)/2) = (3, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_937ae6d8844b"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (-2, 4) and (4, 10).",
+      "options": [
+        "(2, 14)",
+        "(1, -6)",
+        "(6, 6)",
+        "(1, 7)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average the x-coordinates and y-coordinates: ((-2+4)/2, (4+10)/2) = (1, 7).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b501200cf74e"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (0, -2) and (6, 8).",
+      "options": [
+        "(6, 10)",
+        "(3, 3)",
+        "(6, 6)",
+        "(3, -10)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average the x-coordinates and y-coordinates: ((0+6)/2, (-2+8)/2) = (3, 3).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_23a4844cb497"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (3, 5) and (9, -1).",
+      "options": [
+        "(6, 2)",
+        "(12, 4)",
+        "(6, 6)",
+        "(6, -6)"
+      ],
+      "answer_index": 0,
+      "explanation": "Average the x-coordinates and y-coordinates: ((3+9)/2, (5+-1)/2) = (6, 2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0803ea011dde"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (2, 4) internally in the ratio 2:1.",
+      "options": [
+        "(1.3333333333333333, 2.6666666666666665)",
+        "(2, 4)",
+        "(0.6666666666666666, 1.3333333333333333)",
+        "(2.333333333333333, 4.666666666666666)"
+      ],
+      "answer_index": 0,
+      "explanation": "By the section formula, the coordinates are ((2×2+1×0)/3, (2×4+1×0)/3) = (1.3333333333333333, 2.6666666666666665).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c870ac020385"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (4, -2) internally in the ratio 1:3.",
+      "options": [
+        "(4, -2)",
+        "(3, -1.5)",
+        "(4, 0.5)",
+        "(1, -0.5)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the section formula, the coordinates are ((1×4+3×0)/4, (1×-2+3×0)/4) = (1, -0.5).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f1cbb4f44fd8"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (-3, 5) internally in the ratio 3:2.",
+      "options": [
+        "(-3, 5)",
+        "(-1.2, 2)",
+        "(0.19999999999999996, 6)",
+        "(-1.8, 3)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the section formula, the coordinates are ((3×-3+2×0)/5, (3×5+2×0)/5) = (-1.8, 3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1518ba6ecfb7"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (1, -2) internally in the ratio 1:3.",
+      "options": [
+        "(1, -2)",
+        "(0.75, -1.5)",
+        "(3.25, 0.5)",
+        "(0.25, -0.5)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the section formula, the coordinates are ((1×1+3×0)/4, (1×-2+3×0)/4) = (0.25, -0.5).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2539437dab76"
+    },
+    {
+      "question": "On the line y = 2x + 3, find y when x = 4.",
+      "options": [
+        "13",
+        "11",
+        "9",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=4: y = 2(4) + 3 = 11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7fbf5ad4fdfd"
+    },
+    {
+      "question": "On the line y = -1x + 5, find y when x = 7.",
+      "options": [
+        "-2 (negative two)",
+        "11",
+        "-12",
+        "0"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute x=7: y = -1(7) + 5 = -2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4848e5c54bba"
+    },
+    {
+      "question": "On the line y = 3x - 2, find y when x = -1.",
+      "options": [
+        "-5 (negative five)",
+        "0",
+        "-1 (negative one)",
+        "-3 (negative three)"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute x=-1: y = 3(-1) - 2 = -5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0835fbdb047f"
+    },
+    {
+      "question": "On the line y = -4x - 3, find y when x = 2.",
+      "options": [
+        "-10",
+        "-11",
+        "-5 (negative five)",
+        "-9 (negative nine)"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=2: y = -4(2) - 3 = -11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_731958fcaa6b"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope 2?",
+      "options": [
+        "2",
+        "-2 (negative two)",
+        "0.5",
+        "-1/2"
+      ],
+      "answer_index": 3,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/2 = -1/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7d6da624da99"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope -3?",
+      "options": [
+        "-3 (negative three)",
+        "3",
+        "-0.3333333333333333",
+        "1/3"
+      ],
+      "answer_index": 3,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/-3 = 1/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_41a15dcee12b"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope 4?",
+      "options": [
+        "0.25",
+        "-1/4",
+        "4",
+        "-4 (negative four)"
+      ],
+      "answer_index": 1,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/4 = -1/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fbae609bf94f"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope 5?",
+      "options": [
+        "-1/5",
+        "5",
+        "-5 (negative five)",
+        "0.2"
+      ],
+      "answer_index": 0,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/5 = -1/5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b020f53a3d5c"
+    },
+    {
+      "question": "Find the distance between (0, 0) and (3, 4).",
+      "options": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "Distance = √[(3-0)²+(4-0)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0eeb8d6dcb64"
+    },
+    {
+      "question": "Find the distance between (1, 2) and (4, 6).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = √[(4-1)²+(6-2)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c53952d50612"
+    },
+    {
+      "question": "Find the distance between (-2, 1) and (2, 4).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = √[(2--2)²+(4-1)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8d302b705aae"
+    },
+    {
+      "question": "Find the distance between (3, -1) and (6, 3).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = √[(6-3)²+(3--1)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_15401c6dccc5"
+    },
+    {
+      "question": "For the line 2x + 3y = 12, what are the x- and y-intercepts?",
+      "options": [
+        "undefined",
+        "6 and 4",
+        "6, 4",
+        "4, 6"
+      ],
+      "answer_index": 1,
+      "explanation": "Set y=0 to get x=6. Set x=0 to get y=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_73efa6566176"
+    },
+    {
+      "question": "For the line 1x - 2y = 6, what are the x- and y-intercepts?",
+      "options": [
+        "undefined",
+        "6 and -3",
+        "6, -3",
+        "-3, 6"
+      ],
+      "answer_index": 1,
+      "explanation": "Set y=0 to get x=6. Set x=0 to get y=-3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8fa43a49ade1"
+    },
+    {
+      "question": "For the line -3x + 1y = 9, what are the x- and y-intercepts?",
+      "options": [
+        "9, -3",
+        "undefined",
+        "-3 and 9",
+        "-3, 9"
+      ],
+      "answer_index": 2,
+      "explanation": "Set y=0 to get x=-3. Set x=0 to get y=9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0ef605a877b7"
+    },
+    {
+      "question": "For the line 4x + 5y = 20, what are the x- and y-intercepts?",
+      "options": [
+        "5, 4",
+        "4, 5",
+        "undefined",
+        "5 and 4"
+      ],
+      "answer_index": 3,
+      "explanation": "Set y=0 to get x=5. Set x=0 to get y=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7510def6a049"
+    }
+  ]
+}

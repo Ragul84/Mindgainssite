@@ -2511,6 +2511,1266 @@
       "difficulty": "easy",
       "qa": "new_maths_ncert_pdf",
       "id": "rollout_permutations-and-combinations_ncq_d51d095f90e5"
+    },
+    {
+      "question": "In the expansion of (x + 1)^4, what is the coefficient of x^3?",
+      "options": [
+        "4",
+        "1",
+        "8",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "The term containing x^3 uses r=1 factors of 1. Its coefficient is 4C1 = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_4c0a34518361"
+    },
+    {
+      "question": "In the expansion of (x + 1)^5, what is the coefficient of x^3?",
+      "options": [
+        "25",
+        "20",
+        "10",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "The term containing x^3 uses r=2 factors of 1. Its coefficient is 5C2 = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_e6dc92a0a7df"
+    },
+    {
+      "question": "In the expansion of (x + 1)^6, what is the coefficient of x^3?",
+      "options": [
+        "216",
+        "40",
+        "20",
+        "15"
+      ],
+      "answer_index": 2,
+      "explanation": "The term containing x^3 uses r=3 factors of 1. Its coefficient is 6C3 = 20.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_c2a68cd8cee9"
+    },
+    {
+      "question": "In the expansion of (x + 1)^7, what is the coefficient of x^5?",
+      "options": [
+        "21",
+        "7",
+        "49",
+        "42"
+      ],
+      "answer_index": 0,
+      "explanation": "The term containing x^5 uses r=2 factors of 1. Its coefficient is 7C2 = 21.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_f02276dcfa30"
+    },
+    {
+      "question": "In the expansion of (x + 1)^8, what is the coefficient of x^4?",
+      "options": [
+        "56",
+        "4096",
+        "140",
+        "70"
+      ],
+      "answer_index": 3,
+      "explanation": "The term containing x^4 uses r=4 factors of 1. Its coefficient is 8C4 = 70.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_49652486405c"
+    },
+    {
+      "question": "In the expansion of (x + 1)^9, what is the coefficient of x^6?",
+      "options": [
+        "84",
+        "36",
+        "729",
+        "168"
+      ],
+      "answer_index": 0,
+      "explanation": "The term containing x^6 uses r=3 factors of 1. Its coefficient is 9C3 = 84.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_b8afe6e6d3a7"
+    },
+    {
+      "question": "In the expansion of (x + 1)^5, what is the coefficient of x^4?",
+      "options": [
+        "10",
+        "6",
+        "5",
+        "1"
+      ],
+      "answer_index": 2,
+      "explanation": "The term containing x^4 uses r=1 factors of 1. Its coefficient is 5C1 = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_32cdd2fa7acf"
+    },
+    {
+      "question": "In the expansion of (x + 1)^6, what is the coefficient of x^4?",
+      "options": [
+        "15",
+        "6",
+        "36",
+        "30"
+      ],
+      "answer_index": 0,
+      "explanation": "The term containing x^4 uses r=2 factors of 1. Its coefficient is 6C2 = 15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_58d695160cda"
+    },
+    {
+      "question": "Find the coefficient of x^1 in (2x + 3)^3.",
+      "options": [
+        "54",
+        "6",
+        "27",
+        "18"
+      ],
+      "answer_index": 0,
+      "explanation": "Choose r=1 factors of 2x and 2 factors of 3; the coefficient is 3C1 × 2^1 × 3^2 = 54.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_a0daf68d39d2"
+    },
+    {
+      "question": "Find the coefficient of x^2 in (2x + 1)^4.",
+      "options": [
+        "25",
+        "24",
+        "6",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "Choose r=2 factors of 2x and 2 factors of 1; the coefficient is 4C2 × 2^2 × 1^2 = 24.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_7b439262ade6"
+    },
+    {
+      "question": "Find the coefficient of x^3 in (3x + 2)^5.",
+      "options": [
+        "1080",
+        "270",
+        "40",
+        "108"
+      ],
+      "answer_index": 0,
+      "explanation": "Choose r=3 factors of 3x and 2 factors of 2; the coefficient is 5C3 × 3^3 × 2^2 = 1080.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_6c2cd9049fc5"
+    },
+    {
+      "question": "Find the coefficient of x^2 in (1x + 4)^6.",
+      "options": [
+        "256",
+        "3841",
+        "3840",
+        "15"
+      ],
+      "answer_index": 2,
+      "explanation": "Choose r=2 factors of 1x and 4 factors of 4; the coefficient is 6C2 × 1^2 × 4^4 = 3840.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_92edc3c6a2b0"
+    },
+    {
+      "question": "Find the coefficient of x^1 in (3x + 2)^4.",
+      "options": [
+        "24",
+        "96",
+        "12",
+        "32"
+      ],
+      "answer_index": 1,
+      "explanation": "Choose r=1 factors of 3x and 3 factors of 2; the coefficient is 4C1 × 3^1 × 2^3 = 96.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_6b8bb506f1cc"
+    },
+    {
+      "question": "Find the coefficient of x^2 in (2x + 3)^5.",
+      "options": [
+        "1080",
+        "40",
+        "270",
+        "108"
+      ],
+      "answer_index": 0,
+      "explanation": "Choose r=2 factors of 2x and 3 factors of 3; the coefficient is 5C2 × 2^2 × 3^3 = 1080.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_e0934df6a235"
+    },
+    {
+      "question": "What is the coefficient of x^2y^2 in (x + 2y)^4?",
+      "options": [
+        "24",
+        "6",
+        "12",
+        "25"
+      ],
+      "answer_index": 0,
+      "explanation": "The required term is 4C2 x^2(2y)^2; its coefficient is 4C2 × 2^2 = 24.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_541fe69be71a"
+    },
+    {
+      "question": "What is the coefficient of x^4y^1 in (x + 2y)^5?",
+      "options": [
+        "10",
+        "80",
+        "5",
+        "40"
+      ],
+      "answer_index": 1,
+      "explanation": "The required term is 5C1 x^4(2y)^1; its coefficient is 5C1 × 2^1 = 80.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_3ba5a94d8341"
+    },
+    {
+      "question": "What is the coefficient of x^2y^4 in (x + 2y)^6?",
+      "options": [
+        "15",
+        "30",
+        "240",
+        "60"
+      ],
+      "answer_index": 3,
+      "explanation": "The required term is 6C4 x^2(2y)^4; its coefficient is 6C4 × 2^4 = 60.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_ddcefa3239f2"
+    },
+    {
+      "question": "What is the coefficient of x^4y^3 in (x + 2y)^7?",
+      "options": [
+        "561",
+        "560",
+        "35",
+        "280"
+      ],
+      "answer_index": 1,
+      "explanation": "The required term is 7C3 x^4(2y)^3; its coefficient is 7C3 × 2^3 = 560.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_3baa82467ddb"
+    },
+    {
+      "question": "What is the coefficient of x^3y^5 in (x + 2y)^8?",
+      "options": [
+        "224",
+        "1792",
+        "448",
+        "56"
+      ],
+      "answer_index": 2,
+      "explanation": "The required term is 8C5 x^3(2y)^5; its coefficient is 8C5 × 2^5 = 448.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_c64425ecf811"
+    },
+    {
+      "question": "What is the coefficient of x^7y^2 in (x + 2y)^9?",
+      "options": [
+        "36",
+        "2304",
+        "144",
+        "4608"
+      ],
+      "answer_index": 3,
+      "explanation": "The required term is 9C2 x^7(2y)^2; its coefficient is 9C2 × 2^2 = 4608.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_918c2d35659a"
+    },
+    {
+      "question": "What is the sum of the coefficients of (2x + 3)^4?",
+      "options": [
+        "125",
+        "626",
+        "625",
+        "97"
+      ],
+      "answer_index": 2,
+      "explanation": "Evaluate the polynomial at x=1. This gives the sum of its coefficients: (2×1 + 3)^4 = 625.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_067fb42158aa"
+    },
+    {
+      "question": "What is the sum of the coefficients of (1x + 2)^5?",
+      "options": [
+        "81",
+        "244",
+        "243",
+        "33"
+      ],
+      "answer_index": 2,
+      "explanation": "Evaluate the polynomial at x=1. This gives the sum of its coefficients: (1×1 + 2)^5 = 243.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_7e30c5eee777"
+    },
+    {
+      "question": "What is the sum of the coefficients of (3x + 1)^3?",
+      "options": [
+        "64",
+        "28",
+        "16",
+        "65"
+      ],
+      "answer_index": 0,
+      "explanation": "Evaluate the polynomial at x=1. This gives the sum of its coefficients: (3×1 + 1)^3 = 64.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_08bdc9380494"
+    },
+    {
+      "question": "What is the alternating sum of the coefficients of (2x + 1)^6?",
+      "options": [
+        "1",
+        "65",
+        "243",
+        "2"
+      ],
+      "answer_index": 0,
+      "explanation": "Evaluate the polynomial at x=-1. This gives the alternating sum of its coefficients: (2×-1 + 1)^6 = 1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_5c1cdfdb213b"
+    },
+    {
+      "question": "What is the alternating sum of the coefficients of (4x + 2)^3?",
+      "options": [
+        "36",
+        "-7 (negative seven)",
+        "-8 (negative eight)",
+        "72"
+      ],
+      "answer_index": 2,
+      "explanation": "Evaluate the polynomial at x=-1. This gives the alternating sum of its coefficients: (4×-1 + 2)^3 = -8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_d6a791f1a7d2"
+    },
+    {
+      "question": "What is the alternating sum of the coefficients of (5x + 1)^4?",
+      "options": [
+        "256",
+        "626",
+        "216",
+        "257"
+      ],
+      "answer_index": 0,
+      "explanation": "Evaluate the polynomial at x=-1. This gives the alternating sum of its coefficients: (5×-1 + 1)^4 = 256.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_a8861f184d55"
+    },
+    {
+      "question": "What is the numerical coefficient in the (3)th term of (x + 2)^5, counting from the first term?",
+      "options": [
+        "41",
+        "40",
+        "10",
+        "80"
+      ],
+      "answer_index": 1,
+      "explanation": "The (3)th term uses r=2: its coefficient is 5C2 × 2^2 = 40.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_0f1eee3c99d5"
+    },
+    {
+      "question": "What is the numerical coefficient in the (4)th term of (x + 2)^6, counting from the first term?",
+      "options": [
+        "18",
+        "161",
+        "160",
+        "20"
+      ],
+      "answer_index": 2,
+      "explanation": "The (4)th term uses r=3: its coefficient is 6C3 × 2^3 = 160.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_6a7cf54c5496"
+    },
+    {
+      "question": "What is the numerical coefficient in the (2)th term of (x + 2)^7, counting from the first term?",
+      "options": [
+        "448",
+        "15",
+        "14",
+        "7"
+      ],
+      "answer_index": 2,
+      "explanation": "The (2)th term uses r=1: its coefficient is 7C1 × 2^1 = 14.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_966d10cb954e"
+    },
+    {
+      "question": "What is the numerical coefficient in the (5)th term of (x + 2)^8, counting from the first term?",
+      "options": [
+        "70",
+        "32",
+        "1121",
+        "1120"
+      ],
+      "answer_index": 3,
+      "explanation": "The (5)th term uses r=4: its coefficient is 8C4 × 2^4 = 1120.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_binomial-theorem_ncq_85c5d4bd92dd"
+    },
+    {
+      "question": "An arithmetic progression starts with 3 and has common difference 4. Find its 8th term.",
+      "options": [
+        "31",
+        "35",
+        "39",
+        "32"
+      ],
+      "answer_index": 0,
+      "explanation": "Use a_n = a + (n-1)d: 3 + (8-1)(4) = 31.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_1028fb9f6056"
+    },
+    {
+      "question": "An arithmetic progression starts with 12 and has common difference -2. Find its 6th term.",
+      "options": [
+        "-2 (negative two)",
+        "-12",
+        "2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "Use a_n = a + (n-1)d: 12 + (6-1)(-2) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_4e23c8272dd2"
+    },
+    {
+      "question": "An arithmetic progression starts with -5 and has common difference 3. Find its 9th term.",
+      "options": [
+        "19",
+        "22",
+        "25",
+        "27"
+      ],
+      "answer_index": 0,
+      "explanation": "Use a_n = a + (n-1)d: -5 + (9-1)(3) = 19.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_fc3b9ff8e659"
+    },
+    {
+      "question": "An arithmetic progression starts with 7 and has common difference 5. Find its 12th term.",
+      "options": [
+        "72",
+        "60",
+        "62",
+        "67"
+      ],
+      "answer_index": 2,
+      "explanation": "Use a_n = a + (n-1)d: 7 + (12-1)(5) = 62.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_2690327e0178"
+    },
+    {
+      "question": "An arithmetic progression starts with 20 and has common difference -3. Find its 7th term.",
+      "options": [
+        "-1 (negative one)",
+        "-4 (negative four)",
+        "-21",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "Use a_n = a + (n-1)d: 20 + (7-1)(-3) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_e90036d209d0"
+    },
+    {
+      "question": "An arithmetic progression starts with 2 and has common difference 7. Find its 10th term.",
+      "options": [
+        "65",
+        "72",
+        "79",
+        "70"
+      ],
+      "answer_index": 0,
+      "explanation": "Use a_n = a + (n-1)d: 2 + (10-1)(7) = 65.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_803eb154fb8b"
+    },
+    {
+      "question": "An arithmetic progression starts with 15 and has common difference 2. Find its 14th term.",
+      "options": [
+        "43",
+        "45",
+        "28",
+        "41"
+      ],
+      "answer_index": 3,
+      "explanation": "Use a_n = a + (n-1)d: 15 + (14-1)(2) = 41.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_dd5995aecc33"
+    },
+    {
+      "question": "An arithmetic progression starts with 9 and has common difference -4. Find its 5th term.",
+      "options": [
+        "-20",
+        "-7 (negative seven)",
+        "-11",
+        "-15"
+      ],
+      "answer_index": 1,
+      "explanation": "Use a_n = a + (n-1)d: 9 + (5-1)(-4) = -7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_5faec1d49653"
+    },
+    {
+      "question": "Find the sum of the first 10 terms of the arithmetic progression with first term 2 and common difference 3.",
+      "options": [
+        "155",
+        "290",
+        "50",
+        "158"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 10/2[2(2)+(10-1)(3)] = 155.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_a0fc189d6b49"
+    },
+    {
+      "question": "Find the sum of the first 12 terms of the arithmetic progression with first term 5 and common difference 2.",
+      "options": [
+        "194",
+        "192",
+        "324",
+        "84"
+      ],
+      "answer_index": 1,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 12/2[2(5)+(12-1)(2)] = 192.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_6f7e61797bc3"
+    },
+    {
+      "question": "Find the sum of the first 9 terms of the arithmetic progression with first term -4 and common difference 4.",
+      "options": [
+        "252",
+        "0",
+        "112",
+        "108"
+      ],
+      "answer_index": 3,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 9/2[2(-4)+(9-1)(4)] = 108.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_2daab8796fd4"
+    },
+    {
+      "question": "Find the sum of the first 8 terms of the arithmetic progression with first term 18 and common difference -2.",
+      "options": [
+        "86",
+        "88",
+        "32",
+        "128"
+      ],
+      "answer_index": 1,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 8/2[2(18)+(8-1)(-2)] = 88.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_ef4a5d2fd790"
+    },
+    {
+      "question": "Find the sum of the first 11 terms of the arithmetic progression with first term 7 and common difference 5.",
+      "options": [
+        "352",
+        "627",
+        "132",
+        "357"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 11/2[2(7)+(11-1)(5)] = 352.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_f0ec6f6b7ad0"
+    },
+    {
+      "question": "Find the sum of the first 7 terms of the arithmetic progression with first term 3 and common difference 6.",
+      "options": [
+        "273",
+        "63",
+        "153",
+        "147"
+      ],
+      "answer_index": 3,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 7/2[2(3)+(7-1)(6)] = 147.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_451f0904b262"
+    },
+    {
+      "question": "Find the sum of the first 10 terms of the arithmetic progression with first term 20 and common difference -3.",
+      "options": [
+        "65",
+        "-70",
+        "170",
+        "62"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 10/2[2(20)+(10-1)(-3)] = 65.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_f0aa560fc522"
+    },
+    {
+      "question": "Find the sum of the first 20 terms of the arithmetic progression with first term 1 and common difference 2.",
+      "options": [
+        "780",
+        "60",
+        "402",
+        "400"
+      ],
+      "answer_index": 3,
+      "explanation": "S_n = n/2[2a+(n-1)d] = 20/2[2(1)+(20-1)(2)] = 400.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_ed3041f15852"
+    },
+    {
+      "question": "An arithmetic progression has first term 4 and 10th term 31. What is its common difference?",
+      "options": [
+        "3",
+        "27",
+        "2.7",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "a_n = a + (n-1)d, so d = (31 - 4)/(10-1) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_a482ac75cb27"
+    },
+    {
+      "question": "An arithmetic progression has first term 7 and 8th term 42. What is its common difference?",
+      "options": [
+        "4.375",
+        "6",
+        "5",
+        "35"
+      ],
+      "answer_index": 2,
+      "explanation": "a_n = a + (n-1)d, so d = (42 - 7)/(8-1) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_fa2dd178f0e9"
+    },
+    {
+      "question": "An arithmetic progression has first term 2 and 10th term 38. What is its common difference?",
+      "options": [
+        "5",
+        "4",
+        "36",
+        "3.6"
+      ],
+      "answer_index": 1,
+      "explanation": "a_n = a + (n-1)d, so d = (38 - 2)/(10-1) = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_a7c2166f8b07"
+    },
+    {
+      "question": "An arithmetic progression has first term 11 and 8th term -3. What is its common difference?",
+      "options": [
+        "-1.75",
+        "-1 (negative one)",
+        "-2 (negative two)",
+        "-14"
+      ],
+      "answer_index": 2,
+      "explanation": "a_n = a + (n-1)d, so d = (-3 - 11)/(8-1) = -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_a2745794c777"
+    },
+    {
+      "question": "A geometric progression has first term 2 and common ratio 3. Find its 6th term.",
+      "options": [
+        "162",
+        "486",
+        "36",
+        "1458"
+      ],
+      "answer_index": 1,
+      "explanation": "For a GP, a_n = ar^(n-1) = 2 × (3)^5 = 486.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_33450e3bd25f"
+    },
+    {
+      "question": "A geometric progression has first term 5 and common ratio 2. Find its 7th term.",
+      "options": [
+        "640",
+        "160",
+        "320",
+        "70"
+      ],
+      "answer_index": 2,
+      "explanation": "For a GP, a_n = ar^(n-1) = 5 × (2)^6 = 320.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_f2b64e8e46c8"
+    },
+    {
+      "question": "A geometric progression has first term 3 and common ratio 4. Find its 5th term.",
+      "options": [
+        "768",
+        "60",
+        "3072",
+        "192"
+      ],
+      "answer_index": 0,
+      "explanation": "For a GP, a_n = ar^(n-1) = 3 × (4)^4 = 768.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_2815e38bc9e2"
+    },
+    {
+      "question": "A geometric progression has first term 64 and common ratio 0.5. Find its 5th term.",
+      "options": [
+        "4",
+        "160",
+        "2",
+        "8"
+      ],
+      "answer_index": 0,
+      "explanation": "For a GP, a_n = ar^(n-1) = 64 × (0.5)^4 = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_48d8af6667a6"
+    },
+    {
+      "question": "Find the sum of the first 5 terms of a GP with first term 2 and common ratio 2.",
+      "options": [
+        "63",
+        "65",
+        "62",
+        "64"
+      ],
+      "answer_index": 2,
+      "explanation": "S_n = a(r^n-1)/(r-1) = 2(2^5-1)/(2-1) = 62.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_2ef86b28c7ab"
+    },
+    {
+      "question": "Find the sum of the first 4 terms of a GP with first term 3 and common ratio 3.",
+      "options": [
+        "120",
+        "243",
+        "240",
+        "123"
+      ],
+      "answer_index": 0,
+      "explanation": "S_n = a(r^n-1)/(r-1) = 3(3^4-1)/(3-1) = 120.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_3c76284ba68d"
+    },
+    {
+      "question": "Find the sum of the first 6 terms of a GP with first term 5 and common ratio 2.",
+      "options": [
+        "317",
+        "315",
+        "320",
+        "316"
+      ],
+      "answer_index": 1,
+      "explanation": "S_n = a(r^n-1)/(r-1) = 5(2^6-1)/(2-1) = 315.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_67bbbf919128"
+    },
+    {
+      "question": "For the positive numbers 4 and 16, what is their arithmetic mean?",
+      "options": [
+        "10",
+        "8",
+        "20",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "The arithmetic mean is (4+16)/2 = 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_d8ca27627279"
+    },
+    {
+      "question": "For the positive numbers 6 and 24, what is their arithmetic mean?",
+      "options": [
+        "15",
+        "12",
+        "30",
+        "18"
+      ],
+      "answer_index": 0,
+      "explanation": "The arithmetic mean is (6+24)/2 = 15.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_88801ea76cba"
+    },
+    {
+      "question": "For the positive numbers 8 and 18, what is their arithmetic mean?",
+      "options": [
+        "26",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "The arithmetic mean is (8+18)/2 = 13.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_sequences-and-series_ncq_c2bdbd0b9a20"
+    },
+    {
+      "question": "Find the slope of the line through (1, 2) and (5, 10).",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "m = (y2-y1)/(x2-x1) = (10-2)/(5-1) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_c67664086211"
+    },
+    {
+      "question": "Find the slope of the line through (-2, 4) and (4, -8).",
+      "options": [
+        "-2 (negative two)",
+        "-1 (negative one)",
+        "-3 (negative three)",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "m = (y2-y1)/(x2-x1) = (-8-4)/(4--2) = -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_a8b5cf18499a"
+    },
+    {
+      "question": "Find the slope of the line through (3, -1) and (7, 7).",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "m = (y2-y1)/(x2-x1) = (7--1)/(7-3) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_975a5311c243"
+    },
+    {
+      "question": "Find the slope of the line through (0, 5) and (2, 1).",
+      "options": [
+        "-2 (negative two)",
+        "-1 (negative one)",
+        "-3 (negative three)",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "m = (y2-y1)/(x2-x1) = (1-5)/(2-0) = -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_e0a6146cae34"
+    },
+    {
+      "question": "Find the slope of the line through (2, 3) and (2, 9).",
+      "options": [
+        "slope of one",
+        "x-coordinate",
+        "undefined",
+        "zero slope"
+      ],
+      "answer_index": 2,
+      "explanation": "The x-coordinates are equal, so the line is vertical and its slope is undefined.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_4e9c430f5b88"
+    },
+    {
+      "question": "Find the slope of the line through (-3, -2) and (1, 6).",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "m = (y2-y1)/(x2-x1) = (6--2)/(1--3) = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_20adf04a841a"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (1, 3) and (5, 7).",
+      "options": [
+        "(4, 4)",
+        "(3, 5)",
+        "(6, 10)",
+        "(3, -4)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average the x-coordinates and y-coordinates: ((1+5)/2, (3+7)/2) = (3, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_937ae6d8844b"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (-2, 4) and (4, 10).",
+      "options": [
+        "(2, 14)",
+        "(1, -6)",
+        "(6, 6)",
+        "(1, 7)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average the x-coordinates and y-coordinates: ((-2+4)/2, (4+10)/2) = (1, 7).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_b501200cf74e"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (0, -2) and (6, 8).",
+      "options": [
+        "(6, 10)",
+        "(3, 3)",
+        "(6, 6)",
+        "(3, -10)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average the x-coordinates and y-coordinates: ((0+6)/2, (-2+8)/2) = (3, 3).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_23a4844cb497"
+    },
+    {
+      "question": "Find the midpoint of the segment joining (3, 5) and (9, -1).",
+      "options": [
+        "(6, 2)",
+        "(12, 4)",
+        "(6, 6)",
+        "(6, -6)"
+      ],
+      "answer_index": 0,
+      "explanation": "Average the x-coordinates and y-coordinates: ((3+9)/2, (5+-1)/2) = (6, 2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_0803ea011dde"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (2, 4) internally in the ratio 2:1.",
+      "options": [
+        "(1.3333333333333333, 2.6666666666666665)",
+        "(2, 4)",
+        "(0.6666666666666666, 1.3333333333333333)",
+        "(2.333333333333333, 4.666666666666666)"
+      ],
+      "answer_index": 0,
+      "explanation": "By the section formula, the coordinates are ((2×2+1×0)/3, (2×4+1×0)/3) = (1.3333333333333333, 2.6666666666666665).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_c870ac020385"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (4, -2) internally in the ratio 1:3.",
+      "options": [
+        "(4, -2)",
+        "(3, -1.5)",
+        "(4, 0.5)",
+        "(1, -0.5)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the section formula, the coordinates are ((1×4+3×0)/4, (1×-2+3×0)/4) = (1, -0.5).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_f1cbb4f44fd8"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (-3, 5) internally in the ratio 3:2.",
+      "options": [
+        "(-3, 5)",
+        "(-1.2, 2)",
+        "(0.19999999999999996, 6)",
+        "(-1.8, 3)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the section formula, the coordinates are ((3×-3+2×0)/5, (3×5+2×0)/5) = (-1.8, 3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_1518ba6ecfb7"
+    },
+    {
+      "question": "Find the point dividing the segment from (0, 0) to (1, -2) internally in the ratio 1:3.",
+      "options": [
+        "(1, -2)",
+        "(0.75, -1.5)",
+        "(3.25, 0.5)",
+        "(0.25, -0.5)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the section formula, the coordinates are ((1×1+3×0)/4, (1×-2+3×0)/4) = (0.25, -0.5).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_2539437dab76"
+    },
+    {
+      "question": "On the line y = 2x + 3, find y when x = 4.",
+      "options": [
+        "13",
+        "11",
+        "9",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=4: y = 2(4) + 3 = 11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_7fbf5ad4fdfd"
+    },
+    {
+      "question": "On the line y = -1x + 5, find y when x = 7.",
+      "options": [
+        "-2 (negative two)",
+        "11",
+        "-12",
+        "0"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute x=7: y = -1(7) + 5 = -2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_4848e5c54bba"
+    },
+    {
+      "question": "On the line y = 3x - 2, find y when x = -1.",
+      "options": [
+        "-5 (negative five)",
+        "0",
+        "-1 (negative one)",
+        "-3 (negative three)"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute x=-1: y = 3(-1) - 2 = -5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_0835fbdb047f"
+    },
+    {
+      "question": "On the line y = -4x - 3, find y when x = 2.",
+      "options": [
+        "-10",
+        "-11",
+        "-5 (negative five)",
+        "-9 (negative nine)"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=2: y = -4(2) - 3 = -11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_731958fcaa6b"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope 2?",
+      "options": [
+        "2",
+        "-2 (negative two)",
+        "0.5",
+        "-1/2"
+      ],
+      "answer_index": 3,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/2 = -1/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_7d6da624da99"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope -3?",
+      "options": [
+        "-3 (negative three)",
+        "3",
+        "-0.3333333333333333",
+        "1/3"
+      ],
+      "answer_index": 3,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/-3 = 1/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_41a15dcee12b"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope 4?",
+      "options": [
+        "0.25",
+        "-1/4",
+        "4",
+        "-4 (negative four)"
+      ],
+      "answer_index": 1,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/4 = -1/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_fbae609bf94f"
+    },
+    {
+      "question": "What slope must a non-vertical line have to be perpendicular to a line of slope 5?",
+      "options": [
+        "-1/5",
+        "5",
+        "-5 (negative five)",
+        "0.2"
+      ],
+      "answer_index": 0,
+      "explanation": "Perpendicular non-vertical lines have slopes whose product is -1. Thus the slope is -1/5 = -1/5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_b020f53a3d5c"
+    },
+    {
+      "question": "Find the distance between (0, 0) and (3, 4).",
+      "options": [
+        "4",
+        "7",
+        "5",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "Distance = √[(3-0)²+(4-0)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_0eeb8d6dcb64"
+    },
+    {
+      "question": "Find the distance between (1, 2) and (4, 6).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = √[(4-1)²+(6-2)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_c53952d50612"
+    },
+    {
+      "question": "Find the distance between (-2, 1) and (2, 4).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = √[(2--2)²+(4-1)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_8d302b705aae"
+    },
+    {
+      "question": "Find the distance between (3, -1) and (6, 3).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = √[(6-3)²+(3--1)²] = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_15401c6dccc5"
+    },
+    {
+      "question": "For the line 2x + 3y = 12, what are the x- and y-intercepts?",
+      "options": [
+        "undefined",
+        "6 and 4",
+        "6, 4",
+        "4, 6"
+      ],
+      "answer_index": 1,
+      "explanation": "Set y=0 to get x=6. Set x=0 to get y=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_73efa6566176"
+    },
+    {
+      "question": "For the line 1x - 2y = 6, what are the x- and y-intercepts?",
+      "options": [
+        "undefined",
+        "6 and -3",
+        "6, -3",
+        "-3, 6"
+      ],
+      "answer_index": 1,
+      "explanation": "Set y=0 to get x=6. Set x=0 to get y=-3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_8fa43a49ade1"
+    },
+    {
+      "question": "For the line -3x + 1y = 9, what are the x- and y-intercepts?",
+      "options": [
+        "9, -3",
+        "undefined",
+        "-3 and 9",
+        "-3, 9"
+      ],
+      "answer_index": 2,
+      "explanation": "Set y=0 to get x=-3. Set x=0 to get y=9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_0ef605a877b7"
+    },
+    {
+      "question": "For the line 4x + 5y = 20, what are the x- and y-intercepts?",
+      "options": [
+        "5, 4",
+        "4, 5",
+        "undefined",
+        "5 and 4"
+      ],
+      "answer_index": 3,
+      "explanation": "Set y=0 to get x=5. Set x=0 to get y=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_straight-lines_ncq_7510def6a049"
     }
   ]
 }
