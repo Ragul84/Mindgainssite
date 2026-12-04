@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Electrochemistry",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Electrochemistry",
+  "chapter": 2,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch02-electrochemistry",
+  "source": "MindGains original practice questions based on NCERT Chemistry Part I, Class XII, Reprint 2026-27, Chapter 2 (Electrochemistry; official chapter PDF https://ncert.nic.in/textbook/pdf/lech102.pdf). Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part I, Class XII Reprint 2026-27, Chapter 2: Electrochemistry",
+  "questions": [
+    {
+      "id": "ncq_d0ef99f44576",
+      "question": "Where does oxidation occur in an electrochemical cell?",
+      "options": [
+        "At the anode",
+        "At the cathode",
+        "At the salt bridge only",
+        "At both electrodes only during discharge"
+      ],
+      "answer_index": 0,
+      "explanation": "The anode is the site of oxidation by definition.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ed6083b937e7",
+      "question": "Where does reduction occur in an electrochemical cell?",
+      "options": [
+        "At the anode",
+        "At the salt bridge only",
+        "Only in the external wire",
+        "At the cathode"
+      ],
+      "answer_index": 3,
+      "explanation": "The cathode is the site of reduction in both galvanic and electrolytic cells.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_06510000d83b",
+      "question": "What energy conversion occurs in a galvanic cell?",
+      "options": [
+        "Heat becomes nuclear energy",
+        "Light is converted directly into chemical mass",
+        "Chemical energy from a spontaneous reaction becomes electrical energy",
+        "Electrical energy becomes chemical energy in every case"
+      ],
+      "answer_index": 2,
+      "explanation": "A galvanic cell produces electric current from a spontaneous redox reaction.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_95f8f3f7ceb9",
+      "question": "In a galvanic cell, what is the usual sign of the anode?",
+      "options": [
+        "Positive",
+        "Always zero",
+        "Alternating positive and negative",
+        "Negative"
+      ],
+      "answer_index": 3,
+      "explanation": "Oxidation releases electrons at the galvanic anode, making it the negative terminal.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_985414bbdc54",
+      "question": "In a galvanic cell, what is the usual sign of the cathode?",
+      "options": [
+        "Positive",
+        "Negative",
+        "Always zero",
+        "Alternating positive and negative"
+      ],
+      "answer_index": 0,
+      "explanation": "Electrons enter the galvanic cathode, where reduction occurs.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_30c5c7d67f45",
+      "question": "In a galvanic cell, which way do electrons move through the external circuit?",
+      "options": [
+        "From anode to cathode",
+        "From cathode to anode",
+        "From salt bridge to anode",
+        "They move through the electrolyte instead of the wire"
+      ],
+      "answer_index": 0,
+      "explanation": "Electrons produced by oxidation travel through the wire to the reduction electrode.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_91d08cc00171",
+      "question": "What is the main purpose of a salt bridge in a galvanic cell?",
+      "options": [
+        "To supply electrons to the external circuit",
+        "To stop all ion movement",
+        "To determine the electrode standard potential",
+        "To maintain electrical neutrality by allowing ion migration"
+      ],
+      "answer_index": 3,
+      "explanation": "Ion migration prevents charge build-up in the half-cells and completes the internal circuit.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_be2ec5492677",
+      "question": "How is standard cell potential calculated from standard reduction potentials?",
+      "options": [
+        "E°cell=E°anode−E°cathode",
+        "E°cell=E°cathode×E°anode",
+        "E°cell=E°cathode−E°anode",
+        "E°cell=E°anode+E°cathode in every cell"
+      ],
+      "answer_index": 2,
+      "explanation": "The anode potential is subtracted because the tabulated values are reduction potentials.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8bf32f59fe10",
+      "question": "A cell has E°cathode=+0.80 V and E°anode=+0.34 V. What is E°cell?",
+      "options": [
+        "+0.34 V",
+        "+0.46 V",
+        "+1.14 V",
+        "−0.46 V"
+      ],
+      "answer_index": 1,
+      "explanation": "E°cell=0.80−0.34=+0.46 V.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4f616f0b0c87",
+      "question": "What does a positive cell potential indicate for the cell reaction as written under the stated conditions?",
+      "options": [
+        "The reaction must absorb electrical energy",
+        "The reaction is spontaneous in the forward direction",
+        "The reaction is impossible in the forward direction",
+        "The cell has no electron transfer"
+      ],
+      "answer_index": 1,
+      "explanation": "A positive Ecell corresponds to negative ΔG for the reaction as written.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0a560b5efd08",
+      "question": "How is Gibbs energy change related to cell potential for transfer of n electrons?",
+      "options": [
+        "ΔG=−FEcell/n",
+        "ΔG=nF/Ecell",
+        "ΔG=−nFEcell",
+        "ΔG=+nFEcell²"
+      ],
+      "answer_index": 2,
+      "explanation": "The electrical work relation gives ΔG=−nFEcell.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_28d713c92bda",
+      "question": "What does the Nernst equation account for?",
+      "options": [
+        "The effect of reaction composition on electrode or cell potential",
+        "Only the mass of each electrode",
+        "The colour of the salt bridge",
+        "The number of atoms in the solvent"
+      ],
+      "answer_index": 0,
+      "explanation": "The Nernst equation adjusts the standard potential using reaction quotient and temperature.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_db38147f2359",
+      "question": "At standard conditions, what is the reaction quotient Q in the Nernst equation for a cell reaction?",
+      "options": [
+        "It is always the cell potential",
+        "It is one for standard-state activities",
+        "It is zero for every reaction",
+        "It equals the number of electrons transferred"
+      ],
+      "answer_index": 1,
+      "explanation": "Standard activities make Q=1, so the logarithmic correction is zero.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4757af10b5a7",
+      "question": "What is conductance G in terms of resistance R?",
+      "options": [
+        "G=1/R²",
+        "G=1/R",
+        "G=R²",
+        "G=R/2"
+      ],
+      "answer_index": 1,
+      "explanation": "Conductance is the reciprocal of resistance.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_80c9c961f3f7",
+      "question": "What is the SI unit of conductance?",
+      "options": [
+        "Siemens",
+        "Ohm metre",
+        "Volt per coulomb",
+        "Farad per second"
+      ],
+      "answer_index": 0,
+      "explanation": "The siemens is the unit of conductance and equals the reciprocal ohm.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c4f74efdfa36",
+      "question": "How is conductivity κ related to conductance G and cell dimensions?",
+      "options": [
+        "κ=G times cell constant",
+        "κ=G divided by concentration only",
+        "κ=G times electrode area only",
+        "κ=1/(G times cell constant)"
+      ],
+      "answer_index": 0,
+      "explanation": "The cell constant is electrode separation divided by electrode area; multiplying it by G gives conductivity.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a3b015cd0b13",
+      "question": "How is molar conductivity related to conductivity for concentration c expressed in mol per volume?",
+      "options": [
+        "It is concentration divided by conductivity",
+        "It is conductivity divided by molar concentration",
+        "It is conductivity multiplied by electrode voltage",
+        "It is resistance divided by concentration"
+      ],
+      "answer_index": 1,
+      "explanation": "Molar conductivity expresses conductivity per amount concentration, with unit conversions handled consistently.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f60d35d1f5ec",
+      "question": "What usually happens to molar conductivity of an electrolyte when a solution is diluted?",
+      "options": [
+        "It stays exactly constant",
+        "It becomes equal to resistance",
+        "It increases",
+        "It decreases to zero at every dilution"
+      ],
+      "answer_index": 2,
+      "explanation": "Ions move more freely on dilution and weak electrolytes also ionise more extensively.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9340e2e27a2",
+      "question": "What does Kohlrausch’s law state at infinite dilution?",
+      "options": [
+        "Conductivity is independent of all ions",
+        "Only cations conduct electricity",
+        "Molar conductivity equals the cell constant",
+        "Each ion contributes independently to the limiting molar conductivity"
+      ],
+      "answer_index": 3,
+      "explanation": "At infinite dilution, ionic contributions add to the limiting molar conductivity.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_410947468794",
+      "question": "What is the charge passed when a current of 2.0 A flows for 10 s?",
+      "options": [
+        "0.20 C",
+        "5.0 C",
+        "200 C",
+        "20 C"
+      ],
+      "answer_index": 3,
+      "explanation": "Using charge Q=It gives 2.0 amperes multiplied by 10 seconds, or 20 coulombs.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b189baf34b2b",
+      "question": "What is the approximate value of Faraday’s constant?",
+      "options": [
+        "965 C mol⁻¹",
+        "9.65 C mol⁻¹",
+        "965,000 C mol⁻¹",
+        "96,500 C mol⁻¹"
+      ],
+      "answer_index": 3,
+      "explanation": "Faraday’s constant is the charge per mole of electrons, approximately 96,500 C mol⁻¹.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_65025fc01e00",
+      "question": "What happens at the cathode during electrolysis of a molten ionic compound?",
+      "options": [
+        "Anions lose electrons and are reduced",
+        "Cations lose protons",
+        "The electrode dissolves without electron transfer",
+        "Cations gain electrons and are reduced"
+      ],
+      "answer_index": 3,
+      "explanation": "Cations migrate to the cathode and gain electrons.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0f071c927e01",
+      "question": "What happens at the anode during electrolysis?",
+      "options": [
+        "The salt bridge supplies electrons",
+        "Anions or other species are oxidised",
+        "Cations gain electrons",
+        "Reduction always occurs"
+      ],
+      "answer_index": 1,
+      "explanation": "The anode remains the site of oxidation during electrolysis.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d1b33387be4",
+      "question": "What distinguishes an electrolytic cell from a galvanic cell in its energy conversion?",
+      "options": [
+        "It generates electricity from only spontaneous reactions",
+        "It has no electrodes",
+        "It cannot conduct ions",
+        "It uses electrical energy to drive a non-spontaneous chemical reaction"
+      ],
+      "answer_index": 3,
+      "explanation": "An external source drives the non-spontaneous reaction in an electrolytic cell.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_495888d5bfcb",
+      "question": "What is the function of a battery during discharge?",
+      "options": [
+        "It stores only mechanical energy",
+        "It converts electrical energy into nuclear energy",
+        "It blocks all redox reactions",
+        "It supplies electrical energy through chemical reactions"
+      ],
+      "answer_index": 3,
+      "explanation": "A battery delivers current as its chemical reaction proceeds.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_61b23ba4781f",
+      "question": "What is a fuel cell designed to do?",
+      "options": [
+        "Store sunlight as heat only",
+        "Electrolyse water without an external source",
+        "Produce electricity by burning the electrodes",
+        "Convert chemical energy of continuously supplied reactants directly into electrical energy"
+      ],
+      "answer_index": 3,
+      "explanation": "Fuel cells generate electricity while reactants are supplied and products are removed.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b7c4c373c3f",
+      "question": "What is corrosion of iron in moist air mainly?",
+      "options": [
+        "A reduction of iron to neutral metal",
+        "An electrochemical oxidation process",
+        "A nuclear decay process",
+        "A physical change with no electron transfer"
+      ],
+      "answer_index": 1,
+      "explanation": "Iron is oxidised through coupled electrochemical reactions in the presence of moisture and oxygen.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_52fa17e1fb2a",
+      "question": "During electrolysis, how does the amount of chemical change depend on charge passed when other conditions are fixed?",
+      "options": [
+        "It is independent of charge",
+        "It is proportional only to electrode area",
+        "It is proportional to the charge passed",
+        "It is inversely proportional to charge squared"
+      ],
+      "answer_index": 2,
+      "explanation": "Faraday’s first law relates deposited or liberated amount to electrical charge.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a5df6ee60b20",
+      "question": "What is the sign of ΔG for a spontaneous galvanic cell reaction under its operating conditions?",
+      "options": [
+        "Positive",
+        "Always zero",
+        "It has no sign because ΔG is undefined",
+        "Negative"
+      ],
+      "answer_index": 3,
+      "explanation": "Because ΔG=−nFEcell, a spontaneous galvanic reaction with positive Ecell has negative ΔG.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e8c976392bdd",
+      "question": "A current of 0.50 A passes for 4.0 minutes. What charge is transferred?",
+      "options": [
+        "120 C",
+        "2.0 C",
+        "30 C",
+        "480 C"
+      ],
+      "answer_index": 0,
+      "explanation": "Convert 4.0 minutes to 240 seconds, then Q=It=0.50×240=120 coulombs.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

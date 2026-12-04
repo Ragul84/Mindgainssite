@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Chemical Kinetics",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Chemical Kinetics",
+  "chapter": 3,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch03-chemical-kinetics",
+  "source": "MindGains original practice questions based on NCERT Chemistry Part I, Class XII, Reprint 2026-27, Chapter 3 (Chemical Kinetics; official chapter PDF https://ncert.nic.in/textbook/pdf/lech103.pdf). Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part I, Class XII Reprint 2026-27, Chapter 3: Chemical Kinetics",
+  "questions": [
+    {
+      "id": "ncq_926d7483386e",
+      "question": "What does the rate of a chemical reaction measure?",
+      "options": [
+        "The equilibrium constant divided by time",
+        "The number of bonds in the solvent",
+        "Change in concentration of a reactant or product per unit time",
+        "Total mass of all atoms per litre"
+      ],
+      "answer_index": 2,
+      "explanation": "Reaction rate is expressed through concentration change over time, with stoichiometric coefficients considered.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_85574d9de768",
+      "question": "For a reactant A, how is its disappearance rate commonly written?",
+      "options": [
+        "+Δ[A]/Δt",
+        "Δt/Δ[A]",
+        "−Δt×Δ[A]",
+        "−Δ[A]/Δt"
+      ],
+      "answer_index": 3,
+      "explanation": "Reactant concentration decreases, so a minus sign makes its disappearance rate positive.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b9fd0c9488f",
+      "question": "For a product P, how is its appearance rate commonly written?",
+      "options": [
+        "−Δt×Δ[P]",
+        "+Δ[P]/Δt",
+        "−Δ[P]/Δt",
+        "Δt/Δ[P]"
+      ],
+      "answer_index": 1,
+      "explanation": "Product concentration increases, so its change per time is positive.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7d0bbfd7e7a9",
+      "question": "How is reaction rate adjusted for a balanced equation aA→pP?",
+      "options": [
+        "Rate=−aΔ[A]/Δt=pΔ[P]/Δt",
+        "Rate=Δ[A]Δ[P]/Δt",
+        "Rate=a/p for every reaction",
+        "Rate=−(1/a)Δ[A]/Δt=(1/p)Δ[P]/Δt"
+      ],
+      "answer_index": 3,
+      "explanation": "Dividing concentration rates by stoichiometric coefficients gives one common reaction rate.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c1d274d414f3",
+      "question": "What is an instantaneous reaction rate?",
+      "options": [
+        "The total concentration change over the entire reaction",
+        "The equilibrium concentration divided by initial concentration",
+        "The average rate over an unspecified interval",
+        "The rate at a particular instant, given by a concentration-time tangent slope"
+      ],
+      "answer_index": 3,
+      "explanation": "Instantaneous rate is the limiting slope of concentration against time at a chosen instant.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e8e9aa4263de",
+      "question": "How is a reaction order obtained?",
+      "options": [
+        "By adding the concentration exponents in its experimentally determined rate law",
+        "By adding coefficients in the balanced equation in every case",
+        "By counting products only",
+        "By dividing the activation energy by temperature"
+      ],
+      "answer_index": 0,
+      "explanation": "Order is defined from the rate-law exponents and is determined experimentally.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_86ec596fcd16",
+      "question": "For rate=k[A]²[B], what is the overall reaction order?",
+      "options": [
+        "Two",
+        "Four",
+        "Three",
+        "One"
+      ],
+      "answer_index": 2,
+      "explanation": "The total order is 2+1=3.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e025d22d4e32",
+      "question": "What is molecularity of an elementary reaction step?",
+      "options": [
+        "The number of reacting species participating in that single step",
+        "The sum of all orders measured for the full mechanism",
+        "The number of products in the balanced overall equation",
+        "The reaction time in seconds"
+      ],
+      "answer_index": 0,
+      "explanation": "Molecularity counts the species involved in an elementary event.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_598bf2625275",
+      "question": "Which quantity can be zero or fractional for an experimentally observed rate law?",
+      "options": [
+        "Molecularity of an elementary step",
+        "Stoichiometric atom count",
+        "Number of reactants in a specified elementary collision",
+        "Reaction order"
+      ],
+      "answer_index": 3,
+      "explanation": "Experimental reaction orders need not be whole numbers, while molecularity is a positive integer for an elementary step.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b7f7c9b931f",
+      "question": "For a zero-order reaction in A, what is the rate law?",
+      "options": [
+        "Rate=k/[A]",
+        "Rate=k",
+        "Rate=k[A]",
+        "Rate=k[A]²"
+      ],
+      "answer_index": 1,
+      "explanation": "A zero-order rate is independent of reactant concentration.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_baad1cd24a76",
+      "question": "What is the integrated concentration-time equation for a zero-order reaction?",
+      "options": [
+        "ln[A]t=ln[A]₀+kt",
+        "1/[A]t=1/[A]₀−kt",
+        "[A]t=[A]₀−kt",
+        "[A]t=[A]₀e^(−kt)"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrating −d[A]/dt=k yields a linear decrease in concentration.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_69b16954cd75",
+      "question": "For a zero-order reaction, what is the half-life in terms of initial concentration [A]₀ and k?",
+      "options": [
+        "t₁/₂=0.693/k",
+        "t₁/₂=2k/[A]₀",
+        "t₁/₂=1/(k[A]₀)",
+        "t₁/₂=[A]₀/(2k)"
+      ],
+      "answer_index": 3,
+      "explanation": "Set [A]t=[A]₀/2 in the zero-order integrated equation to obtain the half-life.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_38b2619e4a9b",
+      "question": "A zero-order reaction starts at 0.40 mol L⁻¹ and has k=0.020 mol L⁻¹ s⁻¹. What is its half-life?",
+      "options": [
+        "10 s",
+        "5 s",
+        "20 s",
+        "40 s"
+      ],
+      "answer_index": 0,
+      "explanation": "t₁/₂=[A]₀/(2k)=0.40/(0.040)=10 s.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_313b19260e6a",
+      "question": "What is the integrated equation for a first-order reaction in A?",
+      "options": [
+        "[A]t=[A]₀−kt",
+        "1/[A]t=1/[A]₀+kt",
+        "ln[A]t=ln[A]₀+kt",
+        "ln([A]₀/[A]t)=kt"
+      ],
+      "answer_index": 3,
+      "explanation": "Integrating −d[A]/dt=k[A] gives a logarithmic concentration relation.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7bba1c451d67",
+      "question": "What is the half-life of a first-order reaction with rate constant k?",
+      "options": [
+        "1/(k[A]₀)",
+        "0.693/k",
+        "[A]₀/(2k)",
+        "k/0.693"
+      ],
+      "answer_index": 1,
+      "explanation": "For a first-order reaction, t₁/₂=ln2/k, independent of initial concentration.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_40c4565b784b",
+      "question": "A first-order reaction has half-life 10.0 s. What is its rate constant?",
+      "options": [
+        "0.0693 s⁻¹",
+        "0.00693 s⁻¹",
+        "0.693 s⁻¹",
+        "6.93 s⁻¹"
+      ],
+      "answer_index": 0,
+      "explanation": "k=0.693/t₁/₂=0.693/10.0=0.0693 s⁻¹.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_158a4f12186c",
+      "question": "For a first-order reaction, what fraction remains after three half-lives?",
+      "options": [
+        "One half",
+        "One quarter",
+        "One sixteenth",
+        "One eighth"
+      ],
+      "answer_index": 3,
+      "explanation": "Each half-life halves the amount; after three, (1/2)³=1/8 remains.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5e309a5022f6",
+      "question": "What is the unit of a first-order rate constant?",
+      "options": [
+        "L mol⁻¹ s⁻¹",
+        "mol² L⁻²",
+        "Inverse time, such as s⁻¹",
+        "mol L⁻¹ s⁻¹"
+      ],
+      "answer_index": 2,
+      "explanation": "For first order, rate=k[A], so k has units of inverse time.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_92b6f4bff0b1",
+      "question": "How does the unit of a zero-order rate constant compare with reaction rate units?",
+      "options": [
+        "It is dimensionless",
+        "It has concentration squared units",
+        "It has concentration per time units",
+        "It has inverse-time units"
+      ],
+      "answer_index": 2,
+      "explanation": "For zero order, rate=k, so k has the same dimensions as rate.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b9c609876dda",
+      "question": "What does a pseudo-first-order reaction mean?",
+      "options": [
+        "A reaction whose measured rate is always zero",
+        "A reaction with exactly one molecule in every step",
+        "A reaction where temperature is held at zero",
+        "A reaction of higher overall order behaves as first order because another reactant concentration is effectively constant"
+      ],
+      "answer_index": 3,
+      "explanation": "A large excess of one reactant can make its concentration nearly constant in the observed rate law.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2506621e77c7",
+      "question": "In the Arrhenius equation k=Ae^(−Ea/RT), what does Ea represent?",
+      "options": [
+        "Equilibrium energy",
+        "The frequency factor",
+        "The reaction enthalpy in every case",
+        "Activation energy"
+      ],
+      "answer_index": 3,
+      "explanation": "Ea is the energy barrier associated with the temperature dependence of the rate constant.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cd246d439a44",
+      "question": "What is the usual effect of increasing temperature on a reaction rate constant?",
+      "options": [
+        "It decreases to zero",
+        "It remains exactly constant",
+        "It becomes negative",
+        "It increases for a reaction with positive activation energy"
+      ],
+      "answer_index": 3,
+      "explanation": "The Arrhenius factor increases with temperature when Ea is positive.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_35dc81616afc",
+      "question": "How does a catalyst increase reaction rate?",
+      "options": [
+        "It raises activation energy but increases equilibrium conversion",
+        "It changes the reaction’s overall Gibbs energy change",
+        "It permanently increases reactant concentration",
+        "It provides an alternative pathway with lower activation energy"
+      ],
+      "answer_index": 3,
+      "explanation": "A catalyst changes the pathway and lowers the activation barrier without changing the reaction equilibrium.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a757b057a60a",
+      "question": "What conditions make a molecular collision effective in collision theory?",
+      "options": [
+        "Zero relative velocity",
+        "Sufficient energy and suitable orientation",
+        "Low energy and random orientation only",
+        "A collision between products only"
+      ],
+      "answer_index": 1,
+      "explanation": "Reacting molecules must overcome the energy barrier and approach in a suitable orientation.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ebbe95adcc0",
+      "question": "For a reaction with rate=k[A][B]², what is the order with respect to B?",
+      "options": [
+        "Three",
+        "Zero",
+        "Two",
+        "One"
+      ],
+      "answer_index": 2,
+      "explanation": "The exponent on [B] in the rate law is its order with respect to B.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7af5e1db30b7",
+      "question": "If rate=k[A]² and [A] is doubled at fixed temperature, by what factor does rate change?",
+      "options": [
+        "It becomes eight times larger",
+        "It is unchanged",
+        "It becomes four times larger",
+        "It doubles"
+      ],
+      "answer_index": 2,
+      "explanation": "The rate scales with [A]², so doubling concentration multiplies rate by four.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c3e1ba4feeb",
+      "question": "For a first-order reaction, how long does it take for 90% of the reactant to be consumed?",
+      "options": [
+        "2.303/k",
+        "0.693/k",
+        "1/k",
+        "0.105/k"
+      ],
+      "answer_index": 0,
+      "explanation": "Ten percent remains, so t=ln(10)/k≈2.303/k.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a2c0337e7381",
+      "question": "If a reaction rate doubles when concentration A doubles and other concentrations stay fixed, what is the order with respect to A?",
+      "options": [
+        "Two",
+        "Three",
+        "One",
+        "Zero"
+      ],
+      "answer_index": 2,
+      "explanation": "A direct doubling in rate for a doubling in A corresponds to first-order dependence on A.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_dbe69aa49c95",
+      "question": "What does the frequency factor A in the Arrhenius equation represent broadly?",
+      "options": [
+        "The equilibrium constant of the reaction",
+        "A factor related to collision frequency and molecular orientation",
+        "The initial concentration of the reactant",
+        "The activation energy in joules"
+      ],
+      "answer_index": 1,
+      "explanation": "The pre-exponential factor reflects how often appropriately oriented encounters can occur.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4783ac2c82f9",
+      "question": "Which statement about a catalyst and chemical equilibrium is correct?",
+      "options": [
+        "It changes the reaction stoichiometry",
+        "It speeds both forward and reverse reactions and does not change the equilibrium constant",
+        "It changes the equilibrium constant but not the rate",
+        "It stops the reverse reaction"
+      ],
+      "answer_index": 1,
+      "explanation": "A catalyst lowers kinetic barriers for both directions, helping equilibrium be reached sooner without shifting it.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "subject": "chemistry",
+  "name": "Chemistry",
+  "cls": 12,
+  "hub": "/ncert/chemistry/class12/",
+  "up": "/ncert/chemistry/",
+  "icon": "atom",
+  "alsoHubs": [],
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "solutions",
+      "title": "Solutions",
+      "summary": "Work with solution concentration and solubility, then use vapour-pressure laws and colligative properties to relate dissolved particles to measurable changes.",
+      "facts": [
+        "Mole fraction is the component amount in moles divided by total moles in the solution.",
+        "Molarity uses moles of solute per litre of solution and changes with temperature when volume changes.",
+        "Molality uses moles of solute per kilogram of solvent and does not depend on solution volume.",
+        "Raoult’s law relates a component’s partial vapour pressure to its mole fraction in an ideal solution.",
+        "Colligative properties depend on the number of dissolved particles relative to solvent, not their chemical identity.",
+        "Boiling-point elevation, freezing-point depression and osmotic pressure are proportional to solute concentration in dilute solutions."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+    },
+    {
+      "n": 2,
+      "slug": "electrochemistry",
+      "title": "Electrochemistry",
+      "summary": "Trace electron and ion movement through galvanic and electrolytic cells, then connect cell potential to reaction energy, conductivity and electrolysis.",
+      "facts": [
+        "Oxidation occurs at the anode and reduction occurs at the cathode in every electrochemical cell.",
+        "A galvanic cell converts a spontaneous chemical reaction into electrical energy.",
+        "Standard cell potential is the cathode reduction potential minus the anode reduction potential.",
+        "The Nernst equation relates cell potential to the reaction quotient and temperature.",
+        "Conductance is the reciprocal of resistance; conductivity also depends on cell geometry.",
+        "Faraday’s law connects electrical charge passed through an electrolyte to the amount of chemical change."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+    },
+    {
+      "n": 3,
+      "slug": "chemical-kinetics",
+      "title": "Chemical Kinetics",
+      "summary": "Describe reaction rates and rate laws, distinguish reaction order from molecularity, solve zero- and first-order cases, and interpret temperature and catalyst effects.",
+      "facts": [
+        "Reaction rate describes concentration change per unit time with stoichiometric signs accounted for.",
+        "The rate law is determined experimentally; reaction order is the sum of the concentration exponents in that law.",
+        "For a zero-order reaction, concentration decreases linearly with time and half-life depends on initial concentration.",
+        "For a first-order reaction, concentration decays exponentially and half-life is independent of initial concentration.",
+        "The Arrhenius equation relates rate constant to temperature and activation energy.",
+        "Effective collisions require sufficient energy and a suitable molecular orientation."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+    }
+  ]
+}

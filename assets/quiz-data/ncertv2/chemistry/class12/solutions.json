@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Solutions",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Solutions",
+  "chapter": 1,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch01-solutions",
+  "source": "MindGains original practice questions based on NCERT Chemistry Part I, Class XII, Reprint 2026-27, Chapter 1 (Solutions; official chapter PDF https://ncert.nic.in/textbook/pdf/lech101.pdf). Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part I, Class XII Reprint 2026-27, Chapter 1: Solutions",
+  "questions": [
+    {
+      "id": "ncq_c1232e52e0b1",
+      "question": "What is the mole fraction of component A in a binary solution?",
+      "options": [
+        "Moles of A divided by solution volume",
+        "Mass of A divided by total mass in grams",
+        "Total moles divided by moles of A",
+        "Moles of A divided by total moles of both components"
+      ],
+      "answer_index": 3,
+      "explanation": "The mole fraction is xA=nA/(nA+nB) for a binary mixture.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1704b206d0a6",
+      "question": "A mixture contains 1 mol of A and 3 mol of B. What is the mole fraction of A?",
+      "options": [
+        "0.75",
+        "0.25",
+        "0.20",
+        "0.50"
+      ],
+      "answer_index": 1,
+      "explanation": "The total is 4 mol, so xA=1/4=0.25.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_86ae20b51738",
+      "question": "How is molarity defined?",
+      "options": [
+        "Grams of solute per litre of solvent",
+        "Moles of solvent per litre of solution",
+        "Moles of solute per litre of solution",
+        "Moles of solute per kilogram of solvent"
+      ],
+      "answer_index": 2,
+      "explanation": "Molarity is the amount of solute divided by the final solution volume in litres.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f64068f8e5b0",
+      "question": "A solution contains 0.50 mol solute in 250 mL of solution. What is its molarity?",
+      "options": [
+        "1.0 mol L⁻¹",
+        "4.0 mol L⁻¹",
+        "2.0 mol L⁻¹",
+        "0.50 mol L⁻¹"
+      ],
+      "answer_index": 2,
+      "explanation": "M=0.50 mol/0.250 L=2.0 mol L⁻¹.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e7927b87906",
+      "question": "How is molality defined?",
+      "options": [
+        "Grams of solvent per mole of solute",
+        "Moles of solvent per kilogram of solution",
+        "Moles of solute per kilogram of solvent",
+        "Moles of solute per litre of solution"
+      ],
+      "answer_index": 2,
+      "explanation": "Molality uses the mass of solvent, rather than total solution volume.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_61e72415260b",
+      "question": "Which concentration unit is independent of temperature-related solution-volume changes?",
+      "options": [
+        "Molarity",
+        "Volume percentage",
+        "Mass per litre",
+        "Molality"
+      ],
+      "answer_index": 3,
+      "explanation": "Molality is based on masses, which do not change appreciably with temperature.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7a076f586063",
+      "question": "What does Henry’s law relate for a gas dissolved in a liquid at fixed temperature?",
+      "options": [
+        "Solute mass and solvent volume",
+        "Osmotic pressure and freezing point",
+        "Gas partial pressure and its mole fraction in solution",
+        "Liquid density and its boiling point"
+      ],
+      "answer_index": 2,
+      "explanation": "In the stated convention, p=KHx for a dilute dissolved gas.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_04ad26689440",
+      "question": "At fixed temperature, what does a larger Henry’s law constant KH imply for a gas at the same partial pressure?",
+      "options": [
+        "A smaller mole fraction dissolved in the liquid",
+        "A larger mole fraction dissolved in the liquid",
+        "A higher molar mass of the gas",
+        "A lower pressure above the liquid"
+      ],
+      "answer_index": 0,
+      "explanation": "From p=KHx, x=p/KH, so larger KH gives smaller dissolved mole fraction.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2b2a88441b39",
+      "question": "For an ideal solution, how is the partial vapour pressure pA related to xA and pure-component pressure pA°?",
+      "options": [
+        "pA=pA°−xA",
+        "pA=xA pA°",
+        "pA=pA°/xA",
+        "pA=xA/pA°"
+      ],
+      "answer_index": 1,
+      "explanation": "Raoult’s law states that each component’s partial pressure is its mole fraction times its pure vapour pressure.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_84907e56b97d",
+      "question": "A volatile liquid has pure vapour pressure 100 kPa and mole fraction 0.30 in an ideal solution. What is its partial pressure?",
+      "options": [
+        "30 kPa",
+        "3 kPa",
+        "70 kPa",
+        "130 kPa"
+      ],
+      "answer_index": 0,
+      "explanation": "Raoult’s law gives p=xp°=0.30×100=30 kPa.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9bcc4227316c",
+      "question": "What is the total vapour pressure of an ideal binary solution?",
+      "options": [
+        "Always the lower pure-component vapour pressure",
+        "The sum of the two component partial vapour pressures",
+        "The product of both pure vapour pressures",
+        "The difference between the component mole fractions"
+      ],
+      "answer_index": 1,
+      "explanation": "Dalton’s law adds the partial pressures of the volatile components.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e6132b05c55d",
+      "question": "For a solution with a non-volatile solute, what happens to the solvent’s vapour pressure compared with the pure solvent?",
+      "options": [
+        "It is unchanged at every concentration",
+        "It becomes zero at any nonzero solute amount",
+        "It is lower",
+        "It is higher"
+      ],
+      "answer_index": 2,
+      "explanation": "The solute lowers the solvent mole fraction and therefore its Raoult-law partial pressure.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b2723c4e58b5",
+      "question": "For a dilute solution with a non-volatile solute, what equals the relative lowering of solvent vapour pressure?",
+      "options": [
+        "The solute molarity multiplied by temperature",
+        "The solvent vapour pressure in kPa",
+        "The solute mole fraction",
+        "The solvent mole fraction"
+      ],
+      "answer_index": 2,
+      "explanation": "The relative lowering (p°−p)/p° equals the solute mole fraction for this case.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8fc6199a039e",
+      "question": "What does a positive deviation from Raoult’s law indicate?",
+      "options": [
+        "The solution freezes at a higher temperature",
+        "The observed total vapour pressure is greater than the ideal prediction",
+        "The observed pressure is lower than the ideal prediction",
+        "The mixture has zero vapour pressure"
+      ],
+      "answer_index": 1,
+      "explanation": "Positive deviation means unlike-molecule attractions are weaker than in the ideal case, raising escaping tendency.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6a37c7a7fa42",
+      "question": "What does a negative deviation from Raoult’s law indicate?",
+      "options": [
+        "The components cannot mix",
+        "The solution has no intermolecular attraction",
+        "The observed total vapour pressure is below the ideal prediction",
+        "The observed pressure is above the ideal prediction"
+      ],
+      "answer_index": 2,
+      "explanation": "Stronger unlike interactions reduce the escaping tendency and lower vapour pressure.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8d7588c4bba",
+      "question": "What is true of enthalpy and volume change on mixing for an ideal solution?",
+      "options": [
+        "Both are approximately zero",
+        "Both are always positive",
+        "Enthalpy is zero but volume change is always large",
+        "Volume change is zero but enthalpy change is always negative"
+      ],
+      "answer_index": 0,
+      "explanation": "Ideal solutions satisfy ΔHmix≈0 and ΔVmix≈0.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3d8d84a777d6",
+      "question": "What makes a property colligative?",
+      "options": [
+        "It depends only on the solute’s colour",
+        "It depends only on the solute’s chemical name",
+        "It is independent of solute concentration",
+        "It depends on the relative number of dissolved particles"
+      ],
+      "answer_index": 3,
+      "explanation": "The particle count, rather than chemical identity, determines ideal colligative effects.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_720d0fcf5937",
+      "question": "Which set consists of colligative properties?",
+      "options": [
+        "Conductivity, pH, mass and volume",
+        "Surface tension, hardness, melting point and colour",
+        "Relative vapour-pressure lowering, boiling-point elevation, freezing-point depression and osmotic pressure",
+        "Density, viscosity, colour and refractive index"
+      ],
+      "answer_index": 2,
+      "explanation": "These four dilute-solution effects depend on the number of dissolved particles.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9398b9f166cd",
+      "question": "How is boiling-point elevation related to molality for a dilute solution?",
+      "options": [
+        "ΔTb=Kb+m",
+        "ΔTb=Kb m",
+        "ΔTb=Kb/m",
+        "ΔTb=m/Kb²"
+      ],
+      "answer_index": 1,
+      "explanation": "The elevation is proportional to molality, with Kb as the solvent’s ebullioscopic constant.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c0eda16c6806",
+      "question": "A nonelectrolyte solution has molality 2.0 mol kg⁻¹ and Kb=0.52 K kg mol⁻¹. What is its boiling-point elevation?",
+      "options": [
+        "1.04 K",
+        "0.26 K",
+        "2.52 K",
+        "4.00 K"
+      ],
+      "answer_index": 0,
+      "explanation": "ΔTb=Kb m=0.52×2.0=1.04 K.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ddc06a5d0970",
+      "question": "How is freezing-point depression related to molality for a dilute solution?",
+      "options": [
+        "ΔTf=Kf/m",
+        "ΔTf=m/Kf²",
+        "ΔTf=Kf+m",
+        "ΔTf=Kf m"
+      ],
+      "answer_index": 3,
+      "explanation": "Freezing-point depression is proportional to solute molality.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_74f1d7f8d849",
+      "question": "A dilute solution has molality 1.0 mol kg⁻¹ and water Kf=1.86 K kg mol⁻¹. What is its freezing-point depression?",
+      "options": [
+        "1.86 K",
+        "0.54 K",
+        "2.86 K",
+        "3.72 K"
+      ],
+      "answer_index": 0,
+      "explanation": "ΔTf=Kf m=1.86×1.0=1.86 K.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7a66974e5108",
+      "question": "What is osmotic pressure for a dilute solution of a non-electrolyte?",
+      "options": [
+        "π=RT/C",
+        "π=C+RT",
+        "π=CRT",
+        "π=C/(RT)"
+      ],
+      "answer_index": 2,
+      "explanation": "The dilute-solution relation is π=CRT, with concentration C and absolute temperature T.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_68643c8541d7",
+      "question": "What is the osmotic pressure of a 0.10 mol L⁻¹ solution at 300 K using R=0.0821 L atm mol⁻¹ K⁻¹?",
+      "options": [
+        "About 2.46 atm",
+        "About 0.246 atm",
+        "About 24.6 atm",
+        "About 0.082 atm"
+      ],
+      "answer_index": 0,
+      "explanation": "π=CRT=0.10×0.0821×300≈2.46 atm.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cf3a37eeda09",
+      "question": "Through a semipermeable membrane, which way does solvent tend to flow during osmosis?",
+      "options": [
+        "From higher pressure to lower pressure regardless of solution",
+        "From the more dilute side toward the more concentrated solution",
+        "From the more concentrated solution toward the pure solvent only",
+        "Only when both sides have equal concentration"
+      ],
+      "answer_index": 1,
+      "explanation": "The solvent moves toward the side with greater solute concentration until equilibrium is reached.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5970d6bc2085",
+      "question": "What is the van’t Hoff factor i used for in electrolyte solutions?",
+      "options": [
+        "To convert temperature from Celsius to kelvin",
+        "To calculate the solution’s colour",
+        "To replace the solvent’s molar mass",
+        "To account for the effective number of solute particles in colligative effects"
+      ],
+      "answer_index": 3,
+      "explanation": "Dissociation or association changes the effective particle count, so i corrects ideal formulas.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_06629e7fb760",
+      "question": "If a solute dissociates into ions in solution, how does its van’t Hoff factor generally compare with one?",
+      "options": [
+        "It is always exactly one",
+        "It is less than one in every case",
+        "It is greater than one",
+        "It is less than zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Dissociation increases the number of independently moving particles.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_44756f6feeed",
+      "question": "What is the expected effect of association of solute molecules on the measured colligative effect?",
+      "options": [
+        "It is smaller than the ideal non-associated prediction",
+        "It is larger because particles multiply",
+        "It becomes independent of concentration",
+        "It always becomes zero"
+      ],
+      "answer_index": 0,
+      "explanation": "Association reduces the number of dissolved particles relative to the ideal count.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_102dc09a964d",
+      "question": "Why is osmotic pressure useful for estimating molar masses of macromolecules?",
+      "options": [
+        "It can be measured for dilute solutions at ordinary temperatures and is appreciable",
+        "It requires the solute to boil",
+        "It depends on solute colour rather than concentration",
+        "It is always too small to measure"
+      ],
+      "answer_index": 0,
+      "explanation": "Osmotic pressure can be measurable even at low concentration, limiting decomposition of large solutes.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0f5ece126e45",
+      "question": "What does ppm commonly express for a very dilute solution?",
+      "options": [
+        "Moles of solution per million litres",
+        "Parts of solute per million parts of solution",
+        "Moles of solute per kilogram of solvent",
+        "Parts of solvent per hundred parts of solute"
+      ],
+      "answer_index": 1,
+      "explanation": "Parts per million is a convenient mass-ratio expression for very low concentrations.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}
