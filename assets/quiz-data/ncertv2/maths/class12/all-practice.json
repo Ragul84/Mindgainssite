@@ -1223,6 +1223,1266 @@
       "difficulty": "medium",
       "qa": "new_maths_ncert_pdf",
       "id": "rollout_matrices_ncq_3c43513c6b2b"
+    },
+    {
+      "id": "rollout_determinants_ncq_76979fc6032b",
+      "question": "Find the determinant of [1, 2; 3, 4].",
+      "options": [
+        "5",
+        "negative 8 (-8)",
+        "negative 2 (-2)",
+        "10"
+      ],
+      "answer_index": 2,
+      "explanation": "For a 2 x 2 matrix, det = ad - bc = 1(4) - 2(3) = -2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_46fe23c54054",
+      "question": "Find the determinant of [4, 1; 2, 3].",
+      "options": [
+        "13",
+        "negative 4 (-4)",
+        "10",
+        "14"
+      ],
+      "answer_index": 2,
+      "explanation": "For a 2 x 2 matrix, det = ad - bc = 4(3) - 1(2) = 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_40b16ba21ae3",
+      "question": "Find the determinant of [2, -3; 5, 1].",
+      "options": [
+        "17",
+        "negative 13 (-13)",
+        "3",
+        "13"
+      ],
+      "answer_index": 0,
+      "explanation": "For a 2 x 2 matrix, det = ad - bc = 2(1) - -3(5) = 17.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_142d8351fd0e",
+      "question": "Find the determinant of [0, 4; -2, 3].",
+      "options": [
+        "8",
+        "negative 8 (-8)",
+        "1",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "For a 2 x 2 matrix, det = ad - bc = 0(3) - 4(-2) = 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_d477a0295660",
+      "question": "Find the determinant of [-1, 3; 2, 5].",
+      "options": [
+        "negative 11 (-11)",
+        "1",
+        "negative 4 (-4)",
+        "negative 8 (-8)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a 2 x 2 matrix, det = ad - bc = -1(5) - 3(2) = -11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_d0ea39f4e415",
+      "question": "Find the determinant of [3, 2; 1, -4].",
+      "options": [
+        "negative 14 (-14)",
+        "negative 10 (-10)",
+        "negative 11 (-11)",
+        "negative 4 (-4)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a 2 x 2 matrix, det = ad - bc = 3(-4) - 2(1) = -14.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_09b006e22c15",
+      "question": "Find the determinant of [1, 2, 3; 0, 1, 4; 5, 6, 0].",
+      "options": [
+        "3",
+        "negative 2 (-2)",
+        "6",
+        "1"
+      ],
+      "answer_index": 3,
+      "explanation": "Expand along the first row: 1(1*0 - 4*6) - 2(0*0 - 4*5) + 3(0*6 - 1*5) = 1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_7bd9c1a7c889",
+      "question": "Find the determinant of [2, 1, 0; 3, -1, 2; 1, 4, 5].",
+      "options": [
+        "negative 34 (-34)",
+        "negative 39 (-39)",
+        "negative 37 (-37)",
+        "negative 42 (-42)"
+      ],
+      "answer_index": 1,
+      "explanation": "Expand along the first row: 2(-1*5 - 2*4) - 1(3*5 - 2*1) + 0(3*4 - -1*1) = -39.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_fdc499d4507b",
+      "question": "Find the determinant of [1, 0, 2; -1, 3, 1; 2, 1, 0].",
+      "options": [
+        "negative 13 (-13)",
+        "negative 18 (-18)",
+        "negative 10 (-10)",
+        "negative 15 (-15)"
+      ],
+      "answer_index": 3,
+      "explanation": "Expand along the first row: 1(3*0 - 1*1) - 0(-1*0 - 1*2) + 2(-1*1 - 3*2) = -15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_6a22aaf086ca",
+      "question": "Find the determinant of [3, 2, 1; 2, 1, 0; 1, 0, 2].",
+      "options": [
+        "negative 6 (-6)",
+        "2",
+        "negative 3 (-3)",
+        "negative 1 (-1)"
+      ],
+      "answer_index": 2,
+      "explanation": "Expand along the first row: 3(1*2 - 0*0) - 2(2*2 - 0*1) + 1(2*0 - 1*1) = -3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_2c76677bfef1",
+      "question": "Find the determinant of [2, 0, 1; 1, 3, 2; 4, 1, 0].",
+      "options": [
+        "negative 15 (-15)",
+        "negative 13 (-13)",
+        "negative 18 (-18)",
+        "negative 10 (-10)"
+      ],
+      "answer_index": 0,
+      "explanation": "Expand along the first row: 2(3*0 - 2*1) - 0(1*0 - 2*4) + 1(1*1 - 3*4) = -15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_b640f070af01",
+      "question": "Find the determinant of [1, 2, 1; 3, 1, 0; 2, 4, 1].",
+      "options": [
+        "2",
+        "10",
+        "5",
+        "7"
+      ],
+      "answer_index": 2,
+      "explanation": "Expand along the first row: 1(1*1 - 0*4) - 2(3*1 - 0*2) + 1(3*4 - 1*2) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_e3f9134e2e5e",
+      "question": "For A = [1, 2, 3; 0, 4, 5; 1, 0, 6], find the minor of the entry in row 1, column 2.",
+      "options": [
+        "0",
+        "negative 5 (-5)",
+        "negative 2 (-2)",
+        "negative 7 (-7)"
+      ],
+      "answer_index": 1,
+      "explanation": "Delete row 1 and column 2; the remaining 2 x 2 determinant is -5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_89f3091de823",
+      "question": "For A = [1, 2, 3; 0, 4, 5; 1, 0, 6], find the cofactor of the entry in row 1, column 2.",
+      "options": [
+        "negative 2 (-2)",
+        "negative 7 (-7)",
+        "0",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Delete row 1 and column 2; the remaining 2 x 2 determinant is -5. Apply the sign (-1)^(1+2), giving 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_20428c2297d4",
+      "question": "For A = [1, 2, 3; 0, 4, 5; 1, 0, 6], find the minor of the entry in row 2, column 3.",
+      "options": [
+        "negative 2 (-2)",
+        "1",
+        "negative 4 (-4)",
+        "negative 3 (-3)"
+      ],
+      "answer_index": 0,
+      "explanation": "Delete row 2 and column 3; the remaining 2 x 2 determinant is -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_f80bdccdcb70",
+      "question": "For A = [1, 2, 3; 0, 4, 5; 1, 0, 6], find the cofactor of the entry in row 3, column 1.",
+      "options": [
+        "negative 2 (-2)",
+        "1",
+        "negative 4 (-4)",
+        "negative 3 (-3)"
+      ],
+      "answer_index": 0,
+      "explanation": "Delete row 3 and column 1; the remaining 2 x 2 determinant is -2. Apply the sign (-1)^(3+1), giving -2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_e1fcfd1d507d",
+      "question": "For A = [1, 2, 3; 0, 4, 5; 1, 0, 6], find the minor of the entry in row 1, column 1.",
+      "options": [
+        "27",
+        "22",
+        "negative 29 (-29)",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "Delete row 1 and column 1; the remaining 2 x 2 determinant is 24.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_71d150392bc0",
+      "question": "Find the area of the triangle with vertices (0, 0), (4, 0) and (0, 6).",
+      "options": [
+        "14",
+        "10",
+        "24",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "The coordinate determinant is 24; the triangle's area is half its absolute value, |24| / 2 = 12 square units.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_c77f0fd579af",
+      "question": "Find the area of the triangle with vertices (1, 1), (5, 1) and (1, 4).",
+      "options": [
+        "12",
+        "6",
+        "8",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "The coordinate determinant is 12; the triangle's area is half its absolute value, |12| / 2 = 6 square units.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_fa272139f07b",
+      "question": "Find the area of the triangle with vertices (0, 0), (2, 3) and (4, 0).",
+      "options": [
+        "4",
+        "12",
+        "6",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "The coordinate determinant is -12; the triangle's area is half its absolute value, |-12| / 2 = 6 square units.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_90834e865625",
+      "question": "Find the area of the triangle with vertices (2, 1), (5, 1) and (3, 5).",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "The coordinate determinant is 12; the triangle's area is half its absolute value, |12| / 2 = 6 square units.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_ce88c9540378",
+      "question": "Find the area of the triangle with vertices (0, 0), (3, 0) and (0, 4).",
+      "options": [
+        "4",
+        "12",
+        "6",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "The coordinate determinant is 12; the triangle's area is half its absolute value, |12| / 2 = 6 square units.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_cd9627fd9e33",
+      "question": "If det(A) = 0, does A have an inverse?",
+      "options": [
+        "Yes; every square matrix has an inverse.",
+        "Yes; its inverse is its adjoint.",
+        "Only when A is symmetric.",
+        "No; a square matrix is invertible only when its determinant is non-zero."
+      ],
+      "answer_index": 3,
+      "explanation": "A square matrix is invertible exactly when its determinant is non-zero.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_3b8f403519a7",
+      "question": "If det(A) = 4, what is det(A inverse)?",
+      "options": [
+        "0",
+        "1/4",
+        "4",
+        "negative 4"
+      ],
+      "answer_index": 1,
+      "explanation": "For an invertible matrix, det(A inverse) = 1/det(A) = 1/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_c88d83b14829",
+      "question": "If det(A) = 3 and det(B) = -2, find det(AB).",
+      "options": [
+        "negative 6 (-6)",
+        "negative 5 (-5)",
+        "6",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "For square matrices of the same order, det(AB) = det(A)det(B) = 3(-2) = -6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_4bb008dc93cf",
+      "question": "A 2 x 2 matrix has determinant -5. What is the determinant of its adjugate?",
+      "options": [
+        "1/5",
+        "-5 (negative 5)",
+        "5",
+        "25"
+      ],
+      "answer_index": 1,
+      "explanation": "For a 2 x 2 matrix, det(adj A) = det(A), so the adjugate determinant is -5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_b54cdf02a96a",
+      "question": "Solve x + y = 7 and 2x - y = 2. Give (x, y).",
+      "options": [
+        "(4, 4)",
+        "(3, 5)",
+        "(4, 3)",
+        "(3, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "The coefficient determinant is -3; replacing the first and second columns gives -9 and -12. Thus x=-9/-3=3 and y=-12/-3=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_9359ccf55a51",
+      "question": "Solve 2x + y = 7 and x - y = 2. Give (x, y).",
+      "options": [
+        "(1, 3)",
+        "(3, 1)",
+        "(4, 1)",
+        "(3, 2)"
+      ],
+      "answer_index": 1,
+      "explanation": "The coefficient determinant is -3; replacing the first and second columns gives -9 and -3. Thus x=-9/-3=3 and y=-3/-3=1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_89abebbf53d2",
+      "question": "Solve x + 2y = 8 and 3x - y = 3. Give (x, y).",
+      "options": [
+        "(3, 3)",
+        "(2, 4)",
+        "(3, 2)",
+        "(2, 3)"
+      ],
+      "answer_index": 3,
+      "explanation": "The coefficient determinant is -7; replacing the first and second columns gives -14 and -21. Thus x=-14/-7=2 and y=-21/-7=3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_determinants_ncq_b26bde7d529f",
+      "question": "Solve 3x + y = 11 and x - y = 1. Give (x, y).",
+      "options": [
+        "(3, 3)",
+        "(2, 3)",
+        "(3, 2)",
+        "(4, 2)"
+      ],
+      "answer_index": 2,
+      "explanation": "The coefficient determinant is -4; replacing the first and second columns gives -12 and -8. Thus x=-12/-4=3 and y=-8/-4=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_7fd93e4c6ec9",
+      "question": "For continuity at x = 2, f(x) = x + a when x < 2 and f(x) = x^2 when x >= 2. Find a.",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "The left-hand limit is 2+a and the function value at 2 is 4. Equality gives a=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_3139d63b44f9",
+      "question": "For continuity at x = 1, f(x) = 3x + k when x < 1 and f(x) = x^2 + 1 when x >= 1. Find k.",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "negative 1 (-1)"
+      ],
+      "answer_index": 3,
+      "explanation": "The left-hand limit is 3+k and the value at 1 is 2, so k=-1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_ff4956916372",
+      "question": "For continuity at x = 1, f(x) = (x^2 - 1)/(x - 1) for x != 1 and f(1) = m. Find m.",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "Factor x^2-1=(x-1)(x+1). The limit as x approaches 1 is 2, so m=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_00286912fb4b",
+      "question": "Is f(x) = |x| continuous at x = 0?",
+      "options": [
+        "Yes; its limit and value are both 0.",
+        "No; its left limit differs from its right limit.",
+        "No; f(0) is undefined.",
+        "Only for x > 0."
+      ],
+      "answer_index": 0,
+      "explanation": "The left and right limits at zero are both zero, equal to f(0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_15d23a45f4eb",
+      "question": "If a function is differentiable at c, what must also be true?",
+      "options": [
+        "It must be constant near c.",
+        "It must have a local maximum at c.",
+        "It must be discontinuous at c.",
+        "It is continuous at c."
+      ],
+      "answer_index": 3,
+      "explanation": "Differentiability at a point implies continuity there; the converse does not always hold.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_254fb34f6294",
+      "question": "Differentiate f(x) = x^3 - 2x and evaluate the derivative at x = 2.",
+      "options": [
+        "12",
+        "7",
+        "negative 10 (-10)",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Term-by-term differentiation gives f'(x) = 3x^2 - 2; substituting x=2 gives 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_6bd92eb757b3",
+      "question": "Differentiate f(x) = 4x^3 + 3x^2 - x and evaluate the derivative at x = -1.",
+      "options": [
+        "negative 5 (-5)",
+        "5",
+        "7",
+        "2"
+      ],
+      "answer_index": 1,
+      "explanation": "Term-by-term differentiation gives f'(x) = 12x^2 + 6x - ; substituting x=-1 gives 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_f99d63c669b9",
+      "question": "Differentiate f(x) = 2x^3 - 3x and evaluate the derivative at x = 1.",
+      "options": [
+        "5",
+        "0",
+        "negative 3 (-3)",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "Term-by-term differentiation gives f'(x) = 6x^2 - 3; substituting x=1 gives 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_cdaae2d33a9e",
+      "question": "Differentiate f(x) = x^3 + 2x and evaluate the derivative at x = -1.",
+      "options": [
+        "7",
+        "2",
+        "negative 5 (-5)",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Term-by-term differentiation gives f'(x) = 3x^2 + 2; substituting x=-1 gives 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_5493c8f27a3f",
+      "question": "Differentiate f(x) = 3x^3 - 4x^2 + x and evaluate the derivative at x = 2.",
+      "options": [
+        "21",
+        "23",
+        "18",
+        "negative 21 (-21)"
+      ],
+      "answer_index": 0,
+      "explanation": "Term-by-term differentiation gives f'(x) = 9x^2 - 8x + ; substituting x=2 gives 21.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_e26fe7fb9e00",
+      "question": "If f(x) = (2x+1)^3, find the derivative at x = 1.",
+      "options": [
+        "53",
+        "57",
+        "54",
+        "56"
+      ],
+      "answer_index": 2,
+      "explanation": "Apply the chain rule: f'(x)=3(2x+1)^2 times the derivative of the inside. Substituting x=1 gives 54.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_615a5d00ba02",
+      "question": "If f(x) = (x^2+1)^4, find the derivative at x = 1.",
+      "options": [
+        "66",
+        "63",
+        "67",
+        "64"
+      ],
+      "answer_index": 3,
+      "explanation": "Apply the chain rule: f'(x)=4(x^2+1)^3 times the derivative of the inside. Substituting x=1 gives 64.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_1be0901ccaf0",
+      "question": "If f(x) = (x^2-2x+3)^2, find the derivative at x = 2.",
+      "options": [
+        "15",
+        "12",
+        "14",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Apply the chain rule: f'(x)=2(x^2-2x+3)^1 times the derivative of the inside. Substituting x=2 gives 12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_ba14b60c859d",
+      "question": "If f(x) = (3x+1)^(1/2), find the derivative at x = 1.",
+      "options": [
+        "-0.25",
+        "3.75",
+        "0.75",
+        "2.75"
+      ],
+      "answer_index": 2,
+      "explanation": "Use the chain rule: f'(x)=3/(2sqrt(3x+1)); substituting x=1 gives 3/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_20efe9e2ce64",
+      "question": "If f(x) = (x^2+4)^3, find the derivative at x = 0.",
+      "options": [
+        "0",
+        "2",
+        "negative 1 (-1)",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the chain rule: f'(x)=3(x^2+4)^2 times the derivative of the inside. Substituting x=0 gives 0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_523553464c33",
+      "question": "Differentiate (x^2+1)(x+2) and evaluate at x = 1.",
+      "options": [
+        "7",
+        "11",
+        "8",
+        "10"
+      ],
+      "answer_index": 2,
+      "explanation": "Apply the product/chain rule, then substitute x=1; the derivative value is 8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_fd427991f15c",
+      "question": "Differentiate (x^2-1)(x+3) and evaluate at x = 2.",
+      "options": [
+        "25",
+        "22",
+        "26",
+        "23"
+      ],
+      "answer_index": 3,
+      "explanation": "Apply the product/chain rule, then substitute x=2; the derivative value is 23.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_b800a1e6e9a8",
+      "question": "Differentiate (3x+1)/(x+1) and evaluate at x = 1.",
+      "options": [
+        "0.5",
+        "2.5",
+        "-0.5",
+        "3.5"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the quotient rule, then substitute x=1; the derivative value is 0.5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_5d59031d2ba0",
+      "question": "Differentiate (x^2+2)/x and evaluate at x = 2.",
+      "options": [
+        "2.5",
+        "-0.5",
+        "3.5",
+        "0.5"
+      ],
+      "answer_index": 3,
+      "explanation": "Apply the quotient rule, then substitute x=2; the derivative value is 0.5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_c8e3b0ab5baa",
+      "question": "Differentiate (x^2+1)^2 and evaluate at x = 1.",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "11"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the product/chain rule, then substitute x=1; the derivative value is 8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_279173de2bfd",
+      "question": "Find the derivative of e^(3x) at x = 0.",
+      "options": [
+        "6",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer_index": 1,
+      "explanation": "The chain rule gives d(e^(3x))/dx = 3e^(3x), which equals 3 at zero.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_f7453cb1b779",
+      "question": "Find the derivative of ln(2x + 1) at x = 0.",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "By the chain rule, the derivative is 2/(2x+1); at zero it is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_43fc006a4a71",
+      "question": "Find the derivative of 2^x at x = 1.",
+      "options": [
+        "2",
+        "2 ln(2)",
+        "ln(2)",
+        "4 ln(2)"
+      ],
+      "answer_index": 1,
+      "explanation": "The derivative of a^x is a^x ln(a); at x=1 this is 2 ln(2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_985546ca7bc4",
+      "question": "Find the derivative of ln(x) at x = 2.",
+      "options": [
+        "1/2",
+        "2",
+        "1",
+        "1/4"
+      ],
+      "answer_index": 0,
+      "explanation": "The derivative of ln(x) is 1/x, which is 1/2 at x=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_c52f4ceea69d",
+      "question": "For x^2 + y^2 = 25, find dy/dx at (3, 4).",
+      "options": [
+        "3/4",
+        "-3/5",
+        "4/-3",
+        "negative 3/4"
+      ],
+      "answer_index": 3,
+      "explanation": "Differentiate implicitly with respect to x and solve for dy/dx; at (3, 4) the value is negative 3/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_637ddf7bca13",
+      "question": "For xy = 12, find dy/dx at (3, 4).",
+      "options": [
+        "3/-4",
+        "negative 4/3",
+        "4/3",
+        "-4/4"
+      ],
+      "answer_index": 1,
+      "explanation": "Differentiate implicitly with respect to x and solve for dy/dx; at (3, 4) the value is negative 4/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_32cc25772cc8",
+      "question": "For x^2 + xy + y^2 = 7, find dy/dx at (1, 2).",
+      "options": [
+        "-4/6",
+        "5/-4",
+        "negative 4/5",
+        "4/5"
+      ],
+      "answer_index": 2,
+      "explanation": "Differentiate implicitly with respect to x and solve for dy/dx; at (1, 2) the value is negative 4/5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_164d424c8a87",
+      "question": "For x = t^2 + 1 and y = t^3 - 2t, find dy/dx at t = 2.",
+      "options": [
+        "3",
+        "5",
+        "5/2",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "dy/dx=(dy/dt)/(dx/dt)=(3t^2-2)/(2t); at t=2 this is 10/4=5/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_b17cc28d103b",
+      "question": "For x = 2t + 1 and y = t^2, find dy/dx at t = 3.",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "dy/dx=(dy/dt)/(dx/dt)=2t/2=t, giving 3 at t=3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_continuity-and-differentiability_ncq_7d024637f047",
+      "question": "If f(x) = x^3 - 2x^2 + 5x, find the second derivative at x = 2.",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer_index": 3,
+      "explanation": "f'(x)=3x^2-4x+5 and f''(x)=6x-4, so f''(2)=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_ed38709c4622",
+      "question": "A particle moves with s(t)=t^2+3t metres. Find ds/dt at t=2.",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "7"
+      ],
+      "answer_index": 3,
+      "explanation": "The instantaneous rate is sprime(t)=2t+3; at t=2 it is 7 m/s.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_18e7866cae2f",
+      "question": "A quantity is y(t)=3t^2-2t. Find dy/dt at t=3.",
+      "options": [
+        "16",
+        "14",
+        "18",
+        "20"
+      ],
+      "answer_index": 0,
+      "explanation": "Differentiate to get 6t-2; at t=3 the rate is 16 units per unit time.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_a0740d1678f2",
+      "question": "A circle has radius 3 cm, increasing at 2 cm/s. How quickly is its area increasing?",
+      "options": [
+        "12pi",
+        "6pi",
+        "18pi",
+        "9pi"
+      ],
+      "answer_index": 0,
+      "explanation": "A=pi r^2, so dA/dt=2pi r*dr/dt=2pi(3)(2)=12pi cm^2/s.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_0dacf7d38901",
+      "question": "A sphere has radius 2 cm, increasing at 1 cm/s. Find dV/dt.",
+      "options": [
+        "8pi",
+        "12pi",
+        "24pi",
+        "16pi"
+      ],
+      "answer_index": 3,
+      "explanation": "V=(4/3)pi r^3, so dV/dt=4pi r^2*dr/dt=16pi cm^3/s.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_257f8136e1e7",
+      "question": "A cube has side 4 cm increasing at 0.5 cm/s. Find dV/dt.",
+      "options": [
+        "12",
+        "16",
+        "32",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "V=s^3, so dV/dt=3s^2*ds/dt=3(16)(0.5)=24 cm^3/s.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_637747d68266",
+      "question": "If y=5x^2, x=2 and dx/dt=3, find dy/dt.",
+      "options": [
+        "75",
+        "60",
+        "30",
+        "45"
+      ],
+      "answer_index": 1,
+      "explanation": "dy/dt=(dy/dx)(dx/dt)=10x*3=60 units per unit time.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_e50084941911",
+      "question": "On which interval is f(x)=x^2 increasing?",
+      "options": [
+        "The interval (negative infinity, 0).",
+        "The whole real line.",
+        "It is decreasing for all x.",
+        "The interval (0, infinity)."
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative is 2x>0 for x>0, so f is increasing there.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_a5741298ed93",
+      "question": "On which interval is f(x)=x^2 decreasing?",
+      "options": [
+        "The interval (0, infinity).",
+        "The whole real line.",
+        "It is increasing for all x.",
+        "The interval (negative infinity, 0)."
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative is 2x<0 for x<0, so f is decreasing there.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_d09a39df1fe1",
+      "question": "For f(x)=x^2-4x, how does f behave on (negative infinity, 2)?",
+      "options": [
+        "It is decreasing.",
+        "It is increasing.",
+        "It is constant.",
+        "It has no derivative on the interval."
+      ],
+      "answer_index": 0,
+      "explanation": "The derivative is 2x-4<0 whenever x<2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_8c9e80484014",
+      "question": "For f(x)=x^3, which statement is true on the real line?",
+      "options": [
+        "It is increasing.",
+        "It is decreasing.",
+        "It is constant.",
+        "It has a local maximum at zero."
+      ],
+      "answer_index": 0,
+      "explanation": "The derivative is 3x^2 is non-negative, and x^3 is increasing on the real line.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_c1b5530c40a1",
+      "question": "If the derivative of f is negative throughout an interval, what follows?",
+      "options": [
+        "f is increasing there.",
+        "f is constant there.",
+        "f has a maximum at every point.",
+        "f is decreasing on that interval."
+      ],
+      "answer_index": 3,
+      "explanation": "A negative derivative throughout an interval indicates a decreasing function.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_ec12413c0e7e",
+      "question": "For f(x)=-x^2+6x, on which interval is f increasing?",
+      "options": [
+        "The interval (negative infinity, 3).",
+        "The interval (3, infinity).",
+        "The whole real line.",
+        "It is decreasing for all x."
+      ],
+      "answer_index": 0,
+      "explanation": "The derivative is -2x+6>0 for x<3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_219be035b7d1",
+      "question": "Find the minimum value of f(x)=2x^2-8x+3.",
+      "options": [
+        "3",
+        "negative 4 (-4)",
+        "negative 7 (-7)",
+        "negative 5 (-5)"
+      ],
+      "answer_index": 3,
+      "explanation": "The vertex is at x=-b/(2a)=2; f(2)=8-16+3=-5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_53254545c4a1",
+      "question": "Find the maximum value of f(x)=-3x^2+12x-7.",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "The vertex is at x=2; f(2)=-12+24-7=5, a maximum because the parabola opens downwards.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_34981150b84a",
+      "question": "Find the minimum value of f(x)=x^2+6x+11.",
+      "options": [
+        "2",
+        "5",
+        "1",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Complete the square: (x+3)^2+2, whose minimum is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_6c28ae3bee74",
+      "question": "Find the maximum value of f(x)=-x^2-4x+1.",
+      "options": [
+        "5",
+        "1",
+        "4",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "Complete the square: -(x+2)^2+5, whose maximum is 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_467a0cd7a153",
+      "question": "For f(x)=x^3-3x, find its local maximum value.",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "The derivative is 3(x^2-1); the local maximum occurs at x=-1 and f(-1)=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_1c103e340d0a",
+      "question": "For f(x)=x^3-3x, find its local minimum value.",
+      "options": [
+        "negative 2 (-2)",
+        "0",
+        "negative 1 (-1)",
+        "negative 3 (-3)"
+      ],
+      "answer_index": 0,
+      "explanation": "The derivative is 3(x^2-1); the local minimum occurs at x=1 and f(1)=-2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_4a3b08dc6492",
+      "question": "Find the absolute maximum of f(x)=x^2-4x+5 on [0, 5].",
+      "options": [
+        "9",
+        "11",
+        "10",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Check the critical point x=2 and both endpoints: f(2)=1, f(0)=5, f(5)=10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_14cd12a0eef1",
+      "question": "Find the absolute minimum of f(x)=-x^2+2x+3 on [-1, 2].",
+      "options": [
+        "0",
+        "3",
+        "negative 1 (-1)",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "The endpoint values are f(-1)=0 and f(2)=3; the interior critical point x=1 is a maximum.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_de041b45d759",
+      "question": "Find the absolute maximum of f(x)=x^3 on [-1, 2].",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "The derivative is 3x^2>=0, so compare the endpoints: f(-1)=-1 and f(2)=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_29f87af5462e",
+      "question": "What is the maximum value of x(10-x) for 0 <= x <= 10?",
+      "options": [
+        "20",
+        "24",
+        "30",
+        "25"
+      ],
+      "answer_index": 3,
+      "explanation": "The quadratic is -x^2+10x; its vertex is x=5 and the maximum product is 25.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_ba53cedd2929",
+      "question": "A rectangle has perimeter 24 units. What is its largest possible area?",
+      "options": [
+        "30",
+        "48",
+        "36",
+        "24"
+      ],
+      "answer_index": 2,
+      "explanation": "With sides x and 12-x, area is x(12-x), maximised at x=6, giving 36 square units.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_dc1f54986ad2",
+      "question": "Two positive numbers have sum 18. What is the greatest possible value of their product?",
+      "options": [
+        "81",
+        "72",
+        "80",
+        "90"
+      ],
+      "answer_index": 0,
+      "explanation": "Write the product as x(18-x), a downward parabola whose maximum is at x=9: 9*9=81.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_fda965077231",
+      "question": "A seller earns revenue R(x)=x(100-x). What is the maximum revenue?",
+      "options": [
+        "2400",
+        "2000",
+        "5000",
+        "2500"
+      ],
+      "answer_index": 3,
+      "explanation": "R(x)=-x^2+100x has its vertex at x=50; R(50)=2500.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_a634b606da82",
+      "question": "Profit is P(x)=30x-x^2-100. Find the maximum profit.",
+      "options": [
+        "120",
+        "150",
+        "125",
+        "100"
+      ],
+      "answer_index": 2,
+      "explanation": "Pprime(x)=30-2x=0 at x=15; P(15)=450-225-100=125.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_729a1911a9ce",
+      "question": "A rectangular field beside a straight river needs fencing on three sides. With 40 m of fence, find the greatest area.",
+      "options": [
+        "180",
+        "240",
+        "200",
+        "160"
+      ],
+      "answer_index": 2,
+      "explanation": "Let each perpendicular side be x and the third side 40-2x. A=x(40-2x) is maximised at x=10, giving 10*20=200 m^2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_934567eff48a",
+      "question": "Find the minimum of x^2-6x+13 for real x.",
+      "options": [
+        "6",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "Complete the square: (x-3)^2+4, so the minimum is 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_8edacf962042",
+      "question": "An open box is made by cutting squares of side x from the corners of a 20 cm square sheet. Which x gives the maximum volume?",
+      "options": [
+        "20/3 cm",
+        "2 cm",
+        "10/3 cm",
+        "5 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "V=x(20-2x)^2; differentiating gives Vprime=(20-2x)(20-6x). The interior maximum occurs at x=10/3 cm.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-derivatives_ncq_b8d10a2d4670",
+      "question": "A continuous function on a closed interval reaches its absolute extrema where?",
+      "options": [
+        "At an interior critical point or at an endpoint.",
+        "Only where the derivative is zero.",
+        "Only at the left endpoint.",
+        "Only where the derivative is positive."
+      ],
+      "answer_index": 0,
+      "explanation": "For a closed interval, compare values at critical points inside it and at both endpoints.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
     }
   ]
 }

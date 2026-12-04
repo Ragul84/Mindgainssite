@@ -24,6 +24,7 @@ jobs:
       - run: node scripts/audit/sync-counts.cjs --check
       - run: node scripts/audit/test-ncert-class11-maths.cjs
       - run: node scripts/audit/test-ncert-class12-maths.cjs
+      - run: node scripts/audit/test-ncert-class12-maths-4-6.cjs
       - run: python3 scripts/audit/test_math.py
       - run: python3 scripts/audit/run.py
       - run: python3 scripts/audit/key_conflicts.py

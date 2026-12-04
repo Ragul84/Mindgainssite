@@ -44,6 +44,45 @@
         "The transpose swaps rows and columns; (AB)^T = B^T A^T.",
         "A square matrix A is symmetric when A^T=A and skew-symmetric when A^T=-A."
       ]
+    },
+    {
+      "n": 4,
+      "slug": "determinants",
+      "title": "Determinants",
+      "summary": "Calculate determinants up to order three, use minors and cofactors, find triangle areas, and connect a non-zero determinant to matrix inverses and solvable linear systems.",
+      "facts": [
+        "Only square matrices have determinants.",
+        "For a 2 x 2 matrix [[a,b],[c,d]], the determinant is ad - bc.",
+        "For a 3 x 3 determinant, expansion along a row or column uses alternating cofactor signs.",
+        "The area of a triangle from its three coordinate points is half the absolute value of the corresponding 3 x 3 determinant.",
+        "A square matrix has an inverse exactly when its determinant is non-zero; A^-1 = adj(A)/det(A)."
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "continuity-and-differentiability",
+      "title": "Continuity and Differentiability",
+      "summary": "Check continuity at a point and differentiate composite, implicit, exponential, logarithmic and parametric functions, including second derivatives.",
+      "facts": [
+        "A function is continuous at c when its limit as x approaches c equals f(c).",
+        "Differentiability at a point implies continuity there, but continuity alone does not guarantee differentiability.",
+        "The chain rule differentiates a composite by multiplying the outer derivative by the inner derivative.",
+        "For a parametric curve, dy/dx = (dy/dt)/(dx/dt) when dx/dt is non-zero.",
+        "The second derivative is obtained by differentiating the first derivative with respect to x again."
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "application-of-derivatives",
+      "title": "Application of Derivatives",
+      "summary": "Use derivatives to calculate rates of change, determine where functions increase or decrease, and solve practical maximum and minimum problems.",
+      "facts": [
+        "The derivative gives the instantaneous rate of change of one quantity with respect to another.",
+        "A positive derivative throughout an interval indicates an increasing function; a negative derivative indicates a decreasing function.",
+        "Interior local extrema can occur at stationary points where f'(x)=0 or where the derivative does not exist.",
+        "A sign change of f'(x) from positive to negative indicates a local maximum; a change from negative to positive indicates a local minimum.",
+        "For absolute extrema on a closed interval, compare function values at interior critical points and at both endpoints."
+      ]
     }
   ]
 }

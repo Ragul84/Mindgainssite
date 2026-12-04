@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Continuity and Differentiability",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Continuity and Differentiability",
+  "chapter": 5,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch05-continuity-and-differentiability",
+  "source": "Original MindGains practice based on NCERT Mathematics Part I, Class XII, Reprint 2026-27, Chapter 5 (Continuity and Differentiability; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh105.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_7fd93e4c6ec9",
+      "question": "For continuity at x = 2, f(x) = x + a when x < 2 and f(x) = x^2 when x >= 2. Find a.",
+      "options": [
+        "4",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "The left-hand limit is 2+a and the function value at 2 is 4. Equality gives a=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3139d63b44f9",
+      "question": "For continuity at x = 1, f(x) = 3x + k when x < 1 and f(x) = x^2 + 1 when x >= 1. Find k.",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "negative 1 (-1)"
+      ],
+      "answer_index": 3,
+      "explanation": "The left-hand limit is 3+k and the value at 1 is 2, so k=-1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_ff4956916372",
+      "question": "For continuity at x = 1, f(x) = (x^2 - 1)/(x - 1) for x != 1 and f(1) = m. Find m.",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "Factor x^2-1=(x-1)(x+1). The limit as x approaches 1 is 2, so m=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_00286912fb4b",
+      "question": "Is f(x) = |x| continuous at x = 0?",
+      "options": [
+        "Yes; its limit and value are both 0.",
+        "No; its left limit differs from its right limit.",
+        "No; f(0) is undefined.",
+        "Only for x > 0."
+      ],
+      "answer_index": 0,
+      "explanation": "The left and right limits at zero are both zero, equal to f(0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_15d23a45f4eb",
+      "question": "If a function is differentiable at c, what must also be true?",
+      "options": [
+        "It must be constant near c.",
+        "It must have a local maximum at c.",
+        "It must be discontinuous at c.",
+        "It is continuous at c."
+      ],
+      "answer_index": 3,
+      "explanation": "Differentiability at a point implies continuity there; the converse does not always hold.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_254fb34f6294",
+      "question": "Differentiate f(x) = x^3 - 2x and evaluate the derivative at x = 2.",
+      "options": [
+        "12",
+        "7",
+        "negative 10 (-10)",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Term-by-term differentiation gives f'(x) = 3x^2 - 2; substituting x=2 gives 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_6bd92eb757b3",
+      "question": "Differentiate f(x) = 4x^3 + 3x^2 - x and evaluate the derivative at x = -1.",
+      "options": [
+        "negative 5 (-5)",
+        "5",
+        "7",
+        "2"
+      ],
+      "answer_index": 1,
+      "explanation": "Term-by-term differentiation gives f'(x) = 12x^2 + 6x - ; substituting x=-1 gives 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f99d63c669b9",
+      "question": "Differentiate f(x) = 2x^3 - 3x and evaluate the derivative at x = 1.",
+      "options": [
+        "5",
+        "0",
+        "negative 3 (-3)",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "Term-by-term differentiation gives f'(x) = 6x^2 - 3; substituting x=1 gives 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_cdaae2d33a9e",
+      "question": "Differentiate f(x) = x^3 + 2x and evaluate the derivative at x = -1.",
+      "options": [
+        "7",
+        "2",
+        "negative 5 (-5)",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Term-by-term differentiation gives f'(x) = 3x^2 + 2; substituting x=-1 gives 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_5493c8f27a3f",
+      "question": "Differentiate f(x) = 3x^3 - 4x^2 + x and evaluate the derivative at x = 2.",
+      "options": [
+        "21",
+        "23",
+        "18",
+        "negative 21 (-21)"
+      ],
+      "answer_index": 0,
+      "explanation": "Term-by-term differentiation gives f'(x) = 9x^2 - 8x + ; substituting x=2 gives 21.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_e26fe7fb9e00",
+      "question": "If f(x) = (2x+1)^3, find the derivative at x = 1.",
+      "options": [
+        "53",
+        "57",
+        "54",
+        "56"
+      ],
+      "answer_index": 2,
+      "explanation": "Apply the chain rule: f'(x)=3(2x+1)^2 times the derivative of the inside. Substituting x=1 gives 54.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_615a5d00ba02",
+      "question": "If f(x) = (x^2+1)^4, find the derivative at x = 1.",
+      "options": [
+        "66",
+        "63",
+        "67",
+        "64"
+      ],
+      "answer_index": 3,
+      "explanation": "Apply the chain rule: f'(x)=4(x^2+1)^3 times the derivative of the inside. Substituting x=1 gives 64.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1be0901ccaf0",
+      "question": "If f(x) = (x^2-2x+3)^2, find the derivative at x = 2.",
+      "options": [
+        "15",
+        "12",
+        "14",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Apply the chain rule: f'(x)=2(x^2-2x+3)^1 times the derivative of the inside. Substituting x=2 gives 12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_ba14b60c859d",
+      "question": "If f(x) = (3x+1)^(1/2), find the derivative at x = 1.",
+      "options": [
+        "-0.25",
+        "3.75",
+        "0.75",
+        "2.75"
+      ],
+      "answer_index": 2,
+      "explanation": "Use the chain rule: f'(x)=3/(2sqrt(3x+1)); substituting x=1 gives 3/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_20efe9e2ce64",
+      "question": "If f(x) = (x^2+4)^3, find the derivative at x = 0.",
+      "options": [
+        "0",
+        "2",
+        "negative 1 (-1)",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the chain rule: f'(x)=3(x^2+4)^2 times the derivative of the inside. Substituting x=0 gives 0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_523553464c33",
+      "question": "Differentiate (x^2+1)(x+2) and evaluate at x = 1.",
+      "options": [
+        "7",
+        "11",
+        "8",
+        "10"
+      ],
+      "answer_index": 2,
+      "explanation": "Apply the product/chain rule, then substitute x=1; the derivative value is 8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_fd427991f15c",
+      "question": "Differentiate (x^2-1)(x+3) and evaluate at x = 2.",
+      "options": [
+        "25",
+        "22",
+        "26",
+        "23"
+      ],
+      "answer_index": 3,
+      "explanation": "Apply the product/chain rule, then substitute x=2; the derivative value is 23.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_b800a1e6e9a8",
+      "question": "Differentiate (3x+1)/(x+1) and evaluate at x = 1.",
+      "options": [
+        "0.5",
+        "2.5",
+        "-0.5",
+        "3.5"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the quotient rule, then substitute x=1; the derivative value is 0.5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_5d59031d2ba0",
+      "question": "Differentiate (x^2+2)/x and evaluate at x = 2.",
+      "options": [
+        "2.5",
+        "-0.5",
+        "3.5",
+        "0.5"
+      ],
+      "answer_index": 3,
+      "explanation": "Apply the quotient rule, then substitute x=2; the derivative value is 0.5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c8e3b0ab5baa",
+      "question": "Differentiate (x^2+1)^2 and evaluate at x = 1.",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "11"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the product/chain rule, then substitute x=1; the derivative value is 8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_279173de2bfd",
+      "question": "Find the derivative of e^(3x) at x = 0.",
+      "options": [
+        "6",
+        "3",
+        "1",
+        "2"
+      ],
+      "answer_index": 1,
+      "explanation": "The chain rule gives d(e^(3x))/dx = 3e^(3x), which equals 3 at zero.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f7453cb1b779",
+      "question": "Find the derivative of ln(2x + 1) at x = 0.",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "By the chain rule, the derivative is 2/(2x+1); at zero it is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_43fc006a4a71",
+      "question": "Find the derivative of 2^x at x = 1.",
+      "options": [
+        "2",
+        "2 ln(2)",
+        "ln(2)",
+        "4 ln(2)"
+      ],
+      "answer_index": 1,
+      "explanation": "The derivative of a^x is a^x ln(a); at x=1 this is 2 ln(2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_985546ca7bc4",
+      "question": "Find the derivative of ln(x) at x = 2.",
+      "options": [
+        "1/2",
+        "2",
+        "1",
+        "1/4"
+      ],
+      "answer_index": 0,
+      "explanation": "The derivative of ln(x) is 1/x, which is 1/2 at x=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c52f4ceea69d",
+      "question": "For x^2 + y^2 = 25, find dy/dx at (3, 4).",
+      "options": [
+        "3/4",
+        "-3/5",
+        "4/-3",
+        "negative 3/4"
+      ],
+      "answer_index": 3,
+      "explanation": "Differentiate implicitly with respect to x and solve for dy/dx; at (3, 4) the value is negative 3/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_637ddf7bca13",
+      "question": "For xy = 12, find dy/dx at (3, 4).",
+      "options": [
+        "3/-4",
+        "negative 4/3",
+        "4/3",
+        "-4/4"
+      ],
+      "answer_index": 1,
+      "explanation": "Differentiate implicitly with respect to x and solve for dy/dx; at (3, 4) the value is negative 4/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_32cc25772cc8",
+      "question": "For x^2 + xy + y^2 = 7, find dy/dx at (1, 2).",
+      "options": [
+        "-4/6",
+        "5/-4",
+        "negative 4/5",
+        "4/5"
+      ],
+      "answer_index": 2,
+      "explanation": "Differentiate implicitly with respect to x and solve for dy/dx; at (1, 2) the value is negative 4/5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_164d424c8a87",
+      "question": "For x = t^2 + 1 and y = t^3 - 2t, find dy/dx at t = 2.",
+      "options": [
+        "3",
+        "5",
+        "5/2",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "dy/dx=(dy/dt)/(dx/dt)=(3t^2-2)/(2t); at t=2 this is 10/4=5/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_b17cc28d103b",
+      "question": "For x = 2t + 1 and y = t^2, find dy/dx at t = 3.",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "dy/dx=(dy/dt)/(dx/dt)=2t/2=t, giving 3 at t=3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_7d024637f047",
+      "question": "If f(x) = x^3 - 2x^2 + 5x, find the second derivative at x = 2.",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer_index": 3,
+      "explanation": "f'(x)=3x^2-4x+5 and f''(x)=6x-4, so f''(2)=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    }
+  ]
+}
