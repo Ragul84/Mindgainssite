@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Permutations and Combinations",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Permutations and Combinations",
+  "chapter": 6,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch06-permutations-and-combinations",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 6 (Permutations and Combinations; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh106.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "How many ordered arrangements of 2 objects can be chosen from 5 distinct objects without repetition?",
+      "options": [
+        "25",
+        "20",
+        "10",
+        "15"
+      ],
+      "answer_index": 1,
+      "explanation": "Order matters, so use 5P2 = 5×(5-1)×… for 2 factors = 20.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_63af2ded5fe4"
+    },
+    {
+      "question": "How many ordered arrangements of 3 objects can be chosen from 6 distinct objects without repetition?",
+      "options": [
+        "120",
+        "20",
+        "114",
+        "126"
+      ],
+      "answer_index": 0,
+      "explanation": "Order matters, so use 6P3 = 6×(6-1)×… for 3 factors = 120.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e020acebf660"
+    },
+    {
+      "question": "How many ordered arrangements of 2 objects can be chosen from 7 distinct objects without repetition?",
+      "options": [
+        "21",
+        "35",
+        "49",
+        "42"
+      ],
+      "answer_index": 3,
+      "explanation": "Order matters, so use 7P2 = 7×(7-1)×… for 2 factors = 42.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_993d0b9152c9"
+    },
+    {
+      "question": "How many ordered arrangements of 3 objects can be chosen from 8 distinct objects without repetition?",
+      "options": [
+        "328",
+        "344",
+        "336",
+        "56"
+      ],
+      "answer_index": 2,
+      "explanation": "Order matters, so use 8P3 = 8×(8-1)×… for 3 factors = 336.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_cedd468a0be3"
+    },
+    {
+      "question": "How many ordered arrangements of 2 objects can be chosen from 9 distinct objects without repetition?",
+      "options": [
+        "63",
+        "81",
+        "72",
+        "36"
+      ],
+      "answer_index": 2,
+      "explanation": "Order matters, so use 9P2 = 9×(9-1)×… for 2 factors = 72.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_16e22fbefdbd"
+    },
+    {
+      "question": "How many ordered arrangements of 4 objects can be chosen from 7 distinct objects without repetition?",
+      "options": [
+        "847",
+        "840",
+        "35",
+        "833"
+      ],
+      "answer_index": 1,
+      "explanation": "Order matters, so use 7P4 = 7×(7-1)×… for 4 factors = 840.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_236705550566"
+    },
+    {
+      "question": "How many ordered arrangements of 3 objects can be chosen from 10 distinct objects without repetition?",
+      "options": [
+        "730",
+        "720",
+        "120",
+        "710"
+      ],
+      "answer_index": 1,
+      "explanation": "Order matters, so use 10P3 = 10×(10-1)×… for 3 factors = 720.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c3215d727d62"
+    },
+    {
+      "question": "How many ordered arrangements of 5 objects can be chosen from 6 distinct objects without repetition?",
+      "options": [
+        "6",
+        "714",
+        "726",
+        "720"
+      ],
+      "answer_index": 3,
+      "explanation": "Order matters, so use 6P5 = 6×(6-1)×… for 5 factors = 720.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_bdc80d7dd07b"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 5 distinct objects when order does not matter?",
+      "options": [
+        "20",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Order does not matter, so use 5C2 = 5!/(2!(5-2)!) = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_65dbe05e5bcd"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 6 distinct objects when order does not matter?",
+      "options": [
+        "16",
+        "17",
+        "15",
+        "30"
+      ],
+      "answer_index": 2,
+      "explanation": "Order does not matter, so use 6C2 = 6!/(2!(6-2)!) = 15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ce47b0e46455"
+    },
+    {
+      "question": "How many groups of 3 can be selected from 7 distinct objects when order does not matter?",
+      "options": [
+        "37",
+        "35",
+        "210",
+        "36"
+      ],
+      "answer_index": 1,
+      "explanation": "Order does not matter, so use 7C3 = 7!/(3!(7-3)!) = 35.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_236a0af16681"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 8 distinct objects when order does not matter?",
+      "options": [
+        "56",
+        "29",
+        "30",
+        "28"
+      ],
+      "answer_index": 3,
+      "explanation": "Order does not matter, so use 8C2 = 8!/(2!(8-2)!) = 28.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4d93fcf3e6fc"
+    },
+    {
+      "question": "How many groups of 4 can be selected from 9 distinct objects when order does not matter?",
+      "options": [
+        "128",
+        "126",
+        "3024",
+        "127"
+      ],
+      "answer_index": 1,
+      "explanation": "Order does not matter, so use 9C4 = 9!/(4!(9-4)!) = 126.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f7d104edfe76"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 10 distinct objects when order does not matter?",
+      "options": [
+        "45",
+        "90",
+        "46",
+        "47"
+      ],
+      "answer_index": 0,
+      "explanation": "Order does not matter, so use 10C2 = 10!/(2!(10-2)!) = 45.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0053c59b4744"
+    },
+    {
+      "question": "How many groups of 5 can be selected from 8 distinct objects when order does not matter?",
+      "options": [
+        "56",
+        "6720",
+        "57",
+        "58"
+      ],
+      "answer_index": 0,
+      "explanation": "Order does not matter, so use 8C5 = 8!/(5!(8-5)!) = 56.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_08b16c82f1d5"
+    },
+    {
+      "question": "How many groups of 4 can be selected from 7 distinct objects when order does not matter?",
+      "options": [
+        "36",
+        "37",
+        "35",
+        "840"
+      ],
+      "answer_index": 2,
+      "explanation": "Order does not matter, so use 7C4 = 7!/(4!(7-4)!) = 35.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_56edca3400d4"
+    },
+    {
+      "question": "Evaluate 4!.",
+      "options": [
+        "6",
+        "28",
+        "16",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "4! is the product 1×2×3×4 = 24.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_09d3aa370383"
+    },
+    {
+      "question": "Evaluate 5!.",
+      "options": [
+        "120",
+        "24",
+        "125",
+        "25"
+      ],
+      "answer_index": 0,
+      "explanation": "5! is the product 1×2×3×4×5 = 120.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8c4a6ec98280"
+    },
+    {
+      "question": "Evaluate 6!.",
+      "options": [
+        "720",
+        "120",
+        "726",
+        "36"
+      ],
+      "answer_index": 0,
+      "explanation": "6! is the product 1×2×3×4×5×6 = 720.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d03b88c0e240"
+    },
+    {
+      "question": "Evaluate 7!.",
+      "options": [
+        "49",
+        "5040",
+        "720",
+        "5047"
+      ],
+      "answer_index": 1,
+      "explanation": "7! is the product 1×2×3×4×5×6×7 = 5040.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_433630ca6872"
+    },
+    {
+      "question": "A code has 4 positions, each filled independently using any of 3 symbols. How many codes are possible?",
+      "options": [
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "answer_index": 0,
+      "explanation": "Each position has 3 choices and repetition is allowed, giving 3^4 = 81.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_80766f4f6602"
+    },
+    {
+      "question": "A code has 5 positions, each filled independently using any of 2 symbols. How many codes are possible?",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "32"
+      ],
+      "answer_index": 3,
+      "explanation": "Each position has 2 choices and repetition is allowed, giving 2^5 = 32.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8df271e5c7f9"
+    },
+    {
+      "question": "A code has 3 positions, each filled independently using any of 4 symbols. How many codes are possible?",
+      "options": [
+        "67",
+        "64",
+        "65",
+        "66"
+      ],
+      "answer_index": 1,
+      "explanation": "Each position has 4 choices and repetition is allowed, giving 4^3 = 64.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_df0e14c43291"
+    },
+    {
+      "question": "A code has 6 positions, each filled independently using any of 3 symbols. How many codes are possible?",
+      "options": [
+        "732",
+        "729",
+        "730",
+        "731"
+      ],
+      "answer_index": 1,
+      "explanation": "Each position has 3 choices and repetition is allowed, giving 3^6 = 729.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_63d00ecc3b48"
+    },
+    {
+      "question": "A code has 4 positions, each filled independently using any of 2 symbols. How many codes are possible?",
+      "options": [
+        "18",
+        "19",
+        "16",
+        "17"
+      ],
+      "answer_index": 2,
+      "explanation": "Each position has 2 choices and repetition is allowed, giving 2^4 = 16.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1a615d434852"
+    },
+    {
+      "question": "A code has 3 positions, each filled independently using any of 5 symbols. How many codes are possible?",
+      "options": [
+        "125",
+        "126",
+        "127",
+        "128"
+      ],
+      "answer_index": 0,
+      "explanation": "Each position has 5 choices and repetition is allowed, giving 5^3 = 125.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1cabdf635579"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 5 people shakes hands once with every other person?",
+      "options": [
+        "11",
+        "25",
+        "10",
+        "20"
+      ],
+      "answer_index": 2,
+      "explanation": "A handshake is an unordered pair, so the count is 5C2 = 5(5-1)/2 = 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_765fe8ef7c97"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 6 people shakes hands once with every other person?",
+      "options": [
+        "30",
+        "16",
+        "36",
+        "15"
+      ],
+      "answer_index": 3,
+      "explanation": "A handshake is an unordered pair, so the count is 6C2 = 6(6-1)/2 = 15.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_01f377eac7c4"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 8 people shakes hands once with every other person?",
+      "options": [
+        "28",
+        "56",
+        "29",
+        "64"
+      ],
+      "answer_index": 0,
+      "explanation": "A handshake is an unordered pair, so the count is 8C2 = 8(8-1)/2 = 28.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_24c8dddcdd35"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 10 people shakes hands once with every other person?",
+      "options": [
+        "90",
+        "46",
+        "100",
+        "45"
+      ],
+      "answer_index": 3,
+      "explanation": "A handshake is an unordered pair, so the count is 10C2 = 10(10-1)/2 = 45.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d51d095f90e5"
+    }
+  ]
+}

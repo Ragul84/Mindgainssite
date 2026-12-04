@@ -1251,6 +1251,1266 @@
       "difficulty": "medium",
       "qa": "new_maths_ncert_pdf",
       "id": "rollout_trigonometric-functions_ncq_1648abde3e89"
+    },
+    {
+      "question": "Find (2 + 3i) + (4 - 5i).",
+      "options": [
+        "6 - 2i",
+        "-2 + 8i",
+        "6 + 8i",
+        "2 - 8i"
+      ],
+      "answer_index": 0,
+      "explanation": "Add real parts and imaginary parts separately: (2) + (4) = 6, and (3) + (-5) = -2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_c087fea072a0"
+    },
+    {
+      "question": "Find (-7 + 2i) + (3 + 6i).",
+      "options": [
+        "-4 - 4i",
+        "10 + 4i",
+        "-4 + 8i",
+        "-10 - 4i"
+      ],
+      "answer_index": 2,
+      "explanation": "Add real parts and imaginary parts separately: (-7) + (3) = -4, and (2) + (6) = 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_82e657fe7082"
+    },
+    {
+      "question": "Find (11 - 4i) + (-5 + 9i).",
+      "options": [
+        "6 + 5i",
+        "16 - 13i",
+        "6 - 13i",
+        "-16 + 13i"
+      ],
+      "answer_index": 0,
+      "explanation": "Add real parts and imaginary parts separately: (11) + (-5) = 6, and (-4) + (9) = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_90bd89f8fc3b"
+    },
+    {
+      "question": "Find (1 - 8i) + (-6 - 2i).",
+      "options": [
+        "-5 - 6i",
+        "-7 + 6i",
+        "-5 - 10i",
+        "7 - 6i"
+      ],
+      "answer_index": 2,
+      "explanation": "Add real parts and imaginary parts separately: (1) + (-6) = -5, and (-8) + (-2) = -10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_0e3724d3c02d"
+    },
+    {
+      "question": "Find (8 + 5i) - (3 + 2i).",
+      "options": [
+        "5 + 7i",
+        "-5 - 3i",
+        "5 + 3i",
+        "11 + 7i"
+      ],
+      "answer_index": 2,
+      "explanation": "Subtract corresponding parts: (8) - (3) = 5, and (5) - (2) = 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_3e0346551eb3"
+    },
+    {
+      "question": "Find (-4 + 7i) - (6 - 1i).",
+      "options": [
+        "2 + 6i",
+        "-10 + 6i",
+        "10 - 8i",
+        "-10 + 8i"
+      ],
+      "answer_index": 3,
+      "explanation": "Subtract corresponding parts: (-4) - (6) = -10, and (7) - (-1) = 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_ed7b0db430d4"
+    },
+    {
+      "question": "Find (10 - 3i) - (-2 + 9i).",
+      "options": [
+        "8 + 6i",
+        "12 + 6i",
+        "-12 + 12i",
+        "12 - 12i"
+      ],
+      "answer_index": 3,
+      "explanation": "Subtract corresponding parts: (10) - (-2) = 12, and (-3) - (9) = -12.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_19e0e2973aa9"
+    },
+    {
+      "question": "Find (2 - 6i) - (8 - 4i).",
+      "options": [
+        "6 + 2i",
+        "-6 - 2i",
+        "10 - 10i",
+        "-6 - 10i"
+      ],
+      "answer_index": 1,
+      "explanation": "Subtract corresponding parts: (2) - (8) = -6, and (-6) - (-4) = -2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_43a9667a189b"
+    },
+    {
+      "question": "Evaluate (2 + 3i)(4 + 1i).",
+      "options": [
+        "11 + 14i",
+        "5 + 14i",
+        "11 - 10i",
+        "5 - 10i"
+      ],
+      "answer_index": 1,
+      "explanation": "Use (a+bi)(c+di) = (ac-bd) + (ad+bc)i. The parts are 5 and 14.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_23dfe83a92bd"
+    },
+    {
+      "question": "Evaluate (-1 + 5i)(3 - 2i).",
+      "options": [
+        "7 - 13i",
+        "-13 + 17i",
+        "7 + 17i",
+        "-13 - 13i"
+      ],
+      "answer_index": 2,
+      "explanation": "Use (a+bi)(c+di) = (ac-bd) + (ad+bc)i. The parts are 7 and 17.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_26d76c9242fd"
+    },
+    {
+      "question": "Evaluate (6 - 2i)(-1 + 4i).",
+      "options": [
+        "-14 + 26i",
+        "2 + 26i",
+        "-14 + 22i",
+        "2 + 22i"
+      ],
+      "answer_index": 1,
+      "explanation": "Use (a+bi)(c+di) = (ac-bd) + (ad+bc)i. The parts are 2 and 26.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_fb7c99a387a5"
+    },
+    {
+      "question": "Evaluate (3 + 7i)(2 + 5i).",
+      "options": [
+        "-29 + 1i",
+        "41 + 29i",
+        "-29 + 29i",
+        "41 + 1i"
+      ],
+      "answer_index": 2,
+      "explanation": "Use (a+bi)(c+di) = (ac-bd) + (ad+bc)i. The parts are -29 and 29.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_d2b8fe208f08"
+    },
+    {
+      "question": "What is the modulus of 3 + 4i?",
+      "options": [
+        "6",
+        "1",
+        "5",
+        "7"
+      ],
+      "answer_index": 2,
+      "explanation": "The modulus is √(3² + 4²) = √25 = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_a2977eb8cf3e"
+    },
+    {
+      "question": "What is the modulus of 5 + 12i?",
+      "options": [
+        "14",
+        "7",
+        "13",
+        "17"
+      ],
+      "answer_index": 2,
+      "explanation": "The modulus is √(5² + 12²) = √169 = 13.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_e601738ec91c"
+    },
+    {
+      "question": "What is the modulus of 8 + 15i?",
+      "options": [
+        "17",
+        "23",
+        "18",
+        "7"
+      ],
+      "answer_index": 0,
+      "explanation": "The modulus is √(8² + 15²) = √289 = 17.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_8c0e06a3f36a"
+    },
+    {
+      "question": "What is the conjugate of 4 + 7i?",
+      "options": [
+        "-4 + 7i",
+        "-4 - 7i",
+        "7 + 4i",
+        "4 - 7i"
+      ],
+      "answer_index": 3,
+      "explanation": "The conjugate keeps the real part and changes the sign of the imaginary part.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_0d3a78fc3465"
+    },
+    {
+      "question": "What is the conjugate of -3 + 8i?",
+      "options": [
+        "8 - 3i",
+        "-3 - 8i",
+        "3 + 8i",
+        "3 - 8i"
+      ],
+      "answer_index": 1,
+      "explanation": "The conjugate keeps the real part and changes the sign of the imaginary part.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_5ff0b05e8708"
+    },
+    {
+      "question": "What is the conjugate of 9 - 2i?",
+      "options": [
+        "-9 - 2i",
+        "-9 + 2i",
+        "-2 + 9i",
+        "9 + 2i"
+      ],
+      "answer_index": 3,
+      "explanation": "The conjugate keeps the real part and changes the sign of the imaginary part.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_c14c9702c72f"
+    },
+    {
+      "question": "Evaluate i^27.",
+      "options": [
+        "i (imaginary unit)",
+        "-1 (negative one)",
+        "-i (negative imaginary unit)",
+        "1"
+      ],
+      "answer_index": 2,
+      "explanation": "Powers of i repeat every four: 27 = 4×6 + 3, so i^27 = i^3 = -i (negative imaginary unit).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_82269c7168ec"
+    },
+    {
+      "question": "Evaluate i^38.",
+      "options": [
+        "-i (negative imaginary unit)",
+        "-1 (negative one)",
+        "1",
+        "i (imaginary unit)"
+      ],
+      "answer_index": 1,
+      "explanation": "Powers of i repeat every four: 38 = 4×9 + 2, so i^38 = i^2 = -1 (negative one).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_bf6f2c4d39df"
+    },
+    {
+      "question": "Evaluate i^54.",
+      "options": [
+        "i (imaginary unit)",
+        "-i (negative imaginary unit)",
+        "-1 (negative one)",
+        "1"
+      ],
+      "answer_index": 2,
+      "explanation": "Powers of i repeat every four: 54 = 4×13 + 2, so i^54 = i^2 = -1 (negative one).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_3e8dab8ec1f3"
+    },
+    {
+      "question": "Find the roots of x² - 7x + 10 = 0.",
+      "options": [
+        "-2, 5",
+        "2, 5",
+        "-2, -5",
+        "2, -5"
+      ],
+      "answer_index": 1,
+      "explanation": "The quadratic factors as (x - (2))(x - (5)) = 0, giving roots 2 and 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_cf86c30d4edd"
+    },
+    {
+      "question": "Find the roots of x² - 1x - 12 = 0.",
+      "options": [
+        "3, 4",
+        "-3, 4",
+        "3, -4",
+        "-3, -4"
+      ],
+      "answer_index": 1,
+      "explanation": "The quadratic factors as (x - (-3))(x - (4)) = 0, giving roots -3 and 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_1f797e539c09"
+    },
+    {
+      "question": "Find the roots of x² + 5x - 6 = 0.",
+      "options": [
+        "-1, -6",
+        "1, -6",
+        "-1, 6",
+        "1, 6"
+      ],
+      "answer_index": 1,
+      "explanation": "The quadratic factors as (x - (1))(x - (-6)) = 0, giving roots 1 and -6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_d326895368e8"
+    },
+    {
+      "question": "Solve 1x² + 2x + 5 = 0 over the complex numbers.",
+      "options": [
+        "No roots",
+        "-1 + 2i, -1 - 2i",
+        "1 and -3",
+        "1 + 2i, 1 - 2i"
+      ],
+      "answer_index": 1,
+      "explanation": "The discriminant is -16 < 0. Applying the quadratic formula gives x = (-2 ± √-16)/2 = -1 + 2i, -1 - 2i.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_c71d7cfc353b"
+    },
+    {
+      "question": "Solve 1x² - 4x + 13 = 0 over the complex numbers.",
+      "options": [
+        "2 + 3i, 2 - 3i",
+        "5 and -1",
+        "-2 + 3i, -2 - 3i",
+        "No roots"
+      ],
+      "answer_index": 0,
+      "explanation": "The discriminant is -36 < 0. Applying the quadratic formula gives x = (4 ± √-36)/2 = 2 + 3i, 2 - 3i.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_14861c959b98"
+    },
+    {
+      "question": "Solve 2x² + 4x + 5 = 0 over the complex numbers.",
+      "options": [
+        "-1 + 1.224744871391589i, -1 - 1.224744871391589i",
+        "0.22474487139158894 and -2.224744871391589",
+        "1 + 1.224744871391589i, 1 - 1.224744871391589i",
+        "No roots"
+      ],
+      "answer_index": 0,
+      "explanation": "The discriminant is -24 < 0. Applying the quadratic formula gives x = (-4 ± √-24)/4 = -1 + 1.224744871391589i, -1 - 1.224744871391589i.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_d4256ac2120b"
+    },
+    {
+      "question": "What is the multiplicative inverse of 1 + 2i?",
+      "options": [
+        "1 - 2i",
+        "(1 - 2i)/5",
+        "(1 + 2i)/5",
+        "(1 - 2i)/3"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply numerator and denominator by the conjugate. The denominator becomes 1² + (2)² = 5, and the numerator is 1 - 2i.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_9b1331a4d551"
+    },
+    {
+      "question": "What is the multiplicative inverse of 2 - 3i?",
+      "options": [
+        "(2 + 3i)/13",
+        "(2 - 3i)/13",
+        "(2 + 3i)/5",
+        "2 + 3i"
+      ],
+      "answer_index": 0,
+      "explanation": "Multiply numerator and denominator by the conjugate. The denominator becomes 2² + (-3)² = 13, and the numerator is 2 + 3i.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_24769aa305ae"
+    },
+    {
+      "question": "What is the multiplicative inverse of -3 + 4i?",
+      "options": [
+        "-3 - 4i",
+        "(-3 - 4i)/25",
+        "(-3 + 4i)/25",
+        "(-3 - 4i)/7"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply numerator and denominator by the conjugate. The denominator becomes -3² + (4)² = 25, and the numerator is -3 - 4i.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_complex-numbers-and-quadratic-equations_ncq_7feeec2a8c60"
+    },
+    {
+      "question": "Solve 2x + 3 < 13.",
+      "options": [
+        "x < -5",
+        "x < 5",
+        "x ≤ 5",
+        "x < 8"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by 2. The boundary is x = (13 - (3))/2 = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_f799c4b41a1c"
+    },
+    {
+      "question": "Solve 3x - 4 ≤ 8.",
+      "options": [
+        "x ≤ -4",
+        "x ≤ 4",
+        "x < 4",
+        "x ≤ 4/3"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by 3. The boundary is x = (8 - (-4))/3 = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_afbe15c177d8"
+    },
+    {
+      "question": "Solve -2x + 5 > 11.",
+      "options": [
+        "x < -8",
+        "x < 3",
+        "x < -3",
+        "x ≤ -3"
+      ],
+      "answer_index": 2,
+      "explanation": "Move the constant and divide by -2. Because the divisor is negative, reverse the inequality sign. The boundary is x = (11 - (5))/-2 = -3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_a2d73842f88c"
+    },
+    {
+      "question": "Solve -3x + 7 ≥ -2.",
+      "options": [
+        "x ≤ -3",
+        "x ≤ 3",
+        "x < 3",
+        "x ≤ 5/-3"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by -3. Because the divisor is negative, reverse the inequality sign. The boundary is x = (-2 - (7))/-3 = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_9b8702de65d3"
+    },
+    {
+      "question": "Solve 4x - 9 < 3.",
+      "options": [
+        "x < -3",
+        "x < 3",
+        "x ≤ 3",
+        "x < -3/2"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by 4. The boundary is x = (3 - (-9))/4 = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_d77e429b2e68"
+    },
+    {
+      "question": "Solve -5x - 2 ≤ 18.",
+      "options": [
+        "x ≥ -4",
+        "x > -4",
+        "x ≥ 16/-5",
+        "x ≥ 4"
+      ],
+      "answer_index": 0,
+      "explanation": "Move the constant and divide by -5. Because the divisor is negative, reverse the inequality sign. The boundary is x = (18 - (-2))/-5 = -4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_c8a5af3e8e4a"
+    },
+    {
+      "question": "Solve 6x + 1 > 19.",
+      "options": [
+        "x ≥ 3",
+        "x > 10/3",
+        "x > -3",
+        "x > 3"
+      ],
+      "answer_index": 3,
+      "explanation": "Move the constant and divide by 6. The boundary is x = (19 - (1))/6 = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_f515f8f174b6"
+    },
+    {
+      "question": "Solve -4x + 11 ≥ 3.",
+      "options": [
+        "x < 2",
+        "x ≤ 7/-2",
+        "x ≤ -2",
+        "x ≤ 2"
+      ],
+      "answer_index": 3,
+      "explanation": "Move the constant and divide by -4. Because the divisor is negative, reverse the inequality sign. The boundary is x = (3 - (11))/-4 = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_71f62e555444"
+    },
+    {
+      "question": "Solve 7x + 5 < 26.",
+      "options": [
+        "x < -3",
+        "x < 3",
+        "x ≤ 3",
+        "x < 31/7"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by 7. The boundary is x = (26 - (5))/7 = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_4725023815dc"
+    },
+    {
+      "question": "Solve -6x + 13 > 1.",
+      "options": [
+        "x < -2",
+        "x < 2",
+        "x ≤ 2",
+        "x < 7/-3"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by -6. Because the divisor is negative, reverse the inequality sign. The boundary is x = (1 - (13))/-6 = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_d7c3e3522fdb"
+    },
+    {
+      "question": "Solve 5x - 8 ≤ 7.",
+      "options": [
+        "x ≤ 3",
+        "x < 3",
+        "x ≤ -1/5",
+        "x ≤ -3"
+      ],
+      "answer_index": 0,
+      "explanation": "Move the constant and divide by 5. The boundary is x = (7 - (-8))/5 = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_784dbde603ba"
+    },
+    {
+      "question": "Solve -7x + 4 ≥ 25.",
+      "options": [
+        "x < -3",
+        "x ≤ 29/-7",
+        "x ≤ 3",
+        "x ≤ -3"
+      ],
+      "answer_index": 3,
+      "explanation": "Move the constant and divide by -7. Because the divisor is negative, reverse the inequality sign. The boundary is x = (25 - (4))/-7 = -3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_31af5d1ca714"
+    },
+    {
+      "question": "Solve 3x + 10 > 1.",
+      "options": [
+        "x ≥ -3",
+        "x > 11/3",
+        "x > 3",
+        "x > -3"
+      ],
+      "answer_index": 3,
+      "explanation": "Move the constant and divide by 3. The boundary is x = (1 - (10))/3 = -3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_59d6875f6591"
+    },
+    {
+      "question": "Solve -2x - 9 < 5.",
+      "options": [
+        "x > 7",
+        "x > -7",
+        "x ≥ -7",
+        "x > 2"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by -2. Because the divisor is negative, reverse the inequality sign. The boundary is x = (5 - (-9))/-2 = -7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_9be399f97a0d"
+    },
+    {
+      "question": "Solve 8x + 3 ≥ 19.",
+      "options": [
+        "x ≥ 2",
+        "x > 2",
+        "x ≥ 11/4",
+        "x ≥ -2"
+      ],
+      "answer_index": 0,
+      "explanation": "Move the constant and divide by 8. The boundary is x = (19 - (3))/8 = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_000e2f2e2065"
+    },
+    {
+      "question": "Solve -9x + 2 ≤ -16.",
+      "options": [
+        "x ≥ -14/-9",
+        "x ≥ -2",
+        "x ≥ 2",
+        "x > 2"
+      ],
+      "answer_index": 2,
+      "explanation": "Move the constant and divide by -9. Because the divisor is negative, reverse the inequality sign. The boundary is x = (-16 - (2))/-9 = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_f28d81d3bd98"
+    },
+    {
+      "question": "Solve 4x + 7 < 31.",
+      "options": [
+        "x < -6",
+        "x < 6",
+        "x ≤ 6",
+        "x < 19/2"
+      ],
+      "answer_index": 1,
+      "explanation": "Move the constant and divide by 4. The boundary is x = (31 - (7))/4 = 6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_bf9baca68800"
+    },
+    {
+      "question": "Solve -5x + 12 > 2.",
+      "options": [
+        "x < 14/-5",
+        "x < -2",
+        "x < 2",
+        "x ≤ 2"
+      ],
+      "answer_index": 2,
+      "explanation": "Move the constant and divide by -5. Because the divisor is negative, reverse the inequality sign. The boundary is x = (2 - (12))/-5 = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_92929ccaa1b5"
+    },
+    {
+      "question": "Solve 6x - 11 ≤ 13.",
+      "options": [
+        "x ≤ 4",
+        "x < 4",
+        "x ≤ 1/3",
+        "x ≤ -4"
+      ],
+      "answer_index": 0,
+      "explanation": "Move the constant and divide by 6. The boundary is x = (13 - (-11))/6 = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_b8cc238841d1"
+    },
+    {
+      "question": "Solve -8x - 3 ≥ 21.",
+      "options": [
+        "x < -3",
+        "x ≤ 9/-4",
+        "x ≤ 3",
+        "x ≤ -3"
+      ],
+      "answer_index": 3,
+      "explanation": "Move the constant and divide by -8. Because the divisor is negative, reverse the inequality sign. The boundary is x = (21 - (-3))/-8 = -3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_3d47d961cd72"
+    },
+    {
+      "question": "Does (2, 2) satisfy 2x + 3y ≤ 12?",
+      "options": [
+        "Yes, it satisfies the inequality",
+        "No, it is outside the solution region",
+        "Only points with x = y can satisfy it",
+        "This inequality has no solution"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitution gives 2(2) + (3)(2) = 10; compare 10 with 12. The point satisfies the inequality.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_501a939a8e42"
+    },
+    {
+      "question": "Does (1, 1) satisfy 4x - 1y ≤ 5?",
+      "options": [
+        "Yes, it satisfies the inequality",
+        "No, it is outside the solution region",
+        "Only points with x = y can satisfy it",
+        "This inequality has no solution"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitution gives 4(1) + (-1)(1) = 3; compare 3 with 5. The point does not satisfy the inequality.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_04562b719e78"
+    },
+    {
+      "question": "Does (1, 2) satisfy -2x + 5y ≤ 7?",
+      "options": [
+        "This inequality has no solution",
+        "No, it is outside the solution region",
+        "Yes, it satisfies the inequality",
+        "Only points with x = y can satisfy it"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitution gives -2(1) + (5)(2) = 8; compare 8 with 7. The point satisfies the inequality.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_dff4bc98462b"
+    },
+    {
+      "question": "Does (2, 1) satisfy 3x + 2y ≤ 8?",
+      "options": [
+        "Yes, it satisfies the inequality",
+        "No, it is outside the solution region",
+        "Only points with x = y can satisfy it",
+        "This inequality has no solution"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitution gives 3(2) + (2)(1) = 8; compare 8 with 8. The point does not satisfy the inequality.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_003bf02d3007"
+    },
+    {
+      "question": "Does (3, 2) satisfy 1x + 4y ≤ 10?",
+      "options": [
+        "This inequality has no solution",
+        "No, it is outside the solution region",
+        "Yes, it satisfies the inequality",
+        "Only points with x = y can satisfy it"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitution gives 1(3) + (4)(2) = 11; compare 11 with 10. The point satisfies the inequality.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_6ba623922429"
+    },
+    {
+      "question": "Which interval describes numbers greater than -2 and less than 5?",
+      "options": [
+        "-2 < x ≤ 5",
+        "-2 < x < 5",
+        "-2 ≤ x ≤ 5",
+        "x < -2 or x > 5"
+      ],
+      "answer_index": 1,
+      "explanation": "Both boundaries are excluded because the description says strictly greater than -2 and strictly less than 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_572b09909fe9"
+    },
+    {
+      "question": "Which interval describes numbers greater than 1 and less than 8?",
+      "options": [
+        "x < 1 or x > 8",
+        "1 < x ≤ 8",
+        "1 < x < 8",
+        "1 ≤ x ≤ 8"
+      ],
+      "answer_index": 2,
+      "explanation": "Both boundaries are excluded because the description says strictly greater than 1 and strictly less than 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_92dc09d99c9e"
+    },
+    {
+      "question": "Which interval describes numbers greater than -7 and less than -1?",
+      "options": [
+        "-7 ≤ x ≤ -1",
+        "x < -7 or x > -1",
+        "-7 < x ≤ -1",
+        "-7 < x < -1"
+      ],
+      "answer_index": 3,
+      "explanation": "Both boundaries are excluded because the description says strictly greater than -7 and strictly less than -1.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_35a7e77c3939"
+    },
+    {
+      "question": "Which interval describes numbers greater than 0 and less than 6?",
+      "options": [
+        "0 < x < 6",
+        "0 ≤ x ≤ 6",
+        "x < 0 or x > 6",
+        "0 < x ≤ 6"
+      ],
+      "answer_index": 0,
+      "explanation": "Both boundaries are excluded because the description says strictly greater than 0 and strictly less than 6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_cc0442f6d41a"
+    },
+    {
+      "question": "Which interval describes numbers greater than 3 and less than 11?",
+      "options": [
+        "3 ≤ x ≤ 11",
+        "x < 3 or x > 11",
+        "3 < x ≤ 11",
+        "3 < x < 11"
+      ],
+      "answer_index": 3,
+      "explanation": "Both boundaries are excluded because the description says strictly greater than 3 and strictly less than 11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_linear-inequalities_ncq_8dcd0ef3fa00"
+    },
+    {
+      "question": "How many ordered arrangements of 2 objects can be chosen from 5 distinct objects without repetition?",
+      "options": [
+        "25",
+        "20",
+        "10",
+        "15"
+      ],
+      "answer_index": 1,
+      "explanation": "Order matters, so use 5P2 = 5×(5-1)×… for 2 factors = 20.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_63af2ded5fe4"
+    },
+    {
+      "question": "How many ordered arrangements of 3 objects can be chosen from 6 distinct objects without repetition?",
+      "options": [
+        "120",
+        "20",
+        "114",
+        "126"
+      ],
+      "answer_index": 0,
+      "explanation": "Order matters, so use 6P3 = 6×(6-1)×… for 3 factors = 120.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_e020acebf660"
+    },
+    {
+      "question": "How many ordered arrangements of 2 objects can be chosen from 7 distinct objects without repetition?",
+      "options": [
+        "21",
+        "35",
+        "49",
+        "42"
+      ],
+      "answer_index": 3,
+      "explanation": "Order matters, so use 7P2 = 7×(7-1)×… for 2 factors = 42.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_993d0b9152c9"
+    },
+    {
+      "question": "How many ordered arrangements of 3 objects can be chosen from 8 distinct objects without repetition?",
+      "options": [
+        "328",
+        "344",
+        "336",
+        "56"
+      ],
+      "answer_index": 2,
+      "explanation": "Order matters, so use 8P3 = 8×(8-1)×… for 3 factors = 336.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_cedd468a0be3"
+    },
+    {
+      "question": "How many ordered arrangements of 2 objects can be chosen from 9 distinct objects without repetition?",
+      "options": [
+        "63",
+        "81",
+        "72",
+        "36"
+      ],
+      "answer_index": 2,
+      "explanation": "Order matters, so use 9P2 = 9×(9-1)×… for 2 factors = 72.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_16e22fbefdbd"
+    },
+    {
+      "question": "How many ordered arrangements of 4 objects can be chosen from 7 distinct objects without repetition?",
+      "options": [
+        "847",
+        "840",
+        "35",
+        "833"
+      ],
+      "answer_index": 1,
+      "explanation": "Order matters, so use 7P4 = 7×(7-1)×… for 4 factors = 840.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_236705550566"
+    },
+    {
+      "question": "How many ordered arrangements of 3 objects can be chosen from 10 distinct objects without repetition?",
+      "options": [
+        "730",
+        "720",
+        "120",
+        "710"
+      ],
+      "answer_index": 1,
+      "explanation": "Order matters, so use 10P3 = 10×(10-1)×… for 3 factors = 720.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_c3215d727d62"
+    },
+    {
+      "question": "How many ordered arrangements of 5 objects can be chosen from 6 distinct objects without repetition?",
+      "options": [
+        "6",
+        "714",
+        "726",
+        "720"
+      ],
+      "answer_index": 3,
+      "explanation": "Order matters, so use 6P5 = 6×(6-1)×… for 5 factors = 720.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_bdc80d7dd07b"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 5 distinct objects when order does not matter?",
+      "options": [
+        "20",
+        "11",
+        "12",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Order does not matter, so use 5C2 = 5!/(2!(5-2)!) = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_65dbe05e5bcd"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 6 distinct objects when order does not matter?",
+      "options": [
+        "16",
+        "17",
+        "15",
+        "30"
+      ],
+      "answer_index": 2,
+      "explanation": "Order does not matter, so use 6C2 = 6!/(2!(6-2)!) = 15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_ce47b0e46455"
+    },
+    {
+      "question": "How many groups of 3 can be selected from 7 distinct objects when order does not matter?",
+      "options": [
+        "37",
+        "35",
+        "210",
+        "36"
+      ],
+      "answer_index": 1,
+      "explanation": "Order does not matter, so use 7C3 = 7!/(3!(7-3)!) = 35.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_236a0af16681"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 8 distinct objects when order does not matter?",
+      "options": [
+        "56",
+        "29",
+        "30",
+        "28"
+      ],
+      "answer_index": 3,
+      "explanation": "Order does not matter, so use 8C2 = 8!/(2!(8-2)!) = 28.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_4d93fcf3e6fc"
+    },
+    {
+      "question": "How many groups of 4 can be selected from 9 distinct objects when order does not matter?",
+      "options": [
+        "128",
+        "126",
+        "3024",
+        "127"
+      ],
+      "answer_index": 1,
+      "explanation": "Order does not matter, so use 9C4 = 9!/(4!(9-4)!) = 126.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_f7d104edfe76"
+    },
+    {
+      "question": "How many groups of 2 can be selected from 10 distinct objects when order does not matter?",
+      "options": [
+        "45",
+        "90",
+        "46",
+        "47"
+      ],
+      "answer_index": 0,
+      "explanation": "Order does not matter, so use 10C2 = 10!/(2!(10-2)!) = 45.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_0053c59b4744"
+    },
+    {
+      "question": "How many groups of 5 can be selected from 8 distinct objects when order does not matter?",
+      "options": [
+        "56",
+        "6720",
+        "57",
+        "58"
+      ],
+      "answer_index": 0,
+      "explanation": "Order does not matter, so use 8C5 = 8!/(5!(8-5)!) = 56.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_08b16c82f1d5"
+    },
+    {
+      "question": "How many groups of 4 can be selected from 7 distinct objects when order does not matter?",
+      "options": [
+        "36",
+        "37",
+        "35",
+        "840"
+      ],
+      "answer_index": 2,
+      "explanation": "Order does not matter, so use 7C4 = 7!/(4!(7-4)!) = 35.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_56edca3400d4"
+    },
+    {
+      "question": "Evaluate 4!.",
+      "options": [
+        "6",
+        "28",
+        "16",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "4! is the product 1×2×3×4 = 24.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_09d3aa370383"
+    },
+    {
+      "question": "Evaluate 5!.",
+      "options": [
+        "120",
+        "24",
+        "125",
+        "25"
+      ],
+      "answer_index": 0,
+      "explanation": "5! is the product 1×2×3×4×5 = 120.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_8c4a6ec98280"
+    },
+    {
+      "question": "Evaluate 6!.",
+      "options": [
+        "720",
+        "120",
+        "726",
+        "36"
+      ],
+      "answer_index": 0,
+      "explanation": "6! is the product 1×2×3×4×5×6 = 720.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_d03b88c0e240"
+    },
+    {
+      "question": "Evaluate 7!.",
+      "options": [
+        "49",
+        "5040",
+        "720",
+        "5047"
+      ],
+      "answer_index": 1,
+      "explanation": "7! is the product 1×2×3×4×5×6×7 = 5040.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_433630ca6872"
+    },
+    {
+      "question": "A code has 4 positions, each filled independently using any of 3 symbols. How many codes are possible?",
+      "options": [
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "answer_index": 0,
+      "explanation": "Each position has 3 choices and repetition is allowed, giving 3^4 = 81.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_80766f4f6602"
+    },
+    {
+      "question": "A code has 5 positions, each filled independently using any of 2 symbols. How many codes are possible?",
+      "options": [
+        "33",
+        "34",
+        "35",
+        "32"
+      ],
+      "answer_index": 3,
+      "explanation": "Each position has 2 choices and repetition is allowed, giving 2^5 = 32.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_8df271e5c7f9"
+    },
+    {
+      "question": "A code has 3 positions, each filled independently using any of 4 symbols. How many codes are possible?",
+      "options": [
+        "67",
+        "64",
+        "65",
+        "66"
+      ],
+      "answer_index": 1,
+      "explanation": "Each position has 4 choices and repetition is allowed, giving 4^3 = 64.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_df0e14c43291"
+    },
+    {
+      "question": "A code has 6 positions, each filled independently using any of 3 symbols. How many codes are possible?",
+      "options": [
+        "732",
+        "729",
+        "730",
+        "731"
+      ],
+      "answer_index": 1,
+      "explanation": "Each position has 3 choices and repetition is allowed, giving 3^6 = 729.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_63d00ecc3b48"
+    },
+    {
+      "question": "A code has 4 positions, each filled independently using any of 2 symbols. How many codes are possible?",
+      "options": [
+        "18",
+        "19",
+        "16",
+        "17"
+      ],
+      "answer_index": 2,
+      "explanation": "Each position has 2 choices and repetition is allowed, giving 2^4 = 16.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_1a615d434852"
+    },
+    {
+      "question": "A code has 3 positions, each filled independently using any of 5 symbols. How many codes are possible?",
+      "options": [
+        "125",
+        "126",
+        "127",
+        "128"
+      ],
+      "answer_index": 0,
+      "explanation": "Each position has 5 choices and repetition is allowed, giving 5^3 = 125.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_1cabdf635579"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 5 people shakes hands once with every other person?",
+      "options": [
+        "11",
+        "25",
+        "10",
+        "20"
+      ],
+      "answer_index": 2,
+      "explanation": "A handshake is an unordered pair, so the count is 5C2 = 5(5-1)/2 = 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_765fe8ef7c97"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 6 people shakes hands once with every other person?",
+      "options": [
+        "30",
+        "16",
+        "36",
+        "15"
+      ],
+      "answer_index": 3,
+      "explanation": "A handshake is an unordered pair, so the count is 6C2 = 6(6-1)/2 = 15.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_01f377eac7c4"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 8 people shakes hands once with every other person?",
+      "options": [
+        "28",
+        "56",
+        "29",
+        "64"
+      ],
+      "answer_index": 0,
+      "explanation": "A handshake is an unordered pair, so the count is 8C2 = 8(8-1)/2 = 28.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_24c8dddcdd35"
+    },
+    {
+      "question": "How many distinct handshakes occur when each of 10 people shakes hands once with every other person?",
+      "options": [
+        "90",
+        "46",
+        "100",
+        "45"
+      ],
+      "answer_index": 3,
+      "explanation": "A handshake is an unordered pair, so the count is 10C2 = 10(10-1)/2 = 45.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_permutations-and-combinations_ncq_d51d095f90e5"
     }
   ]
 }

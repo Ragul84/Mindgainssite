@@ -53,6 +53,45 @@
         "The identity sin^2(x) + cos^2(x) = 1 yields other standard trigonometric relations.",
         "Sum, difference and double-angle formulae let us evaluate combined angles from known values."
       ]
+    },
+    {
+      "slug": "complex-numbers-and-quadratic-equations",
+      "n": 4,
+      "title": "Complex Numbers and Quadratic Equations",
+      "summary": "Extend real-number algebra to complex numbers, use conjugates and modulus, represent complex values geometrically, and solve quadratic equations with non-real roots.",
+      "facts": [
+        "A complex number has the form a + bi, where a and b are real and i² = −1.",
+        "Equality of complex numbers requires equality of both real and imaginary parts.",
+        "For z = a + bi, its conjugate is a − bi and its modulus is √(a² + b²).",
+        "Powers of i repeat in a cycle of four: 1, i, −1, −i.",
+        "The quadratic formula applies over the complex numbers even when the discriminant is negative."
+      ]
+    },
+    {
+      "slug": "linear-inequalities",
+      "n": 5,
+      "title": "Linear Inequalities",
+      "summary": "Solve one-variable linear inequalities carefully, represent solution sets on the number line, and interpret linear inequalities in two variables as half-planes.",
+      "facts": [
+        "Adding or subtracting the same number on both sides preserves an inequality.",
+        "Multiplying or dividing by a negative number reverses the inequality sign.",
+        "A strict inequality excludes its boundary; ≤ and ≥ include it.",
+        "A linear inequality in two variables has a boundary line that divides the plane into half-planes.",
+        "A point satisfies an inequality when its coordinates make the statement true."
+      ]
+    },
+    {
+      "slug": "permutations-and-combinations",
+      "n": 6,
+      "title": "Permutations and Combinations",
+      "summary": "Count arrangements when order matters and selections when it does not, using the multiplication principle, factorials, permutations and combinations.",
+      "facts": [
+        "The multiplication principle counts successive choices by multiplying their numbers of possibilities.",
+        "A permutation is an ordered arrangement; nPr = n!/(n−r)!.",
+        "A combination is an unordered selection; nCr = n!/(r!(n−r)!).",
+        "The number of arrangements changes when repetition is allowed.",
+        "For pair-counting problems such as handshakes, each unordered pair is counted once."
+      ]
     }
   ]
 }
