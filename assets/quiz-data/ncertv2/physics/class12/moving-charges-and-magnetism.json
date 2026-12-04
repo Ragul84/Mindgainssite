@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Moving Charges and Magnetism",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Moving Charges and Magnetism",
+  "chapter": 4,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch04-moving-charges-and-magnetism",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 4 (Moving Charges and Magnetism; official chapter PDF https://ncert.nic.in/textbook/pdf/leph104.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 4: Moving Charges and Magnetism",
+  "questions": [
+    {
+      "id": "ncq_fecaa6f61669",
+      "question": "A charge q moves with velocity v in magnetic field B. Which vector expression gives the magnetic force?",
+      "options": [
+        "qvB as a scalar in every direction",
+        "qE × B",
+        "q(v × B)",
+        "q(B × v)"
+      ],
+      "answer_index": 2,
+      "explanation": "The magnetic Lorentz force is q(v × B); its magnitude is |q|vB sin θ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_edb0a2cc1062",
+      "question": "A charged particle moves parallel to a uniform magnetic field. What magnetic force acts on it?",
+      "options": [
+        "qvB",
+        "qvB/2",
+        "A force along the field",
+        "zero"
+      ],
+      "answer_index": 3,
+      "explanation": "The angle between v and B is zero, so |F| = |q|vB sin 0 = 0.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_593dfe6c5720",
+      "question": "A positive charge moves east while a magnetic field points north. In which direction is the magnetic force?",
+      "options": [
+        "Vertically downward",
+        "East",
+        "North",
+        "Vertically upward"
+      ],
+      "answer_index": 3,
+      "explanation": "Using the right-hand rule for v × B, east crossed with north points upward.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_357aa13aa382",
+      "question": "What is the direction of magnetic force on a negative charge compared with v × B?",
+      "options": [
+        "The same as v × B",
+        "Always along its velocity",
+        "Always along the magnetic field",
+        "Opposite to v × B"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector force is q(v × B); a negative q reverses the v × B direction.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fdca2baf3402",
+      "question": "Why does a magnetic field do no work on a moving point charge?",
+      "options": [
+        "The magnetic force is parallel to its velocity",
+        "The field has no effect on a moving charge",
+        "The charge has zero kinetic energy",
+        "The magnetic force is perpendicular to the charge velocity"
+      ],
+      "answer_index": 3,
+      "explanation": "Since F is perpendicular to v, the instantaneous power F·v is zero.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3c12398d7424",
+      "question": "A charged particle enters a uniform magnetic field perpendicular to the field. What path does it follow if no other force acts?",
+      "options": [
+        "A circle",
+        "A straight line along the field",
+        "A parabola",
+        "A stationary point"
+      ],
+      "answer_index": 0,
+      "explanation": "The magnetic force stays perpendicular to velocity and supplies centripetal force, producing circular motion.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ed581c1258ad",
+      "question": "A charged particle enters a uniform magnetic field at an oblique angle. What path does it follow?",
+      "options": [
+        "A circle in a plane parallel to the field",
+        "A straight line",
+        "An ellipse that stops after one turn",
+        "A helix around the field direction"
+      ],
+      "answer_index": 3,
+      "explanation": "The velocity component parallel to B is unchanged while the perpendicular component produces circular motion.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9455d01db755",
+      "question": "A particle of mass m and charge magnitude q moves perpendicular to B at speed v. What is its circular-path radius?",
+      "options": [
+        "mv/(|q|B)",
+        "|q|B/(mv)",
+        "mB/(|q|v)",
+        "|q|v/(mB)"
+      ],
+      "answer_index": 0,
+      "explanation": "Set |q|vB = mv²/r and solve for r.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_344b5956cd0e",
+      "question": "A charged particle circles in a uniform magnetic field. Which expression gives its cyclotron angular frequency in the non-relativistic case?",
+      "options": [
+        "|q|B/m",
+        "mB/|q|",
+        "|q|/(mB)",
+        "m/(|q|B)"
+      ],
+      "answer_index": 0,
+      "explanation": "Combining the circular-motion radius with angular speed gives ω = |q|B/m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1a47dd605573",
+      "question": "In crossed uniform electric and magnetic fields, a particle travels undeflected when its velocity is perpendicular to both fields. What speed balances the forces?",
+      "options": [
+        "E times B",
+        "E+B",
+        "E/B",
+        "B/E"
+      ],
+      "answer_index": 2,
+      "explanation": "The electric and magnetic force magnitudes balance when |q|E = |q|vB, so v = E/B.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_074cf6997164",
+      "question": "In the Biot–Savart law, how does a small current element’s field depend on its distance r from the observation point?",
+      "options": [
+        "It is proportional to r²",
+        "It is proportional to 1/r²",
+        "It is proportional to 1/r",
+        "It is independent of r"
+      ],
+      "answer_index": 1,
+      "explanation": "The Biot–Savart magnitude contains dl sin θ/r².",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7ca2aeaf433b",
+      "question": "What is the magnetic-field magnitude at distance r from a long straight wire carrying current I in vacuum?",
+      "options": [
+        "μ₀I/(2πr)",
+        "μ₀I/(4πr²)",
+        "μ₀Ir/(2π)",
+        "2πr/(μ₀I)"
+      ],
+      "answer_index": 0,
+      "explanation": "Ampère’s law around a circular path gives B(2πr)=μ₀I.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a81efd953b76",
+      "question": "A long straight wire’s current is doubled while the observation distance is unchanged. How does its magnetic field change?",
+      "options": [
+        "It doubles",
+        "It halves",
+        "It becomes four times as large",
+        "It stays unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "For a long wire B = μ₀I/(2πr), so B is proportional to I.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e03a08dd070",
+      "question": "What is the field magnitude at the centre of a circular N-turn coil of radius R carrying current I?",
+      "options": [
+        "μ₀IR/(2N)",
+        "2R/(μ₀NI)",
+        "μ₀NI/(2R)",
+        "μ₀NI/(2πR)"
+      ],
+      "answer_index": 2,
+      "explanation": "Each turn contributes μ₀I/(2R), and the fields of N coincident turns add.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b60f6a372b19",
+      "question": "A current element dl is parallel to the line from the element to the observation point. What field contribution does the Biot–Savart law predict?",
+      "options": [
+        "A contribution proportional to dl/r² with no angle",
+        "An infinite contribution",
+        "zero",
+        "A maximum contribution"
+      ],
+      "answer_index": 2,
+      "explanation": "The Biot–Savart factor is sin θ; parallel directions give θ=0 and zero field contribution.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a8a12f4c0edd",
+      "question": "What is the magnetic force on a straight wire segment of length vector L carrying current I in field B?",
+      "options": [
+        "I(L × B)",
+        "I(B × L)",
+        "ILB as a vector in all orientations",
+        "IB/L"
+      ],
+      "answer_index": 0,
+      "explanation": "The force on a current-carrying segment is I(L × B); its magnitude includes sin θ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc1b7c9dae15",
+      "question": "A straight wire carrying current is parallel to a uniform magnetic field. What is the magnetic force on the segment?",
+      "options": [
+        "zero",
+        "ILB",
+        "ILB/2",
+        "A force along the wire"
+      ],
+      "answer_index": 0,
+      "explanation": "The force magnitude is ILB sin θ, which is zero for parallel directions.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2a27d589b9e3",
+      "question": "What is the magnetic dipole moment magnitude of a flat N-turn coil of area A carrying current I?",
+      "options": [
+        "NA/I",
+        "IA/N",
+        "NIA",
+        "NI/A"
+      ],
+      "answer_index": 2,
+      "explanation": "For a current loop the magnetic moment magnitude is NIA.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_859a3d6d28fd",
+      "question": "How is the magnetic dipole moment vector of a current loop directed?",
+      "options": [
+        "Along the current at every point",
+        "In the plane of the loop toward its centre",
+        "Opposite to the loop’s area normal by convention",
+        "Normal to the loop by the right-hand rule"
+      ],
+      "answer_index": 3,
+      "explanation": "Curl the fingers with current; the thumb points along the magnetic moment.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b950f49c3f68",
+      "question": "A current loop is placed in a uniform magnetic field. What net force acts on the complete loop?",
+      "options": [
+        "A force equal to NIAB",
+        "A force along its magnetic moment",
+        "A force depending only on loop area",
+        "zero"
+      ],
+      "answer_index": 3,
+      "explanation": "For a closed loop in a uniform field, forces on opposite segments cancel; a torque may remain.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_072ff7ee47fb",
+      "question": "What is the torque magnitude on a coil with magnetic moment μ at angle θ to a uniform field B?",
+      "options": [
+        "B/(μ sin θ)",
+        "μB sin θ",
+        "μB cos θ",
+        "μ/B"
+      ],
+      "answer_index": 1,
+      "explanation": "The torque magnitude is |μ × B| = μB sin θ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8b0af28ba764",
+      "question": "When is the torque on a magnetic dipole in a uniform field greatest?",
+      "options": [
+        "When the dipole is outside the field",
+        "When its magnetic moment is perpendicular to the field",
+        "When its magnetic moment is parallel to the field",
+        "When the field is zero"
+      ],
+      "answer_index": 1,
+      "explanation": "τ = μB sin θ is maximal at θ=90°.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_12ef062d6bf7",
+      "question": "What is the magnetic field inside an ideal long solenoid with n turns per unit length carrying current I?",
+      "options": [
+        "μ₀n/I",
+        "2πnI/μ₀",
+        "μ₀nI",
+        "μ₀I/(2πr)"
+      ],
+      "answer_index": 2,
+      "explanation": "Applying Ampère’s law to a long solenoid gives B = μ₀nI away from its ends.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_13d53823fa4d",
+      "question": "What is the SI unit of magnetic field B?",
+      "options": [
+        "henry",
+        "tesla",
+        "weber per metre",
+        "ampere per metre"
+      ],
+      "answer_index": 1,
+      "explanation": "Magnetic flux density B is measured in tesla.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_03c6b721b7a6",
+      "question": "To convert a moving-coil galvanometer into an ammeter, what component is connected and how?",
+      "options": [
+        "A capacitor in series",
+        "A low-resistance shunt in parallel",
+        "A high-resistance multiplier in parallel",
+        "A low-resistance shunt in series"
+      ],
+      "answer_index": 1,
+      "explanation": "A shunt diverts most current around the sensitive galvanometer coil and is connected in parallel.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_056054f4cef6",
+      "question": "To convert a galvanometer into a voltmeter, what component is connected and how?",
+      "options": [
+        "A low resistance in parallel",
+        "A high resistance in parallel",
+        "A shunt in series with zero resistance",
+        "A high resistance in series"
+      ],
+      "answer_index": 3,
+      "explanation": "A large series resistance limits the current through the galvanometer when measuring potential difference.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_70d7c3271a04",
+      "question": "A charged particle’s speed is doubled while its mass, charge magnitude and B stay fixed. What happens to its orbit radius?",
+      "options": [
+        "It doubles",
+        "It is halved",
+        "It becomes four times as large",
+        "It is unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "The radius r = mv/(|q|B) is proportional to speed.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_70c0fdf102ff",
+      "question": "Two long parallel wires carry currents in the same direction. How do they exert forces on each other?",
+      "options": [
+        "They attract",
+        "They repel",
+        "They exert no force",
+        "They twist around each other"
+      ],
+      "answer_index": 0,
+      "explanation": "Each wire lies in the magnetic field of the other; parallel currents attract.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d2a1e5848377",
+      "question": "Two long parallel wires carry currents in opposite directions. How do they exert forces on each other?",
+      "options": [
+        "They exert no force",
+        "They move in the same direction together",
+        "They repel",
+        "They attract"
+      ],
+      "answer_index": 2,
+      "explanation": "Parallel wires with opposite current directions repel.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2403b20edf99",
+      "question": "A coil has 50 turns, area 0.020 m² and current 0.40 A. What is its magnetic moment magnitude?",
+      "options": [
+        "0.40 A m²",
+        "0.040 A m²",
+        "1.0 A m²",
+        "4.0 A m²"
+      ],
+      "answer_index": 0,
+      "explanation": "μ = NIA = 50 × 0.020 × 0.40 = 0.40 A m².",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

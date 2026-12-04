@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Magnetism and Matter",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Magnetism and Matter",
+  "chapter": 5,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch05-magnetism-and-matter",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 5 (Magnetism and Matter; official chapter PDF https://ncert.nic.in/textbook/pdf/leph105.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 5: Magnetism and Matter",
+  "questions": [
+    {
+      "id": "ncq_d7584f587e5b",
+      "question": "How can a bar magnet be modelled at points far from it compared with its length?",
+      "options": [
+        "As a uniform field source in all directions",
+        "As a magnetic dipole",
+        "As a magnetic monopole",
+        "As a point electric charge"
+      ],
+      "answer_index": 1,
+      "explanation": "At large distances, a bar magnet’s leading field pattern is that of a magnetic dipole.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_299346507637",
+      "question": "What happens when a bar magnet is broken into two pieces?",
+      "options": [
+        "One piece is a north pole alone and the other a south pole alone",
+        "Both pieces become non-magnetic",
+        "Only one piece retains magnetism",
+        "Each piece has both a north and a south pole"
+      ],
+      "answer_index": 3,
+      "explanation": "Breaking a magnet produces smaller dipoles; isolated magnetic poles are not obtained this way.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_96d1efe56e30",
+      "question": "What does Gauss’s law for magnetism state about the net magnetic flux through any closed surface?",
+      "options": [
+        "It is always positive",
+        "It equals μ₀ times the enclosed current",
+        "It is zero",
+        "It equals the enclosed north-pole strength"
+      ],
+      "answer_index": 2,
+      "explanation": "Magnetic field lines have no beginning or end, so the net flux through a closed surface is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_040af6c53600",
+      "question": "How are magnetic field lines arranged around a bar magnet outside the magnet?",
+      "options": [
+        "They leave the north pole and enter the south pole",
+        "They leave both poles and end in space",
+        "They form open lines from south to north only",
+        "They cross at the neutral point"
+      ],
+      "answer_index": 0,
+      "explanation": "Outside the magnet, the conventional field direction is north to south; inside it returns south to north.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ff310f632d9",
+      "question": "Which quantity is the magnetic dipole moment of a current loop with N turns, current I and area A?",
+      "options": [
+        "N+A+I",
+        "NIA",
+        "NI/A",
+        "A/(NI)"
+      ],
+      "answer_index": 1,
+      "explanation": "A current loop has magnetic dipole moment magnitude μ = NIA.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_89df6e8f5762",
+      "question": "At a point far along the axial line of a short bar magnet, how does the field magnitude compare with the equatorial field at the same distance?",
+      "options": [
+        "The equatorial field is twice the axial field",
+        "They are equal",
+        "The axial field is four times the equatorial field",
+        "The axial field is twice the equatorial field"
+      ],
+      "answer_index": 3,
+      "explanation": "For a dipole at the same large distance, B_axial = μ₀(2m)/(4πr³) and B_equatorial = μ₀m/(4πr³).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_77046a5b35cc",
+      "question": "A magnetic dipole moment m is placed in uniform field B at angle θ. What is its torque magnitude?",
+      "options": [
+        "B/(m sin θ)",
+        "mB sin θ",
+        "mB cos θ",
+        "m/B"
+      ],
+      "answer_index": 1,
+      "explanation": "The torque is the magnitude of m × B.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c1c75e7fdb65",
+      "question": "Which direction does a magnetic dipole tend to align in a uniform magnetic field when it reaches stable equilibrium?",
+      "options": [
+        "Antiparallel to the field",
+        "Perpendicular to the field",
+        "It has no preferred orientation",
+        "Parallel to the field"
+      ],
+      "answer_index": 3,
+      "explanation": "The potential energy U = −m·B is minimum when m is parallel to B.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8fdc56360618",
+      "question": "What is magnetisation M of a material?",
+      "options": [
+        "Magnetic force per unit charge",
+        "Magnetic dipole moment per unit volume",
+        "Magnetic flux per unit mass",
+        "Field strength per unit area"
+      ],
+      "answer_index": 1,
+      "explanation": "Magnetisation describes the net magnetic dipole moment per unit volume.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9f2a469f032c",
+      "question": "For a magnetised material, which relation connects B, H and magnetisation M in SI?",
+      "options": [
+        "B = H/M",
+        "B = μ₀(H + M)",
+        "B = μ₀(H − M)",
+        "H = μ₀(B + M)"
+      ],
+      "answer_index": 1,
+      "explanation": "In SI, magnetic induction inside the material is B = μ₀(H + M).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d57a63b972e9",
+      "question": "For a linear isotropic material with susceptibility χm, what relation connects magnetisation M to magnetising field H?",
+      "options": [
+        "M = H/χm",
+        "M = χm/H",
+        "M = H + χm",
+        "M = χm H"
+      ],
+      "answer_index": 3,
+      "explanation": "Magnetic susceptibility is defined by M = χm H for a linear material.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fcca08b0967d",
+      "question": "Which sign does magnetic susceptibility have for a diamagnetic material?",
+      "options": [
+        "A small negative value",
+        "A large positive value",
+        "Exactly one",
+        "A small positive value"
+      ],
+      "answer_index": 0,
+      "explanation": "A diamagnetic response opposes the applied field, giving a small negative susceptibility.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_35b58f8468eb",
+      "question": "How does a paramagnetic material respond to an applied magnetic field?",
+      "options": [
+        "It is weakly repelled and has negative susceptibility",
+        "It is strongly attracted and retains magnetism permanently",
+        "It has no magnetic response at any temperature",
+        "It is weakly attracted and has small positive susceptibility"
+      ],
+      "answer_index": 3,
+      "explanation": "Paramagnets have small positive susceptibility and align weakly with an applied field.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ab9544283ba1",
+      "question": "What is characteristic of a ferromagnetic material below its Curie temperature?",
+      "options": [
+        "Its domains cannot align",
+        "It can show strong magnetisation due to aligned domains",
+        "It must have zero susceptibility",
+        "It is always weakly repelled"
+      ],
+      "answer_index": 1,
+      "explanation": "Ferromagnets can develop strong magnetisation as domains align; above the Curie temperature the order is lost.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4506dc0361aa",
+      "question": "What happens to a ferromagnet when heated above its Curie temperature?",
+      "options": [
+        "It becomes a perfect diamagnet",
+        "Its magnetic domains become permanently aligned",
+        "Its susceptibility becomes exactly zero",
+        "It loses ferromagnetic order and becomes paramagnetic"
+      ],
+      "answer_index": 3,
+      "explanation": "Thermal agitation destroys the long-range domain alignment above the Curie temperature.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7138209069fa",
+      "question": "Which description best fits a diamagnetic material in a non-uniform applied field?",
+      "options": [
+        "It is strongly pulled into the stronger-field region",
+        "It is unaffected by every magnetic field",
+        "It retains permanent magnetisation after the field is removed",
+        "It is weakly repelled from the stronger-field region"
+      ],
+      "answer_index": 3,
+      "explanation": "The induced diamagnetic moment opposes the applied field, producing weak repulsion from stronger field.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_58069fae8360",
+      "question": "Which description best fits a paramagnetic material in a non-uniform applied field?",
+      "options": [
+        "It is weakly drawn toward the stronger-field region",
+        "It is weakly pushed toward the weaker-field region",
+        "It is strongly repelled",
+        "It becomes a permanent magnet immediately"
+      ],
+      "answer_index": 0,
+      "explanation": "Its positive susceptibility aligns moments partly with the field, causing weak attraction to stronger field.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d6f02f3ab133",
+      "question": "What does magnetic declination measure?",
+      "options": [
+        "The ratio of vertical to horizontal field",
+        "The angle between a magnet and its own axis",
+        "The angle between geographic north and magnetic north in the horizontal plane",
+        "The angle between Earth’s field and the horizontal plane"
+      ],
+      "answer_index": 2,
+      "explanation": "Declination is the horizontal angle between the geographic and magnetic meridians.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b1b1ee0efe5c",
+      "question": "What does the angle of dip measure?",
+      "options": [
+        "The horizontal angle between geographic and magnetic north",
+        "The angle between a bar magnet’s poles",
+        "The angle between current and magnetic field",
+        "The angle Earth’s magnetic field makes with the horizontal plane"
+      ],
+      "answer_index": 3,
+      "explanation": "Dip or inclination is measured between Earth’s total field and the horizontal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_48d304af5ecf",
+      "question": "At a location with dip angle δ, how is the vertical component Bv related to the horizontal component Bh?",
+      "options": [
+        "Bv = Bh tan δ",
+        "Bv = Bh cos δ",
+        "Bh = Bv tan δ",
+        "Bv = Bh/tan δ"
+      ],
+      "answer_index": 0,
+      "explanation": "Resolving the total field gives tan δ = Bv/Bh.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8ebe39ca3aa5",
+      "question": "At the magnetic equator, what is the ideal dip angle?",
+      "options": [
+        "90 degrees",
+        "180 degrees",
+        "0 degrees",
+        "45 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "At the magnetic equator the field is horizontal, so the dip angle is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca06f6368cae",
+      "question": "At a magnetic pole, what is the ideal dip angle?",
+      "options": [
+        "30 degrees",
+        "180 degrees",
+        "90 degrees",
+        "0 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "At a magnetic pole the field is vertical, so its angle with the horizontal is 90°.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3ef157b33526",
+      "question": "How are the magnetic poles of Earth named relative to geographic locations?",
+      "options": [
+        "Earth has no magnetic poles",
+        "The geographic poles and magnetic poles are identical points",
+        "The region near geographic north behaves like a magnetic south pole",
+        "The region near geographic north is a magnetic north pole"
+      ],
+      "answer_index": 2,
+      "explanation": "A compass north-seeking pole is attracted toward the geographic north region, which therefore behaves like magnetic south.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e3d846e8a77f",
+      "question": "What happens to the net magnetic flux through a closed surface enclosing a bar magnet?",
+      "options": [
+        "It depends on the surface shape",
+        "It remains zero",
+        "It equals the magnet’s dipole moment",
+        "It is positive because the north pole is inside"
+      ],
+      "answer_index": 1,
+      "explanation": "Every outward magnetic field line returns through the surface; Gauss’s law for magnetism gives zero net flux.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e2ebe1266f92",
+      "question": "What is the SI unit of magnetic dipole moment?",
+      "options": [
+        "weber per second",
+        "ampere per square metre",
+        "A m²",
+        "tesla metre"
+      ],
+      "answer_index": 2,
+      "explanation": "A current-loop moment is I times area, giving ampere metre squared.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8c64020d4d93",
+      "question": "For a short dipole at large distance r, how does its magnetic field magnitude scale with r?",
+      "options": [
+        "As 1/r³",
+        "As 1/r",
+        "As 1/r²",
+        "It is independent of r"
+      ],
+      "answer_index": 0,
+      "explanation": "The far-field magnetic dipole terms vary as r⁻³.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9477636ec116",
+      "question": "Which statement about a paramagnet’s susceptibility and temperature is generally correct in the Curie-law range?",
+      "options": [
+        "Susceptibility decreases as absolute temperature rises",
+        "Susceptibility increases in direct proportion to temperature",
+        "It is always negative",
+        "It is independent of temperature"
+      ],
+      "answer_index": 0,
+      "explanation": "For a paramagnet in the Curie-law range, χm = C/T.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ba3780fa3cb1",
+      "question": "What is the relative permeability μr of a linear material related to susceptibility χm in SI?",
+      "options": [
+        "μr = 1/χm",
+        "μr = χm²",
+        "μr = 1 + χm",
+        "μr = χm − 1"
+      ],
+      "answer_index": 2,
+      "explanation": "Using B = μ₀(H+M) and M=χmH gives μr=1+χm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_928b7e3dc958",
+      "question": "Two small bar magnets are placed far from each other. Which model best predicts their interaction at large separation?",
+      "options": [
+        "Uniform fields independent of distance",
+        "Electric charges equal to each magnet’s mass",
+        "Magnetic dipoles with their moments and orientations",
+        "Point magnetic monopoles at each centre"
+      ],
+      "answer_index": 2,
+      "explanation": "At distances large compared with magnet size, each magnet is described by its dipole moment.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_928e9df61382",
+      "question": "A magnetic dipole has moment 0.20 A m² in a 0.50 T field at 30 degrees. What torque magnitude acts on it?",
+      "options": [
+        "0.10 N m",
+        "0.20 N m",
+        "0.050 N m",
+        "0.020 N m"
+      ],
+      "answer_index": 2,
+      "explanation": "τ = mB sin θ = 0.20 × 0.50 × 0.5 = 0.050 N m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

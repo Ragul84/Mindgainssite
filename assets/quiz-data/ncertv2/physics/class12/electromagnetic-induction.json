@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Electromagnetic Induction",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Electromagnetic Induction",
+  "chapter": 6,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch06-electromagnetic-induction",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 6 (Electromagnetic Induction; official chapter PDF https://ncert.nic.in/textbook/pdf/leph106.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 6: Electromagnetic Induction",
+  "questions": [
+    {
+      "id": "ncq_1dbc2a3ed6d1",
+      "question": "What is magnetic flux through a flat area A in uniform field B when θ is the angle between B and the area normal?",
+      "options": [
+        "BA sin θ",
+        "B times A",
+        "B+A",
+        "BA cos θ"
+      ],
+      "answer_index": 3,
+      "explanation": "Flux is the dot product B·A, so Φ = BA cos θ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_881d2ea3f247",
+      "question": "A 0.40 m² loop is in a 0.50 T field perpendicular to its plane. What is the flux through it?",
+      "options": [
+        "0.20 Wb",
+        "0.10 Wb",
+        "0.40 Wb",
+        "0.90 Wb"
+      ],
+      "answer_index": 0,
+      "explanation": "The field is parallel to the area normal, so Φ = BA = 0.50 × 0.40 = 0.20 Wb.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_edcfb304b02f",
+      "question": "What condition is required to induce an emf in a closed conducting loop?",
+      "options": [
+        "The magnetic field must be nonzero even if flux is constant",
+        "The loop must always move",
+        "The loop must have zero resistance",
+        "The magnetic flux linked with the loop must change"
+      ],
+      "answer_index": 3,
+      "explanation": "Faraday’s law requires a change in flux linkage; motion is one possible cause but not essential.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d2699be76fd",
+      "question": "What does Faraday’s law state for a coil of N turns?",
+      "options": [
+        "ε = NΦt",
+        "ε = −Φ/Nt",
+        "ε = N d²Φ/dt²",
+        "ε = −N dΦ/dt"
+      ],
+      "answer_index": 3,
+      "explanation": "The induced emf equals the negative time rate of change of flux linkage NΦ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0961b0d76e34",
+      "question": "What does the minus sign in Faraday’s law express?",
+      "options": [
+        "Conservation of electric charge only",
+        "The use of clockwise current as positive",
+        "That induced emf is always negative",
+        "Lenz’s law"
+      ],
+      "answer_index": 3,
+      "explanation": "The negative sign means the induced effect opposes the change in flux that produces it.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b3dbf78aadd5",
+      "question": "A north pole approaches a conducting loop along its axis. Which pole does the loop’s near face become while opposing the approach?",
+      "options": [
+        "Both poles at once",
+        "A north pole",
+        "A south pole",
+        "It remains non-magnetic"
+      ],
+      "answer_index": 1,
+      "explanation": "The induced field opposes the increasing flux; repelling the approaching north pole requires a north face toward it.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a1ce172547d6",
+      "question": "A magnet moves away from a conducting loop. What does Lenz’s law require the induced magnetic force to do?",
+      "options": [
+        "Increase the separation",
+        "Accelerate the magnet away",
+        "Have no relation to the flux change",
+        "Oppose the magnet’s separation from the loop"
+      ],
+      "answer_index": 3,
+      "explanation": "The induced current acts to oppose the decrease in linked flux, attracting the receding magnet.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bebd37151eee",
+      "question": "A loop remains stationary in a uniform magnetic field that is constant in time. What emf is induced?",
+      "options": [
+        "NAB",
+        "It depends only on loop resistance",
+        "zero",
+        "B times A"
+      ],
+      "answer_index": 2,
+      "explanation": "The flux is constant, so its time derivative and induced emf are zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_12f36e4d505f",
+      "question": "A 200-turn coil has flux per turn change by 0.015 Wb in 0.10 s. What is the magnitude of the average induced emf?",
+      "options": [
+        "0.75 V",
+        "300 V",
+        "30 V",
+        "3 V"
+      ],
+      "answer_index": 2,
+      "explanation": "|ε| = N|ΔΦ|/Δt = 200 × 0.015/0.10 = 30 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9248f8e0791d",
+      "question": "A straight rod of length l moves at speed v perpendicular to itself and to a uniform field B. What motional emf appears across its ends?",
+      "options": [
+        "B/(lv)",
+        "Bl/v",
+        "Blv",
+        "Bv/l"
+      ],
+      "answer_index": 2,
+      "explanation": "The motional emf magnitude in this perpendicular arrangement is Blv.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bd84fd7f58fc",
+      "question": "A 0.50 m rod moves at 4.0 m/s perpendicular to a 0.20 T field. What emf is induced?",
+      "options": [
+        "0.10 V",
+        "0.80 V",
+        "4.0 V",
+        "0.40 V"
+      ],
+      "answer_index": 3,
+      "explanation": "ε = Blv = 0.20 × 0.50 × 4.0 = 0.40 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c9a134967851",
+      "question": "A conducting rod moves parallel to the magnetic field. What motional emf is generated along the rod?",
+      "options": [
+        "Blv",
+        "Bv/l",
+        "It depends on rod resistance",
+        "zero"
+      ],
+      "answer_index": 3,
+      "explanation": "The velocity is parallel to B, so v×B is zero and charges have no magnetic separation force along the rod.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d71366a2a859",
+      "question": "A 0.25 m rod moves at 8 m/s perpendicular to a 0.50 T field in a closed 2 Ω circuit. What induced current magnitude flows?",
+      "options": [
+        "4.0 A",
+        "0.50 A",
+        "0.25 A",
+        "1.0 A"
+      ],
+      "answer_index": 1,
+      "explanation": "First ε=Blv=0.50×0.25×8=1 V; then I=ε/R=1/2=0.50 A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c907db2280a9",
+      "question": "A loop’s resistance is R and its magnetic flux changes by ΔΦ. What is the magnitude of the charge that passes through it during the change?",
+      "options": [
+        "R|ΔΦ|",
+        "|ΔΦ|R²",
+        "|ΔΦ|/R²",
+        "|ΔΦ|/R"
+      ],
+      "answer_index": 3,
+      "explanation": "Integrating Faraday’s law gives total charge magnitude Q=|∫εdt|/R=|ΔΦ|/R.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e709de234166",
+      "question": "What happens to the induced current direction if the direction of a changing magnetic flux is reversed?",
+      "options": [
+        "It changes only if resistance changes",
+        "The induced-current direction reverses",
+        "It stays the same in every case",
+        "It becomes zero for any nonzero flux"
+      ],
+      "answer_index": 1,
+      "explanation": "Reversing the sign of the flux change reverses the direction required by Lenz’s law.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b306ed14f2a",
+      "question": "What is self-inductance L defined by for a coil carrying current I with flux Φ through each turn?",
+      "options": [
+        "Φ/(NI²)",
+        "NΦ/I",
+        "I/(NΦ)",
+        "N I Φ"
+      ],
+      "answer_index": 1,
+      "explanation": "Flux linkage is proportional to current: NΦ = LI.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_29ac1de7037d",
+      "question": "What is the SI unit of inductance?",
+      "options": [
+        "tesla",
+        "weber per ampere second squared",
+        "ohm metre",
+        "henry"
+      ],
+      "answer_index": 3,
+      "explanation": "Inductance is measured in henry, equivalent to weber per ampere.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_68dd3093374a",
+      "question": "What is the self-induced emf in an inductor of inductance L when current changes with time?",
+      "options": [
+        "−L dI/dt",
+        "L I/t²",
+        "−I dL/dt for constant L",
+        "L d²I/dt²"
+      ],
+      "answer_index": 0,
+      "explanation": "For a coil with constant self-inductance, ε = −L dI/dt.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c80c2f5c4db8",
+      "question": "An inductor’s current is steady and constant. What self-induced emf appears across it in the ideal model?",
+      "options": [
+        "zero",
+        "L times I",
+        "L divided by I",
+        "It depends on the coil’s resistance only"
+      ],
+      "answer_index": 0,
+      "explanation": "A constant current has dI/dt=0, so self-induced emf is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4b7b5ab55a02",
+      "question": "What is the energy stored in an inductor carrying current I?",
+      "options": [
+        "2LI",
+        "½LI²",
+        "LI²",
+        "½L/I²"
+      ],
+      "answer_index": 1,
+      "explanation": "The magnetic energy stored is U = ½LI².",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_03e402e51e42",
+      "question": "A 0.40 H inductor carries 3.0 A. What energy is stored in its magnetic field?",
+      "options": [
+        "7.2 J",
+        "1.8 J",
+        "0.60 J",
+        "3.6 J"
+      ],
+      "answer_index": 1,
+      "explanation": "U = ½LI² = 0.5 × 0.40 × 9 = 1.8 J.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_42bc025890ee",
+      "question": "What is the mutual-induced emf in a secondary coil when the primary current changes, using mutual inductance M?",
+      "options": [
+        "ε₂ = −I₁ dM/dt in every case",
+        "ε₂ = M/(dI₁/dt)",
+        "ε₂ = −M dI₁/dt",
+        "ε₂ = M I₁²"
+      ],
+      "answer_index": 2,
+      "explanation": "For constant mutual inductance, the secondary emf is −M times the primary current’s rate of change.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc477580229c",
+      "question": "What is the self-inductance of an ideal long solenoid of length l, area A and n turns per unit length?",
+      "options": [
+        "μ₀n²Al",
+        "μ₀nA/l",
+        "μ₀Al/n²",
+        "n²l/(μ₀A)"
+      ],
+      "answer_index": 0,
+      "explanation": "For an ideal long solenoid, L = μ₀N²A/l = μ₀n²Al.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_097e87156af6",
+      "question": "How do eddy currents arise in a bulk conductor?",
+      "options": [
+        "A steady electric field creates no current in any conductor",
+        "Magnetic poles move through the material",
+        "The conductor must contain a battery",
+        "Changing magnetic flux induces circulating currents within it"
+      ],
+      "answer_index": 3,
+      "explanation": "Time-varying magnetic flux through conducting regions induces closed current paths called eddy currents.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bacb01708528",
+      "question": "How can eddy-current heating in a metal plate be reduced in a transformer core?",
+      "options": [
+        "Increase the plate thickness",
+        "Short-circuit adjacent laminations",
+        "Use a laminated core with insulated sheets",
+        "Use a single thicker solid core"
+      ],
+      "answer_index": 2,
+      "explanation": "Thin insulated laminations interrupt large circulating paths and reduce eddy-current loss.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e1755596906f",
+      "question": "What is the direction of induced current in a circuit according to Lenz’s law?",
+      "options": [
+        "It always reinforces the original field",
+        "It always opposes the original field itself, regardless of change",
+        "It is fixed clockwise",
+        "It creates a magnetic effect opposing the change in flux"
+      ],
+      "answer_index": 3,
+      "explanation": "Lenz’s law opposes the change in flux, which may mean reinforcing or opposing the original field depending on the change.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_140f4e35db23",
+      "question": "A loop is pulled out of a region where magnetic field points into the page. What field does its induced current create inside the loop while it leaves?",
+      "options": [
+        "Into the page",
+        "Out of the page",
+        "No field in either direction",
+        "A field parallel to the loop plane"
+      ],
+      "answer_index": 0,
+      "explanation": "The into-page flux decreases as the loop leaves; the induced field is into the page to oppose that decrease.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7da06b512baf",
+      "question": "A coil has self-inductance 2 H and current rises uniformly by 3 A in 0.50 s. What is the magnitude of induced emf?",
+      "options": [
+        "3 V",
+        "6 V",
+        "24 V",
+        "12 V"
+      ],
+      "answer_index": 3,
+      "explanation": "|ε| = L|ΔI|/Δt = 2 × 3/0.50 = 12 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2a6205e4307f",
+      "question": "An inductor has L=0.80 H and its current falls from 5 A to 1 A in 0.20 s. What is the magnitude of the induced emf?",
+      "options": [
+        "8 V",
+        "20 V",
+        "16 V",
+        "3.2 V"
+      ],
+      "answer_index": 2,
+      "explanation": "|ε| = L|ΔI|/Δt = 0.80 × 4/0.20 = 16 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9d4a4dde3640",
+      "question": "A 100-turn loop’s flux per turn decreases from 0.030 Wb to 0.010 Wb in 0.20 s. What is the magnitude of average induced emf?",
+      "options": [
+        "2 V",
+        "5 V",
+        "20 V",
+        "10 V"
+      ],
+      "answer_index": 3,
+      "explanation": "|ε| = N|ΔΦ|/Δt = 100 × 0.020/0.20 = 10 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

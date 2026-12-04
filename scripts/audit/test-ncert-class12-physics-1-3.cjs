@@ -10,7 +10,7 @@ const expected=[
  ['current-electricity','leph103.pdf']
 ];
 assert.equal(manifest.subject,'physics');assert.equal(manifest.cls,12);
-assert.deepEqual(manifest.chapters.map(c=>c.n),[1,2,3]);
+assert.deepEqual(manifest.chapters.slice(0,3).map(c=>c.n),[1,2,3]);
 const ids=new Set(),stems=new Set();let count=0;
 for(let i=0;i<expected.length;i++){
  const [slug,pdf]=expected[i],chapter=manifest.chapters[i];
