@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Atoms",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Atoms",
+  "chapter": 12,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch12-atoms",
+  "source": "MindGains original practice questions based on NCERT Physics Part II, Class XII, Reprint 2026-27, Chapter 12 (Atoms; official chapter PDF https://ncert.nic.in/textbook/pdf/leph204.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part II, Class XII Reprint 2026-27, Chapter 12: Atoms",
+  "questions": [
+    {
+      "id": "ncq_57b0672aaf70",
+      "question": "What did Rutherford’s alpha-particle scattering experiment establish about an atom?",
+      "options": [
+        "Atoms contain no empty space",
+        "Most positive charge and mass are concentrated in a tiny nucleus",
+        "Positive charge is spread uniformly through the atom",
+        "Electrons occupy the nucleus"
+      ],
+      "answer_index": 1,
+      "explanation": "Most alpha particles passed through, while a few large deflections showed a small, dense, positively charged nucleus.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_de7cec239205",
+      "question": "Why did most alpha particles pass through a thin gold foil with little deflection?",
+      "options": [
+        "Alpha particles are massless",
+        "Gold atoms have no electrons",
+        "Most of the atom’s volume is empty space",
+        "The nucleus has no charge"
+      ],
+      "answer_index": 2,
+      "explanation": "The nucleus occupies a very small fraction of atomic volume, so most trajectories avoid close encounters.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e0d9271bc1f6",
+      "question": "What is the charge of the atomic nucleus?",
+      "options": [
+        "Positive",
+        "Negative",
+        "Always zero",
+        "It alternates between positive and negative"
+      ],
+      "answer_index": 0,
+      "explanation": "The nucleus contains protons and therefore has positive charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_929c09914cfa",
+      "question": "What did the occasional large-angle alpha-particle deflections imply?",
+      "options": [
+        "Electrons are heavier than nuclei",
+        "The foil emits new alpha particles",
+        "The atom contains a small, massive, positively charged centre",
+        "The atom is a uniform positive sphere"
+      ],
+      "answer_index": 2,
+      "explanation": "A close approach to a concentrated positive nucleus can strongly repel an alpha particle.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a9f5ad2322b5",
+      "question": "In Bohr’s model, what is the allowed angular momentum of an electron in the nth orbit?",
+      "options": [
+        "h/(2πn)",
+        "n²h/(2π)",
+        "2πh/n",
+        "nh/(2π)"
+      ],
+      "answer_index": 3,
+      "explanation": "Bohr quantisation sets L=nħ=nh/(2π), where n is a positive integer.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_32cb99e1a56a",
+      "question": "For hydrogen, what is the energy of the electron in principal level n?",
+      "options": [
+        "−13.6n eV",
+        "−13.6/n eV",
+        "−13.6/n² eV",
+        "+13.6n² eV"
+      ],
+      "answer_index": 2,
+      "explanation": "The hydrogen energy levels are En=−13.6/n² eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e02b3a504b4f",
+      "question": "What is the hydrogen atom’s ground-state energy in Bohr’s model?",
+      "options": [
+        "−13.6 eV",
+        "−3.4 eV",
+        "−1.51 eV",
+        "+13.6 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "The ground state has n=1, so E₁=−13.6 eV.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9567d7d6e09a",
+      "question": "What is the energy of hydrogen’s n=2 level?",
+      "options": [
+        "−13.6 eV",
+        "−6.8 eV",
+        "−1.51 eV",
+        "−3.4 eV"
+      ],
+      "answer_index": 3,
+      "explanation": "Using En=−13.6/n² eV at n=2 gives −13.6/4=−3.4 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ac469bc7ccf3",
+      "question": "What is the ionisation energy of ground-state hydrogen?",
+      "options": [
+        "13.6 eV",
+        "3.4 eV",
+        "10.2 eV",
+        "27.2 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "Ionisation raises the electron from −13.6 eV to zero energy, requiring 13.6 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_66ec0dd82eb3",
+      "question": "How does the radius of the nth Bohr orbit vary with n for hydrogen?",
+      "options": [
+        "It is proportional to 1/n²",
+        "It is independent of n",
+        "It is proportional to n²",
+        "It is proportional to n"
+      ],
+      "answer_index": 2,
+      "explanation": "The Bohr radius is rn=a₀n² for hydrogen.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_43bc268398fe",
+      "question": "For a hydrogen-like ion with nuclear charge Z, how does Bohr orbit radius rn depend on n and Z?",
+      "options": [
+        "a₀/(nZ)",
+        "a₀n²/Z",
+        "a₀Z/n²",
+        "a₀n/Z²"
+      ],
+      "answer_index": 1,
+      "explanation": "The hydrogen-like orbit radius is rn=a₀n²/Z.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_307b80cfd90d",
+      "question": "For a hydrogen-like ion, what is the Bohr energy of level n?",
+      "options": [
+        "−13.6Z²/n² eV",
+        "−13.6n²/Z² eV",
+        "+13.6Z/n eV",
+        "−13.6Z/n² eV"
+      ],
+      "answer_index": 0,
+      "explanation": "Coulomb attraction scales with Z; the bound-state energy is −13.6Z²/n² eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_02e9b544a4f9",
+      "question": "How is photon energy related to an electron transition from initial energy Ei to final energy Ef?",
+      "options": [
+        "hν=EiEf",
+        "hν=|Ei−Ef|²",
+        "hν=|Ei−Ef|",
+        "hν=Ei+Ef for every transition"
+      ],
+      "answer_index": 2,
+      "explanation": "The photon carries the magnitude of the energy difference between the two stationary states.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc7de1033391",
+      "question": "When does a hydrogen atom emit a photon in Bohr’s model?",
+      "options": [
+        "When its electron moves from a higher energy level to a lower one",
+        "When its electron moves from lower to higher energy without absorbing energy",
+        "While it remains in any stationary orbit",
+        "Only when it is ionised"
+      ],
+      "answer_index": 0,
+      "explanation": "A downward transition releases the energy difference as a photon.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_528f279f7cc4",
+      "question": "When does a hydrogen atom absorb a photon to excite its electron?",
+      "options": [
+        "Only when the photon has zero energy",
+        "Only if the electron is already free",
+        "When photon energy matches an allowed level difference",
+        "For any photon energy, however small"
+      ],
+      "answer_index": 2,
+      "explanation": "Bound-state absorption requires energy matching between allowed levels.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_51a36e4d3257",
+      "question": "Which series of hydrogen spectral lines ends at n=1?",
+      "options": [
+        "Balmer series",
+        "Paschen series",
+        "Brackett series",
+        "Lyman series"
+      ],
+      "answer_index": 3,
+      "explanation": "Lyman transitions terminate in the ground level n=1.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_da26031a4ff5",
+      "question": "Which series of hydrogen spectral lines ends at n=2?",
+      "options": [
+        "Paschen series",
+        "Pfund series",
+        "Balmer series",
+        "Lyman series"
+      ],
+      "answer_index": 2,
+      "explanation": "Balmer transitions terminate at n=2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_41cccf281e41",
+      "question": "In which spectral region does the hydrogen Lyman series lie?",
+      "options": [
+        "Visible",
+        "Infrared",
+        "Microwave",
+        "Ultraviolet"
+      ],
+      "answer_index": 3,
+      "explanation": "Transitions ending at n=1 have relatively large energies and lie in the ultraviolet.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0c8ad52857f",
+      "question": "Which region contains the visible Balmer lines of hydrogen?",
+      "options": [
+        "Visible light",
+        "Radio waves",
+        "Microwaves",
+        "Gamma rays"
+      ],
+      "answer_index": 0,
+      "explanation": "Several Balmer transitions to n=2 fall in the visible range.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_40dbb5ec96d5",
+      "question": "A hydrogen electron falls from n=3 to n=2. Approximately how much energy is emitted?",
+      "options": [
+        "1.89 eV",
+        "3.40 eV",
+        "10.2 eV",
+        "12.1 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "ΔE=13.6(1/2²−1/3²)=13.6×5/36≈1.89 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_839217ef02da",
+      "question": "A hydrogen electron falls from n=2 to n=1. How much energy is emitted?",
+      "options": [
+        "1.51 eV",
+        "10.2 eV",
+        "3.4 eV",
+        "13.6 eV"
+      ],
+      "answer_index": 1,
+      "explanation": "The change is 13.6−3.4=10.2 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9ba6efff0e75",
+      "question": "What is the radius of hydrogen’s n=2 Bohr orbit in terms of the first-orbit radius a₀?",
+      "options": [
+        "a₀/4",
+        "4a₀",
+        "2a₀",
+        "a₀/2"
+      ],
+      "answer_index": 1,
+      "explanation": "The Bohr radius scales as rn=a₀n², so the n=2 orbit has radius 4a₀.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b5f45dfd2075",
+      "question": "For a hydrogen-like ion, how does the magnitude of ground-state binding energy depend on nuclear charge Z?",
+      "options": [
+        "It is proportional to Z",
+        "It is inversely proportional to Z²",
+        "It is independent of Z",
+        "It is proportional to Z²"
+      ],
+      "answer_index": 3,
+      "explanation": "At n=1 the energy is −13.6Z² eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bec32ca9a044",
+      "question": "What is the Rydberg formula’s wavenumber for a hydrogen transition from ni to nf, with ni>nf?",
+      "options": [
+        "R(ni²−nf²)",
+        "R/(ni−nf)",
+        "R(1/nf²−1/ni²)",
+        "R(1/ni²−1/nf²)"
+      ],
+      "answer_index": 2,
+      "explanation": "The emitted photon wavenumber is positive and equals R(1/nf²−1/ni²).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_78f6c892af86",
+      "question": "Why does hydrogen produce a line spectrum rather than a continuous spectrum in Bohr’s model?",
+      "options": [
+        "Only specific energy differences between allowed levels can be emitted or absorbed",
+        "Electron energy may take every value in a bound orbit",
+        "The nucleus emits all frequencies equally",
+        "The atom has no energy levels"
+      ],
+      "answer_index": 0,
+      "explanation": "Discrete levels allow only discrete transition energies and therefore specific photon frequencies.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_551480a57536",
+      "question": "What is the energy of a hydrogen atom when its electron is free at rest infinitely far from the nucleus in the usual reference?",
+      "options": [
+        "−13.6 eV",
+        "+13.6 eV",
+        "−3.4 eV",
+        "0 eV"
+      ],
+      "answer_index": 3,
+      "explanation": "The zero of bound-state energy is conventionally chosen for a free electron at infinity.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b59b46fa063",
+      "question": "How does the electron’s speed in the nth Bohr orbit of hydrogen scale with n?",
+      "options": [
+        "It is independent of n",
+        "It is proportional to 1/n",
+        "It is proportional to n",
+        "It is proportional to n²"
+      ],
+      "answer_index": 1,
+      "explanation": "In the Bohr model the orbital speed decreases as vₙ=v₁/n.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_927e808e36b7",
+      "question": "What is the approximate wavelength of a photon with energy 10.2 eV?",
+      "options": [
+        "656 nm",
+        "1216 nm",
+        "122 nm",
+        "486 nm"
+      ],
+      "answer_index": 2,
+      "explanation": "Using hc≈1240 eV·nm, λ≈1240/10.2≈122 nm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ae6c22fa9a84",
+      "question": "What does the Bohr correspondence principle state qualitatively?",
+      "options": [
+        "Atomic spectra become continuous at n=1",
+        "Angular momentum vanishes for every orbit",
+        "At large quantum numbers, quantum predictions approach classical behaviour",
+        "Classical mechanics is exact for the ground state"
+      ],
+      "answer_index": 2,
+      "explanation": "For large n, quantum behaviour approaches the classical limit.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc60ebf63f91",
+      "question": "Which statement about Bohr’s stationary orbits is correct?",
+      "options": [
+        "An electron in an allowed stationary orbit does not radiate energy continuously",
+        "An electron radiates continuously in every orbit",
+        "Only circular orbits with any radius are allowed",
+        "The electron’s energy changes continuously while it stays in one orbit"
+      ],
+      "answer_index": 0,
+      "explanation": "Bohr postulated stationary states with fixed energies; radiation occurs during transitions between them.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

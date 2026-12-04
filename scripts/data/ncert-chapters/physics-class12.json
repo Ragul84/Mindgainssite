@@ -142,6 +142,57 @@
       "part": 2,
       "pn": 1,
       "source": "https://ncert.nic.in/textbook/pdf/leph201.pdf"
+    },
+    {
+      "n": 10,
+      "slug": "wave-optics",
+      "title": "Wave Optics",
+      "summary": "Use wavefronts to explain reflection and refraction, then connect coherent interference and diffraction to measurable fringe patterns.",
+      "facts": [
+        "Huygens’ principle treats each point on a wavefront as a source of secondary wavelets.",
+        "Coherent sources maintain a fixed phase difference and are needed for stable interference fringes.",
+        "In Young’s double-slit experiment, fringe width is β=λD/d for slit separation d and screen distance D.",
+        "Constructive interference occurs when path difference is an integer multiple of wavelength.",
+        "A single slit of width a has its first diffraction minima at a sin θ=±λ.",
+        "Diffraction becomes pronounced when an aperture size is comparable to wavelength."
+      ],
+      "part": 2,
+      "pn": 2,
+      "source": "https://ncert.nic.in/textbook/pdf/leph202.pdf"
+    },
+    {
+      "n": 11,
+      "slug": "dual-nature-of-radiation-and-matter",
+      "title": "Dual Nature of Radiation and Matter",
+      "summary": "Relate photoelectric observations to photon energy and use de Broglie wavelength to describe the wave behaviour of particles.",
+      "facts": [
+        "A photon has energy hν and momentum h/λ.",
+        "Photoelectric emission requires incident frequency at least the material’s threshold frequency.",
+        "The maximum photoelectron kinetic energy is Kmax=hν−φ, where φ is work function.",
+        "Increasing light intensity raises photoelectric current above threshold but does not raise Kmax at fixed frequency.",
+        "The stopping potential satisfies eVs=Kmax.",
+        "A particle with momentum p has de Broglie wavelength λ=h/p."
+      ],
+      "part": 2,
+      "pn": 3,
+      "source": "https://ncert.nic.in/textbook/pdf/leph203.pdf"
+    },
+    {
+      "n": 12,
+      "slug": "atoms",
+      "title": "Atoms",
+      "summary": "Follow alpha-particle scattering to the nuclear model, then use Bohr’s quantised hydrogen states to explain line spectra.",
+      "facts": [
+        "Rutherford scattering showed that positive charge and most atomic mass are concentrated in a tiny nucleus.",
+        "Bohr’s model permits stationary orbits with angular momentum nh/(2π).",
+        "For hydrogen-like atoms, orbit radius scales as n²/Z and energy as −13.6Z²/n² eV.",
+        "An atom emits or absorbs a photon when an electron transitions between stationary energy levels.",
+        "The Lyman series ends at n=1; the Balmer series ends at n=2.",
+        "Hydrogen’s ground-state ionisation energy is 13.6 eV."
+      ],
+      "part": 2,
+      "pn": 4,
+      "source": "https://ncert.nic.in/textbook/pdf/leph204.pdf"
     }
   ]
 }

@@ -15381,6 +15381,1266 @@
       "explanation": "At minimum deviation the path is symmetric, so δm=2i−A and i=(A+δm)/2.",
       "difficulty": "medium",
       "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_9f46071dcc07",
+      "question": "According to Huygens’ principle, what acts as a source of secondary wavelets?",
+      "options": [
+        "The detector surface",
+        "Every point on a wavefront",
+        "Only the wavefront centre",
+        "Only points on the wavefront boundary"
+      ],
+      "answer_index": 1,
+      "explanation": "Each point of an advancing wavefront emits secondary wavelets; their forward envelope gives the later wavefront.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_c9544a4a812b",
+      "question": "What is a wavefront?",
+      "options": [
+        "A line along which energy is lost",
+        "A surface of constant amplitude only",
+        "A path followed by a photon",
+        "A surface joining points that oscillate in the same phase"
+      ],
+      "answer_index": 3,
+      "explanation": "All points on a wavefront have the same phase at a given instant.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_1b9cba1e872a",
+      "question": "Which sources are coherent for producing a stable interference pattern?",
+      "options": [
+        "Sources that are switched on at different times",
+        "Sources with the same frequency and a constant phase difference",
+        "Sources with different frequencies and random phases",
+        "Sources with equal amplitudes only"
+      ],
+      "answer_index": 1,
+      "explanation": "A fixed phase relation between same-frequency waves keeps the fringe pattern stationary.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_19ca003bb8c8",
+      "question": "In Young’s double-slit experiment, what is the fringe width β for wavelength λ, screen distance D and slit separation d?",
+      "options": [
+        "λD²/d",
+        "dD/λ",
+        "λ/(dD)",
+        "λD/d"
+      ],
+      "answer_index": 3,
+      "explanation": "For small angles, β=Dλ/d.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_223d1f054840",
+      "question": "In a double-slit pattern, what path difference produces a bright fringe of order m?",
+      "options": [
+        "λ/(m+1)",
+        "(2m+1)λ",
+        "mλ, where m is an integer",
+        "(m+1/2)λ"
+      ],
+      "answer_index": 2,
+      "explanation": "Constructive interference occurs when the path difference is an integer multiple of wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_331698c5f83a",
+      "question": "What path difference produces a dark fringe in a two-slit interference pattern?",
+      "options": [
+        "Wavelength divided by the fringe order",
+        "A half-integer multiple of the wavelength",
+        "An integer multiple of the wavelength",
+        "Zero path difference"
+      ],
+      "answer_index": 1,
+      "explanation": "Destructive interference occurs for a half-integer multiple of wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_c59a8801f942",
+      "question": "Where is the central bright fringe in Young’s double-slit experiment?",
+      "options": [
+        "At path difference λ/2",
+        "At the first dark fringe",
+        "At path difference 2λ",
+        "At zero path difference"
+      ],
+      "answer_index": 3,
+      "explanation": "The two slits’ central rays have equal path length, giving zero path difference and constructive interference.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_0977cff3e566",
+      "question": "A YDSE setup uses λ=600 nm, D=2.0 m and d=0.50 mm. What is the fringe width?",
+      "options": [
+        "0.60 mm",
+        "1.2 mm",
+        "4.8 mm",
+        "2.4 mm"
+      ],
+      "answer_index": 3,
+      "explanation": "β=λD/d=(600×10⁻⁹×2)/(0.50×10⁻³)=2.4×10⁻³ m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_206d5b2e0019",
+      "question": "If the screen distance D is doubled while λ and d stay fixed, how does fringe width change?",
+      "options": [
+        "It doubles",
+        "It is halved",
+        "It becomes four times as large",
+        "It stays unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "Since β=λD/d, fringe width is directly proportional to D.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_7407dc9c9c47",
+      "question": "If slit separation d is doubled while λ and D stay fixed, what happens to fringe width?",
+      "options": [
+        "It is halved",
+        "It doubles",
+        "It becomes four times as large",
+        "It stays unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "Fringe width is inversely proportional to slit separation.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_59f404f7a24a",
+      "question": "If the wavelength is increased while D and d remain fixed, what happens to the fringe width?",
+      "options": [
+        "It decreases in proportion to wavelength",
+        "It is unchanged",
+        "It varies as wavelength squared",
+        "It increases in proportion to wavelength"
+      ],
+      "answer_index": 3,
+      "explanation": "β=λD/d is directly proportional to λ.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_1eb710292eb2",
+      "question": "A point on screen is 3λ/2 farther from one slit than the other. What kind of fringe occurs there?",
+      "options": [
+        "The central maximum",
+        "No interference is possible",
+        "A dark fringe",
+        "A bright fringe"
+      ],
+      "answer_index": 2,
+      "explanation": "A half-integer path difference, including 3λ/2, gives destructive interference.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_67c1b0ce8a00",
+      "question": "What is the first-minimum condition for diffraction by a single slit of width a?",
+      "options": [
+        "a tan θ = λ²",
+        "a sin θ = λ",
+        "a cos θ = λ",
+        "2a sin θ = λ/2"
+      ],
+      "answer_index": 1,
+      "explanation": "For the first minimum, the path difference across the slit is one wavelength: a sinθ=λ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_3f8d46cdc8c1",
+      "question": "For a single slit of width a, what is the approximate angular position of the first diffraction minimum for small θ?",
+      "options": [
+        "θ ≈ 2πa/λ",
+        "θ ≈ λ/a",
+        "θ ≈ a/λ",
+        "θ ≈ λa"
+      ],
+      "answer_index": 1,
+      "explanation": "Using sinθ≈θ in a sinθ=λ gives θ≈λ/a.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_15d057556059",
+      "question": "How wide is the central diffraction maximum on a distant screen at distance D for slit width a and small angles?",
+      "options": [
+        "Approximately λD/a",
+        "Approximately aD/λ",
+        "Approximately 4λD/a",
+        "Approximately 2λD/a"
+      ],
+      "answer_index": 3,
+      "explanation": "The first minima occur on both sides at y≈±λD/a, so the central width is 2λD/a.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_2be5508d1b39",
+      "question": "What happens to the central diffraction maximum when slit width a is reduced?",
+      "options": [
+        "It disappears for every wavelength",
+        "It becomes wider",
+        "It becomes narrower",
+        "Its width stays fixed"
+      ],
+      "answer_index": 1,
+      "explanation": "The angular width is proportional to λ/a, so a narrower slit gives greater diffraction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_427f97e9e13f",
+      "question": "When is diffraction most noticeable?",
+      "options": [
+        "Only when light is absorbed",
+        "Only in a vacuum",
+        "When the aperture or obstacle size is comparable to wavelength",
+        "When aperture size is millions of wavelengths wide"
+      ],
+      "answer_index": 2,
+      "explanation": "Diffraction effects are appreciable when opening dimensions are of the order of the wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_409a73de5068",
+      "question": "What happens when two light waves of equal intensity interfere constructively?",
+      "options": [
+        "Their resultant intensity is greater than either wave alone",
+        "Their intensities cancel to zero",
+        "Their resultant amplitude is always unchanged",
+        "They stop propagating"
+      ],
+      "answer_index": 0,
+      "explanation": "In-phase electric-field amplitudes add, producing an intensity maximum.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_19f98f813a82",
+      "question": "For two equal-intensity coherent waves, what occurs at a point with destructive interference?",
+      "options": [
+        "The intensity doubles",
+        "The intensity is unchanged",
+        "The intensity becomes negative",
+        "The resultant intensity is zero in the ideal case"
+      ],
+      "answer_index": 3,
+      "explanation": "Equal amplitudes with a phase difference of π cancel in the ideal two-wave model.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_e742a76b586c",
+      "question": "What is the phase difference corresponding to path difference λ?",
+      "options": [
+        "4π radians",
+        "2π radians",
+        "π/2 radians",
+        "π radians"
+      ],
+      "answer_index": 1,
+      "explanation": "A path change of one wavelength is one complete cycle, or 2π radians.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_21ae11fced9d",
+      "question": "For two waves, how is phase difference φ related to path difference Δx?",
+      "options": [
+        "φ=Δx/(2πλ)",
+        "φ=2πλ/Δx",
+        "φ=λΔx",
+        "φ=2πΔx/λ"
+      ],
+      "answer_index": 3,
+      "explanation": "One wavelength of path difference corresponds to 2π phase, giving φ=2πΔx/λ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_aec46b1d85df",
+      "question": "If the wavelength in a YDSE experiment is halved, what happens to fringe width?",
+      "options": [
+        "It becomes four times as large",
+        "It stays unchanged",
+        "It is halved",
+        "It doubles"
+      ],
+      "answer_index": 2,
+      "explanation": "Because β is directly proportional to λ, halving λ halves the fringe width.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_b63056276a61",
+      "question": "What type of pattern does a single slit produce in the far field?",
+      "options": [
+        "Only one sharp geometric shadow edge",
+        "A uniform bright screen",
+        "A broad central maximum with weaker side maxima",
+        "Equally spaced bright fringes of equal width and intensity"
+      ],
+      "answer_index": 2,
+      "explanation": "Single-slit diffraction has a broad central maximum and weaker secondary maxima.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_ee44842bdffb",
+      "question": "In a uniform medium, what does the normal to a wavefront indicate?",
+      "options": [
+        "The direction of decreasing frequency",
+        "The path difference between two rays",
+        "The direction of propagation of the wave",
+        "The direction of vibration for every wave"
+      ],
+      "answer_index": 2,
+      "explanation": "Rays are perpendicular to wavefronts and point in the propagation direction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_0f9949da9bf9",
+      "question": "Using Huygens’ construction, what is the reflected angle for an incident plane wave at a plane surface?",
+      "options": [
+        "Always 90 degrees",
+        "Equal to the angle of incidence",
+        "Twice the angle of incidence",
+        "Half the angle of incidence"
+      ],
+      "answer_index": 1,
+      "explanation": "The reflected wavefront construction reproduces the law of reflection.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_87898ce37a77",
+      "question": "When light enters a medium with higher refractive index, what happens to its frequency at the boundary?",
+      "options": [
+        "Frequency is halved in every medium",
+        "Frequency remains unchanged",
+        "Frequency increases in proportion to refractive index",
+        "Frequency becomes zero"
+      ],
+      "answer_index": 1,
+      "explanation": "The source fixes frequency; speed and wavelength change at the boundary.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_f59f0f9177de",
+      "question": "When light enters an optically denser medium, which wave property changes?",
+      "options": [
+        "Its frequency and speed both increase",
+        "Only its amplitude changes",
+        "Its wavelength increases while speed decreases",
+        "Its speed and wavelength decrease while frequency stays fixed"
+      ],
+      "answer_index": 3,
+      "explanation": "In a higher-index medium v=c/n and λ=v/f, while the frequency remains continuous across the boundary.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_aec1aba343fe",
+      "question": "Two independent lamps of the same colour generally do not produce stable interference fringes because they lack what?",
+      "options": [
+        "Any electric field",
+        "A common direction of energy flow",
+        "A fixed phase relationship",
+        "Equal wavelengths"
+      ],
+      "answer_index": 2,
+      "explanation": "Independent sources have randomly varying relative phases, so their fringe pattern averages away.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_360d0492be25",
+      "question": "In an interference pattern, what does a bright fringe indicate about the phase of the arriving waves?",
+      "options": [
+        "They have zero amplitude",
+        "Their frequencies must differ",
+        "They arrive in phase modulo 2π",
+        "They arrive exactly π radians out of phase"
+      ],
+      "answer_index": 2,
+      "explanation": "Constructive interference occurs when phase difference is an integer multiple of 2π.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_wave-optics_ncq_30a140c92bf6",
+      "question": "A double-slit experiment has slit separation d and fringe width β. What wavelength follows from β=λD/d?",
+      "options": [
+        "βd/D",
+        "Fringe width times screen distance divided by slit separation",
+        "dD/β",
+        "β/(dD)"
+      ],
+      "answer_index": 0,
+      "explanation": "Rearranging β=λD/d gives λ=βd/D.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_f28b1993cb2c",
+      "question": "What is the energy of a photon with frequency ν?",
+      "options": [
+        "Frequency divided by Planck’s constant",
+        "Planck’s constant multiplied by frequency squared",
+        "Planck’s constant multiplied by frequency",
+        "Planck’s constant divided by frequency"
+      ],
+      "answer_index": 2,
+      "explanation": "Planck’s relation gives photon energy E=hν.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_f7cd7084951c",
+      "question": "What is the momentum magnitude of a photon with wavelength λ?",
+      "options": [
+        "Planck’s constant divided by wavelength squared",
+        "Planck’s constant divided by wavelength",
+        "Planck’s constant multiplied by wavelength",
+        "Wavelength divided by Planck’s constant"
+      ],
+      "answer_index": 1,
+      "explanation": "Photon momentum is p=h/λ.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_0f8447ae39d5",
+      "question": "What is a material’s work function φ?",
+      "options": [
+        "The energy needed to stop an electron in a magnetic field",
+        "The minimum energy needed to remove an electron from its surface",
+        "The maximum kinetic energy of every emitted electron",
+        "The energy stored in one photon regardless of frequency"
+      ],
+      "answer_index": 1,
+      "explanation": "The work function is the minimum energy needed for photoelectric emission.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_3c8a0c6dcaf0",
+      "question": "What is the threshold frequency ν₀ in the photoelectric effect?",
+      "options": [
+        "The minimum light frequency that can eject electrons from the material",
+        "The frequency that gives maximum photocurrent",
+        "The frequency at which all electrons stop",
+        "The frequency of the emitted electron wave"
+      ],
+      "answer_index": 0,
+      "explanation": "At threshold, photon energy just equals the work function: hν₀=φ.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_8f80adaeb911",
+      "question": "How are threshold frequency and work function related?",
+      "options": [
+        "φ=hν₀²",
+        "φ=hν₀",
+        "φ=ν₀/h",
+        "φ=h/ν₀"
+      ],
+      "answer_index": 1,
+      "explanation": "At threshold, one photon supplies just the work-function energy.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_a935fd5b6bd1",
+      "question": "What is Einstein’s photoelectric equation for maximum photoelectron kinetic energy?",
+      "options": [
+        "Kmax=hν+φ",
+        "Kmax=φ−hν for every emitted electron",
+        "Kmax=h/ν−φ",
+        "Kmax=hν−φ"
+      ],
+      "answer_index": 3,
+      "explanation": "Photon energy first supplies work function; the remainder is the electron’s maximum kinetic energy.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_ed99471cec59",
+      "question": "What happens if incident-light frequency is below a surface’s threshold frequency, regardless of intensity?",
+      "options": [
+        "More intensity always causes emission",
+        "Electrons emit with zero kinetic energy at any intensity",
+        "The work function becomes zero",
+        "No photoelectrons are emitted"
+      ],
+      "answer_index": 3,
+      "explanation": "Each photon then has less energy than the work function, so increasing photon number cannot eject electrons.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_830898fe3e30",
+      "question": "At fixed frequency above threshold, what does increasing light intensity mainly do?",
+      "options": [
+        "It changes the photon frequency",
+        "It increases photoelectric current",
+        "It increases the maximum kinetic energy in direct proportion",
+        "It lowers the threshold frequency"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher intensity means more photons per second and therefore more emitted electrons, while photon energy is unchanged.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_752a4ac64415",
+      "question": "At fixed intensity above threshold, what happens to maximum photoelectron kinetic energy when frequency increases?",
+      "options": [
+        "It stays fixed",
+        "It decreases linearly with frequency",
+        "It becomes independent of work function",
+        "It increases linearly with frequency"
+      ],
+      "answer_index": 3,
+      "explanation": "Kmax=hν−φ has slope h as a function of ν.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_eb93dc6fb0e7",
+      "question": "What does stopping potential Vs measure in a photoelectric experiment?",
+      "options": [
+        "The work function in joules directly",
+        "The reverse potential just sufficient to stop the most energetic photoelectrons",
+        "The potential that starts emission below threshold",
+        "The voltage across the lamp filament"
+      ],
+      "answer_index": 1,
+      "explanation": "At stopping potential, eVs equals the maximum kinetic energy.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_0c520f29fa30",
+      "question": "A photoelectric experiment measures Kmax=2.0 eV. What stopping-potential magnitude is required?",
+      "options": [
+        "2.0 V",
+        "0.5 V",
+        "1.0 V",
+        "4.0 V"
+      ],
+      "answer_index": 0,
+      "explanation": "An electron gains 1 eV per volt, so 2.0 eV requires a 2.0 V stopping potential.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_faeec35662a5",
+      "question": "A surface has work function 2.0 eV and is illuminated by photons of energy 5.0 eV. What is Kmax?",
+      "options": [
+        "5.0 eV",
+        "7.0 eV",
+        "3.0 eV",
+        "2.0 eV"
+      ],
+      "answer_index": 2,
+      "explanation": "Kmax=Ephoton−φ=5.0−2.0=3.0 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_a15d4d6ac216",
+      "question": "A material has threshold frequency 5×10¹⁴ Hz. Approximately what is its threshold wavelength?",
+      "options": [
+        "300 nm",
+        "500 nm",
+        "1200 nm",
+        "600 nm"
+      ],
+      "answer_index": 3,
+      "explanation": "λ₀=c/ν₀=(3×10⁸)/(5×10¹⁴)=6×10⁻⁷ m=600 nm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_c151435b9e98",
+      "question": "A 500 nm photon has approximately what energy in electronvolts?",
+      "options": [
+        "0.62 eV",
+        "1.24 eV",
+        "4.96 eV",
+        "2.48 eV"
+      ],
+      "answer_index": 3,
+      "explanation": "E=hc/λ≈1240 eV·nm/500 nm≈2.48 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_217b8e338f73",
+      "question": "What is the de Broglie wavelength of a particle with momentum p?",
+      "options": [
+        "Planck’s constant multiplied by momentum",
+        "Momentum divided by Planck’s constant",
+        "Planck’s constant divided by momentum squared",
+        "Planck’s constant divided by momentum"
+      ],
+      "answer_index": 3,
+      "explanation": "De Broglie associated wavelength is λ=h/p.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_18449886cf80",
+      "question": "An electron is accelerated from rest through potential difference V. What is its non-relativistic kinetic energy?",
+      "options": [
+        "Electron charge magnitude multiplied by voltage",
+        "Electron charge magnitude divided by voltage",
+        "Voltage divided by electron charge magnitude",
+        "Electron charge magnitude multiplied by voltage squared"
+      ],
+      "answer_index": 0,
+      "explanation": "The electric field does work eV on an electron of charge magnitude e.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_b493158efe49",
+      "question": "For a non-relativistic particle, which relation connects kinetic energy K and momentum p?",
+      "options": [
+        "p²=2mK",
+        "p²=mK/2",
+        "p=2mK",
+        "p²=K/(2m)"
+      ],
+      "answer_index": 0,
+      "explanation": "Using K=p²/(2m) gives p²=2mK.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_2db86e06408b",
+      "question": "How does de Broglie wavelength depend on particle momentum?",
+      "options": [
+        "It is directly proportional to momentum",
+        "It is independent of momentum",
+        "It is proportional to momentum squared",
+        "It is inversely proportional to momentum"
+      ],
+      "answer_index": 3,
+      "explanation": "λ=h/p, so greater momentum means shorter wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_907b43ef9e87",
+      "question": "What was demonstrated by electron diffraction in the Davisson–Germer experiment?",
+      "options": [
+        "Electrons show wave behaviour",
+        "Electrons have no charge",
+        "Light is only a particle",
+        "Atoms have no internal structure"
+      ],
+      "answer_index": 0,
+      "explanation": "The diffraction pattern from electrons confirmed their wave-like behaviour.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_fb0af95733bc",
+      "question": "Which observation supports the particle nature of light in the photoelectric effect?",
+      "options": [
+        "All emitted electrons have the same kinetic energy at every frequency",
+        "Emission depends on individual photon energy and has a threshold frequency",
+        "Photoelectric current is proportional to light wavelength only",
+        "Light cannot transfer energy to electrons"
+      ],
+      "answer_index": 1,
+      "explanation": "The threshold and immediate energy transfer are explained by photons with energy hν.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_b3aa72759f8c",
+      "question": "What happens to photoelectric saturation current when intensity is raised above threshold at fixed frequency?",
+      "options": [
+        "It becomes negative",
+        "It increases",
+        "It decreases to zero",
+        "It stays unchanged for every intensity"
+      ],
+      "answer_index": 1,
+      "explanation": "More incident photons per unit time produce more photoelectrons and raise saturation current.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_481a841feb12",
+      "question": "A photon has wavelength 400 nm. What is its approximate energy?",
+      "options": [
+        "3.10 eV",
+        "1.55 eV",
+        "2.48 eV",
+        "4.96 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "Using hc≈1240 eV·nm, divide by 400 nm to obtain about 3.10 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_d7e5a1f040e4",
+      "question": "What is the approximate de Broglie wavelength of an electron accelerated through 150 V, using λ(Å)≈12.27/√V?",
+      "options": [
+        "12.27 Å",
+        "1.00 Å",
+        "0.10 Å",
+        "2.00 Å"
+      ],
+      "answer_index": 1,
+      "explanation": "Substituting V=150 into the stated relation gives λ≈12.27/√150 Å, or about 1.00 Å.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_4c0756178b35",
+      "question": "If the accelerating voltage of an electron is quadrupled, how does its de Broglie wavelength change?",
+      "options": [
+        "It is halved",
+        "It doubles",
+        "It becomes four times as large",
+        "It stays fixed"
+      ],
+      "answer_index": 0,
+      "explanation": "For non-relativistic electrons λ is proportional to 1/√V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_13457a17e502",
+      "question": "What is the approximate value of Planck’s constant h?",
+      "options": [
+        "3.00 × 10⁸ J s",
+        "6.63 × 10⁻³⁴ J s",
+        "6.63 × 10⁻³¹ J s",
+        "1.60 × 10⁻¹⁹ J s"
+      ],
+      "answer_index": 1,
+      "explanation": "Planck’s constant is approximately 6.626×10⁻³⁴ joule seconds.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_9220a9d618fc",
+      "question": "For monochromatic light above threshold, what is the maximum kinetic energy of photoelectrons if photon frequency is doubled?",
+      "options": [
+        "It remains unchanged",
+        "It becomes zero",
+        "It increases by hν relative to its original value",
+        "It doubles exactly"
+      ],
+      "answer_index": 2,
+      "explanation": "Kmax(2ν)−Kmax(ν)=hν when the work function is unchanged.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_b36388a75601",
+      "question": "Why does increasing light intensity not compensate for a frequency below threshold?",
+      "options": [
+        "It makes the work function infinite",
+        "Intensity increases photon count, not the energy hν of each photon",
+        "It decreases the number of photons",
+        "It changes electron mass"
+      ],
+      "answer_index": 1,
+      "explanation": "Each photon still has energy below φ; more insufficient-energy photons do not cause single-photon emission.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_b358644c3b3b",
+      "question": "What is the unit of work function when expressed as an energy?",
+      "options": [
+        "Tesla metre",
+        "Joule or electronvolt",
+        "Watt per metre",
+        "Coulomb per second"
+      ],
+      "answer_index": 1,
+      "explanation": "Work function is an energy, commonly expressed in joules or electronvolts.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_b4d7e572d3c9",
+      "question": "If the maximum kinetic energy of emitted electrons is 1.5 eV, what is their stopping potential magnitude?",
+      "options": [
+        "1.5 V",
+        "0.75 V",
+        "3.0 V",
+        "15 V"
+      ],
+      "answer_index": 0,
+      "explanation": "eVs=Kmax, so the numerical values in eV and volts are equal for an electron.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_dual-nature-of-radiation-and-matter_ncq_41a43e1b18aa",
+      "question": "What does the de Broglie relation associate with a moving material particle?",
+      "options": [
+        "A charge directly related to its mass",
+        "A frequency unrelated to energy",
+        "A speed greater than light",
+        "A wavelength inversely related to its momentum"
+      ],
+      "answer_index": 3,
+      "explanation": "The matter-wave hypothesis assigns λ=h/p to a particle with momentum p.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_57b0672aaf70",
+      "question": "What did Rutherford’s alpha-particle scattering experiment establish about an atom?",
+      "options": [
+        "Atoms contain no empty space",
+        "Most positive charge and mass are concentrated in a tiny nucleus",
+        "Positive charge is spread uniformly through the atom",
+        "Electrons occupy the nucleus"
+      ],
+      "answer_index": 1,
+      "explanation": "Most alpha particles passed through, while a few large deflections showed a small, dense, positively charged nucleus.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_de7cec239205",
+      "question": "Why did most alpha particles pass through a thin gold foil with little deflection?",
+      "options": [
+        "Alpha particles are massless",
+        "Gold atoms have no electrons",
+        "Most of the atom’s volume is empty space",
+        "The nucleus has no charge"
+      ],
+      "answer_index": 2,
+      "explanation": "The nucleus occupies a very small fraction of atomic volume, so most trajectories avoid close encounters.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_e0d9271bc1f6",
+      "question": "What is the charge of the atomic nucleus?",
+      "options": [
+        "Positive",
+        "Negative",
+        "Always zero",
+        "It alternates between positive and negative"
+      ],
+      "answer_index": 0,
+      "explanation": "The nucleus contains protons and therefore has positive charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_929c09914cfa",
+      "question": "What did the occasional large-angle alpha-particle deflections imply?",
+      "options": [
+        "Electrons are heavier than nuclei",
+        "The foil emits new alpha particles",
+        "The atom contains a small, massive, positively charged centre",
+        "The atom is a uniform positive sphere"
+      ],
+      "answer_index": 2,
+      "explanation": "A close approach to a concentrated positive nucleus can strongly repel an alpha particle.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_a9f5ad2322b5",
+      "question": "In Bohr’s model, what is the allowed angular momentum of an electron in the nth orbit?",
+      "options": [
+        "h/(2πn)",
+        "n²h/(2π)",
+        "2πh/n",
+        "nh/(2π)"
+      ],
+      "answer_index": 3,
+      "explanation": "Bohr quantisation sets L=nħ=nh/(2π), where n is a positive integer.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_32cb99e1a56a",
+      "question": "For hydrogen, what is the energy of the electron in principal level n?",
+      "options": [
+        "−13.6n eV",
+        "−13.6/n eV",
+        "−13.6/n² eV",
+        "+13.6n² eV"
+      ],
+      "answer_index": 2,
+      "explanation": "The hydrogen energy levels are En=−13.6/n² eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_e02b3a504b4f",
+      "question": "What is the hydrogen atom’s ground-state energy in Bohr’s model?",
+      "options": [
+        "−13.6 eV",
+        "−3.4 eV",
+        "−1.51 eV",
+        "+13.6 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "The ground state has n=1, so E₁=−13.6 eV.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_9567d7d6e09a",
+      "question": "What is the energy of hydrogen’s n=2 level?",
+      "options": [
+        "−13.6 eV",
+        "−6.8 eV",
+        "−1.51 eV",
+        "−3.4 eV"
+      ],
+      "answer_index": 3,
+      "explanation": "Using En=−13.6/n² eV at n=2 gives −13.6/4=−3.4 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_ac469bc7ccf3",
+      "question": "What is the ionisation energy of ground-state hydrogen?",
+      "options": [
+        "13.6 eV",
+        "3.4 eV",
+        "10.2 eV",
+        "27.2 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "Ionisation raises the electron from −13.6 eV to zero energy, requiring 13.6 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_66ec0dd82eb3",
+      "question": "How does the radius of the nth Bohr orbit vary with n for hydrogen?",
+      "options": [
+        "It is proportional to 1/n²",
+        "It is independent of n",
+        "It is proportional to n²",
+        "It is proportional to n"
+      ],
+      "answer_index": 2,
+      "explanation": "The Bohr radius is rn=a₀n² for hydrogen.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_43bc268398fe",
+      "question": "For a hydrogen-like ion with nuclear charge Z, how does Bohr orbit radius rn depend on n and Z?",
+      "options": [
+        "a₀/(nZ)",
+        "a₀n²/Z",
+        "a₀Z/n²",
+        "a₀n/Z²"
+      ],
+      "answer_index": 1,
+      "explanation": "The hydrogen-like orbit radius is rn=a₀n²/Z.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_307b80cfd90d",
+      "question": "For a hydrogen-like ion, what is the Bohr energy of level n?",
+      "options": [
+        "−13.6Z²/n² eV",
+        "−13.6n²/Z² eV",
+        "+13.6Z/n eV",
+        "−13.6Z/n² eV"
+      ],
+      "answer_index": 0,
+      "explanation": "Coulomb attraction scales with Z; the bound-state energy is −13.6Z²/n² eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_02e9b544a4f9",
+      "question": "How is photon energy related to an electron transition from initial energy Ei to final energy Ef?",
+      "options": [
+        "hν=EiEf",
+        "hν=|Ei−Ef|²",
+        "hν=|Ei−Ef|",
+        "hν=Ei+Ef for every transition"
+      ],
+      "answer_index": 2,
+      "explanation": "The photon carries the magnitude of the energy difference between the two stationary states.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_fc7de1033391",
+      "question": "When does a hydrogen atom emit a photon in Bohr’s model?",
+      "options": [
+        "When its electron moves from a higher energy level to a lower one",
+        "When its electron moves from lower to higher energy without absorbing energy",
+        "While it remains in any stationary orbit",
+        "Only when it is ionised"
+      ],
+      "answer_index": 0,
+      "explanation": "A downward transition releases the energy difference as a photon.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_528f279f7cc4",
+      "question": "When does a hydrogen atom absorb a photon to excite its electron?",
+      "options": [
+        "Only when the photon has zero energy",
+        "Only if the electron is already free",
+        "When photon energy matches an allowed level difference",
+        "For any photon energy, however small"
+      ],
+      "answer_index": 2,
+      "explanation": "Bound-state absorption requires energy matching between allowed levels.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_51a36e4d3257",
+      "question": "Which series of hydrogen spectral lines ends at n=1?",
+      "options": [
+        "Balmer series",
+        "Paschen series",
+        "Brackett series",
+        "Lyman series"
+      ],
+      "answer_index": 3,
+      "explanation": "Lyman transitions terminate in the ground level n=1.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_da26031a4ff5",
+      "question": "Which series of hydrogen spectral lines ends at n=2?",
+      "options": [
+        "Paschen series",
+        "Pfund series",
+        "Balmer series",
+        "Lyman series"
+      ],
+      "answer_index": 2,
+      "explanation": "Balmer transitions terminate at n=2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_41cccf281e41",
+      "question": "In which spectral region does the hydrogen Lyman series lie?",
+      "options": [
+        "Visible",
+        "Infrared",
+        "Microwave",
+        "Ultraviolet"
+      ],
+      "answer_index": 3,
+      "explanation": "Transitions ending at n=1 have relatively large energies and lie in the ultraviolet.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_a0c8ad52857f",
+      "question": "Which region contains the visible Balmer lines of hydrogen?",
+      "options": [
+        "Visible light",
+        "Radio waves",
+        "Microwaves",
+        "Gamma rays"
+      ],
+      "answer_index": 0,
+      "explanation": "Several Balmer transitions to n=2 fall in the visible range.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_40dbb5ec96d5",
+      "question": "A hydrogen electron falls from n=3 to n=2. Approximately how much energy is emitted?",
+      "options": [
+        "1.89 eV",
+        "3.40 eV",
+        "10.2 eV",
+        "12.1 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "ΔE=13.6(1/2²−1/3²)=13.6×5/36≈1.89 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_839217ef02da",
+      "question": "A hydrogen electron falls from n=2 to n=1. How much energy is emitted?",
+      "options": [
+        "1.51 eV",
+        "10.2 eV",
+        "3.4 eV",
+        "13.6 eV"
+      ],
+      "answer_index": 1,
+      "explanation": "The change is 13.6−3.4=10.2 eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_9ba6efff0e75",
+      "question": "What is the radius of hydrogen’s n=2 Bohr orbit in terms of the first-orbit radius a₀?",
+      "options": [
+        "a₀/4",
+        "4a₀",
+        "2a₀",
+        "a₀/2"
+      ],
+      "answer_index": 1,
+      "explanation": "The Bohr radius scales as rn=a₀n², so the n=2 orbit has radius 4a₀.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_b5f45dfd2075",
+      "question": "For a hydrogen-like ion, how does the magnitude of ground-state binding energy depend on nuclear charge Z?",
+      "options": [
+        "It is proportional to Z",
+        "It is inversely proportional to Z²",
+        "It is independent of Z",
+        "It is proportional to Z²"
+      ],
+      "answer_index": 3,
+      "explanation": "At n=1 the energy is −13.6Z² eV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_bec32ca9a044",
+      "question": "What is the Rydberg formula’s wavenumber for a hydrogen transition from ni to nf, with ni>nf?",
+      "options": [
+        "R(ni²−nf²)",
+        "R/(ni−nf)",
+        "R(1/nf²−1/ni²)",
+        "R(1/ni²−1/nf²)"
+      ],
+      "answer_index": 2,
+      "explanation": "The emitted photon wavenumber is positive and equals R(1/nf²−1/ni²).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_78f6c892af86",
+      "question": "Why does hydrogen produce a line spectrum rather than a continuous spectrum in Bohr’s model?",
+      "options": [
+        "Only specific energy differences between allowed levels can be emitted or absorbed",
+        "Electron energy may take every value in a bound orbit",
+        "The nucleus emits all frequencies equally",
+        "The atom has no energy levels"
+      ],
+      "answer_index": 0,
+      "explanation": "Discrete levels allow only discrete transition energies and therefore specific photon frequencies.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_551480a57536",
+      "question": "What is the energy of a hydrogen atom when its electron is free at rest infinitely far from the nucleus in the usual reference?",
+      "options": [
+        "−13.6 eV",
+        "+13.6 eV",
+        "−3.4 eV",
+        "0 eV"
+      ],
+      "answer_index": 3,
+      "explanation": "The zero of bound-state energy is conventionally chosen for a free electron at infinity.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_3b59b46fa063",
+      "question": "How does the electron’s speed in the nth Bohr orbit of hydrogen scale with n?",
+      "options": [
+        "It is independent of n",
+        "It is proportional to 1/n",
+        "It is proportional to n",
+        "It is proportional to n²"
+      ],
+      "answer_index": 1,
+      "explanation": "In the Bohr model the orbital speed decreases as vₙ=v₁/n.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_927e808e36b7",
+      "question": "What is the approximate wavelength of a photon with energy 10.2 eV?",
+      "options": [
+        "656 nm",
+        "1216 nm",
+        "122 nm",
+        "486 nm"
+      ],
+      "answer_index": 2,
+      "explanation": "Using hc≈1240 eV·nm, λ≈1240/10.2≈122 nm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_ae6c22fa9a84",
+      "question": "What does the Bohr correspondence principle state qualitatively?",
+      "options": [
+        "Atomic spectra become continuous at n=1",
+        "Angular momentum vanishes for every orbit",
+        "At large quantum numbers, quantum predictions approach classical behaviour",
+        "Classical mechanics is exact for the ground state"
+      ],
+      "answer_index": 2,
+      "explanation": "For large n, quantum behaviour approaches the classical limit.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_atoms_ncq_bc60ebf63f91",
+      "question": "Which statement about Bohr’s stationary orbits is correct?",
+      "options": [
+        "An electron in an allowed stationary orbit does not radiate energy continuously",
+        "An electron radiates continuously in every orbit",
+        "Only circular orbits with any radius are allowed",
+        "The electron’s energy changes continuously while it stays in one orbit"
+      ],
+      "answer_index": 0,
+      "explanation": "Bohr postulated stationary states with fixed energies; radiation occurs during transitions between them.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
     }
   ]
 }

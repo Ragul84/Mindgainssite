@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Wave Optics",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Wave Optics",
+  "chapter": 10,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch10-wave-optics",
+  "source": "MindGains original practice questions based on NCERT Physics Part II, Class XII, Reprint 2026-27, Chapter 10 (Wave Optics; official chapter PDF https://ncert.nic.in/textbook/pdf/leph202.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part II, Class XII Reprint 2026-27, Chapter 10: Wave Optics",
+  "questions": [
+    {
+      "id": "ncq_9f46071dcc07",
+      "question": "According to Huygens’ principle, what acts as a source of secondary wavelets?",
+      "options": [
+        "The detector surface",
+        "Every point on a wavefront",
+        "Only the wavefront centre",
+        "Only points on the wavefront boundary"
+      ],
+      "answer_index": 1,
+      "explanation": "Each point of an advancing wavefront emits secondary wavelets; their forward envelope gives the later wavefront.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c9544a4a812b",
+      "question": "What is a wavefront?",
+      "options": [
+        "A line along which energy is lost",
+        "A surface of constant amplitude only",
+        "A path followed by a photon",
+        "A surface joining points that oscillate in the same phase"
+      ],
+      "answer_index": 3,
+      "explanation": "All points on a wavefront have the same phase at a given instant.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1b9cba1e872a",
+      "question": "Which sources are coherent for producing a stable interference pattern?",
+      "options": [
+        "Sources that are switched on at different times",
+        "Sources with the same frequency and a constant phase difference",
+        "Sources with different frequencies and random phases",
+        "Sources with equal amplitudes only"
+      ],
+      "answer_index": 1,
+      "explanation": "A fixed phase relation between same-frequency waves keeps the fringe pattern stationary.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_19ca003bb8c8",
+      "question": "In Young’s double-slit experiment, what is the fringe width β for wavelength λ, screen distance D and slit separation d?",
+      "options": [
+        "λD²/d",
+        "dD/λ",
+        "λ/(dD)",
+        "λD/d"
+      ],
+      "answer_index": 3,
+      "explanation": "For small angles, β=Dλ/d.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_223d1f054840",
+      "question": "In a double-slit pattern, what path difference produces a bright fringe of order m?",
+      "options": [
+        "λ/(m+1)",
+        "(2m+1)λ",
+        "mλ, where m is an integer",
+        "(m+1/2)λ"
+      ],
+      "answer_index": 2,
+      "explanation": "Constructive interference occurs when the path difference is an integer multiple of wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_331698c5f83a",
+      "question": "What path difference produces a dark fringe in a two-slit interference pattern?",
+      "options": [
+        "Wavelength divided by the fringe order",
+        "A half-integer multiple of the wavelength",
+        "An integer multiple of the wavelength",
+        "Zero path difference"
+      ],
+      "answer_index": 1,
+      "explanation": "Destructive interference occurs for a half-integer multiple of wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c59a8801f942",
+      "question": "Where is the central bright fringe in Young’s double-slit experiment?",
+      "options": [
+        "At path difference λ/2",
+        "At the first dark fringe",
+        "At path difference 2λ",
+        "At zero path difference"
+      ],
+      "answer_index": 3,
+      "explanation": "The two slits’ central rays have equal path length, giving zero path difference and constructive interference.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0977cff3e566",
+      "question": "A YDSE setup uses λ=600 nm, D=2.0 m and d=0.50 mm. What is the fringe width?",
+      "options": [
+        "0.60 mm",
+        "1.2 mm",
+        "4.8 mm",
+        "2.4 mm"
+      ],
+      "answer_index": 3,
+      "explanation": "β=λD/d=(600×10⁻⁹×2)/(0.50×10⁻³)=2.4×10⁻³ m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_206d5b2e0019",
+      "question": "If the screen distance D is doubled while λ and d stay fixed, how does fringe width change?",
+      "options": [
+        "It doubles",
+        "It is halved",
+        "It becomes four times as large",
+        "It stays unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "Since β=λD/d, fringe width is directly proportional to D.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7407dc9c9c47",
+      "question": "If slit separation d is doubled while λ and D stay fixed, what happens to fringe width?",
+      "options": [
+        "It is halved",
+        "It doubles",
+        "It becomes four times as large",
+        "It stays unchanged"
+      ],
+      "answer_index": 0,
+      "explanation": "Fringe width is inversely proportional to slit separation.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_59f404f7a24a",
+      "question": "If the wavelength is increased while D and d remain fixed, what happens to the fringe width?",
+      "options": [
+        "It decreases in proportion to wavelength",
+        "It is unchanged",
+        "It varies as wavelength squared",
+        "It increases in proportion to wavelength"
+      ],
+      "answer_index": 3,
+      "explanation": "β=λD/d is directly proportional to λ.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1eb710292eb2",
+      "question": "A point on screen is 3λ/2 farther from one slit than the other. What kind of fringe occurs there?",
+      "options": [
+        "The central maximum",
+        "No interference is possible",
+        "A dark fringe",
+        "A bright fringe"
+      ],
+      "answer_index": 2,
+      "explanation": "A half-integer path difference, including 3λ/2, gives destructive interference.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_67c1b0ce8a00",
+      "question": "What is the first-minimum condition for diffraction by a single slit of width a?",
+      "options": [
+        "a tan θ = λ²",
+        "a sin θ = λ",
+        "a cos θ = λ",
+        "2a sin θ = λ/2"
+      ],
+      "answer_index": 1,
+      "explanation": "For the first minimum, the path difference across the slit is one wavelength: a sinθ=λ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f8d46cdc8c1",
+      "question": "For a single slit of width a, what is the approximate angular position of the first diffraction minimum for small θ?",
+      "options": [
+        "θ ≈ 2πa/λ",
+        "θ ≈ λ/a",
+        "θ ≈ a/λ",
+        "θ ≈ λa"
+      ],
+      "answer_index": 1,
+      "explanation": "Using sinθ≈θ in a sinθ=λ gives θ≈λ/a.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_15d057556059",
+      "question": "How wide is the central diffraction maximum on a distant screen at distance D for slit width a and small angles?",
+      "options": [
+        "Approximately λD/a",
+        "Approximately aD/λ",
+        "Approximately 4λD/a",
+        "Approximately 2λD/a"
+      ],
+      "answer_index": 3,
+      "explanation": "The first minima occur on both sides at y≈±λD/a, so the central width is 2λD/a.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2be5508d1b39",
+      "question": "What happens to the central diffraction maximum when slit width a is reduced?",
+      "options": [
+        "It disappears for every wavelength",
+        "It becomes wider",
+        "It becomes narrower",
+        "Its width stays fixed"
+      ],
+      "answer_index": 1,
+      "explanation": "The angular width is proportional to λ/a, so a narrower slit gives greater diffraction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_427f97e9e13f",
+      "question": "When is diffraction most noticeable?",
+      "options": [
+        "Only when light is absorbed",
+        "Only in a vacuum",
+        "When the aperture or obstacle size is comparable to wavelength",
+        "When aperture size is millions of wavelengths wide"
+      ],
+      "answer_index": 2,
+      "explanation": "Diffraction effects are appreciable when opening dimensions are of the order of the wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_409a73de5068",
+      "question": "What happens when two light waves of equal intensity interfere constructively?",
+      "options": [
+        "Their resultant intensity is greater than either wave alone",
+        "Their intensities cancel to zero",
+        "Their resultant amplitude is always unchanged",
+        "They stop propagating"
+      ],
+      "answer_index": 0,
+      "explanation": "In-phase electric-field amplitudes add, producing an intensity maximum.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_19f98f813a82",
+      "question": "For two equal-intensity coherent waves, what occurs at a point with destructive interference?",
+      "options": [
+        "The intensity doubles",
+        "The intensity is unchanged",
+        "The intensity becomes negative",
+        "The resultant intensity is zero in the ideal case"
+      ],
+      "answer_index": 3,
+      "explanation": "Equal amplitudes with a phase difference of π cancel in the ideal two-wave model.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e742a76b586c",
+      "question": "What is the phase difference corresponding to path difference λ?",
+      "options": [
+        "4π radians",
+        "2π radians",
+        "π/2 radians",
+        "π radians"
+      ],
+      "answer_index": 1,
+      "explanation": "A path change of one wavelength is one complete cycle, or 2π radians.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_21ae11fced9d",
+      "question": "For two waves, how is phase difference φ related to path difference Δx?",
+      "options": [
+        "φ=Δx/(2πλ)",
+        "φ=2πλ/Δx",
+        "φ=λΔx",
+        "φ=2πΔx/λ"
+      ],
+      "answer_index": 3,
+      "explanation": "One wavelength of path difference corresponds to 2π phase, giving φ=2πΔx/λ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aec46b1d85df",
+      "question": "If the wavelength in a YDSE experiment is halved, what happens to fringe width?",
+      "options": [
+        "It becomes four times as large",
+        "It stays unchanged",
+        "It is halved",
+        "It doubles"
+      ],
+      "answer_index": 2,
+      "explanation": "Because β is directly proportional to λ, halving λ halves the fringe width.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b63056276a61",
+      "question": "What type of pattern does a single slit produce in the far field?",
+      "options": [
+        "Only one sharp geometric shadow edge",
+        "A uniform bright screen",
+        "A broad central maximum with weaker side maxima",
+        "Equally spaced bright fringes of equal width and intensity"
+      ],
+      "answer_index": 2,
+      "explanation": "Single-slit diffraction has a broad central maximum and weaker secondary maxima.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee44842bdffb",
+      "question": "In a uniform medium, what does the normal to a wavefront indicate?",
+      "options": [
+        "The direction of decreasing frequency",
+        "The path difference between two rays",
+        "The direction of propagation of the wave",
+        "The direction of vibration for every wave"
+      ],
+      "answer_index": 2,
+      "explanation": "Rays are perpendicular to wavefronts and point in the propagation direction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0f9949da9bf9",
+      "question": "Using Huygens’ construction, what is the reflected angle for an incident plane wave at a plane surface?",
+      "options": [
+        "Always 90 degrees",
+        "Equal to the angle of incidence",
+        "Twice the angle of incidence",
+        "Half the angle of incidence"
+      ],
+      "answer_index": 1,
+      "explanation": "The reflected wavefront construction reproduces the law of reflection.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_87898ce37a77",
+      "question": "When light enters a medium with higher refractive index, what happens to its frequency at the boundary?",
+      "options": [
+        "Frequency is halved in every medium",
+        "Frequency remains unchanged",
+        "Frequency increases in proportion to refractive index",
+        "Frequency becomes zero"
+      ],
+      "answer_index": 1,
+      "explanation": "The source fixes frequency; speed and wavelength change at the boundary.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f59f0f9177de",
+      "question": "When light enters an optically denser medium, which wave property changes?",
+      "options": [
+        "Its frequency and speed both increase",
+        "Only its amplitude changes",
+        "Its wavelength increases while speed decreases",
+        "Its speed and wavelength decrease while frequency stays fixed"
+      ],
+      "answer_index": 3,
+      "explanation": "In a higher-index medium v=c/n and λ=v/f, while the frequency remains continuous across the boundary.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aec1aba343fe",
+      "question": "Two independent lamps of the same colour generally do not produce stable interference fringes because they lack what?",
+      "options": [
+        "Any electric field",
+        "A common direction of energy flow",
+        "A fixed phase relationship",
+        "Equal wavelengths"
+      ],
+      "answer_index": 2,
+      "explanation": "Independent sources have randomly varying relative phases, so their fringe pattern averages away.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_360d0492be25",
+      "question": "In an interference pattern, what does a bright fringe indicate about the phase of the arriving waves?",
+      "options": [
+        "They have zero amplitude",
+        "Their frequencies must differ",
+        "They arrive in phase modulo 2π",
+        "They arrive exactly π radians out of phase"
+      ],
+      "answer_index": 2,
+      "explanation": "Constructive interference occurs when phase difference is an integer multiple of 2π.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_30a140c92bf6",
+      "question": "A double-slit experiment has slit separation d and fringe width β. What wavelength follows from β=λD/d?",
+      "options": [
+        "βd/D",
+        "Fringe width times screen distance divided by slit separation",
+        "dD/β",
+        "β/(dD)"
+      ],
+      "answer_index": 0,
+      "explanation": "Rearranging β=λD/d gives λ=βd/D.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}
