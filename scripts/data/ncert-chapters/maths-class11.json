@@ -131,6 +131,45 @@
         "The internal section formula weights each endpoint by the opposite ratio term.",
         "Distinct parallel non-vertical lines have equal slopes; perpendicular non-vertical lines have slopes whose product is -1."
       ]
+    },
+    {
+      "n": 10,
+      "slug": "conic-sections",
+      "title": "Conic Sections",
+      "summary": "Compare circles, parabolas, ellipses and hyperbolas through their standard equations, centres or foci, eccentricities and key coordinate properties.",
+      "facts": [
+        "A circle with centre (h,k) and radius r has equation (x-h)^2+(y-k)^2=r^2.",
+        "For an ellipse with a>b, c^2=a^2-b^2 and eccentricity is c/a.",
+        "The parabola y^2=4ax has focus (a,0), directrix x=-a and latus rectum length 4a.",
+        "For a hyperbola, c^2=a^2+b^2 and eccentricity c/a is greater than 1.",
+        "Standard equations describe orientation; changing signs or swapping axes changes the transverse or major axis."
+      ]
+    },
+    {
+      "n": 11,
+      "slug": "introduction-to-three-dimensional-geometry",
+      "title": "Introduction to Three Dimensional Geometry",
+      "summary": "Locate points in space using ordered triples, identify axes, coordinate planes and octants, and calculate distances and midpoints in three dimensions.",
+      "facts": [
+        "A point in space is represented by an ordered triple (x,y,z).",
+        "The coordinate planes are obtained by setting one coordinate to zero: XY has z=0, XZ has y=0, and YZ has x=0.",
+        "The distance formula extends the Pythagorean theorem to three coordinate differences.",
+        "The midpoint is found by averaging x-, y- and z-coordinates separately.",
+        "The signs of the three coordinates identify one of eight octants when no coordinate is zero."
+      ]
+    },
+    {
+      "n": 12,
+      "slug": "limits-and-derivatives",
+      "title": "Limits and Derivatives",
+      "summary": "Evaluate limits by substitution, factorisation and standard trigonometric limits, then interpret derivatives as instantaneous rates of change and apply basic differentiation rules.",
+      "facts": [
+        "For a polynomial, the limit at x=a equals its value at a.",
+        "Factoring can simplify a quotient whose direct substitution gives 0/0, while the limit point itself remains excluded during cancellation.",
+        "The standard limit sin(x)/x=1 applies when x is measured in radians.",
+        "The power rule gives d(x^n)/dx = n x^(n-1).",
+        "A derivative at a point gives the instantaneous rate of change or tangent slope when the derivative exists."
+      ]
     }
   ]
 }

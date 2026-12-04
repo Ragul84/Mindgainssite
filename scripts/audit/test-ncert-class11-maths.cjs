@@ -9,6 +9,7 @@ const expected = [
   'sets.json', 'relations-and-functions.json', 'trigonometric-functions.json',
   'complex-numbers-and-quadratic-equations.json', 'linear-inequalities.json', 'permutations-and-combinations.json',
   'binomial-theorem.json', 'sequences-and-series.json', 'straight-lines.json',
+  'conic-sections.json', 'introduction-to-three-dimensional-geometry.json', 'limits-and-derivatives.json',
 ];
 const failures = [];
 for (const file of expected) {
@@ -48,10 +49,23 @@ const checks = [
   ['sequences-and-series.json', 'A geometric progression has first term 2 and common ratio 3', '486'],
   ['straight-lines.json', 'Find the distance between (0, 0) and (3, 4)', '5'],
   ['straight-lines.json', 'For the line 2x + 3y = 12, what are the x- and y-intercepts?', '6 and 4'],
+  ['conic-sections.json', 'Find the centre of the circle', '(2, -1)'],
+  ['conic-sections.json', 'For the ellipse x^2/25 + y^2/9 = 1, what is the focal distance c?', '4'],
+  ['conic-sections.json', 'The parabola y^2 = 8x opens to the right.', '(2, 0)'],
+  ['conic-sections.json', 'Find c for the hyperbola x^2/9 - y^2/16 = 1.', '5'],
+  ['introduction-to-three-dimensional-geometry.json', 'Which coordinate plane contains (2, 3, 0)?', 'XY-plane'],
+  ['introduction-to-three-dimensional-geometry.json', 'Find the distance between (0, 0, 0) and (2, 3, 6).', '7'],
+  ['introduction-to-three-dimensional-geometry.json', 'What is the midpoint of the segment joining (1, 2, 3) and (5, 6, 7)?', '(3, 4, 5)'],
+  ['introduction-to-three-dimensional-geometry.json', 'In which octant is the point (-2, 3, 4)?', 'Octant II'],
+  ['limits-and-derivatives.json', 'Evaluate lim(x -> 2) (x^2 + -4)', '0'],
+  ['limits-and-derivatives.json', 'Evaluate lim(x -> 3) (x^2 - 9)/(x - 3)', '6'],
+  ['limits-and-derivatives.json', 'Evaluate lim(x -> 0) sin(2x)/x', '2'],
+  ['limits-and-derivatives.json', 'If f(x)=x^2, what is f\'(4)?', '8'],
+  ['limits-and-derivatives.json', 'If f(x)=x^3 + 2x, find f\'(3).', '29'],
 ];
 for (const [file, prefix, answer] of checks) {
   const q = byStem(file, prefix);
   if (!q || q.options[q.answer_index] !== answer) failures.push(`${file}: deterministic answer check failed for ${prefix}`);
 }
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
-console.log('Class 11 Maths: 270/270 structurally eligible; uniqueness, provenance and deterministic key checks passed.');
+console.log('Class 11 Maths: 360/360 structurally eligible; uniqueness, provenance and deterministic key checks passed.');

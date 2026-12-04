@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Conic Sections",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Conic Sections",
+  "chapter": 10,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch10-conic-sections",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 10 (Conic Sections; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh110.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "Find the centre of the circle (x - 2)^2 + (y + 1)^2 = 9.",
+      "options": [
+        "(-2, -1)",
+        "(2, 1)",
+        "(3, 3)",
+        "(2, -1)"
+      ],
+      "answer_index": 3,
+      "explanation": "A circle in this form has centre (h,k), so its centre is (2, -1).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6916adedc288"
+    },
+    {
+      "question": "Find the centre of the circle (x + 3)^2 + (y - 4)^2 = 4.",
+      "options": [
+        "(3, 4)",
+        "(-3, -4)",
+        "(2, 2)",
+        "(-3, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "A circle in this form has centre (h,k), so its centre is (-3, 4).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b12c8f90e81a"
+    },
+    {
+      "question": "Find the centre of the circle (x - 1)^2 + (y - 5)^2 = 25.",
+      "options": [
+        "(-1, 5)",
+        "(1, -5)",
+        "(5, 5)",
+        "(1, 5)"
+      ],
+      "answer_index": 3,
+      "explanation": "A circle in this form has centre (h,k), so its centre is (1, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_05b862c5ab9f"
+    },
+    {
+      "question": "What is the radius of (x - 1)^2 + (y - 2)^2 = 16?",
+      "options": [
+        "16",
+        "5",
+        "8",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "The right side is r^2 = 16; therefore the radius is 4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a50a129a0b8f"
+    },
+    {
+      "question": "What is the radius of (x + 2)^2 + (y - 3)^2 = 25?",
+      "options": [
+        "6",
+        "10",
+        "5",
+        "25"
+      ],
+      "answer_index": 2,
+      "explanation": "The right side is r^2 = 25; therefore the radius is 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_82d825448f59"
+    },
+    {
+      "question": "What is the radius of (x - 0)^2 + (y + 1)^2 = 9?",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "The right side is r^2 = 9; therefore the radius is 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_18cf48b51060"
+    },
+    {
+      "question": "For the ellipse x^2/25 + y^2/9 = 1, what is the focal distance c?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer_index": 1,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 25-9=16; hence c=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_47fba9cde784"
+    },
+    {
+      "question": "For the ellipse x^2/169 + y^2/25 = 1, what is the focal distance c?",
+      "options": [
+        "12",
+        "8",
+        "5",
+        "13"
+      ],
+      "answer_index": 0,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 169-25=144; hence c=12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_50d119143270"
+    },
+    {
+      "question": "For the ellipse x^2/100 + y^2/64 = 1, what is the focal distance c?",
+      "options": [
+        "6",
+        "2",
+        "8",
+        "7"
+      ],
+      "answer_index": 0,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 100-64=36; hence c=6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c809fbc09d79"
+    },
+    {
+      "question": "For the ellipse x^2/289 + y^2/64 = 1, what is the focal distance c?",
+      "options": [
+        "16",
+        "15",
+        "9",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 289-64=225; hence c=15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ef3fd901cd84"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/25 + y^2/9 = 1?",
+      "options": [
+        "0.8",
+        "0.6",
+        "1.25",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "The focal distance is c=sqrt(25-9)=4; eccentricity e=c/a=4/5=0.8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c8f4dcc13cf0"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/100 + y^2/36 = 1?",
+      "options": [
+        "0.6",
+        "1.25",
+        "0.9",
+        "0.8"
+      ],
+      "answer_index": 3,
+      "explanation": "The focal distance is c=sqrt(100-36)=8; eccentricity e=c/a=8/10=0.8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c9edd9e63283"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/169 + y^2/25 = 1?",
+      "options": [
+        "1",
+        "0.9230769230769231",
+        "0.38461538461538464",
+        "1.0833333333333333"
+      ],
+      "answer_index": 1,
+      "explanation": "The focal distance is c=sqrt(169-25)=12; eccentricity e=c/a=12/13=0.9230769230769231.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d7fb8c046275"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/289 + y^2/225 = 1?",
+      "options": [
+        "0.5294117647058824",
+        "0.47058823529411764",
+        "0.8823529411764706",
+        "2.125"
+      ],
+      "answer_index": 1,
+      "explanation": "The focal distance is c=sqrt(289-225)=8; eccentricity e=c/a=8/17=0.47058823529411764.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c31646a59687"
+    },
+    {
+      "question": "The parabola y^2 = 4x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(-1, 0)",
+        "(0, 1)",
+        "(0, -1)",
+        "(1, 0)"
+      ],
+      "answer_index": 3,
+      "explanation": "Comparing with y^2=4ax gives a=1; the focus is (1,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b17d33ddd508"
+    },
+    {
+      "question": "The parabola y^2 = 8x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(0, 2)",
+        "(0, -2)",
+        "(2, 0)",
+        "(-2, 0)"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with y^2=4ax gives a=2; the focus is (2,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_12d644a20e75"
+    },
+    {
+      "question": "The parabola y^2 = 12x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(0, 3)",
+        "(0, -3)",
+        "(3, 0)",
+        "(-3, 0)"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with y^2=4ax gives a=3; the focus is (3,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1a6276520e64"
+    },
+    {
+      "question": "The parabola y^2 = 20x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(5, 0)",
+        "(-5, 0)",
+        "(0, 5)",
+        "(0, -5)"
+      ],
+      "answer_index": 0,
+      "explanation": "Comparing with y^2=4ax gives a=5; the focus is (5,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d490291c5fd7"
+    },
+    {
+      "question": "For the parabola x^2 = 8y, where is its directrix?",
+      "options": [
+        "x = -2",
+        "x = 2",
+        "y = -2",
+        "y = 2"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with x^2=4ay gives a=2; the directrix is y=-a, or y=-2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_aad97f38524b"
+    },
+    {
+      "question": "For the parabola x^2 = 12y, where is its directrix?",
+      "options": [
+        "x = -3",
+        "x = 3",
+        "y = -3",
+        "y = 3"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with x^2=4ay gives a=3; the directrix is y=-a, or y=-3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_22c6681315a1"
+    },
+    {
+      "question": "For the parabola x^2 = 16y, where is its directrix?",
+      "options": [
+        "x = -4",
+        "x = 4",
+        "y = -4",
+        "y = 4"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with x^2=4ay gives a=4; the directrix is y=-a, or y=-4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7e5bbda52f4b"
+    },
+    {
+      "question": "For the parabola x^2 = 24y, where is its directrix?",
+      "options": [
+        "x = 6",
+        "y = -6",
+        "y = 6",
+        "x = -6"
+      ],
+      "answer_index": 1,
+      "explanation": "Comparing with x^2=4ay gives a=6; the directrix is y=-a, or y=-6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c3e63b3ad148"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/9 - y^2/16 = 1.",
+      "options": [
+        "5",
+        "7",
+        "4",
+        "-1 (negative 1)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=9+16=25, so c=5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d435bc9d4d4e"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/25 - y^2/144 = 1.",
+      "options": [
+        "17",
+        "12",
+        "-7 (negative 7)",
+        "13"
+      ],
+      "answer_index": 3,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=25+144=169, so c=13.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e5afdce6988e"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/64 - y^2/225 = 1.",
+      "options": [
+        "-7 (negative 7)",
+        "17",
+        "23",
+        "16"
+      ],
+      "answer_index": 1,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=64+225=289, so c=17.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_bf8fddf7cbc1"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/49 - y^2/576 = 1.",
+      "options": [
+        "24",
+        "-17 (negative 17)",
+        "25",
+        "31"
+      ],
+      "answer_index": 2,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=49+576=625, so c=25.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ca646e1eb9d4"
+    },
+    {
+      "question": "What is the eccentricity of x^2/9 - y^2/16 = 1?",
+      "options": [
+        "1.3333333333333333",
+        "0.6",
+        "2.666666666666667",
+        "1.6666666666666667"
+      ],
+      "answer_index": 3,
+      "explanation": "Here c=sqrt(9+16)=5; e=c/a=5/3=1.6666666666666667.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4d40fe164d66"
+    },
+    {
+      "question": "What is the eccentricity of x^2/25 - y^2/144 = 1?",
+      "options": [
+        "2.6",
+        "2.4",
+        "0.38461538461538464",
+        "3.6"
+      ],
+      "answer_index": 0,
+      "explanation": "Here c=sqrt(25+144)=13; e=c/a=13/5=2.6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9c996fb26f5a"
+    },
+    {
+      "question": "What is the eccentricity of x^2/64 - y^2/225 = 1?",
+      "options": [
+        "1.875",
+        "0.47058823529411764",
+        "2",
+        "2.125"
+      ],
+      "answer_index": 3,
+      "explanation": "Here c=sqrt(64+225)=17; e=c/a=17/8=2.125.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_11d4786618c2"
+    },
+    {
+      "question": "What is the eccentricity of x^2/49 - y^2/576 = 1?",
+      "options": [
+        "4.571428571428571",
+        "3.5714285714285716",
+        "3.4285714285714284",
+        "0.28"
+      ],
+      "answer_index": 1,
+      "explanation": "Here c=sqrt(49+576)=25; e=c/a=25/7=3.5714285714285716.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7bafaf136b05"
+    }
+  ]
+}

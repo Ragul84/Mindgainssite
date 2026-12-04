@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Introduction to Three Dimensional Geometry",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Introduction to Three Dimensional Geometry",
+  "chapter": 11,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch11-introduction-to-three-dimensional-geometry",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 11 (Introduction to Three Dimensional Geometry; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh111.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "The point (4, 0, 0) lies on which coordinate axis?",
+      "options": [
+        "XY-plane",
+        "x-axis",
+        "y-axis",
+        "z-axis"
+      ],
+      "answer_index": 1,
+      "explanation": "A point on the x-axis has only its x-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_afff4aeb50e6"
+    },
+    {
+      "question": "The point (0, -3, 0) lies on which coordinate axis?",
+      "options": [
+        "z-axis",
+        "XY-plane",
+        "y-axis",
+        "x-axis"
+      ],
+      "answer_index": 2,
+      "explanation": "A point on the y-axis has only its y-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ce66995bc079"
+    },
+    {
+      "question": "The point (0, 0, 7) lies on which coordinate axis?",
+      "options": [
+        "x-axis",
+        "y-axis",
+        "XY-plane",
+        "z-axis"
+      ],
+      "answer_index": 3,
+      "explanation": "A point on the z-axis has only its z-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_05bf061ffb5a"
+    },
+    {
+      "question": "The point (-2, 0, 0) lies on which coordinate axis?",
+      "options": [
+        "y-axis",
+        "z-axis",
+        "XY-plane",
+        "x-axis"
+      ],
+      "answer_index": 3,
+      "explanation": "A point on the x-axis has only its x-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a93ac1050086"
+    },
+    {
+      "question": "Which coordinate plane contains (2, 3, 0)?",
+      "options": [
+        "XY-plane",
+        "YZ-plane",
+        "XZ-plane",
+        "origin"
+      ],
+      "answer_index": 0,
+      "explanation": "The XY-plane has the remaining coordinate equal to zero; here the point's z-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_68cf915ae540"
+    },
+    {
+      "question": "Which coordinate plane contains (-1, 0, 5)?",
+      "options": [
+        "XZ-plane",
+        "XY-plane",
+        "YZ-plane",
+        "origin"
+      ],
+      "answer_index": 0,
+      "explanation": "The XZ-plane has the remaining coordinate equal to zero; here the point's y-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_38a78a0e3438"
+    },
+    {
+      "question": "Which coordinate plane contains (0, -4, 2)?",
+      "options": [
+        "XY-plane",
+        "XZ-plane",
+        "origin",
+        "YZ-plane"
+      ],
+      "answer_index": 3,
+      "explanation": "The YZ-plane has the remaining coordinate equal to zero; here the point's x-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d9d059d45880"
+    },
+    {
+      "question": "Which coordinate plane contains (7, -2, 0)?",
+      "options": [
+        "XZ-plane",
+        "origin",
+        "XY-plane",
+        "YZ-plane"
+      ],
+      "answer_index": 2,
+      "explanation": "The XY-plane has the remaining coordinate equal to zero; here the point's z-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_aefde08f38f9"
+    },
+    {
+      "question": "Find the distance between (0, 0, 0) and (2, 3, 6).",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "11"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance = sqrt((2-0)^2+(3-0)^2+(6-0)^2) = sqrt(49) = 7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_409fa2ae98c8"
+    },
+    {
+      "question": "Find the distance between (1, 2, 3) and (4, 6, 3).",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "Distance = sqrt((4-1)^2+(6-2)^2+(3-3)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0f8393b7533e"
+    },
+    {
+      "question": "Find the distance between (-1, 0, 2) and (2, 4, 2).",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "Distance = sqrt((2--1)^2+(4-0)^2+(2-2)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a756e029c211"
+    },
+    {
+      "question": "Find the distance between (1, -2, 0) and (1, 4, 8).",
+      "options": [
+        "9",
+        "14",
+        "10",
+        "11"
+      ],
+      "answer_index": 2,
+      "explanation": "Distance = sqrt((1-1)^2+(4--2)^2+(8-0)^2) = sqrt(100) = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4a54ba20fc72"
+    },
+    {
+      "question": "Find the distance between (-2, 1, 5) and (4, 1, -3).",
+      "options": [
+        "11",
+        "9",
+        "14",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = sqrt((4--2)^2+(1-1)^2+(-3-5)^2) = sqrt(100) = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_49de838a0b91"
+    },
+    {
+      "question": "Find the distance between (3, 2, -1) and (6, 6, 7).",
+      "options": [
+        "15",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "Distance = sqrt((6-3)^2+(6-2)^2+(7--1)^2) = sqrt(81) = 9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f3dcc12436d3"
+    },
+    {
+      "question": "Find the distance between (2, -1, 4) and (2, 2, 8).",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance = sqrt((2-2)^2+(2--1)^2+(8-4)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_343664734a7c"
+    },
+    {
+      "question": "Find the distance between (-3, 4, 1) and (1, 4, 4).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = sqrt((1--3)^2+(4-4)^2+(4-1)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_51e6f72109d1"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (1, 2, 3) and (5, 6, 7)?",
+      "options": [
+        "(3, 4, 6)",
+        "(3, 4, 5)",
+        "(4, 4, 5)",
+        "(3, 5, 5)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average corresponding coordinates: the midpoint is (3, 4, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7bfb50bfc998"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (-2, 4, 0) and (6, 0, 8)?",
+      "options": [
+        "(3, 2, 4)",
+        "(2, 3, 4)",
+        "(2, 2, 5)",
+        "(2, 2, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (2, 2, 4).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e9fe3c02a4ce"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (0, -3, 5) and (4, 1, -1)?",
+      "options": [
+        "(2, -1, 3)",
+        "(2, -1, 2)",
+        "(3, -1, 2)",
+        "(2, 0, 2)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average corresponding coordinates: the midpoint is (2, -1, 2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_abbf018f160a"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (-5, -1, 2) and (3, 7, 6)?",
+      "options": [
+        "(0, 3, 4)",
+        "(-1, 4, 4)",
+        "(-1, 3, 5)",
+        "(-1, 3, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (-1, 3, 4).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5941e578b9b8"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (2, 0, -4) and (8, 6, 2)?",
+      "options": [
+        "(6, 3, -1)",
+        "(5, 4, -1)",
+        "(5, 3, 0)",
+        "(5, 3, -1)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (5, 3, -1).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c599059cd1b0"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (-4, 2, 1) and (0, -2, 9)?",
+      "options": [
+        "(-1, 0, 5)",
+        "(-2, 1, 5)",
+        "(-2, 0, 6)",
+        "(-2, 0, 5)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (-2, 0, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a19242950b4e"
+    },
+    {
+      "question": "In which octant is the point (2, 3, 4)?",
+      "options": [
+        "Octant III",
+        "Octant IV",
+        "Octant I",
+        "Octant II"
+      ],
+      "answer_index": 2,
+      "explanation": "The signs (+, +, +) correspond to octant I.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_86215745ce95"
+    },
+    {
+      "question": "In which octant is the point (-2, 3, 4)?",
+      "options": [
+        "Octant IV",
+        "Octant II",
+        "Octant I",
+        "Octant III"
+      ],
+      "answer_index": 1,
+      "explanation": "The signs (-, +, +) correspond to octant II.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_174f6b064ba7"
+    },
+    {
+      "question": "In which octant is the point (-2, -3, 4)?",
+      "options": [
+        "Octant III",
+        "Octant I",
+        "Octant II",
+        "Octant IV"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (-, -, +) correspond to octant III.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6847f48b99f7"
+    },
+    {
+      "question": "In which octant is the point (2, -3, 4)?",
+      "options": [
+        "Octant III",
+        "Octant IV",
+        "Octant I",
+        "Octant II"
+      ],
+      "answer_index": 1,
+      "explanation": "The signs (+, -, +) correspond to octant IV.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_17665c7dc90f"
+    },
+    {
+      "question": "In which octant is the point (2, 3, -4)?",
+      "options": [
+        "Octant V",
+        "Octant I",
+        "Octant II",
+        "Octant III"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (+, +, -) correspond to octant V.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c02442db9790"
+    },
+    {
+      "question": "In which octant is the point (-2, 3, -4)?",
+      "options": [
+        "Octant VI",
+        "Octant I",
+        "Octant II",
+        "Octant III"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (-, +, -) correspond to octant VI.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b4039c118f2c"
+    },
+    {
+      "question": "In which octant is the point (-2, -3, -4)?",
+      "options": [
+        "Octant VII",
+        "Octant I",
+        "Octant II",
+        "Octant III"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (-, -, -) correspond to octant VII.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_102d7530ccff"
+    },
+    {
+      "question": "In which octant is the point (2, -3, -4)?",
+      "options": [
+        "Octant III",
+        "Octant VIII",
+        "Octant I",
+        "Octant II"
+      ],
+      "answer_index": 1,
+      "explanation": "The signs (+, -, -) correspond to octant VIII.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d377ce8a4227"
+    }
+  ]
+}

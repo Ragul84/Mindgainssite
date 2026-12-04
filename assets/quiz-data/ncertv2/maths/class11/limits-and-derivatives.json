@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Limits and Derivatives",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Limits and Derivatives",
+  "chapter": 12,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch12-limits-and-derivatives",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 12 (Limits and Derivatives; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh112.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "Evaluate lim(x -> 1) (x^2 + 3)",
+      "options": [
+        "-2 (negative 2)",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Polynomials are continuous, so substitute x=1: 1^2+(3)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_32cc37854365"
+    },
+    {
+      "question": "Evaluate lim(x -> 2) (x^2 + -4)",
+      "options": [
+        "-1 (negative 1)",
+        "8",
+        "2",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "Polynomials are continuous, so substitute x=2: 2^2+(-4)=0.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_bd1333601046"
+    },
+    {
+      "question": "Evaluate lim(x -> -3) (x^2 + 5)",
+      "options": [
+        "4",
+        "16",
+        "14",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "Polynomials are continuous, so substitute x=-3: -3^2+(5)=14.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1a195b90557f"
+    },
+    {
+      "question": "Evaluate lim(x -> 4) (x^2 + 2)",
+      "options": [
+        "14",
+        "20",
+        "18",
+        "7"
+      ],
+      "answer_index": 2,
+      "explanation": "Polynomials are continuous, so substitute x=4: 4^2+(2)=18.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_562ca7b5592a"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) (x^2 + -7)",
+      "options": [
+        "-7 (negative 7)",
+        "-6 (negative 6)",
+        "7",
+        "-5 (negative 5)"
+      ],
+      "answer_index": 0,
+      "explanation": "Polynomials are continuous, so substitute x=0: 0^2+(-7)=-7.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c0743c8b9b2d"
+    },
+    {
+      "question": "Evaluate lim(x -> 2) (2x + 3)",
+      "options": [
+        "5",
+        "1",
+        "9",
+        "7"
+      ],
+      "answer_index": 3,
+      "explanation": "Substitute x=2 in this linear polynomial: 2(2)+(3)=7.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f99bc607f468"
+    },
+    {
+      "question": "Evaluate lim(x -> 3) (2x + -2)",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "1"
+      ],
+      "answer_index": 2,
+      "explanation": "Substitute x=3 in this linear polynomial: 2(3)+(-2)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b2723187e253"
+    },
+    {
+      "question": "Evaluate lim(x -> 4) (2x + 5)",
+      "options": [
+        "15",
+        "13",
+        "9",
+        "3"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=4 in this linear polynomial: 2(4)+(5)=13.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0b7608a94f37"
+    },
+    {
+      "question": "Evaluate lim(x -> -1) (2x + 6)",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "-8 (negative 8)"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=-1 in this linear polynomial: 2(-1)+(6)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fb88f6a3bfb3"
+    },
+    {
+      "question": "Evaluate lim(x -> 5) (2x + -1)",
+      "options": [
+        "10",
+        "9",
+        "4",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=5 in this linear polynomial: 2(5)+(-1)=9.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6bbe7727ac3f"
+    },
+    {
+      "question": "Evaluate lim(x -> 1) (x^2 - 1)/(x - 1)",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer_index": 1,
+      "explanation": "Factor x^2-1=(x-1)(x+1). For x not equal to 1, the quotient is x+1; its limit is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9bc41511dca8"
+    },
+    {
+      "question": "Evaluate lim(x -> 2) (x^2 - 4)/(x - 2)",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "Factor x^2-4=(x-2)(x+2). For x not equal to 2, the quotient is x+2; its limit is 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2e0abc8a7f09"
+    },
+    {
+      "question": "Evaluate lim(x -> 3) (x^2 - 9)/(x - 3)",
+      "options": [
+        "6",
+        "3",
+        "7",
+        "11"
+      ],
+      "answer_index": 0,
+      "explanation": "Factor x^2-9=(x-3)(x+3). For x not equal to 3, the quotient is x+3; its limit is 6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fc2f9a74e892"
+    },
+    {
+      "question": "Evaluate lim(x -> 5) (x^2 - 25)/(x - 5)",
+      "options": [
+        "5",
+        "11",
+        "27",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Factor x^2-25=(x-5)(x+5). For x not equal to 5, the quotient is x+5; its limit is 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9da4f123bd25"
+    },
+    {
+      "question": "Evaluate lim(x -> 7) (x^2 - 49)/(x - 7)",
+      "options": [
+        "7",
+        "15",
+        "51",
+        "14"
+      ],
+      "answer_index": 3,
+      "explanation": "Factor x^2-49=(x-7)(x+7). For x not equal to 7, the quotient is x+7; its limit is 14.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_61aba68c59ce"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(2x)/x, with angles in radians.",
+      "options": [
+        "1",
+        "0",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "Rewrite as 2 times sin(2x)/(2x). Since lim(u -> 0) sin(u)/u=1, the result is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9d9e8534e935"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(3x)/x, with angles in radians.",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "9"
+      ],
+      "answer_index": 0,
+      "explanation": "Rewrite as 3 times sin(3x)/(3x). Since lim(u -> 0) sin(u)/u=1, the result is 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_08dcd839d9e4"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(4x)/x, with angles in radians.",
+      "options": [
+        "16",
+        "4",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "Rewrite as 4 times sin(4x)/(4x). Since lim(u -> 0) sin(u)/u=1, the result is 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c7c706f7809e"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(5x)/x, with angles in radians.",
+      "options": [
+        "25",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "Rewrite as 5 times sin(5x)/(5x). Since lim(u -> 0) sin(u)/u=1, the result is 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_73a5cd50f604"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(7x)/x, with angles in radians.",
+      "options": [
+        "49",
+        "7",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "Rewrite as 7 times sin(7x)/(7x). Since lim(u -> 0) sin(u)/u=1, the result is 7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8fd5ed3eefcb"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(2)?",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "Using the power rule f'(x)=2x, so f'(2)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_60ad1c8e3a9b"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(3)?",
+      "options": [
+        "3",
+        "7",
+        "6",
+        "9"
+      ],
+      "answer_index": 2,
+      "explanation": "Using the power rule f'(x)=2x, so f'(3)=6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_de768fb296bf"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(4)?",
+      "options": [
+        "4",
+        "9",
+        "8",
+        "16"
+      ],
+      "answer_index": 2,
+      "explanation": "Using the power rule f'(x)=2x, so f'(4)=8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f605eb538063"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(5)?",
+      "options": [
+        "25",
+        "5",
+        "11",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Using the power rule f'(x)=2x, so f'(5)=10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a5ddf6a8267b"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(6)?",
+      "options": [
+        "12",
+        "36",
+        "6",
+        "13"
+      ],
+      "answer_index": 0,
+      "explanation": "Using the power rule f'(x)=2x, so f'(6)=12.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f808009d8024"
+    },
+    {
+      "question": "If f(x)=x^3 + 2x, find f'(3).",
+      "options": [
+        "11",
+        "25",
+        "30",
+        "29"
+      ],
+      "answer_index": 3,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+2; therefore f'(3)=3(3)^2+(2)=29.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_011bb27ffc95"
+    },
+    {
+      "question": "If f(x)=x^3 + -1x, find f'(4).",
+      "options": [
+        "49",
+        "47",
+        "15",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+-1; therefore f'(4)=3(4)^2+(-1)=47.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_030cfefbff95"
+    },
+    {
+      "question": "If f(x)=x^3 + 6x, find f'(5).",
+      "options": [
+        "81",
+        "31",
+        "21",
+        "69"
+      ],
+      "answer_index": 0,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+6; therefore f'(5)=3(5)^2+(6)=81.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7c467b682fbd"
+    },
+    {
+      "question": "If f(x)=x^3 + -3x, find f'(7).",
+      "options": [
+        "18",
+        "150",
+        "144",
+        "46"
+      ],
+      "answer_index": 2,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+-3; therefore f'(7)=3(7)^2+(-3)=144.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b60676c3f1ee"
+    },
+    {
+      "question": "If f(x)=x^3 + 9x, find f'(2).",
+      "options": [
+        "21",
+        "13",
+        "15",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+9; therefore f'(2)=3(2)^2+(9)=21.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_701e45c8d4d3"
+    }
+  ]
+}

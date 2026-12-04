@@ -3771,6 +3771,1210 @@
       "difficulty": "medium",
       "qa": "new_maths_ncert_pdf",
       "id": "rollout_straight-lines_ncq_7510def6a049"
+    },
+    {
+      "question": "Find the centre of the circle (x - 2)^2 + (y + 1)^2 = 9.",
+      "options": [
+        "(-2, -1)",
+        "(2, 1)",
+        "(3, 3)",
+        "(2, -1)"
+      ],
+      "answer_index": 3,
+      "explanation": "A circle in this form has centre (h,k), so its centre is (2, -1).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_6916adedc288"
+    },
+    {
+      "question": "Find the centre of the circle (x + 3)^2 + (y - 4)^2 = 4.",
+      "options": [
+        "(3, 4)",
+        "(-3, -4)",
+        "(2, 2)",
+        "(-3, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "A circle in this form has centre (h,k), so its centre is (-3, 4).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_b12c8f90e81a"
+    },
+    {
+      "question": "Find the centre of the circle (x - 1)^2 + (y - 5)^2 = 25.",
+      "options": [
+        "(-1, 5)",
+        "(1, -5)",
+        "(5, 5)",
+        "(1, 5)"
+      ],
+      "answer_index": 3,
+      "explanation": "A circle in this form has centre (h,k), so its centre is (1, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_05b862c5ab9f"
+    },
+    {
+      "question": "What is the radius of (x - 1)^2 + (y - 2)^2 = 16?",
+      "options": [
+        "16",
+        "5",
+        "8",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "The right side is r^2 = 16; therefore the radius is 4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_a50a129a0b8f"
+    },
+    {
+      "question": "What is the radius of (x + 2)^2 + (y - 3)^2 = 25?",
+      "options": [
+        "6",
+        "10",
+        "5",
+        "25"
+      ],
+      "answer_index": 2,
+      "explanation": "The right side is r^2 = 25; therefore the radius is 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_82d825448f59"
+    },
+    {
+      "question": "What is the radius of (x - 0)^2 + (y + 1)^2 = 9?",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "The right side is r^2 = 9; therefore the radius is 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_18cf48b51060"
+    },
+    {
+      "question": "For the ellipse x^2/25 + y^2/9 = 1, what is the focal distance c?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer_index": 1,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 25-9=16; hence c=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_47fba9cde784"
+    },
+    {
+      "question": "For the ellipse x^2/169 + y^2/25 = 1, what is the focal distance c?",
+      "options": [
+        "12",
+        "8",
+        "5",
+        "13"
+      ],
+      "answer_index": 0,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 169-25=144; hence c=12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_50d119143270"
+    },
+    {
+      "question": "For the ellipse x^2/100 + y^2/64 = 1, what is the focal distance c?",
+      "options": [
+        "6",
+        "2",
+        "8",
+        "7"
+      ],
+      "answer_index": 0,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 100-64=36; hence c=6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_c809fbc09d79"
+    },
+    {
+      "question": "For the ellipse x^2/289 + y^2/64 = 1, what is the focal distance c?",
+      "options": [
+        "16",
+        "15",
+        "9",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "For this ellipse, c^2 = a^2-b^2 = 289-64=225; hence c=15.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_ef3fd901cd84"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/25 + y^2/9 = 1?",
+      "options": [
+        "0.8",
+        "0.6",
+        "1.25",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "The focal distance is c=sqrt(25-9)=4; eccentricity e=c/a=4/5=0.8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_c8f4dcc13cf0"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/100 + y^2/36 = 1?",
+      "options": [
+        "0.6",
+        "1.25",
+        "0.9",
+        "0.8"
+      ],
+      "answer_index": 3,
+      "explanation": "The focal distance is c=sqrt(100-36)=8; eccentricity e=c/a=8/10=0.8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_c9edd9e63283"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/169 + y^2/25 = 1?",
+      "options": [
+        "1",
+        "0.9230769230769231",
+        "0.38461538461538464",
+        "1.0833333333333333"
+      ],
+      "answer_index": 1,
+      "explanation": "The focal distance is c=sqrt(169-25)=12; eccentricity e=c/a=12/13=0.9230769230769231.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_d7fb8c046275"
+    },
+    {
+      "question": "What is the eccentricity of the ellipse x^2/289 + y^2/225 = 1?",
+      "options": [
+        "0.5294117647058824",
+        "0.47058823529411764",
+        "0.8823529411764706",
+        "2.125"
+      ],
+      "answer_index": 1,
+      "explanation": "The focal distance is c=sqrt(289-225)=8; eccentricity e=c/a=8/17=0.47058823529411764.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_c31646a59687"
+    },
+    {
+      "question": "The parabola y^2 = 4x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(-1, 0)",
+        "(0, 1)",
+        "(0, -1)",
+        "(1, 0)"
+      ],
+      "answer_index": 3,
+      "explanation": "Comparing with y^2=4ax gives a=1; the focus is (1,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_b17d33ddd508"
+    },
+    {
+      "question": "The parabola y^2 = 8x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(0, 2)",
+        "(0, -2)",
+        "(2, 0)",
+        "(-2, 0)"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with y^2=4ax gives a=2; the focus is (2,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_12d644a20e75"
+    },
+    {
+      "question": "The parabola y^2 = 12x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(0, 3)",
+        "(0, -3)",
+        "(3, 0)",
+        "(-3, 0)"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with y^2=4ax gives a=3; the focus is (3,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_1a6276520e64"
+    },
+    {
+      "question": "The parabola y^2 = 20x opens to the right. What are the coordinates of its focus?",
+      "options": [
+        "(5, 0)",
+        "(-5, 0)",
+        "(0, 5)",
+        "(0, -5)"
+      ],
+      "answer_index": 0,
+      "explanation": "Comparing with y^2=4ax gives a=5; the focus is (5,0).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_d490291c5fd7"
+    },
+    {
+      "question": "For the parabola x^2 = 8y, where is its directrix?",
+      "options": [
+        "x = -2",
+        "x = 2",
+        "y = -2",
+        "y = 2"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with x^2=4ay gives a=2; the directrix is y=-a, or y=-2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_aad97f38524b"
+    },
+    {
+      "question": "For the parabola x^2 = 12y, where is its directrix?",
+      "options": [
+        "x = -3",
+        "x = 3",
+        "y = -3",
+        "y = 3"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with x^2=4ay gives a=3; the directrix is y=-a, or y=-3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_22c6681315a1"
+    },
+    {
+      "question": "For the parabola x^2 = 16y, where is its directrix?",
+      "options": [
+        "x = -4",
+        "x = 4",
+        "y = -4",
+        "y = 4"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing with x^2=4ay gives a=4; the directrix is y=-a, or y=-4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_7e5bbda52f4b"
+    },
+    {
+      "question": "For the parabola x^2 = 24y, where is its directrix?",
+      "options": [
+        "x = 6",
+        "y = -6",
+        "y = 6",
+        "x = -6"
+      ],
+      "answer_index": 1,
+      "explanation": "Comparing with x^2=4ay gives a=6; the directrix is y=-a, or y=-6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_c3e63b3ad148"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/9 - y^2/16 = 1.",
+      "options": [
+        "5",
+        "7",
+        "4",
+        "-1 (negative 1)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=9+16=25, so c=5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_d435bc9d4d4e"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/25 - y^2/144 = 1.",
+      "options": [
+        "17",
+        "12",
+        "-7 (negative 7)",
+        "13"
+      ],
+      "answer_index": 3,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=25+144=169, so c=13.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_e5afdce6988e"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/64 - y^2/225 = 1.",
+      "options": [
+        "-7 (negative 7)",
+        "17",
+        "23",
+        "16"
+      ],
+      "answer_index": 1,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=64+225=289, so c=17.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_bf8fddf7cbc1"
+    },
+    {
+      "question": "Find c for the hyperbola x^2/49 - y^2/576 = 1.",
+      "options": [
+        "24",
+        "-17 (negative 17)",
+        "25",
+        "31"
+      ],
+      "answer_index": 2,
+      "explanation": "For a hyperbola, c^2=a^2+b^2=49+576=625, so c=25.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_ca646e1eb9d4"
+    },
+    {
+      "question": "What is the eccentricity of x^2/9 - y^2/16 = 1?",
+      "options": [
+        "1.3333333333333333",
+        "0.6",
+        "2.666666666666667",
+        "1.6666666666666667"
+      ],
+      "answer_index": 3,
+      "explanation": "Here c=sqrt(9+16)=5; e=c/a=5/3=1.6666666666666667.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_4d40fe164d66"
+    },
+    {
+      "question": "What is the eccentricity of x^2/25 - y^2/144 = 1?",
+      "options": [
+        "2.6",
+        "2.4",
+        "0.38461538461538464",
+        "3.6"
+      ],
+      "answer_index": 0,
+      "explanation": "Here c=sqrt(25+144)=13; e=c/a=13/5=2.6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_9c996fb26f5a"
+    },
+    {
+      "question": "What is the eccentricity of x^2/64 - y^2/225 = 1?",
+      "options": [
+        "1.875",
+        "0.47058823529411764",
+        "2",
+        "2.125"
+      ],
+      "answer_index": 3,
+      "explanation": "Here c=sqrt(64+225)=17; e=c/a=17/8=2.125.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_11d4786618c2"
+    },
+    {
+      "question": "What is the eccentricity of x^2/49 - y^2/576 = 1?",
+      "options": [
+        "4.571428571428571",
+        "3.5714285714285716",
+        "3.4285714285714284",
+        "0.28"
+      ],
+      "answer_index": 1,
+      "explanation": "Here c=sqrt(49+576)=25; e=c/a=25/7=3.5714285714285716.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_conic-sections_ncq_7bafaf136b05"
+    },
+    {
+      "question": "The point (4, 0, 0) lies on which coordinate axis?",
+      "options": [
+        "XY-plane",
+        "x-axis",
+        "y-axis",
+        "z-axis"
+      ],
+      "answer_index": 1,
+      "explanation": "A point on the x-axis has only its x-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_afff4aeb50e6"
+    },
+    {
+      "question": "The point (0, -3, 0) lies on which coordinate axis?",
+      "options": [
+        "z-axis",
+        "XY-plane",
+        "y-axis",
+        "x-axis"
+      ],
+      "answer_index": 2,
+      "explanation": "A point on the y-axis has only its y-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_ce66995bc079"
+    },
+    {
+      "question": "The point (0, 0, 7) lies on which coordinate axis?",
+      "options": [
+        "x-axis",
+        "y-axis",
+        "XY-plane",
+        "z-axis"
+      ],
+      "answer_index": 3,
+      "explanation": "A point on the z-axis has only its z-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_05bf061ffb5a"
+    },
+    {
+      "question": "The point (-2, 0, 0) lies on which coordinate axis?",
+      "options": [
+        "y-axis",
+        "z-axis",
+        "XY-plane",
+        "x-axis"
+      ],
+      "answer_index": 3,
+      "explanation": "A point on the x-axis has only its x-coordinate possibly non-zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_a93ac1050086"
+    },
+    {
+      "question": "Which coordinate plane contains (2, 3, 0)?",
+      "options": [
+        "XY-plane",
+        "YZ-plane",
+        "XZ-plane",
+        "origin"
+      ],
+      "answer_index": 0,
+      "explanation": "The XY-plane has the remaining coordinate equal to zero; here the point's z-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_68cf915ae540"
+    },
+    {
+      "question": "Which coordinate plane contains (-1, 0, 5)?",
+      "options": [
+        "XZ-plane",
+        "XY-plane",
+        "YZ-plane",
+        "origin"
+      ],
+      "answer_index": 0,
+      "explanation": "The XZ-plane has the remaining coordinate equal to zero; here the point's y-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_38a78a0e3438"
+    },
+    {
+      "question": "Which coordinate plane contains (0, -4, 2)?",
+      "options": [
+        "XY-plane",
+        "XZ-plane",
+        "origin",
+        "YZ-plane"
+      ],
+      "answer_index": 3,
+      "explanation": "The YZ-plane has the remaining coordinate equal to zero; here the point's x-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_d9d059d45880"
+    },
+    {
+      "question": "Which coordinate plane contains (7, -2, 0)?",
+      "options": [
+        "XZ-plane",
+        "origin",
+        "XY-plane",
+        "YZ-plane"
+      ],
+      "answer_index": 2,
+      "explanation": "The XY-plane has the remaining coordinate equal to zero; here the point's z-coordinate is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_aefde08f38f9"
+    },
+    {
+      "question": "Find the distance between (0, 0, 0) and (2, 3, 6).",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "11"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance = sqrt((2-0)^2+(3-0)^2+(6-0)^2) = sqrt(49) = 7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_409fa2ae98c8"
+    },
+    {
+      "question": "Find the distance between (1, 2, 3) and (4, 6, 3).",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "Distance = sqrt((4-1)^2+(6-2)^2+(3-3)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_0f8393b7533e"
+    },
+    {
+      "question": "Find the distance between (-1, 0, 2) and (2, 4, 2).",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "Distance = sqrt((2--1)^2+(4-0)^2+(2-2)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_a756e029c211"
+    },
+    {
+      "question": "Find the distance between (1, -2, 0) and (1, 4, 8).",
+      "options": [
+        "9",
+        "14",
+        "10",
+        "11"
+      ],
+      "answer_index": 2,
+      "explanation": "Distance = sqrt((1-1)^2+(4--2)^2+(8-0)^2) = sqrt(100) = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_4a54ba20fc72"
+    },
+    {
+      "question": "Find the distance between (-2, 1, 5) and (4, 1, -3).",
+      "options": [
+        "11",
+        "9",
+        "14",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = sqrt((4--2)^2+(1-1)^2+(-3-5)^2) = sqrt(100) = 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_49de838a0b91"
+    },
+    {
+      "question": "Find the distance between (3, 2, -1) and (6, 6, 7).",
+      "options": [
+        "15",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "Distance = sqrt((6-3)^2+(6-2)^2+(7--1)^2) = sqrt(81) = 9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_f3dcc12436d3"
+    },
+    {
+      "question": "Find the distance between (2, -1, 4) and (2, 2, 8).",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance = sqrt((2-2)^2+(2--1)^2+(8-4)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_343664734a7c"
+    },
+    {
+      "question": "Find the distance between (-3, 4, 1) and (1, 4, 4).",
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance = sqrt((1--3)^2+(4-4)^2+(4-1)^2) = sqrt(25) = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_51e6f72109d1"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (1, 2, 3) and (5, 6, 7)?",
+      "options": [
+        "(3, 4, 6)",
+        "(3, 4, 5)",
+        "(4, 4, 5)",
+        "(3, 5, 5)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average corresponding coordinates: the midpoint is (3, 4, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_7bfb50bfc998"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (-2, 4, 0) and (6, 0, 8)?",
+      "options": [
+        "(3, 2, 4)",
+        "(2, 3, 4)",
+        "(2, 2, 5)",
+        "(2, 2, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (2, 2, 4).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_e9fe3c02a4ce"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (0, -3, 5) and (4, 1, -1)?",
+      "options": [
+        "(2, -1, 3)",
+        "(2, -1, 2)",
+        "(3, -1, 2)",
+        "(2, 0, 2)"
+      ],
+      "answer_index": 1,
+      "explanation": "Average corresponding coordinates: the midpoint is (2, -1, 2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_abbf018f160a"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (-5, -1, 2) and (3, 7, 6)?",
+      "options": [
+        "(0, 3, 4)",
+        "(-1, 4, 4)",
+        "(-1, 3, 5)",
+        "(-1, 3, 4)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (-1, 3, 4).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_5941e578b9b8"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (2, 0, -4) and (8, 6, 2)?",
+      "options": [
+        "(6, 3, -1)",
+        "(5, 4, -1)",
+        "(5, 3, 0)",
+        "(5, 3, -1)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (5, 3, -1).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_c599059cd1b0"
+    },
+    {
+      "question": "What is the midpoint of the segment joining (-4, 2, 1) and (0, -2, 9)?",
+      "options": [
+        "(-1, 0, 5)",
+        "(-2, 1, 5)",
+        "(-2, 0, 6)",
+        "(-2, 0, 5)"
+      ],
+      "answer_index": 3,
+      "explanation": "Average corresponding coordinates: the midpoint is (-2, 0, 5).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_a19242950b4e"
+    },
+    {
+      "question": "In which octant is the point (2, 3, -4)?",
+      "options": [
+        "Octant V",
+        "Octant I",
+        "Octant II",
+        "Octant III"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (+, +, -) correspond to octant V.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_c02442db9790"
+    },
+    {
+      "question": "In which octant is the point (-2, 3, -4)?",
+      "options": [
+        "Octant VI",
+        "Octant I",
+        "Octant II",
+        "Octant III"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (-, +, -) correspond to octant VI.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_b4039c118f2c"
+    },
+    {
+      "question": "In which octant is the point (-2, -3, -4)?",
+      "options": [
+        "Octant VII",
+        "Octant I",
+        "Octant II",
+        "Octant III"
+      ],
+      "answer_index": 0,
+      "explanation": "The signs (-, -, -) correspond to octant VII.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_102d7530ccff"
+    },
+    {
+      "question": "In which octant is the point (2, -3, -4)?",
+      "options": [
+        "Octant III",
+        "Octant VIII",
+        "Octant I",
+        "Octant II"
+      ],
+      "answer_index": 1,
+      "explanation": "The signs (+, -, -) correspond to octant VIII.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_introduction-to-three-dimensional-geometry_ncq_d377ce8a4227"
+    },
+    {
+      "question": "Evaluate lim(x -> 1) (x^2 + 3)",
+      "options": [
+        "-2 (negative 2)",
+        "6",
+        "4",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Polynomials are continuous, so substitute x=1: 1^2+(3)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_32cc37854365"
+    },
+    {
+      "question": "Evaluate lim(x -> 2) (x^2 + -4)",
+      "options": [
+        "-1 (negative 1)",
+        "8",
+        "2",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "Polynomials are continuous, so substitute x=2: 2^2+(-4)=0.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_bd1333601046"
+    },
+    {
+      "question": "Evaluate lim(x -> -3) (x^2 + 5)",
+      "options": [
+        "4",
+        "16",
+        "14",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "Polynomials are continuous, so substitute x=-3: -3^2+(5)=14.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_1a195b90557f"
+    },
+    {
+      "question": "Evaluate lim(x -> 4) (x^2 + 2)",
+      "options": [
+        "14",
+        "20",
+        "18",
+        "7"
+      ],
+      "answer_index": 2,
+      "explanation": "Polynomials are continuous, so substitute x=4: 4^2+(2)=18.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_562ca7b5592a"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) (x^2 + -7)",
+      "options": [
+        "-7 (negative 7)",
+        "-6 (negative 6)",
+        "7",
+        "-5 (negative 5)"
+      ],
+      "answer_index": 0,
+      "explanation": "Polynomials are continuous, so substitute x=0: 0^2+(-7)=-7.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_c0743c8b9b2d"
+    },
+    {
+      "question": "Evaluate lim(x -> 2) (2x + 3)",
+      "options": [
+        "5",
+        "1",
+        "9",
+        "7"
+      ],
+      "answer_index": 3,
+      "explanation": "Substitute x=2 in this linear polynomial: 2(2)+(3)=7.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_f99bc607f468"
+    },
+    {
+      "question": "Evaluate lim(x -> 3) (2x + -2)",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "1"
+      ],
+      "answer_index": 2,
+      "explanation": "Substitute x=3 in this linear polynomial: 2(3)+(-2)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_b2723187e253"
+    },
+    {
+      "question": "Evaluate lim(x -> 4) (2x + 5)",
+      "options": [
+        "15",
+        "13",
+        "9",
+        "3"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=4 in this linear polynomial: 2(4)+(5)=13.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_0b7608a94f37"
+    },
+    {
+      "question": "Evaluate lim(x -> -1) (2x + 6)",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "-8 (negative 8)"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=-1 in this linear polynomial: 2(-1)+(6)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_fb88f6a3bfb3"
+    },
+    {
+      "question": "Evaluate lim(x -> 5) (2x + -1)",
+      "options": [
+        "10",
+        "9",
+        "4",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=5 in this linear polynomial: 2(5)+(-1)=9.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_6bbe7727ac3f"
+    },
+    {
+      "question": "Evaluate lim(x -> 1) (x^2 - 1)/(x - 1)",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer_index": 1,
+      "explanation": "Factor x^2-1=(x-1)(x+1). For x not equal to 1, the quotient is x+1; its limit is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_9bc41511dca8"
+    },
+    {
+      "question": "Evaluate lim(x -> 2) (x^2 - 4)/(x - 2)",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "Factor x^2-4=(x-2)(x+2). For x not equal to 2, the quotient is x+2; its limit is 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_2e0abc8a7f09"
+    },
+    {
+      "question": "Evaluate lim(x -> 3) (x^2 - 9)/(x - 3)",
+      "options": [
+        "6",
+        "3",
+        "7",
+        "11"
+      ],
+      "answer_index": 0,
+      "explanation": "Factor x^2-9=(x-3)(x+3). For x not equal to 3, the quotient is x+3; its limit is 6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_fc2f9a74e892"
+    },
+    {
+      "question": "Evaluate lim(x -> 5) (x^2 - 25)/(x - 5)",
+      "options": [
+        "5",
+        "11",
+        "27",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Factor x^2-25=(x-5)(x+5). For x not equal to 5, the quotient is x+5; its limit is 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_9da4f123bd25"
+    },
+    {
+      "question": "Evaluate lim(x -> 7) (x^2 - 49)/(x - 7)",
+      "options": [
+        "7",
+        "15",
+        "51",
+        "14"
+      ],
+      "answer_index": 3,
+      "explanation": "Factor x^2-49=(x-7)(x+7). For x not equal to 7, the quotient is x+7; its limit is 14.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_61aba68c59ce"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(2x)/x, with angles in radians.",
+      "options": [
+        "1",
+        "0",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "Rewrite as 2 times sin(2x)/(2x). Since lim(u -> 0) sin(u)/u=1, the result is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_9d9e8534e935"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(3x)/x, with angles in radians.",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "9"
+      ],
+      "answer_index": 0,
+      "explanation": "Rewrite as 3 times sin(3x)/(3x). Since lim(u -> 0) sin(u)/u=1, the result is 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_08dcd839d9e4"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(4x)/x, with angles in radians.",
+      "options": [
+        "16",
+        "4",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "Rewrite as 4 times sin(4x)/(4x). Since lim(u -> 0) sin(u)/u=1, the result is 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_c7c706f7809e"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(5x)/x, with angles in radians.",
+      "options": [
+        "25",
+        "5",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "Rewrite as 5 times sin(5x)/(5x). Since lim(u -> 0) sin(u)/u=1, the result is 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_73a5cd50f604"
+    },
+    {
+      "question": "Evaluate lim(x -> 0) sin(7x)/x, with angles in radians.",
+      "options": [
+        "49",
+        "7",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "Rewrite as 7 times sin(7x)/(7x). Since lim(u -> 0) sin(u)/u=1, the result is 7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_8fd5ed3eefcb"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(2)?",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "Using the power rule f'(x)=2x, so f'(2)=4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_60ad1c8e3a9b"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(3)?",
+      "options": [
+        "3",
+        "7",
+        "6",
+        "9"
+      ],
+      "answer_index": 2,
+      "explanation": "Using the power rule f'(x)=2x, so f'(3)=6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_de768fb296bf"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(4)?",
+      "options": [
+        "4",
+        "9",
+        "8",
+        "16"
+      ],
+      "answer_index": 2,
+      "explanation": "Using the power rule f'(x)=2x, so f'(4)=8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_f605eb538063"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(5)?",
+      "options": [
+        "25",
+        "5",
+        "11",
+        "10"
+      ],
+      "answer_index": 3,
+      "explanation": "Using the power rule f'(x)=2x, so f'(5)=10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_a5ddf6a8267b"
+    },
+    {
+      "question": "If f(x)=x^2, what is f'(6)?",
+      "options": [
+        "12",
+        "36",
+        "6",
+        "13"
+      ],
+      "answer_index": 0,
+      "explanation": "Using the power rule f'(x)=2x, so f'(6)=12.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_f808009d8024"
+    },
+    {
+      "question": "If f(x)=x^3 + 2x, find f'(3).",
+      "options": [
+        "11",
+        "25",
+        "30",
+        "29"
+      ],
+      "answer_index": 3,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+2; therefore f'(3)=3(3)^2+(2)=29.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_011bb27ffc95"
+    },
+    {
+      "question": "If f(x)=x^3 + -1x, find f'(4).",
+      "options": [
+        "49",
+        "47",
+        "15",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+-1; therefore f'(4)=3(4)^2+(-1)=47.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_030cfefbff95"
+    },
+    {
+      "question": "If f(x)=x^3 + 6x, find f'(5).",
+      "options": [
+        "81",
+        "31",
+        "21",
+        "69"
+      ],
+      "answer_index": 0,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+6; therefore f'(5)=3(5)^2+(6)=81.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_7c467b682fbd"
+    },
+    {
+      "question": "If f(x)=x^3 + -3x, find f'(7).",
+      "options": [
+        "18",
+        "150",
+        "144",
+        "46"
+      ],
+      "answer_index": 2,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+-3; therefore f'(7)=3(7)^2+(-3)=144.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_b60676c3f1ee"
+    },
+    {
+      "question": "If f(x)=x^3 + 9x, find f'(2).",
+      "options": [
+        "21",
+        "13",
+        "15",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Differentiate term by term: f'(x)=3x^2+9; therefore f'(2)=3(2)^2+(9)=21.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_limits-and-derivatives_ncq_701e45c8d4d3"
     }
   ]
 }
