@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Three Dimensional Geometry",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Three Dimensional Geometry",
+  "chapter": 11,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch11-three-dimensional-geometry",
+  "source": "Original MindGains practice based on NCERT Mathematics Part II, Class XII, Reprint 2026-27, Chapter 11 (Three Dimensional Geometry; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh205.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_29cadea36ef1",
+      "question": "Find the distance between P(1,2,3) and Q(4,6,3).",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance is sqrt((4-1)^2+(6-2)^2+(3-3)^2)=5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_b4beae5a3885",
+      "question": "Find the midpoint of A(2,-1,4) and B(6,3,0).",
+      "options": [
+        "(4, 1, 2)",
+        "(8, 2, 4)",
+        "(2, 4, -4)",
+        "(4, -1, 2)"
+      ],
+      "answer_index": 0,
+      "explanation": "Average corresponding coordinates: ((2+6)/2, (-1+3)/2, (4+0)/2) = (4,1,2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_9c80dc6038fc",
+      "question": "Find the direction ratios of the line from A(1,2,3) to B(4,0,5).",
+      "options": [
+        "(3, -2, 2)",
+        "(3, 2, 2)",
+        "(4, 0, 5)",
+        "(-3, 2, -2)"
+      ],
+      "answer_index": 0,
+      "explanation": "Subtract A coordinates from B coordinates.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_e84b984f00ef",
+      "question": "Find the direction cosines of a line with direction ratios (2, 3, 6).",
+      "options": [
+        "(2/7, 3/7, 6/7)",
+        "(2/6, 3/6, 6/6)",
+        "(2/9, 3/9, 6/9)",
+        "(2/49, 3/49, 6/49)"
+      ],
+      "answer_index": 0,
+      "explanation": "The ratio magnitude is 7; divide each component by 7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_908fafffa9fb",
+      "question": "Which equation describes a line through point a with direction vector b in vector form?",
+      "options": [
+        "r = a + lambda b",
+        "r = lambda a + b",
+        "r · a = b",
+        "r × b = a"
+      ],
+      "answer_index": 0,
+      "explanation": "Every point on the line is the fixed point vector plus a scalar multiple of its direction vector.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d1868811bf1",
+      "question": "What is the angle between direction vectors (1,0,0) and (0,1,0)?",
+      "options": [
+        "0 degrees",
+        "45 degrees",
+        "180 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Their dot product is zero, so they are perpendicular.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c24c76da42bd",
+      "question": "Find the angle between direction vectors (1,0,0) and (1,1,0).",
+      "options": [
+        "60 degrees",
+        "90 degrees",
+        "45 degrees",
+        "30 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "Cos(theta)=1/sqrt(2), hence theta=45 degrees.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4dcb7a529367",
+      "question": "Find the direction ratios of a line parallel to (2,-3,1).",
+      "options": [
+        "(2, -2, 1)",
+        "(3, -2, 1)",
+        "(2, -3, -1)",
+        "(4, -6, 2)"
+      ],
+      "answer_index": 3,
+      "explanation": "Any nonzero scalar multiple gives direction ratios for the same parallel direction.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a3574b6599b5",
+      "question": "What are the direction cosines of a line equally inclined to the positive coordinate axes?",
+      "options": [
+        "(1,1,1)",
+        "(1/sqrt(3), 1/sqrt(3), 1/sqrt(3))",
+        "(1/3,1/3,1/3)",
+        "(1/2,1/2,1/2)"
+      ],
+      "answer_index": 1,
+      "explanation": "Equal direction cosines l satisfy 3l^2=1; positive inclination gives l=1/sqrt(3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_890cae73d9c8",
+      "question": "Find the distance from (1,2,3) to the xy-plane.",
+      "options": [
+        "1",
+        "2",
+        "sqrt(5)",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "The xy-plane has z=0; the perpendicular distance is |z|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c6d77f3d83a8",
+      "question": "Find the distance from (1,2,3) to the plane x=0.",
+      "options": [
+        "3",
+        "sqrt(14)",
+        "1",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "The plane x=0 is the yz-plane; the distance is |x|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_df4e032533d9",
+      "question": "Find the angle between the planes x+y+z=1 and x-y=0.",
+      "options": [
+        "cos^-1(2/sqrt(6))",
+        "90 degrees",
+        "cos^-1(1/sqrt(6))",
+        "cos^-1(1/6)"
+      ],
+      "answer_index": 1,
+      "explanation": "Their normals (1,1,1) and (1,-1,0) have dot product 1-1+0=0, so they are perpendicular.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_da9b7c58e5e0",
+      "question": "Find the direction ratios of a line joining (0,0,0) to (0,3,4).",
+      "options": [
+        "(3,0,4)",
+        "(0,3,-4)",
+        "(0, 3, 4)",
+        "(0,4,3)"
+      ],
+      "answer_index": 2,
+      "explanation": "Subtract the first point coordinates from the second.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_e1728615e7af",
+      "question": "Find the distance between (0,0,0) and (2,3,6).",
+      "options": [
+        "6",
+        "9",
+        "11",
+        "7"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance is sqrt(2^2+3^2+6^2)=sqrt(49)=7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_88a731d4b871",
+      "question": "For the line r=(1,2,3)+lambda(2,0,-1), what point is obtained at lambda=2?",
+      "options": [
+        "(5, 2, 1)",
+        "(3,2,2)",
+        "(5,4,1)",
+        "(1,2,1)"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute lambda=2 componentwise.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3c6c571cc74b",
+      "question": "What are the direction ratios of the x-axis?",
+      "options": [
+        "(1, 0, 0)",
+        "(0, 1, 0)",
+        "(0, 0, 1)",
+        "(1, 1, 0)"
+      ],
+      "answer_index": 0,
+      "explanation": "The x-coordinate changes while y and z remain fixed.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_27a1e75c7b4c",
+      "question": "Find the distance from (2, -1, 4) to the xz-plane.",
+      "options": [
+        "sqrt(21)",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "The xz-plane is y=0; the perpendicular distance is |y|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_2ab88af58c68",
+      "question": "Find the angle between the line directions (1,2,2) and (2,1,-2).",
+      "options": [
+        "60 degrees",
+        "cos^-1(1/3)",
+        "cos^-1(0) = 90 degrees",
+        "0 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "Their dot product is 2+2-4=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_6d26c2cd1858",
+      "question": "What is the distance between parallel planes z=2 and z=7?",
+      "options": [
+        "2",
+        "7",
+        "9",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "The planes are parallel and their z-coordinates differ by 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3814f815ddf1",
+      "question": "Find the distance from the origin to the plane x+y+z=3.",
+      "options": [
+        "sqrt(3)",
+        "3",
+        "1/sqrt(3)",
+        "3sqrt(3)"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance is |0+0+0-3|/sqrt(1^2+1^2+1^2)=sqrt(3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_311367c4cabd",
+      "question": "Find the angle between the planes x+y=2 and x-y=1.",
+      "options": [
+        "0 degrees",
+        "45 degrees",
+        "60 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Their normals (1,1,0) and (1,-1,0) are perpendicular.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_cbd7b33aaa3b",
+      "question": "A line has direction ratios (0, 3, 4). Find its direction cosine along y.",
+      "options": [
+        "1/5",
+        "3/5",
+        "4/5",
+        "3/4"
+      ],
+      "answer_index": 1,
+      "explanation": "The magnitude is 5, so its y direction cosine is 3/5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f0331669f6f2",
+      "question": "Find the distance from (1,2,2) to the origin.",
+      "options": [
+        "3",
+        "5",
+        "sqrt(5)",
+        "2"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the distance formula from the origin: sqrt(1^2 + 2^2 + 2^2) = sqrt(9) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_9dc2baafdb70",
+      "question": "If a line has direction cosines l=2/3 and m=1/3, what is n^2?",
+      "options": [
+        "1/9",
+        "2/9",
+        "8/9",
+        "4/9"
+      ],
+      "answer_index": 3,
+      "explanation": "l^2+m^2+n^2=1, so n^2=1-4/9-1/9=4/9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_201184f96926",
+      "question": "The direction ratios of two lines are (1,2,2) and (2,1,2). Find their dot product.",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer_index": 0,
+      "explanation": "Compute 1(2)+2(1)+2(2)=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1241e937c864",
+      "question": "Find the distance between (1,1,1) and (1,1,6).",
+      "options": [
+        "6",
+        "sqrt(27)",
+        "5",
+        "4"
+      ],
+      "answer_index": 2,
+      "explanation": "Only the z-coordinate differs; distance is 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4c1d16e03d7",
+      "question": "Which coordinate plane contains every point with y=0?",
+      "options": [
+        "XZ-plane",
+        "XY-plane",
+        "YZ-plane",
+        "None of the coordinate planes"
+      ],
+      "answer_index": 0,
+      "explanation": "The xz-plane is defined by y=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_bd50c79e4933",
+      "question": "What is the angle between a line parallel to (1,0,0) and the plane z=0?",
+      "options": [
+        "45 degrees",
+        "90 degrees",
+        "180 degrees",
+        "0 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "The direction lies within the plane z=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_b0310c88694b",
+      "question": "What is the perpendicular distance from (0,0,4) to the xy-plane?",
+      "options": [
+        "4",
+        "0",
+        "2",
+        "sqrt(8)"
+      ],
+      "answer_index": 0,
+      "explanation": "The xy-plane is z=0, so the distance is |4|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_d0344b209f16",
+      "question": "For a line with direction ratios (1,2,2), what is the sum of the squares of its direction cosines?",
+      "options": [
+        "1",
+        "3",
+        "9",
+        "1/9"
+      ],
+      "answer_index": 0,
+      "explanation": "Direction cosines are normalized direction ratios, and their squared sum is one.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    }
+  ]
+}

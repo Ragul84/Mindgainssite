@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Vector Algebra",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Vector Algebra",
+  "chapter": 10,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch10-vector-algebra",
+  "source": "Original MindGains practice based on NCERT Mathematics Part II, Class XII, Reprint 2026-27, Chapter 10 (Vector Algebra; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh204.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_7bb93bc1527a",
+      "question": "Find the magnitude of the vector (3, 4, 0).",
+      "options": [
+        "7",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer_index": 1,
+      "explanation": "Use the three-dimensional magnitude formula: sqrt(3^2 + 4^2 + 0^2) = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c5a13376f5e4",
+      "question": "Find a unit vector in the direction of (2, -2, 1).",
+      "options": [
+        "(2, -2, 1)",
+        "(1/3, -1/3, 2/3)",
+        "(2/5, -2/5, 1/5)",
+        "(2/3, -2/3, 1/3)"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector has magnitude 3, so divide each component by 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_2da02c150399",
+      "question": "Calculate (1, 2, 3) · (2, 0, -1).",
+      "options": [
+        "1",
+        "5",
+        "negative five",
+        "negative one"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply corresponding components and add: 1(2) + 2(0) + 3(-1) = -1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4765ba292617",
+      "question": "What is the angle between (1, 1, 0) and (1, -1, 0)?",
+      "options": [
+        "180 degrees",
+        "90 degrees",
+        "0 degrees",
+        "45 degrees"
+      ],
+      "answer_index": 1,
+      "explanation": "Their dot product is 1 - 1 = 0, so the nonzero vectors are perpendicular.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_0a6c4bc519f4",
+      "question": "If a and b are unit vectors with a · b = 1/2, what is the angle between them?",
+      "options": [
+        "90 degrees",
+        "120 degrees",
+        "60 degrees",
+        "30 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "a · b = |a||b| cos(theta) = cos(theta), so cos(theta)=1/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_87aa4a0bfb0f",
+      "question": "Find the scalar projection of (3, 4, 0) on the positive x-axis.",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "The scalar projection on the unit x-direction is the x-component, 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e7fca0f02c8",
+      "question": "For nonzero vectors a and b, which condition is equivalent to a · b = 0?",
+      "options": [
+        "a and b have equal magnitudes",
+        "a and b point in the same direction",
+        "a and b are perpendicular",
+        "a and b are parallel"
+      ],
+      "answer_index": 2,
+      "explanation": "The dot-product formula is |a||b|cos(theta); it is zero when theta is 90 degrees.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d2f4c598e67",
+      "question": "If |a| = 2, |b| = 3 and the angle between them is 60 degrees, find a · b.",
+      "options": [
+        "6",
+        "5",
+        "sqrt(3)",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "Use a · b = |a||b|cos(theta) = 2(3)(1/2) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_084b7bd0f2a9",
+      "question": "Find |(1, 0, 0) + (0, 1, 0)|.",
+      "options": [
+        "sqrt(2)",
+        "1",
+        "2",
+        "sqrt(3)"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum is (1,1,0), whose magnitude is sqrt(1+1)=sqrt(2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0bf4a8e1618",
+      "question": "Find the vector 2(1, -3, 2) - (0, 1, 4).",
+      "options": [
+        "(2, -7, 0)",
+        "(2, -5, 8)",
+        "(2, -6, 4)",
+        "(1, -7, 0)"
+      ],
+      "answer_index": 0,
+      "explanation": "First double the vector to get (2,-6,4), then subtract componentwise.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_469f6321fbbd",
+      "question": "If a vector has direction cosines l, m, n, which identity must hold?",
+      "options": [
+        "lm + mn + nl = 1",
+        "l^2 + m^2 + n^2 = 0",
+        "l^2 + m^2 + n^2 = 1",
+        "l + m + n = 1"
+      ],
+      "answer_index": 2,
+      "explanation": "Direction cosines are components of a unit direction vector.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c64d8968f693",
+      "question": "A vector has direction ratios (2, -1, 2). Find its magnitude.",
+      "options": [
+        "sqrt(5)",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Magnitude is sqrt(2^2 + (-1)^2 + 2^2) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_6189bc65c8f7",
+      "question": "Evaluate (i + j) · (i - j), where i and j are perpendicular unit vectors.",
+      "options": [
+        "1",
+        "negative one",
+        "2",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "Expand: i·i - i·j + j·i - j·j. Since i·j=j·i=0 and each unit vector has squared magnitude 1, the result is 1-1=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c5c941746f4e",
+      "question": "If a and b are perpendicular, simplify |a + b|^2.",
+      "options": [
+        "|a|^2 - |b|^2",
+        "|a| + |b|",
+        "2|a||b|",
+        "|a|^2 + |b|^2"
+      ],
+      "answer_index": 3,
+      "explanation": "Expand (a+b)·(a+b); the cross terms vanish because a·b=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c4bdf5d42cef",
+      "question": "What is the direction of a × b relative to both nonzero nonparallel vectors a and b?",
+      "options": [
+        "Perpendicular to both a and b",
+        "Parallel to a",
+        "Parallel to b",
+        "In the plane containing a and b"
+      ],
+      "answer_index": 0,
+      "explanation": "The vector product is directed normal to the plane of its two factors.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc2826e5c969",
+      "question": "Find i × j for the standard right-handed unit vectors i, j, k.",
+      "options": [
+        "unit vector k",
+        "negative unit vector k",
+        "unit vector i",
+        "unit vector j"
+      ],
+      "answer_index": 0,
+      "explanation": "The right-hand rule gives i × j = k.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_51b6e9b7d65a",
+      "question": "Find j × i for the standard right-handed unit vectors.",
+      "options": [
+        "unit vector k",
+        "unit vector i",
+        "negative unit vector j",
+        "negative unit vector k"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector product is anti-commutative: j × i = -(i × j) = -k.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_83a8b8fb0c5d",
+      "question": "Find the magnitude of a × b when |a|=4, |b|=5 and their angle is 30 degrees.",
+      "options": [
+        "10sqrt(3)",
+        "10",
+        "20",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "|a × b|=|a||b|sin(theta)=4(5)(1/2)=10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_943137c5251d",
+      "question": "What is a × a for any vector a?",
+      "options": [
+        "The zero vector",
+        "the original vector a",
+        "|a|^2",
+        "A unit vector"
+      ],
+      "answer_index": 0,
+      "explanation": "The angle between a vector and itself is zero, so the cross-product magnitude has sin(0)=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3e96066d7a23",
+      "question": "Evaluate i × k.",
+      "options": [
+        "unit vector k",
+        "negative unit vector i",
+        "negative unit vector j",
+        "unit vector j"
+      ],
+      "answer_index": 2,
+      "explanation": "Since k × i = j and the vector product changes sign when order is reversed, i × k = -j.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_5e0a6a32bd49",
+      "question": "Find the area of the parallelogram with adjacent sides a=(1,0,0) and b=(0,3,0).",
+      "options": [
+        "4 square units",
+        "6 square units",
+        "3 square units",
+        "1 square unit"
+      ],
+      "answer_index": 2,
+      "explanation": "The sides are perpendicular and have lengths 1 and 3, so area is 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f7aac5966498",
+      "question": "Find the area of the triangle formed by adjacent vectors a=(2,0,0) and b=(0,4,0).",
+      "options": [
+        "2 square units",
+        "4 square units",
+        "8 square units",
+        "6 square units"
+      ],
+      "answer_index": 1,
+      "explanation": "The parallelogram area is |a×b|=8; triangle area is half of that.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_46876b0062f9",
+      "question": "Compute (1,2,0) × (0,1,0).",
+      "options": [
+        "(1, 0, 0)",
+        "(0, 1, 0)",
+        "(0, 0, 1)",
+        "(0, 0, -1)"
+      ],
+      "answer_index": 2,
+      "explanation": "The determinant components are (0,0,1).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_deadea6445fb",
+      "question": "If a × b is the zero vector and both vectors are nonzero, what can be concluded?",
+      "options": [
+        "They have equal magnitudes",
+        "Their sum is zero",
+        "The vectors are parallel or anti-parallel",
+        "They are perpendicular"
+      ],
+      "answer_index": 2,
+      "explanation": "The cross-product magnitude is |a||b|sin(theta); it vanishes at 0 or pi.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_7e6d161c47f4",
+      "question": "For a=(1,2,3) and b=(2,1,0), find the first component of a × b.",
+      "options": [
+        "negative 5",
+        "5",
+        "negative 3",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "The first component is a2b3 - a3b2 = 2(0)-3(1)=-3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_b83b3eb0e0bb",
+      "question": "A vector has magnitude 6 and makes an angle of 90 degrees with b, where |b|=2. Find |a × b|.",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Use |a×b|=6(2)sin(90 degrees)=12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_af0bbbfda09d",
+      "question": "If the area of a parallelogram formed by a and b is 14, what is the area of the triangle formed by the same adjacent vectors?",
+      "options": [
+        "3.5",
+        "7",
+        "14",
+        "28"
+      ],
+      "answer_index": 1,
+      "explanation": "The diagonal divides a parallelogram into two equal-area triangles.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_9155d3af2b43",
+      "question": "For vectors a and b, which identity is always true?",
+      "options": [
+        "a × b = b × a",
+        "a × b = a · b",
+        "a × b is parallel to both vectors",
+        "a × b = -(b × a)"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector product is anti-commutative.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_8de880699d90",
+      "question": "If a=(1,0,0) and b=(0,0,2), find |a × b|.",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "The vectors are perpendicular; the cross-product magnitude is 1(2)=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a566fa579c2c",
+      "question": "For nonzero vectors a and b, |a × b| = |a||b|. What is their angle?",
+      "options": [
+        "0 degrees",
+        "30 degrees",
+        "180 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide by |a||b| to get sin(theta)=1, and the angle between vectors lies from 0 to pi.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    }
+  ]
+}

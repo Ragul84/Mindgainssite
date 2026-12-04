@@ -122,6 +122,45 @@
         "A separable equation can be rearranged so each variable and its differential occur on opposite sides.",
         "For y'+P(x)y=Q(x), an integrating factor is exp(integral P(x) dx)."
       ]
+    },
+    {
+      "n": 10,
+      "slug": "vector-algebra",
+      "title": "Vector Algebra",
+      "summary": "Represent vectors in component form, use scalar and vector products, and apply them to angles, perpendicularity and area.",
+      "facts": [
+        "A vector has magnitude and direction; its scalar components are projections along the coordinate axes.",
+        "The magnitude of (a,b,c) is sqrt(a^2+b^2+c^2), and dividing a nonzero vector by its magnitude gives a unit vector.",
+        "For vectors a and b, a·b=|a||b|cos(theta); a zero dot product means perpendicular vectors.",
+        "The vector product has magnitude |a||b|sin(theta), is perpendicular to both factors, and reverses sign when factor order is swapped.",
+        "The area of the parallelogram on adjacent vectors a,b is |a×b|; the triangle area is half that value."
+      ]
+    },
+    {
+      "n": 11,
+      "slug": "three-dimensional-geometry",
+      "title": "Three Dimensional Geometry",
+      "summary": "Work with direction ratios and cosines, locate points and lines in space, and calculate angles and distances in three dimensions.",
+      "facts": [
+        "A point in space is represented by an ordered triple (x,y,z).",
+        "Direction ratios of the line from P to Q are obtained by subtracting P coordinates from Q coordinates.",
+        "Direction cosines l,m,n satisfy l^2+m^2+n^2=1.",
+        "The distance between two points follows the three-dimensional distance formula; the midpoint averages corresponding coordinates.",
+        "A line with point vector a and direction vector b is r=a+lambda b; angles between lines follow their direction vectors."
+      ]
+    },
+    {
+      "n": 12,
+      "slug": "linear-programming",
+      "title": "Linear Programming",
+      "summary": "Translate a two-variable optimisation problem into linear constraints, graph the feasible region, and compare the objective at its corner points.",
+      "facts": [
+        "Decision variables are commonly constrained to be nonnegative.",
+        "The feasible region is the intersection of the half-planes satisfying all constraints.",
+        "The objective function is the linear expression to maximise or minimise.",
+        "For a feasible region with corner points, test the objective value at each relevant corner to identify an optimum.",
+        "An unbounded feasible region does not by itself imply that every objective is unbounded."
+      ]
     }
   ]
 }

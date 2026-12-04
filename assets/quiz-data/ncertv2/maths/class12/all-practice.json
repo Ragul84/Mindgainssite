@@ -3743,6 +3743,1266 @@
       "explanation": "The general solution is y = Cx; substituting (x,y)=(1,2) gives C=2.",
       "difficulty": "medium",
       "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_7bb93bc1527a",
+      "question": "Find the magnitude of the vector (3, 4, 0).",
+      "options": [
+        "7",
+        "5",
+        "4",
+        "6"
+      ],
+      "answer_index": 1,
+      "explanation": "Use the three-dimensional magnitude formula: sqrt(3^2 + 4^2 + 0^2) = 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_c5a13376f5e4",
+      "question": "Find a unit vector in the direction of (2, -2, 1).",
+      "options": [
+        "(2, -2, 1)",
+        "(1/3, -1/3, 2/3)",
+        "(2/5, -2/5, 1/5)",
+        "(2/3, -2/3, 1/3)"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector has magnitude 3, so divide each component by 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_2da02c150399",
+      "question": "Calculate (1, 2, 3) · (2, 0, -1).",
+      "options": [
+        "1",
+        "5",
+        "negative five",
+        "negative one"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply corresponding components and add: 1(2) + 2(0) + 3(-1) = -1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_4765ba292617",
+      "question": "What is the angle between (1, 1, 0) and (1, -1, 0)?",
+      "options": [
+        "180 degrees",
+        "90 degrees",
+        "0 degrees",
+        "45 degrees"
+      ],
+      "answer_index": 1,
+      "explanation": "Their dot product is 1 - 1 = 0, so the nonzero vectors are perpendicular.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_0a6c4bc519f4",
+      "question": "If a and b are unit vectors with a · b = 1/2, what is the angle between them?",
+      "options": [
+        "90 degrees",
+        "120 degrees",
+        "60 degrees",
+        "30 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "a · b = |a||b| cos(theta) = cos(theta), so cos(theta)=1/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_87aa4a0bfb0f",
+      "question": "Find the scalar projection of (3, 4, 0) on the positive x-axis.",
+      "options": [
+        "7",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "The scalar projection on the unit x-direction is the x-component, 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_4e7fca0f02c8",
+      "question": "For nonzero vectors a and b, which condition is equivalent to a · b = 0?",
+      "options": [
+        "a and b have equal magnitudes",
+        "a and b point in the same direction",
+        "a and b are perpendicular",
+        "a and b are parallel"
+      ],
+      "answer_index": 2,
+      "explanation": "The dot-product formula is |a||b|cos(theta); it is zero when theta is 90 degrees.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_2d2f4c598e67",
+      "question": "If |a| = 2, |b| = 3 and the angle between them is 60 degrees, find a · b.",
+      "options": [
+        "6",
+        "5",
+        "sqrt(3)",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "Use a · b = |a||b|cos(theta) = 2(3)(1/2) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_084b7bd0f2a9",
+      "question": "Find |(1, 0, 0) + (0, 1, 0)|.",
+      "options": [
+        "sqrt(2)",
+        "1",
+        "2",
+        "sqrt(3)"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum is (1,1,0), whose magnitude is sqrt(1+1)=sqrt(2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_a0bf4a8e1618",
+      "question": "Find the vector 2(1, -3, 2) - (0, 1, 4).",
+      "options": [
+        "(2, -7, 0)",
+        "(2, -5, 8)",
+        "(2, -6, 4)",
+        "(1, -7, 0)"
+      ],
+      "answer_index": 0,
+      "explanation": "First double the vector to get (2,-6,4), then subtract componentwise.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_469f6321fbbd",
+      "question": "If a vector has direction cosines l, m, n, which identity must hold?",
+      "options": [
+        "lm + mn + nl = 1",
+        "l^2 + m^2 + n^2 = 0",
+        "l^2 + m^2 + n^2 = 1",
+        "l + m + n = 1"
+      ],
+      "answer_index": 2,
+      "explanation": "Direction cosines are components of a unit direction vector.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_c64d8968f693",
+      "question": "A vector has direction ratios (2, -1, 2). Find its magnitude.",
+      "options": [
+        "sqrt(5)",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Magnitude is sqrt(2^2 + (-1)^2 + 2^2) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_6189bc65c8f7",
+      "question": "Evaluate (i + j) · (i - j), where i and j are perpendicular unit vectors.",
+      "options": [
+        "1",
+        "negative one",
+        "2",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "Expand: i·i - i·j + j·i - j·j. Since i·j=j·i=0 and each unit vector has squared magnitude 1, the result is 1-1=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_c5c941746f4e",
+      "question": "If a and b are perpendicular, simplify |a + b|^2.",
+      "options": [
+        "|a|^2 - |b|^2",
+        "|a| + |b|",
+        "2|a||b|",
+        "|a|^2 + |b|^2"
+      ],
+      "answer_index": 3,
+      "explanation": "Expand (a+b)·(a+b); the cross terms vanish because a·b=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_c4bdf5d42cef",
+      "question": "What is the direction of a × b relative to both nonzero nonparallel vectors a and b?",
+      "options": [
+        "Perpendicular to both a and b",
+        "Parallel to a",
+        "Parallel to b",
+        "In the plane containing a and b"
+      ],
+      "answer_index": 0,
+      "explanation": "The vector product is directed normal to the plane of its two factors.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_fc2826e5c969",
+      "question": "Find i × j for the standard right-handed unit vectors i, j, k.",
+      "options": [
+        "unit vector k",
+        "negative unit vector k",
+        "unit vector i",
+        "unit vector j"
+      ],
+      "answer_index": 0,
+      "explanation": "The right-hand rule gives i × j = k.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_51b6e9b7d65a",
+      "question": "Find j × i for the standard right-handed unit vectors.",
+      "options": [
+        "unit vector k",
+        "unit vector i",
+        "negative unit vector j",
+        "negative unit vector k"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector product is anti-commutative: j × i = -(i × j) = -k.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_83a8b8fb0c5d",
+      "question": "Find the magnitude of a × b when |a|=4, |b|=5 and their angle is 30 degrees.",
+      "options": [
+        "10sqrt(3)",
+        "10",
+        "20",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "|a × b|=|a||b|sin(theta)=4(5)(1/2)=10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_943137c5251d",
+      "question": "What is a × a for any vector a?",
+      "options": [
+        "The zero vector",
+        "the original vector a",
+        "|a|^2",
+        "A unit vector"
+      ],
+      "answer_index": 0,
+      "explanation": "The angle between a vector and itself is zero, so the cross-product magnitude has sin(0)=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_3e96066d7a23",
+      "question": "Evaluate i × k.",
+      "options": [
+        "unit vector k",
+        "negative unit vector i",
+        "negative unit vector j",
+        "unit vector j"
+      ],
+      "answer_index": 2,
+      "explanation": "Since k × i = j and the vector product changes sign when order is reversed, i × k = -j.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_5e0a6a32bd49",
+      "question": "Find the area of the parallelogram with adjacent sides a=(1,0,0) and b=(0,3,0).",
+      "options": [
+        "4 square units",
+        "6 square units",
+        "3 square units",
+        "1 square unit"
+      ],
+      "answer_index": 2,
+      "explanation": "The sides are perpendicular and have lengths 1 and 3, so area is 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_f7aac5966498",
+      "question": "Find the area of the triangle formed by adjacent vectors a=(2,0,0) and b=(0,4,0).",
+      "options": [
+        "2 square units",
+        "4 square units",
+        "8 square units",
+        "6 square units"
+      ],
+      "answer_index": 1,
+      "explanation": "The parallelogram area is |a×b|=8; triangle area is half of that.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_46876b0062f9",
+      "question": "Compute (1,2,0) × (0,1,0).",
+      "options": [
+        "(1, 0, 0)",
+        "(0, 1, 0)",
+        "(0, 0, 1)",
+        "(0, 0, -1)"
+      ],
+      "answer_index": 2,
+      "explanation": "The determinant components are (0,0,1).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_deadea6445fb",
+      "question": "If a × b is the zero vector and both vectors are nonzero, what can be concluded?",
+      "options": [
+        "They have equal magnitudes",
+        "Their sum is zero",
+        "The vectors are parallel or anti-parallel",
+        "They are perpendicular"
+      ],
+      "answer_index": 2,
+      "explanation": "The cross-product magnitude is |a||b|sin(theta); it vanishes at 0 or pi.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_7e6d161c47f4",
+      "question": "For a=(1,2,3) and b=(2,1,0), find the first component of a × b.",
+      "options": [
+        "negative 5",
+        "5",
+        "negative 3",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "The first component is a2b3 - a3b2 = 2(0)-3(1)=-3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_b83b3eb0e0bb",
+      "question": "A vector has magnitude 6 and makes an angle of 90 degrees with b, where |b|=2. Find |a × b|.",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "Use |a×b|=6(2)sin(90 degrees)=12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_af0bbbfda09d",
+      "question": "If the area of a parallelogram formed by a and b is 14, what is the area of the triangle formed by the same adjacent vectors?",
+      "options": [
+        "3.5",
+        "7",
+        "14",
+        "28"
+      ],
+      "answer_index": 1,
+      "explanation": "The diagonal divides a parallelogram into two equal-area triangles.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_9155d3af2b43",
+      "question": "For vectors a and b, which identity is always true?",
+      "options": [
+        "a × b = b × a",
+        "a × b = a · b",
+        "a × b is parallel to both vectors",
+        "a × b = -(b × a)"
+      ],
+      "answer_index": 3,
+      "explanation": "The vector product is anti-commutative.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_8de880699d90",
+      "question": "If a=(1,0,0) and b=(0,0,2), find |a × b|.",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "The vectors are perpendicular; the cross-product magnitude is 1(2)=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_vector-algebra_ncq_a566fa579c2c",
+      "question": "For nonzero vectors a and b, |a × b| = |a||b|. What is their angle?",
+      "options": [
+        "0 degrees",
+        "30 degrees",
+        "180 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide by |a||b| to get sin(theta)=1, and the angle between vectors lies from 0 to pi.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_29cadea36ef1",
+      "question": "Find the distance between P(1,2,3) and Q(4,6,3).",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance is sqrt((4-1)^2+(6-2)^2+(3-3)^2)=5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_b4beae5a3885",
+      "question": "Find the midpoint of A(2,-1,4) and B(6,3,0).",
+      "options": [
+        "(4, 1, 2)",
+        "(8, 2, 4)",
+        "(2, 4, -4)",
+        "(4, -1, 2)"
+      ],
+      "answer_index": 0,
+      "explanation": "Average corresponding coordinates: ((2+6)/2, (-1+3)/2, (4+0)/2) = (4,1,2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_9c80dc6038fc",
+      "question": "Find the direction ratios of the line from A(1,2,3) to B(4,0,5).",
+      "options": [
+        "(3, -2, 2)",
+        "(3, 2, 2)",
+        "(4, 0, 5)",
+        "(-3, 2, -2)"
+      ],
+      "answer_index": 0,
+      "explanation": "Subtract A coordinates from B coordinates.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_e84b984f00ef",
+      "question": "Find the direction cosines of a line with direction ratios (2, 3, 6).",
+      "options": [
+        "(2/7, 3/7, 6/7)",
+        "(2/6, 3/6, 6/6)",
+        "(2/9, 3/9, 6/9)",
+        "(2/49, 3/49, 6/49)"
+      ],
+      "answer_index": 0,
+      "explanation": "The ratio magnitude is 7; divide each component by 7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_908fafffa9fb",
+      "question": "Which equation describes a line through point a with direction vector b in vector form?",
+      "options": [
+        "r = a + lambda b",
+        "r = lambda a + b",
+        "r · a = b",
+        "r × b = a"
+      ],
+      "answer_index": 0,
+      "explanation": "Every point on the line is the fixed point vector plus a scalar multiple of its direction vector.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_2d1868811bf1",
+      "question": "What is the angle between direction vectors (1,0,0) and (0,1,0)?",
+      "options": [
+        "0 degrees",
+        "45 degrees",
+        "180 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Their dot product is zero, so they are perpendicular.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_c24c76da42bd",
+      "question": "Find the angle between direction vectors (1,0,0) and (1,1,0).",
+      "options": [
+        "60 degrees",
+        "90 degrees",
+        "45 degrees",
+        "30 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "Cos(theta)=1/sqrt(2), hence theta=45 degrees.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_4dcb7a529367",
+      "question": "Find the direction ratios of a line parallel to (2,-3,1).",
+      "options": [
+        "(2, -2, 1)",
+        "(3, -2, 1)",
+        "(2, -3, -1)",
+        "(4, -6, 2)"
+      ],
+      "answer_index": 3,
+      "explanation": "Any nonzero scalar multiple gives direction ratios for the same parallel direction.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_a3574b6599b5",
+      "question": "What are the direction cosines of a line equally inclined to the positive coordinate axes?",
+      "options": [
+        "(1,1,1)",
+        "(1/sqrt(3), 1/sqrt(3), 1/sqrt(3))",
+        "(1/3,1/3,1/3)",
+        "(1/2,1/2,1/2)"
+      ],
+      "answer_index": 1,
+      "explanation": "Equal direction cosines l satisfy 3l^2=1; positive inclination gives l=1/sqrt(3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_890cae73d9c8",
+      "question": "Find the distance from (1,2,3) to the xy-plane.",
+      "options": [
+        "1",
+        "2",
+        "sqrt(5)",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "The xy-plane has z=0; the perpendicular distance is |z|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_c6d77f3d83a8",
+      "question": "Find the distance from (1,2,3) to the plane x=0.",
+      "options": [
+        "3",
+        "sqrt(14)",
+        "1",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "The plane x=0 is the yz-plane; the distance is |x|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_df4e032533d9",
+      "question": "Find the angle between the planes x+y+z=1 and x-y=0.",
+      "options": [
+        "cos^-1(2/sqrt(6))",
+        "90 degrees",
+        "cos^-1(1/sqrt(6))",
+        "cos^-1(1/6)"
+      ],
+      "answer_index": 1,
+      "explanation": "Their normals (1,1,1) and (1,-1,0) have dot product 1-1+0=0, so they are perpendicular.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_da9b7c58e5e0",
+      "question": "Find the direction ratios of a line joining (0,0,0) to (0,3,4).",
+      "options": [
+        "(3,0,4)",
+        "(0,3,-4)",
+        "(0, 3, 4)",
+        "(0,4,3)"
+      ],
+      "answer_index": 2,
+      "explanation": "Subtract the first point coordinates from the second.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_e1728615e7af",
+      "question": "Find the distance between (0,0,0) and (2,3,6).",
+      "options": [
+        "6",
+        "9",
+        "11",
+        "7"
+      ],
+      "answer_index": 3,
+      "explanation": "Distance is sqrt(2^2+3^2+6^2)=sqrt(49)=7.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_88a731d4b871",
+      "question": "For the line r=(1,2,3)+lambda(2,0,-1), what point is obtained at lambda=2?",
+      "options": [
+        "(5, 2, 1)",
+        "(3,2,2)",
+        "(5,4,1)",
+        "(1,2,1)"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute lambda=2 componentwise.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_3c6c571cc74b",
+      "question": "What are the direction ratios of the x-axis?",
+      "options": [
+        "(1, 0, 0)",
+        "(0, 1, 0)",
+        "(0, 0, 1)",
+        "(1, 1, 0)"
+      ],
+      "answer_index": 0,
+      "explanation": "The x-coordinate changes while y and z remain fixed.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_27a1e75c7b4c",
+      "question": "Find the distance from (2, -1, 4) to the xz-plane.",
+      "options": [
+        "sqrt(21)",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "The xz-plane is y=0; the perpendicular distance is |y|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_2ab88af58c68",
+      "question": "Find the angle between the line directions (1,2,2) and (2,1,-2).",
+      "options": [
+        "60 degrees",
+        "cos^-1(1/3)",
+        "cos^-1(0) = 90 degrees",
+        "0 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "Their dot product is 2+2-4=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_6d26c2cd1858",
+      "question": "What is the distance between parallel planes z=2 and z=7?",
+      "options": [
+        "2",
+        "7",
+        "9",
+        "5"
+      ],
+      "answer_index": 3,
+      "explanation": "The planes are parallel and their z-coordinates differ by 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_3814f815ddf1",
+      "question": "Find the distance from the origin to the plane x+y+z=3.",
+      "options": [
+        "sqrt(3)",
+        "3",
+        "1/sqrt(3)",
+        "3sqrt(3)"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance is |0+0+0-3|/sqrt(1^2+1^2+1^2)=sqrt(3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_311367c4cabd",
+      "question": "Find the angle between the planes x+y=2 and x-y=1.",
+      "options": [
+        "0 degrees",
+        "45 degrees",
+        "60 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "Their normals (1,1,0) and (1,-1,0) are perpendicular.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_cbd7b33aaa3b",
+      "question": "A line has direction ratios (0, 3, 4). Find its direction cosine along y.",
+      "options": [
+        "1/5",
+        "3/5",
+        "4/5",
+        "3/4"
+      ],
+      "answer_index": 1,
+      "explanation": "The magnitude is 5, so its y direction cosine is 3/5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_f0331669f6f2",
+      "question": "Find the distance from (1,2,2) to the origin.",
+      "options": [
+        "3",
+        "5",
+        "sqrt(5)",
+        "2"
+      ],
+      "answer_index": 0,
+      "explanation": "Apply the distance formula from the origin: sqrt(1^2 + 2^2 + 2^2) = sqrt(9) = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_9dc2baafdb70",
+      "question": "If a line has direction cosines l=2/3 and m=1/3, what is n^2?",
+      "options": [
+        "1/9",
+        "2/9",
+        "8/9",
+        "4/9"
+      ],
+      "answer_index": 3,
+      "explanation": "l^2+m^2+n^2=1, so n^2=1-4/9-1/9=4/9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_201184f96926",
+      "question": "The direction ratios of two lines are (1,2,2) and (2,1,2). Find their dot product.",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer_index": 0,
+      "explanation": "Compute 1(2)+2(1)+2(2)=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_1241e937c864",
+      "question": "Find the distance between (1,1,1) and (1,1,6).",
+      "options": [
+        "6",
+        "sqrt(27)",
+        "5",
+        "4"
+      ],
+      "answer_index": 2,
+      "explanation": "Only the z-coordinate differs; distance is 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_f4c1d16e03d7",
+      "question": "Which coordinate plane contains every point with y=0?",
+      "options": [
+        "XZ-plane",
+        "XY-plane",
+        "YZ-plane",
+        "None of the coordinate planes"
+      ],
+      "answer_index": 0,
+      "explanation": "The xz-plane is defined by y=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_bd50c79e4933",
+      "question": "What is the angle between a line parallel to (1,0,0) and the plane z=0?",
+      "options": [
+        "45 degrees",
+        "90 degrees",
+        "180 degrees",
+        "0 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "The direction lies within the plane z=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_b0310c88694b",
+      "question": "What is the perpendicular distance from (0,0,4) to the xy-plane?",
+      "options": [
+        "4",
+        "0",
+        "2",
+        "sqrt(8)"
+      ],
+      "answer_index": 0,
+      "explanation": "The xy-plane is z=0, so the distance is |4|.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_three-dimensional-geometry_ncq_d0344b209f16",
+      "question": "For a line with direction ratios (1,2,2), what is the sum of the squares of its direction cosines?",
+      "options": [
+        "1",
+        "3",
+        "9",
+        "1/9"
+      ],
+      "answer_index": 0,
+      "explanation": "Direction cosines are normalized direction ratios, and their squared sum is one.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_413168af4db7",
+      "question": "In a two-variable linear programming problem, what is the objective function?",
+      "options": [
+        "A boundary line only",
+        "A non-negativity restriction",
+        "The list of corner points",
+        "The linear expression to be maximised or minimised"
+      ],
+      "answer_index": 3,
+      "explanation": "The objective function represents the quantity being optimized.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_dc096784c0f6",
+      "question": "Which inequalities express non-negativity for decision variables x and y?",
+      "options": [
+        "x >= 0 and y >= 0",
+        "x <= 0 and y <= 0",
+        "x+y=0",
+        "x>0 and y>0 only"
+      ],
+      "answer_index": 0,
+      "explanation": "Non-negativity constraints allow zero production as well as positive values.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_4daddbd2c1e5",
+      "question": "What geometric region represents all points satisfying every LPP constraint?",
+      "options": [
+        "Objective line",
+        "Unbounded ray only",
+        "Infeasible region",
+        "Feasible region"
+      ],
+      "answer_index": 3,
+      "explanation": "The feasible region is the intersection of all constraint half-planes and non-negativity conditions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_53a407603700",
+      "question": "For a bounded graphical LPP, where does an optimum occur if it exists?",
+      "options": [
+        "At a point outside the feasible region",
+        "At a corner point of the feasible region",
+        "At every interior point",
+        "Only on the x-axis"
+      ],
+      "answer_index": 1,
+      "explanation": "The corner-point principle evaluates the linear objective at feasible vertices.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_0ddd35b1a79c",
+      "question": "Maximise Z=3x+2y subject to x>=0, y>=0, x+y<=4. What is the maximum?",
+      "options": [
+        "10",
+        "8",
+        "6",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "The vertices are (0,0), (4,0), (0,4); Z values are 0, 12, 8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_38ee9e291e6a",
+      "question": "Minimise Z=x+y subject to x>=0, y>=0, x+y>=5. What is the minimum?",
+      "options": [
+        "5",
+        "0",
+        "10",
+        "25"
+      ],
+      "answer_index": 0,
+      "explanation": "Every feasible point has x+y at least 5, and points on x+y=5 with nonnegative coordinates attain 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_def3f71eab67",
+      "question": "Which point is feasible for x>=0, y>=0, x+y<=6?",
+      "options": [
+        "(-1, 2)",
+        "(2, -1)",
+        "(2, 3)",
+        "(4, 3)"
+      ],
+      "answer_index": 2,
+      "explanation": "The coordinates are nonnegative and 2+3=5<=6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_17acd6b4226f",
+      "question": "Which point lies on the boundary line 2x+y=8?",
+      "options": [
+        "(4, 2)",
+        "(3, 2)",
+        "(2, 2)",
+        "(3, 3)"
+      ],
+      "answer_index": 1,
+      "explanation": "Substituting (3,2) gives 2(3)+2=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_6cf3f5566203",
+      "question": "What does a non-negativity constraint x>=0 mean in an applications problem?",
+      "options": [
+        "The decision variable cannot take a negative value",
+        "x must equal zero",
+        "x is strictly positive",
+        "The objective must be nonnegative"
+      ],
+      "answer_index": 0,
+      "explanation": "The variable represents a quantity such as production or allocation.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_56138751ec6a",
+      "question": "Maximise Z=2x+3y over vertices (0,0), (4,0), (2,2), (0,3). What is the maximum?",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "The objective values are 0, 8, 10 and 9, so the maximum is 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_e0135efd59c7",
+      "question": "For constraints x+y<=4, x>=0 and y>=0, is the feasible region bounded?",
+      "options": [
+        "Yes",
+        "No, it extends indefinitely",
+        "Only if x=y",
+        "It is empty"
+      ],
+      "answer_index": 0,
+      "explanation": "The inequalities describe a triangle with vertices (0,0), (4,0), and (0,4).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_7f82af404b42",
+      "question": "Which pair of constraints makes the feasible region empty?",
+      "options": [
+        "x+y<=5 and x,y>=0",
+        "x>=2 and x<=1",
+        "x>=0 and x<=3",
+        "x>=1 and x<=2"
+      ],
+      "answer_index": 1,
+      "explanation": "No real x can be at least 2 and at most 1 simultaneously.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_03044ca48cdd",
+      "question": "For a maximisation problem, what is the objective value at (2,1) when Z=4x+5y?",
+      "options": [
+        "15",
+        "13",
+        "9",
+        "14"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=2 and y=1: Z=8+5=13.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_37b3c3ee503b",
+      "question": "The line x+y=6 meets the axes at which points?",
+      "options": [
+        "(1,6) and (6,1)",
+        "(6,0) and (0,6)",
+        "(3,3) and (0,0)",
+        "(6,6) and (0,0)"
+      ],
+      "answer_index": 1,
+      "explanation": "Set y=0 and then x=0 to find the intercepts.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_40c613245c6a",
+      "question": "Which point is a corner point of the region x>=0, y>=0, x+y<=5?",
+      "options": [
+        "(0, 5)",
+        "(2, 2)",
+        "(1, 1)",
+        "(0, 3)"
+      ],
+      "answer_index": 0,
+      "explanation": "The vertices are (0,0), (5,0), and (0,5).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_4ad35b3686cb",
+      "question": "For x>=0, y>=0, x+y<=5 and objective Z=x+2y, find the maximum.",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "At the vertices (0,0), (5,0), (0,5), the values are 0, 5 and 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_4d85a144fb98",
+      "question": "A feasible region is unbounded. What follows about its objective value?",
+      "options": [
+        "It always has no feasible points",
+        "It always has a unique finite maximum",
+        "Every objective is constant",
+        "It may still have a finite optimum, or the optimum may be unbounded"
+      ],
+      "answer_index": 3,
+      "explanation": "Unbounded feasibility alone does not determine the objective behavior.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_7ba349427390",
+      "question": "Which statement describes a redundant constraint?",
+      "options": [
+        "It changes a maximisation into minimisation",
+        "Removing it does not change the feasible region",
+        "It makes the feasible region empty",
+        "It is the objective function"
+      ],
+      "answer_index": 1,
+      "explanation": "A redundant inequality is already implied by the other constraints.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_d0a1078f7820",
+      "question": "If two adjacent corner points both give the same maximum objective value, what is true along their joining edge?",
+      "options": [
+        "Every point on that edge gives the same maximum",
+        "Only the midpoint is feasible",
+        "No point on the edge is optimal",
+        "The objective is undefined there"
+      ],
+      "answer_index": 0,
+      "explanation": "A linear function has the same interpolated value along an edge whose endpoints tie.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_a223f339d54d",
+      "question": "Maximise Z=5x+2y for x,y>=0 and x+y<=3. What is the maximum?",
+      "options": [
+        "10",
+        "6",
+        "15",
+        "9"
+      ],
+      "answer_index": 2,
+      "explanation": "At (3,0), Z=15; at (0,3), Z=6; at origin it is 0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_1532cc666984",
+      "question": "Minimise Z=2x+y subject to x+y>=4, x>=0, y>=0. What is the minimum?",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "On the boundary, Z=2x+y=4+x, minimized at (0,4) with value 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_038e2bf67ff2",
+      "question": "For a constraint 3x+2y<=12, which point satisfies the inequality?",
+      "options": [
+        "(0, 7)",
+        "(2, 2)",
+        "(4, 1)",
+        "(3, 2)"
+      ],
+      "answer_index": 1,
+      "explanation": "At (2,2), 3(2)+2(2)=10<=12; the other listed points exceed 12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_44d34850ef32",
+      "question": "What line is the boundary of the inequality 2x+3y<=12?",
+      "options": [
+        "2x+3y=12",
+        "2x+3y=0",
+        "2x+3y>=12",
+        "x+y=12"
+      ],
+      "answer_index": 0,
+      "explanation": "Replace the inequality sign by equality to obtain the boundary.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_1e0d9d835558",
+      "question": "Maximise Z=2x+y at the vertices (0,0), (4,0), (0,3). What is the maximum?",
+      "options": [
+        "3",
+        "4",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "The objective values are 0, 8 and 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_870d2340a22a",
+      "question": "When graphing 2x+y<=6, which side of the boundary line contains the origin?",
+      "options": [
+        "Only the boundary line",
+        "The feasible side, since (0,0) satisfies the inequality",
+        "The infeasible side",
+        "Neither side"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitution gives 0<=6, so the half-plane containing the origin is feasible.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_5ac19b556590",
+      "question": "In the graphical method, what is tested at each feasible corner point?",
+      "options": [
+        "A new variable",
+        "The textbook chapter number",
+        "The objective-function value",
+        "The slope of every constraint only"
+      ],
+      "answer_index": 2,
+      "explanation": "The optimum is found by comparing objective values across feasible vertices.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_7bb747fca1de",
+      "question": "If the same objective value is obtained at two distinct feasible points of a line segment, what is true for a linear objective on that segment?",
+      "options": [
+        "The middle points are infeasible",
+        "The objective is constant along the segment",
+        "It strictly increases between them",
+        "It strictly decreases between them"
+      ],
+      "answer_index": 1,
+      "explanation": "A linear function interpolates between equal endpoint values with the same constant value.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_eb606863f293",
+      "question": "Which objective represents minimising total cost when item costs are c1 and c2 and quantities are x and y?",
+      "options": [
+        "Maximise Z=c1x-c2y",
+        "Minimise Z=c1x+c2y",
+        "Maximise x+y",
+        "Minimise c1+c2"
+      ],
+      "answer_index": 1,
+      "explanation": "Total cost is the sum of each unit cost multiplied by its quantity.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_fbf6141c9352",
+      "question": "A feasible point must satisfy which conditions?",
+      "options": [
+        "None of the inequalities",
+        "Every constraint and the non-negativity restrictions",
+        "Only the objective equation",
+        "At least one constraint"
+      ],
+      "answer_index": 1,
+      "explanation": "Feasibility means satisfying all constraints simultaneously.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_linear-programming_ncq_4fda45ecf828",
+      "question": "For constraints x>=0, y>=0 and x+y<=2, what is the feasible-region area?",
+      "options": [
+        "8 square units",
+        "2 square units",
+        "4 square units",
+        "1 square unit"
+      ],
+      "answer_index": 1,
+      "explanation": "The region is a right triangle with legs 2 and 2, so area is (1/2)(2)(2)=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
     }
   ]
 }

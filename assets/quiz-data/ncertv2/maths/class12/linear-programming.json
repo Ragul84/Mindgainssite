@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Linear Programming",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Linear Programming",
+  "chapter": 12,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch12-linear-programming",
+  "source": "Original MindGains practice based on NCERT Mathematics Part II, Class XII, Reprint 2026-27, Chapter 12 (Linear Programming; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh206.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_413168af4db7",
+      "question": "In a two-variable linear programming problem, what is the objective function?",
+      "options": [
+        "A boundary line only",
+        "A non-negativity restriction",
+        "The list of corner points",
+        "The linear expression to be maximised or minimised"
+      ],
+      "answer_index": 3,
+      "explanation": "The objective function represents the quantity being optimized.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_dc096784c0f6",
+      "question": "Which inequalities express non-negativity for decision variables x and y?",
+      "options": [
+        "x >= 0 and y >= 0",
+        "x <= 0 and y <= 0",
+        "x+y=0",
+        "x>0 and y>0 only"
+      ],
+      "answer_index": 0,
+      "explanation": "Non-negativity constraints allow zero production as well as positive values.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4daddbd2c1e5",
+      "question": "What geometric region represents all points satisfying every LPP constraint?",
+      "options": [
+        "Objective line",
+        "Unbounded ray only",
+        "Infeasible region",
+        "Feasible region"
+      ],
+      "answer_index": 3,
+      "explanation": "The feasible region is the intersection of all constraint half-planes and non-negativity conditions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_53a407603700",
+      "question": "For a bounded graphical LPP, where does an optimum occur if it exists?",
+      "options": [
+        "At a point outside the feasible region",
+        "At a corner point of the feasible region",
+        "At every interior point",
+        "Only on the x-axis"
+      ],
+      "answer_index": 1,
+      "explanation": "The corner-point principle evaluates the linear objective at feasible vertices.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_0ddd35b1a79c",
+      "question": "Maximise Z=3x+2y subject to x>=0, y>=0, x+y<=4. What is the maximum?",
+      "options": [
+        "10",
+        "8",
+        "6",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "The vertices are (0,0), (4,0), (0,4); Z values are 0, 12, 8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_38ee9e291e6a",
+      "question": "Minimise Z=x+y subject to x>=0, y>=0, x+y>=5. What is the minimum?",
+      "options": [
+        "5",
+        "0",
+        "10",
+        "25"
+      ],
+      "answer_index": 0,
+      "explanation": "Every feasible point has x+y at least 5, and points on x+y=5 with nonnegative coordinates attain 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_def3f71eab67",
+      "question": "Which point is feasible for x>=0, y>=0, x+y<=6?",
+      "options": [
+        "(-1, 2)",
+        "(2, -1)",
+        "(2, 3)",
+        "(4, 3)"
+      ],
+      "answer_index": 2,
+      "explanation": "The coordinates are nonnegative and 2+3=5<=6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_17acd6b4226f",
+      "question": "Which point lies on the boundary line 2x+y=8?",
+      "options": [
+        "(4, 2)",
+        "(3, 2)",
+        "(2, 2)",
+        "(3, 3)"
+      ],
+      "answer_index": 1,
+      "explanation": "Substituting (3,2) gives 2(3)+2=8.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_6cf3f5566203",
+      "question": "What does a non-negativity constraint x>=0 mean in an applications problem?",
+      "options": [
+        "The decision variable cannot take a negative value",
+        "x must equal zero",
+        "x is strictly positive",
+        "The objective must be nonnegative"
+      ],
+      "answer_index": 0,
+      "explanation": "The variable represents a quantity such as production or allocation.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_56138751ec6a",
+      "question": "Maximise Z=2x+3y over vertices (0,0), (4,0), (2,2), (0,3). What is the maximum?",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "8"
+      ],
+      "answer_index": 2,
+      "explanation": "The objective values are 0, 8, 10 and 9, so the maximum is 10.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_e0135efd59c7",
+      "question": "For constraints x+y<=4, x>=0 and y>=0, is the feasible region bounded?",
+      "options": [
+        "Yes",
+        "No, it extends indefinitely",
+        "Only if x=y",
+        "It is empty"
+      ],
+      "answer_index": 0,
+      "explanation": "The inequalities describe a triangle with vertices (0,0), (4,0), and (0,4).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_7f82af404b42",
+      "question": "Which pair of constraints makes the feasible region empty?",
+      "options": [
+        "x+y<=5 and x,y>=0",
+        "x>=2 and x<=1",
+        "x>=0 and x<=3",
+        "x>=1 and x<=2"
+      ],
+      "answer_index": 1,
+      "explanation": "No real x can be at least 2 and at most 1 simultaneously.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_03044ca48cdd",
+      "question": "For a maximisation problem, what is the objective value at (2,1) when Z=4x+5y?",
+      "options": [
+        "15",
+        "13",
+        "9",
+        "14"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitute x=2 and y=1: Z=8+5=13.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_37b3c3ee503b",
+      "question": "The line x+y=6 meets the axes at which points?",
+      "options": [
+        "(1,6) and (6,1)",
+        "(6,0) and (0,6)",
+        "(3,3) and (0,0)",
+        "(6,6) and (0,0)"
+      ],
+      "answer_index": 1,
+      "explanation": "Set y=0 and then x=0 to find the intercepts.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_40c613245c6a",
+      "question": "Which point is a corner point of the region x>=0, y>=0, x+y<=5?",
+      "options": [
+        "(0, 5)",
+        "(2, 2)",
+        "(1, 1)",
+        "(0, 3)"
+      ],
+      "answer_index": 0,
+      "explanation": "The vertices are (0,0), (5,0), and (0,5).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ad35b3686cb",
+      "question": "For x>=0, y>=0, x+y<=5 and objective Z=x+2y, find the maximum.",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "At the vertices (0,0), (5,0), (0,5), the values are 0, 5 and 10.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d85a144fb98",
+      "question": "A feasible region is unbounded. What follows about its objective value?",
+      "options": [
+        "It always has no feasible points",
+        "It always has a unique finite maximum",
+        "Every objective is constant",
+        "It may still have a finite optimum, or the optimum may be unbounded"
+      ],
+      "answer_index": 3,
+      "explanation": "Unbounded feasibility alone does not determine the objective behavior.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_7ba349427390",
+      "question": "Which statement describes a redundant constraint?",
+      "options": [
+        "It changes a maximisation into minimisation",
+        "Removing it does not change the feasible region",
+        "It makes the feasible region empty",
+        "It is the objective function"
+      ],
+      "answer_index": 1,
+      "explanation": "A redundant inequality is already implied by the other constraints.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_d0a1078f7820",
+      "question": "If two adjacent corner points both give the same maximum objective value, what is true along their joining edge?",
+      "options": [
+        "Every point on that edge gives the same maximum",
+        "Only the midpoint is feasible",
+        "No point on the edge is optimal",
+        "The objective is undefined there"
+      ],
+      "answer_index": 0,
+      "explanation": "A linear function has the same interpolated value along an edge whose endpoints tie.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a223f339d54d",
+      "question": "Maximise Z=5x+2y for x,y>=0 and x+y<=3. What is the maximum?",
+      "options": [
+        "10",
+        "6",
+        "15",
+        "9"
+      ],
+      "answer_index": 2,
+      "explanation": "At (3,0), Z=15; at (0,3), Z=6; at origin it is 0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1532cc666984",
+      "question": "Minimise Z=2x+y subject to x+y>=4, x>=0, y>=0. What is the minimum?",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "On the boundary, Z=2x+y=4+x, minimized at (0,4) with value 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_038e2bf67ff2",
+      "question": "For a constraint 3x+2y<=12, which point satisfies the inequality?",
+      "options": [
+        "(0, 7)",
+        "(2, 2)",
+        "(4, 1)",
+        "(3, 2)"
+      ],
+      "answer_index": 1,
+      "explanation": "At (2,2), 3(2)+2(2)=10<=12; the other listed points exceed 12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_44d34850ef32",
+      "question": "What line is the boundary of the inequality 2x+3y<=12?",
+      "options": [
+        "2x+3y=12",
+        "2x+3y=0",
+        "2x+3y>=12",
+        "x+y=12"
+      ],
+      "answer_index": 0,
+      "explanation": "Replace the inequality sign by equality to obtain the boundary.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1e0d9d835558",
+      "question": "Maximise Z=2x+y at the vertices (0,0), (4,0), (0,3). What is the maximum?",
+      "options": [
+        "3",
+        "4",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "The objective values are 0, 8 and 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_870d2340a22a",
+      "question": "When graphing 2x+y<=6, which side of the boundary line contains the origin?",
+      "options": [
+        "Only the boundary line",
+        "The feasible side, since (0,0) satisfies the inequality",
+        "The infeasible side",
+        "Neither side"
+      ],
+      "answer_index": 1,
+      "explanation": "Substitution gives 0<=6, so the half-plane containing the origin is feasible.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ac19b556590",
+      "question": "In the graphical method, what is tested at each feasible corner point?",
+      "options": [
+        "A new variable",
+        "The textbook chapter number",
+        "The objective-function value",
+        "The slope of every constraint only"
+      ],
+      "answer_index": 2,
+      "explanation": "The optimum is found by comparing objective values across feasible vertices.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_7bb747fca1de",
+      "question": "If the same objective value is obtained at two distinct feasible points of a line segment, what is true for a linear objective on that segment?",
+      "options": [
+        "The middle points are infeasible",
+        "The objective is constant along the segment",
+        "It strictly increases between them",
+        "It strictly decreases between them"
+      ],
+      "answer_index": 1,
+      "explanation": "A linear function interpolates between equal endpoint values with the same constant value.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_eb606863f293",
+      "question": "Which objective represents minimising total cost when item costs are c1 and c2 and quantities are x and y?",
+      "options": [
+        "Maximise Z=c1x-c2y",
+        "Minimise Z=c1x+c2y",
+        "Maximise x+y",
+        "Minimise c1+c2"
+      ],
+      "answer_index": 1,
+      "explanation": "Total cost is the sum of each unit cost multiplied by its quantity.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_fbf6141c9352",
+      "question": "A feasible point must satisfy which conditions?",
+      "options": [
+        "None of the inequalities",
+        "Every constraint and the non-negativity restrictions",
+        "Only the objective equation",
+        "At least one constraint"
+      ],
+      "answer_index": 1,
+      "explanation": "Feasibility means satisfying all constraints simultaneously.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4fda45ecf828",
+      "question": "For constraints x>=0, y>=0 and x+y<=2, what is the feasible-region area?",
+      "options": [
+        "8 square units",
+        "2 square units",
+        "4 square units",
+        "1 square unit"
+      ],
+      "answer_index": 1,
+      "explanation": "The region is a right triangle with legs 2 and 2, so area is (1/2)(2)(2)=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    }
+  ]
+}
