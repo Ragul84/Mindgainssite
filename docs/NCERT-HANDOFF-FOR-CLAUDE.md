@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
-Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
-Last reviewed 5 Dec 2026. The previous batch list below is historical and incomplete; use `docs/ncert-chapter-rollout.md` and the manifests in `scripts/data/ncert-chapters/` as the current source of truth. Current repository rollout status: Class 11 Maths (14), Biology (19), Physics (14) and Chemistry (9) are chapterized; Class 12 Maths (13) and Biology (13) are complete; Class 12 Physics Chapters 1-3 are in the current uncommitted batch. Class 11/12 History, Geography, Political Science and Economics still have legacy class-level banks but no chapter-page manifests. Class 12 Chemistry is not chapterized. Class-specific English hubs/banks for Classes 11-12 do not exist. This is a partial repository rollout, not complete NCERT coverage.
+Maintained from the repository; current status checked 5 Dec 2026.
+Last update: Batch 49 (Class 12 Physics Chapters 1-3) is live; 90 chapter questions. Source commit `2222e01e3e2aac406dfa394cfafaa71f14c5c3ad`; deployed Worker `10acb314-816b-4e69-bed4-b89e4f29957e`; previous Worker `7392d9e5-dbf6-44d9-9861-2fbed8667992`. Use `docs/ncert-chapter-rollout.md` and the manifests in `scripts/data/ncert-chapters/` as the current source of truth. Current status: Class 11 Maths (14), Biology (19), Physics (14) and Chemistry (9) are chapterized; Class 12 Maths (13) and Biology (13) are complete; Physics Chapters 1-3 are live. Class 11/12 History, Geography, Political Science and Economics still have legacy class-level banks but no chapter-page manifests. Class 12 Chemistry is not chapterized. Class-specific English hubs/banks for Classes 11-12 do not exist. This is partial rollout coverage, not complete NCERT coverage.
 Read fully before touching anything.
 
 ## Goal
@@ -122,13 +122,12 @@ Also live: hub section header redesign ("Class N MCQs with answers" + stat line)
 
 ## TODO (current state, verify after every batch)
 
-1. Complete and release the active Class 12 Physics Chapters 1-3 batch before starting the next one. The legacy class-level Physics bank remains preserved and is included in mixed practice; chapter pages contain only their own chapter questions.
-2. Continue Class 12 Physics from Chapter 4 using the current official reprint, then chapterize only subjects/chapters that have a verified official source and supported existing product route.
-3. Remaining chapter-level gaps in currently supported senior-school bank subjects: Class 12 Chemistry; Classes 11-12 History, Geography, Political Science and Economics. Their legacy class-level banks are playable but are not proof of chapter-level coverage or textbook verification.
-4. Class-specific English hubs/banks for Classes 11-12 are absent. Confirm official book and product fit before creating these hubs; do not imply they already exist.
-5. Never hide or replace existing class-level NCERT quiz banks during this rollout. New chapter banks are additive; the combined practice generator deduplicates compatible repeats and preserves legacy content.
-6. Per batch: fetch/fast-forward `main` -> verify official chapter source -> prepare original questions -> build -> full CI + parity -> Wrangler dry-run -> commit -> fast-forward push -> deploy from the established PC clone -> live route/API checks -> record commit and exact Worker IDs in `docs/ncert-chapter-rollout.md`.
-7. Do not write to production Redis, Supabase, or other production databases. Website quiz rounds read the committed static banks through the Worker.
+1. Continue Class 12 Physics with Chapters 4-6 after checking the current official reprint PDFs and printed chapter titles. Chapters 1-3 are live; do not regenerate or replace its legacy class-level bank.
+2. Chapterize Class 12 Chemistry and Classes 11-12 History, Geography, Political Science and Economics only after confirming the official book, current chapter list, and compatible existing hub/bank. These subjects may have playable class-level banks; that does not mean they already have chapter pages or textbook-verified questions.
+3. Class-specific English hubs/banks for Classes 11-12 are absent. Confirm current official books and product fit before creating them.
+4. Never hide or replace existing class-level NCERT quiz banks during rollout. Chapter practice remains additive; combined practice deduplicates compatible repeats and preserves the legacy bank.
+5. Per batch: fetch/fast-forward `main` -> verify official chapter source -> write original paraphrased questions -> build -> full CI + parity -> Wrangler dry-run -> commit -> fast-forward push -> deploy -> live route/API checks -> record exact commit and Worker IDs in `docs/ncert-chapter-rollout.md`.
+6. Do not write to production Redis, Supabase, or other production databases. Website quiz rounds read committed static banks through the Worker.
 
 ## Box-only working files (Grok's computer; NOT in the repo, NOT on the PC)
 /workspace/mg-quiz-audit/: phase1/ (chapter table, extracted chapter text), phase3/newq/*.py (per-chapter question
