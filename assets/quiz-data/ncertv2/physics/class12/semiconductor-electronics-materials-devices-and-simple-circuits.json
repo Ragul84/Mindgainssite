@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "chapter": 14,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch14-semiconductor-electronics-materials-devices-and-simple-circuits",
+  "source": "MindGains original practice questions based on NCERT Physics Part II, Class XII, Reprint 2025-26, Chapter 14 (Semiconductor Electronics: Materials, Devices and Simple Circuits; official chapter PDF https://ncert.nic.in/textbook/pdf/leph206.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part II, Class XII Reprint 2025-26, Chapter 14: Semiconductor Electronics: Materials, Devices and Simple Circuits",
+  "questions": [
+    {
+      "id": "ncq_734d2b4e5b82",
+      "question": "How does the forbidden energy gap of a semiconductor compare with that of an insulator?",
+      "options": [
+        "It has no valence band",
+        "It is relatively small",
+        "It is always zero",
+        "It is larger than every insulator gap"
+      ],
+      "answer_index": 1,
+      "explanation": "A semiconductor has a finite but relatively small band gap, allowing thermal excitation of carriers.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9fe3e0f057ff",
+      "question": "What happens to the electrical conductivity of a typical semiconductor when its temperature rises?",
+      "options": [
+        "It remains exactly constant",
+        "It generally increases",
+        "It always becomes zero",
+        "It decreases because all carriers disappear"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher temperature creates more mobile electron-hole pairs in a semiconductor.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e6fa6b369a89",
+      "question": "In an intrinsic semiconductor, how do electron and hole concentrations compare?",
+      "options": [
+        "Hole concentration is always zero",
+        "They differ by the dopant concentration",
+        "They are equal",
+        "Electron concentration is always zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Thermal generation in an undoped intrinsic material creates electrons and holes in pairs.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_41a28e620c46",
+      "question": "What creates a free electron and a hole in an intrinsic semiconductor?",
+      "options": [
+        "A proton moving through the crystal",
+        "A nucleus leaving the lattice",
+        "A hole splitting into two electrons",
+        "Thermal excitation across the band gap"
+      ],
+      "answer_index": 3,
+      "explanation": "An electron promoted to the conduction band leaves a hole in the valence band.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a45da2d1f146",
+      "question": "Which impurity is commonly used as a donor dopant to form n-type silicon?",
+      "options": [
+        "A pentavalent impurity such as phosphorus",
+        "A trivalent impurity such as boron",
+        "A monovalent impurity such as sodium",
+        "A noble gas atom with a full shell"
+      ],
+      "answer_index": 0,
+      "explanation": "A pentavalent donor contributes an extra electron beyond the four silicon covalent bonds.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3a8291b11f39",
+      "question": "Which impurity is commonly used as an acceptor dopant to form p-type silicon?",
+      "options": [
+        "A tetravalent impurity such as silicon",
+        "A noble gas atom",
+        "A trivalent impurity such as boron",
+        "A pentavalent impurity such as phosphorus"
+      ],
+      "answer_index": 2,
+      "explanation": "A trivalent atom leaves one incomplete bond that behaves as a hole.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cde951747dfa",
+      "question": "What are the majority charge carriers in n-type semiconductor material?",
+      "options": [
+        "Holes",
+        "Protons",
+        "Positive ions moving through the crystal",
+        "Electrons"
+      ],
+      "answer_index": 3,
+      "explanation": "Donor doping supplies electrons as the majority mobile carriers; holes remain minority carriers.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_314b0100db10",
+      "question": "What are the majority charge carriers in p-type semiconductor material?",
+      "options": [
+        "Electrons",
+        "Neutrons",
+        "Donor ions moving through the crystal",
+        "Holes"
+      ],
+      "answer_index": 3,
+      "explanation": "Acceptor doping produces holes as the majority mobile carriers.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_542667a7bc74",
+      "question": "Does n-type doping make the semiconductor’s total bulk charge negative?",
+      "options": [
+        "No, the material remains electrically neutral",
+        "Yes, every donor electron leaves the material negatively charged",
+        "Yes, because holes are absent",
+        "No, because it contains no mobile charges"
+      ],
+      "answer_index": 0,
+      "explanation": "Mobile carriers are balanced by fixed ionised dopant atoms, so the bulk remains neutral.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d4a1e54f4d3",
+      "question": "How does the depletion region form at a p-n junction?",
+      "options": [
+        "The semiconductor melts at the interface",
+        "The p-side loses all its atoms",
+        "An external battery deposits metal in the junction",
+        "Electrons and holes diffuse across the interface and recombine, leaving fixed ions nearby"
+      ],
+      "answer_index": 3,
+      "explanation": "Carrier diffusion and recombination leave a region depleted of mobile carriers.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_23b13e21dfdd",
+      "question": "What is the role of the built-in electric field in a p-n junction?",
+      "options": [
+        "It makes both sides contain only electrons",
+        "It opposes further diffusion of majority carriers",
+        "It continuously creates free protons",
+        "It removes the band gap"
+      ],
+      "answer_index": 1,
+      "explanation": "Ionised donors and acceptors create an internal field that opposes further net diffusion.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c45b66000f04",
+      "question": "How should a p-n junction diode be connected for forward bias?",
+      "options": [
+        "P-side to the positive terminal and n-side to the negative terminal",
+        "P-side to the negative terminal and n-side to the positive terminal",
+        "Both sides to the positive terminal",
+        "Both sides to the negative terminal"
+      ],
+      "answer_index": 0,
+      "explanation": "Forward bias drives majority carriers toward the junction and lowers the potential barrier.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_89ccfa738102",
+      "question": "What does forward bias do to the potential barrier of a p-n junction?",
+      "options": [
+        "It raises the barrier and widens the depletion region",
+        "It removes all dopant atoms",
+        "It makes the junction perfectly insulating",
+        "It lowers the barrier and narrows the depletion region"
+      ],
+      "answer_index": 3,
+      "explanation": "The applied field opposes the built-in barrier in forward bias.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5a1bd3184286",
+      "question": "How should a p-n junction diode be connected for reverse bias?",
+      "options": [
+        "Both sides to the positive terminal",
+        "Both sides to the negative terminal",
+        "P-side to the negative terminal and n-side to the positive terminal",
+        "P-side to the positive terminal and n-side to the negative terminal"
+      ],
+      "answer_index": 2,
+      "explanation": "Reverse bias pulls majority carriers away from the junction.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_980e817e37e0",
+      "question": "What does reverse bias do to the depletion region of a p-n junction?",
+      "options": [
+        "It widens the region and raises the barrier",
+        "It narrows the region and lowers the barrier",
+        "It makes the diode conduct like a short circuit",
+        "It removes the fixed ions"
+      ],
+      "answer_index": 0,
+      "explanation": "Reverse bias pulls majority carriers away, increasing depletion width and barrier.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d78df9a6400a",
+      "question": "Before breakdown, what current usually flows through a reverse-biased diode?",
+      "options": [
+        "An alternating current at the input frequency",
+        "A small reverse saturation current",
+        "A large current equal to forward current",
+        "Exactly zero current under every condition"
+      ],
+      "answer_index": 1,
+      "explanation": "Minority carriers cause a small reverse current before breakdown.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8ab704676a3e",
+      "question": "What does the knee of a diode’s forward I-V curve indicate?",
+      "options": [
+        "The diode’s melting temperature",
+        "The instant the input changes from AC to DC",
+        "The region where forward current begins rising rapidly",
+        "The point where reverse current becomes zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Above the cut-in region, a small further voltage increase produces a large forward current increase.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aeb5b862017f",
+      "question": "What is rectification?",
+      "options": [
+        "Amplification of every input frequency equally",
+        "Storage of charge in a junction",
+        "Conversion of alternating current or voltage into unidirectional output",
+        "Conversion of direct current into light only"
+      ],
+      "answer_index": 2,
+      "explanation": "A rectifier uses diode conduction to produce a one-directional current.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6fb5f425d55e",
+      "question": "What output does an ideal half-wave rectifier produce from a sinusoidal AC input?",
+      "options": [
+        "A constant voltage with no ripple",
+        "Pulses of one polarity separated by intervals with no output",
+        "A steady output of both polarities",
+        "A higher-frequency sinusoid with unchanged polarity"
+      ],
+      "answer_index": 1,
+      "explanation": "A single diode passes one half-cycle and blocks the opposite half-cycle.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_dbbe1389aae2",
+      "question": "What is the main advantage of a full-wave rectifier over a half-wave rectifier?",
+      "options": [
+        "It blocks both half-cycles equally",
+        "It uses both input half-cycles to produce pulsating output of one polarity",
+        "It produces alternating output of twice the voltage",
+        "It requires no diode junctions"
+      ],
+      "answer_index": 1,
+      "explanation": "A full-wave arrangement rectifies both halves, increasing the average output and ripple frequency.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c0986b50fa9c",
+      "question": "How does the ripple frequency of an ideal full-wave rectifier compare with the AC input frequency?",
+      "options": [
+        "Twice the input frequency",
+        "Half the input frequency",
+        "Equal to the input frequency",
+        "Four times the input frequency"
+      ],
+      "answer_index": 0,
+      "explanation": "Both half-cycles contribute pulses, so two output pulses occur per input cycle.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_245579494c99",
+      "question": "What is the approximate band-gap energy of silicon at room temperature in the textbook comparison?",
+      "options": [
+        "About 1.1 eV",
+        "About 0.1 eV",
+        "About 5.5 eV",
+        "About 11 eV"
+      ],
+      "answer_index": 0,
+      "explanation": "Silicon’s room-temperature band gap is approximately 1.1 eV.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_323b3bcb02ef",
+      "question": "What is the approximate band-gap energy of germanium at room temperature in the textbook comparison?",
+      "options": [
+        "About 5.5 eV",
+        "About 11 eV",
+        "About 0.7 eV",
+        "About 2.7 eV"
+      ],
+      "answer_index": 2,
+      "explanation": "Germanium’s band gap is approximately 0.7 eV.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9f123f3c6d07",
+      "question": "What happens to the donor atom after it supplies an extra electron in n-type material?",
+      "options": [
+        "It turns into a neutral semiconductor atom with no bond",
+        "It becomes a fixed positive ion in the lattice",
+        "It becomes a mobile negative hole",
+        "It leaves behind a free proton"
+      ],
+      "answer_index": 1,
+      "explanation": "The donated electron becomes mobile while the donor site is ionised and fixed in the lattice.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_18f495fe7090",
+      "question": "What does an acceptor dopant create in p-type material?",
+      "options": [
+        "A hole that can move as a positive charge carrier",
+        "An extra free neutron",
+        "A mobile positive nucleus",
+        "An electron in the conduction band for every bond"
+      ],
+      "answer_index": 0,
+      "explanation": "An acceptor atom can accept an electron from a neighbouring bond, leaving a mobile hole.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4b713d28a3f7",
+      "question": "Why does a diode conduct strongly in forward bias after its cut-in region?",
+      "options": [
+        "Reverse saturation current changes into alternating current",
+        "The lowered junction barrier allows many majority carriers to cross",
+        "The depletion region becomes infinitely wide",
+        "The band gap becomes zero throughout the crystal"
+      ],
+      "answer_index": 1,
+      "explanation": "Forward bias reduces the barrier so majority-carrier injection increases sharply.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_31f0174e381b",
+      "question": "What is the main function of a rectifier diode in a simple power supply?",
+      "options": [
+        "To store energy indefinitely",
+        "To convert every DC input into AC",
+        "To increase the frequency of the source without changing its polarity",
+        "To allow current mainly in one direction"
+      ],
+      "answer_index": 3,
+      "explanation": "The diode’s directional conduction is used to obtain a unidirectional output.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0527b1e957b7",
+      "question": "A full-wave rectifier is connected to a 50 Hz AC supply. What is its ripple frequency?",
+      "options": [
+        "25 Hz",
+        "50 Hz",
+        "200 Hz",
+        "100 Hz"
+      ],
+      "answer_index": 3,
+      "explanation": "A full-wave rectifier produces two pulses per 50 Hz cycle, giving 100 Hz.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1da3ffd43829",
+      "question": "What is the approximate cut-in voltage of a silicon p-n junction diode in forward bias?",
+      "options": [
+        "About 0.07 V",
+        "About 1.7 V",
+        "About 7 V",
+        "About 0.7 V"
+      ],
+      "answer_index": 3,
+      "explanation": "A silicon junction begins conducting strongly at a forward voltage of roughly 0.7 V.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b977d2b387c8",
+      "question": "Which statement correctly compares the two sides of an unbiased p-n junction?",
+      "options": [
+        "The p-side contains only electrons and the n-side only holes",
+        "Both sides contain only mobile ions",
+        "The junction has no fixed charges after formation",
+        "The p-side contains acceptor ions and the n-side contains donor ions near the depletion region"
+      ],
+      "answer_index": 3,
+      "explanation": "After diffusion, fixed ionised acceptors and donors remain on their respective sides of the depletion region.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}
