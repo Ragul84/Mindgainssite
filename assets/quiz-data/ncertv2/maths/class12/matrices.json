@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Matrices",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Matrices",
+  "chapter": 3,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch03-matrices",
+  "source": "MindGains original practice questions based on NCERT Mathematics Part I, Class XII, Reprint 2026-27, Chapter 3 (Matrices; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh103.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "Add the row matrices [1, 2] and [3, 4].",
+      "options": [
+        "[4, -2]",
+        "[5, 6]",
+        "[3, 8]",
+        "[4, 6]"
+      ],
+      "answer_index": 3,
+      "explanation": "Add corresponding entries: [1+3, 2+4] = [4, 6].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d99ad31f3665"
+    },
+    {
+      "question": "Add the row matrices [2, -1] and [0, 5].",
+      "options": [
+        "[2, 4]",
+        "[2, -6]",
+        "[3, 4]",
+        "[0, -5]"
+      ],
+      "answer_index": 0,
+      "explanation": "Add corresponding entries: [2+0, -1+5] = [2, 4].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fcce150d8a12"
+    },
+    {
+      "question": "Add the row matrices [-3, 4] and [2, 1].",
+      "options": [
+        "[-6, 4]",
+        "[-1, 5]",
+        "[-1, 3]",
+        "[0, 5]"
+      ],
+      "answer_index": 1,
+      "explanation": "Add corresponding entries: [-3+2, 4+1] = [-1, 5].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6b90de8fbc0b"
+    },
+    {
+      "question": "Add the row matrices [5, 0] and [-2, 3].",
+      "options": [
+        "[3, -3]",
+        "[4, 3]",
+        "[-10, 0]",
+        "[3, 3]"
+      ],
+      "answer_index": 3,
+      "explanation": "Add corresponding entries: [5+-2, 0+3] = [3, 3].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5169e33f86fd"
+    },
+    {
+      "question": "Add the row matrices [3, 1] and [4, -2].",
+      "options": [
+        "[12, -2]",
+        "[7, -1]",
+        "[7, 3]",
+        "[8, -1]"
+      ],
+      "answer_index": 1,
+      "explanation": "Add corresponding entries: [3+4, 1+-2] = [7, -1].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4fc1efa63835"
+    },
+    {
+      "question": "Multiply the matrix [1, 3; 2, 4] by the scalar 2.",
+      "options": [
+        "[2, 3; 2, 8]",
+        "[3, 5; 4, 6]",
+        "[4, 8; 2, 6]",
+        "[2, 6; 4, 8]"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply every entry by 2 to obtain [2, 6; 4, 8].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_4979007fbd14"
+    },
+    {
+      "question": "Multiply the matrix [2, 5; 1, 3] by the scalar -1.",
+      "options": [
+        "[-1, -3; -2, -5]",
+        "[-2, -5; -1, -3]",
+        "[-2, 5; 1, -3]",
+        "[1, 4; 0, 2]"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply every entry by -1 to obtain [-2, -5; -1, -3].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8351bfa94bfa"
+    },
+    {
+      "question": "Multiply the matrix [-2, 1; 4, 0] by the scalar 3.",
+      "options": [
+        "[-6, 3; 12, 0]",
+        "[-6, 1; 4, 0]",
+        "[1, 4; 7, 3]",
+        "[12, 0; -6, 3]"
+      ],
+      "answer_index": 0,
+      "explanation": "Multiply every entry by 3 to obtain [-6, 3; 12, 0].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_306f681ac896"
+    },
+    {
+      "question": "Multiply the matrix [1, -1; 2, 3] by the scalar 4.",
+      "options": [
+        "[8, 12; 4, -4]",
+        "[4, -4; 8, 12]",
+        "[4, -1; 2, 12]",
+        "[5, 3; 6, 7]"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply every entry by 4 to obtain [4, -4; 8, 12].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7b7202198bc6"
+    },
+    {
+      "question": "Multiply the matrix [3, 0; -2, 5] by the scalar 2.",
+      "options": [
+        "[-4, 10; 6, 0]",
+        "[6, 0; -4, 10]",
+        "[6, 0; -2, 10]",
+        "[5, 2; 0, 7]"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply every entry by 2 to obtain [6, 0; -4, 10].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_bf17fc9736ab"
+    },
+    {
+      "question": "What is the transpose of [1, 2; 3, 4]?",
+      "options": [
+        "[4, 2; 3, 1]",
+        "[1, 2; 3, 4]",
+        "[2, 1; 4, 3]",
+        "[1, 3; 2, 4]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [1, 3; 2, 4].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_413d222703e0"
+    },
+    {
+      "question": "What is the transpose of [2, 0; -1, 5]?",
+      "options": [
+        "[5, 0; -1, 2]",
+        "[2, 0; -1, 5]",
+        "[0, 2; 5, -1]",
+        "[2, -1; 0, 5]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [2, -1; 0, 5].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c9b58339ab13"
+    },
+    {
+      "question": "What is the transpose of [-3, 1; 4, 2]?",
+      "options": [
+        "[-3, 4; 1, 2]",
+        "[2, 1; 4, -3]",
+        "[-3, 1; 4, 2]",
+        "[1, -3; 2, 4]"
+      ],
+      "answer_index": 0,
+      "explanation": "Transpose interchanges rows and columns, giving [-3, 4; 1, 2].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5c62d483d0a6"
+    },
+    {
+      "question": "What is the transpose of [5, -2; 0, 3]?",
+      "options": [
+        "[3, -2; 0, 5]",
+        "[5, -2; 0, 3]",
+        "[-2, 5; 3, 0]",
+        "[5, 0; -2, 3]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [5, 0; -2, 3].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_556966c51df4"
+    },
+    {
+      "question": "What is the transpose of [4, 1; 2, -1]?",
+      "options": [
+        "[-1, 1; 2, 4]",
+        "[4, 1; 2, -1]",
+        "[1, 4; -1, 2]",
+        "[4, 2; 1, -1]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [4, 2; 1, -1].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2d1efcc3cb73"
+    },
+    {
+      "question": "Multiply [1, 2; 3, 4] by [2, 0; 1, 3].",
+      "options": [
+        "[2, 0; 3, 12]",
+        "[5, 6; 10, 12]",
+        "[4, 7; 10, 12]",
+        "[4, 6; 10, 12]"
+      ],
+      "answer_index": 3,
+      "explanation": "Use row-by-column products: the entries are 1(2)+2(1)=4, 1(0)+2(3)=6, 3(2)+4(1)=10, and 3(0)+4(3)=12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5d57da1055f9"
+    },
+    {
+      "question": "Multiply [2, 1; 0, 3] by [1, 4; 2, 0].",
+      "options": [
+        "[4, 8; 6, 0]",
+        "[2, 4; 0, 0]",
+        "[5, 8; 6, 0]",
+        "[4, 9; 6, 0]"
+      ],
+      "answer_index": 0,
+      "explanation": "Use row-by-column products: the entries are 2(1)+1(2)=4, 2(4)+1(0)=8, 0(1)+3(2)=6, and 0(4)+3(0)=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c4eb50773cdd"
+    },
+    {
+      "question": "Multiply [1, 0; 2, 3] by [3, 1; 2, 1].",
+      "options": [
+        "[4, 1; 12, 5]",
+        "[3, 2; 12, 5]",
+        "[3, 1; 12, 5]",
+        "[3, 0; 4, 3]"
+      ],
+      "answer_index": 2,
+      "explanation": "Use row-by-column products: the entries are 1(3)+0(2)=3, 1(1)+0(1)=1, 2(3)+3(2)=12, and 2(1)+3(1)=5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5a1a7ef4055d"
+    },
+    {
+      "question": "Multiply [2, 3; 1, 4] by [0, 1; 3, 2].",
+      "options": [
+        "[0, 3; 3, 8]",
+        "[10, 8; 12, 9]",
+        "[9, 9; 12, 9]",
+        "[9, 8; 12, 9]"
+      ],
+      "answer_index": 3,
+      "explanation": "Use row-by-column products: the entries are 2(0)+3(3)=9, 2(1)+3(2)=8, 1(0)+4(3)=12, and 1(1)+4(2)=9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8d206a154ed5"
+    },
+    {
+      "question": "Multiply [3, 1; 2, 0] by [1, 2; 4, 1].",
+      "options": [
+        "[3, 2; 8, 0]",
+        "[8, 7; 2, 4]",
+        "[7, 8; 2, 4]",
+        "[7, 7; 2, 4]"
+      ],
+      "answer_index": 3,
+      "explanation": "Use row-by-column products: the entries are 3(1)+1(4)=7, 3(2)+1(1)=7, 2(1)+0(4)=2, and 2(2)+0(1)=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_55946561f01e"
+    },
+    {
+      "question": "Is the matrix [2, 1; 1, 2] symmetric?",
+      "options": [
+        "No, it is not square",
+        "Only when a equals zero",
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric"
+      ],
+      "answer_index": 2,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f270075093a0"
+    },
+    {
+      "question": "Is the matrix [3, -2; -2, 3] symmetric?",
+      "options": [
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero",
+        "Yes, its transpose equals itself"
+      ],
+      "answer_index": 3,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6d31f287bfe1"
+    },
+    {
+      "question": "Is the matrix [0, 4; 4, 0] symmetric?",
+      "options": [
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c45dc1b9caf5"
+    },
+    {
+      "question": "Is the matrix [-1, 5; 5, -1] symmetric?",
+      "options": [
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d8a275f0c6b2"
+    },
+    {
+      "question": "Is the matrix [6, 2; 2, 6] symmetric?",
+      "options": [
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_105787243412"
+    },
+    {
+      "question": "Is [0, 2; -2, 0] skew-symmetric?",
+      "options": [
+        "No, it is not square",
+        "Only when b equals zero",
+        "Yes, its transpose is its negative",
+        "No, it is symmetric"
+      ],
+      "answer_index": 2,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_068e471e83ce"
+    },
+    {
+      "question": "Is [0, -3; 3, 0] skew-symmetric?",
+      "options": [
+        "Yes, its transpose is its negative",
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_bcd07b6c2018"
+    },
+    {
+      "question": "Is [0, 5; -5, 0] skew-symmetric?",
+      "options": [
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero",
+        "Yes, its transpose is its negative"
+      ],
+      "answer_index": 3,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e98c8332ddca"
+    },
+    {
+      "question": "Is [0, 1; -1, 0] skew-symmetric?",
+      "options": [
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero",
+        "Yes, its transpose is its negative"
+      ],
+      "answer_index": 3,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_fd0854d0c893"
+    },
+    {
+      "question": "Is [0, 4; -4, 0] skew-symmetric?",
+      "options": [
+        "Yes, its transpose is its negative",
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_3c43513c6b2b"
+    }
+  ]
+}

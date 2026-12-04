@@ -1,0 +1,49 @@
+{
+  "subject": "maths",
+  "name": "Maths",
+  "cls": 12,
+  "hub": "/ncert/maths/class12/",
+  "up": "/ncert/maths/",
+  "icon": "chart",
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "relations-and-functions",
+      "title": "Relations and Functions",
+      "summary": "Test relation properties and function types, then practise composition and inverse functions on clearly defined sets.",
+      "facts": [
+        "A relation from A to B is a subset of the Cartesian product A x B.",
+        "A relation is reflexive when every element is related to itself, symmetric when pair order can be reversed, and transitive when two consecutive pairs imply the third.",
+        "A function assigns exactly one output to each domain element; its range contains the outputs actually attained.",
+        "A function is one-one when distinct inputs have distinct images and onto when every codomain element is reached.",
+        "A function has an inverse function on its codomain when it is both one-one and onto."
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "inverse-trigonometric-functions",
+      "title": "Inverse Trigonometric Functions",
+      "summary": "Use principal-value ranges to evaluate inverse trigonometric expressions and apply standard identities without confusing inverse functions with reciprocals.",
+      "facts": [
+        "The principal-value range of sin^-1 x is [-pi/2, pi/2].",
+        "The principal-value range of cos^-1 x is [0, pi].",
+        "The principal-value range of tan^-1 x is (-pi/2, pi/2).",
+        "For x in [-1,1], sin^-1 x + cos^-1 x = pi/2.",
+        "The expression sin^-1 x denotes an inverse function value, not 1/sin x."
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "matrices",
+      "title": "Matrices",
+      "summary": "Read matrix order and equality, perform addition and multiplication, use transposes, and identify symmetric, skew-symmetric and invertible matrices.",
+      "facts": [
+        "A matrix with m rows and n columns has order m x n.",
+        "Matrices of the same order are equal when all corresponding entries are equal.",
+        "Matrix multiplication AB is defined when the number of columns of A equals the number of rows of B.",
+        "The transpose swaps rows and columns; (AB)^T = B^T A^T.",
+        "A square matrix A is symmetric when A^T=A and skew-symmetric when A^T=-A."
+      ]
+    }
+  ]
+}

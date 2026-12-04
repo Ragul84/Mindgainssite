@@ -164,17 +164,36 @@ function buildAllPractice(S, rows, H) {
   return { asset: `/${asset}`, total: questions.length, legacy: legacy.length, chapter: chapterQuestions.length, conflicts: conflicts.size };
 }
 function ensureClassCard(S) {
-  if (S.cls !== 11 || S.subject !== 'maths') return;
+  if (![11, 12].includes(S.cls) || S.subject !== 'maths') return;
   const f = path.join(ROOT, S.up, 'index.html');
   let html = fs.readFileSync(f, 'utf8');
   if (html.includes(`href="${S.hub}"`)) return;
-  const class10 = /<a class="card" href="\/ncert\/maths\/class10\/">[\s\S]*?<\/a>/;
-  const card = `<a class="card" href="${S.hub}"><span class="pill">Mathematics</span><h2>Class 11</h2><p>Class 11 chapter-wise NCERT Maths practice.</p><div class="meta">Start practice</div></a>`;
-  if (!class10.test(html)) throw new Error(`Class 10 card anchor missing in ${f}`);
-  html = html.replace(class10, (match) => `${match}${card}`);
+  const previousClass = S.cls - 1;
+  const previousCard = new RegExp(`<a class="card" href="/ncert/maths/class${previousClass}/">[\\s\\S]*?<\\/a>`);
+  const card = `<a class="card" href="${S.hub}"><span class="pill">Mathematics</span><h2>Class ${S.cls}</h2><p>Class ${S.cls} chapter-wise NCERT Maths practice.</p><div class="meta">Start practice</div></a>`;
+  if (!previousCard.test(html)) throw new Error(`Class ${previousClass} card anchor missing in ${f}`);
+  html = html.replace(previousCard, (match) => `${match}${card}`);
   fs.writeFileSync(f, html);
 }
+function ensureClassHub(S) {
+  const target = path.join(ROOT, S.hub, 'index.html');
+  if (fs.existsSync(target)) return;
+  if (S.subject !== 'maths' || S.cls !== 12) throw new Error(`Missing class hub ${target}`);
+  const template = fs.readFileSync(path.join(ROOT, 'ncert/maths/class11/index.html'), 'utf8');
+  let html = template.replaceAll('/ncert/maths/class11/', '/ncert/maths/class12/')
+    .replaceAll('ncertv2/maths/class11', 'ncertv2/maths/class12')
+    .replaceAll('Class 11', 'Class 12').replaceAll('Class11', 'Class12').replaceAll('class11', 'class12');
+  html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>NCERT Class 12 Maths Chapter-wise MCQs | MindGains</title>')
+    .replace(/(<meta name="description" content=")[^"]*/, '$1Practice Class 12 NCERT Maths chapter-wise with original questions, answer explanations and interactive quizzes.')
+    .replace(/(<meta property="og:title" content=")[^"]*/, '$1NCERT Class 12 Maths Chapter-wise MCQs | MindGains')
+    .replace(/(<meta property="og:description" content=")[^"]*/, '$1Practice Class 12 NCERT Maths chapter-wise with original questions, answer explanations and interactive quizzes.')
+    .replace(/(<meta name="twitter:title" content=")[^"]*/, '$1NCERT Class 12 Maths Chapter-wise MCQs | MindGains')
+    .replace(/(<meta name="twitter:description" content=")[^"]*/, '$1Practice Class 12 NCERT Maths chapter-wise with original questions, answer explanations and interactive quizzes.');
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, html);
+}
 function addHub(S, rows, H) {
+  if (!H) ensureClassHub(S);
   ensureClassCard(S);
   const f = path.join(ROOT, (H || S).hub, 'index.html');
   let html = fs.readFileSync(f, 'utf8');

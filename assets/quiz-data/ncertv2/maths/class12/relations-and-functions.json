@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Relations and Functions",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Relations and Functions",
+  "chapter": 1,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch01-relations-and-functions",
+  "source": "MindGains original practice questions based on NCERT Mathematics Part I, Class XII, Reprint 2026-27, Chapter 1 (Relations and Functions; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh101.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "How many relations are possible from a set with 2 elements to a set with 2 elements?",
+      "options": [
+        "16",
+        "4",
+        "8",
+        "17"
+      ],
+      "answer_index": 0,
+      "explanation": "A relation is any subset of A x B. The product has 4 ordered pairs, so it has 2^4=16 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a452709412c8"
+    },
+    {
+      "question": "How many relations are possible from a set with 2 elements to a set with 3 elements?",
+      "options": [
+        "65",
+        "64",
+        "8",
+        "32"
+      ],
+      "answer_index": 1,
+      "explanation": "A relation is any subset of A x B. The product has 6 ordered pairs, so it has 2^6=64 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_831e7138ed62"
+    },
+    {
+      "question": "How many relations are possible from a set with 3 elements to a set with 2 elements?",
+      "options": [
+        "65",
+        "64",
+        "9",
+        "32"
+      ],
+      "answer_index": 1,
+      "explanation": "A relation is any subset of A x B. The product has 6 ordered pairs, so it has 2^6=64 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_afa35c22c4a6"
+    },
+    {
+      "question": "How many relations are possible from a set with 1 elements to a set with 4 elements?",
+      "options": [
+        "17",
+        "16",
+        "1",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "A relation is any subset of A x B. The product has 4 ordered pairs, so it has 2^4=16 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_db08c47cb201"
+    },
+    {
+      "question": "How many relations are possible from a set with 3 elements to a set with 3 elements?",
+      "options": [
+        "27",
+        "256",
+        "513",
+        "512"
+      ],
+      "answer_index": 3,
+      "explanation": "A relation is any subset of A x B. The product has 9 ordered pairs, so it has 2^9=512 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ad607d78541a"
+    },
+    {
+      "question": "How many functions are possible from a set with 2 elements to a set with 3 elements?",
+      "options": [
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "answer_index": 3,
+      "explanation": "Each of the 2 domain elements can be assigned independently to any of 3 codomain elements, giving 3^2=9 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_09d3413c9b8d"
+    },
+    {
+      "question": "How many functions are possible from a set with 3 elements to a set with 2 elements?",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "answer_index": 0,
+      "explanation": "Each of the 3 domain elements can be assigned independently to any of 2 codomain elements, giving 2^3=8 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_30c767fbb70b"
+    },
+    {
+      "question": "How many functions are possible from a set with 1 elements to a set with 4 elements?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "Each of the 1 domain elements can be assigned independently to any of 4 codomain elements, giving 4^1=4 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ed528b363d16"
+    },
+    {
+      "question": "How many functions are possible from a set with 4 elements to a set with 2 elements?",
+      "options": [
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "answer_index": 0,
+      "explanation": "Each of the 4 domain elements can be assigned independently to any of 2 codomain elements, giving 2^4=16 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e4fcdc9edf89"
+    },
+    {
+      "question": "How many functions are possible from a set with 2 elements to a set with 4 elements?",
+      "options": [
+        "15",
+        "17",
+        "18",
+        "16"
+      ],
+      "answer_index": 3,
+      "explanation": "Each of the 2 domain elements can be assigned independently to any of 4 codomain elements, giving 4^2=16 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8db55038eae1"
+    },
+    {
+      "question": "For A={1,2}, B={a,b}, and R={(1,a),(2,b)}, what type of function is R?",
+      "options": [
+        "onto but not one-one",
+        "neither one-one nor onto",
+        "bijective",
+        "one-one but not onto"
+      ],
+      "answer_index": 2,
+      "explanation": "Each domain element has a different image and both codomain elements are reached, so the function is bijective.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e2c6fd11a25f"
+    },
+    {
+      "question": "A function maps 1 to p and 2 to q from domain {1,2} to codomain {p,q,r}. Which description is correct?",
+      "options": [
+        "bijective",
+        "neither one-one nor onto",
+        "one-one but not onto",
+        "onto but not one-one"
+      ],
+      "answer_index": 2,
+      "explanation": "The two inputs have distinct images, but r is not reached; it is one-one and not onto.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9e001c59607a"
+    },
+    {
+      "question": "A function maps three distinct domain elements into a codomain with two elements. Can it be one-one?",
+      "options": [
+        "Yes, every such function is one-one",
+        "Only if it is onto",
+        "It has no range",
+        "No, by the pigeonhole principle"
+      ],
+      "answer_index": 3,
+      "explanation": "At least two domain elements must share an image because there are more inputs than available outputs.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b55c9c045629"
+    },
+    {
+      "question": "For a function f:A->B, what is the range?",
+      "options": [
+        "The entire domain",
+        "Every subset of the codomain",
+        "The set of all possible functions",
+        "The set of outputs actually attained"
+      ],
+      "answer_index": 3,
+      "explanation": "The range consists of the images f(x) for x in A and is a subset of the codomain.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ddf72cdd73e9"
+    },
+    {
+      "question": "Which condition guarantees that a function f:A->B has an inverse function from B to A?",
+      "options": [
+        "f is only one-one",
+        "f is only onto",
+        "A and B have different numbers of elements",
+        "f is both one-one and onto"
+      ],
+      "answer_index": 3,
+      "explanation": "Every codomain element needs exactly one preimage, which is equivalent to f being one-one and onto.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_41f16aae2979"
+    },
+    {
+      "question": "On A={1,2,3}, R={(1,1),(2,2),(3,3),(1,2),(2,1)}. Is R reflexive?",
+      "options": [
+        "No, (2,2) is missing",
+        "No, (3,3) is missing",
+        "Yes, every element is related to itself",
+        "No, (1,1) is missing"
+      ],
+      "answer_index": 2,
+      "explanation": "All three diagonal pairs are present, so the relation is reflexive.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0a4ccaae4957"
+    },
+    {
+      "question": "On A={1,2,3}, R={(1,2),(2,1),(2,3)}. Is R symmetric?",
+      "options": [
+        "No, (1,2) is missing",
+        "Yes, because it is reflexive",
+        "No, (3,2) is missing",
+        "Yes, every pair has its reverse"
+      ],
+      "answer_index": 2,
+      "explanation": "Symmetry requires the reverse of every ordered pair; (2,3) is present but (3,2) is absent.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ea987eccf60d"
+    },
+    {
+      "question": "On the integers, define aRb when a-b is even. Which property makes this an equivalence relation?",
+      "options": [
+        "It is neither symmetric nor transitive",
+        "It is reflexive, symmetric and transitive",
+        "It is only reflexive",
+        "It is only symmetric"
+      ],
+      "answer_index": 1,
+      "explanation": "a-a=0 is even; reversing a-b preserves evenness; and sums of two even differences are even. Thus it is reflexive, symmetric and transitive.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0bf5abd580b5"
+    },
+    {
+      "question": "Under the relation aRb when a-b is divisible by 3, which integers are equivalent to 1?",
+      "options": [
+        "All even integers",
+        "All integers divisible by 3",
+        "All integers congruent to 2 modulo 3",
+        "All integers congruent to 1 modulo 3"
+      ],
+      "answer_index": 3,
+      "explanation": "The equivalence class of 1 contains integers whose difference from 1 is a multiple of 3: ..., -5, -2, 1, 4, 7, ... .",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6146c2e24a93"
+    },
+    {
+      "question": "If f(x)=2x+1 and g(x)=x-3, find (f after g)(4).",
+      "options": [
+        "7",
+        "9",
+        "3",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "First g(4)=1, then f(1)=2(1)+1=3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_12fbd801eb98"
+    },
+    {
+      "question": "If f(x)=x^2 and g(x)=x+2, find (g after f)(3).",
+      "options": [
+        "13",
+        "25",
+        "7",
+        "11"
+      ],
+      "answer_index": 3,
+      "explanation": "First f(3)=9, then g(9)=9+2=11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8d5e46bc6b23"
+    },
+    {
+      "question": "For f(x)=3x-6 on the real numbers, what is f inverse (x)?",
+      "options": [
+        "(x+6)/3",
+        "(x-6)/3",
+        "3x+6",
+        "(6-x)/3"
+      ],
+      "answer_index": 0,
+      "explanation": "Set y=3x-6 and solve for x: x=(y+6)/3. Replacing y by x gives the inverse.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9c5b8005c6d4"
+    },
+    {
+      "question": "For f(x)=(x-2)/4 on the real numbers, what is f inverse (x)?",
+      "options": [
+        "4x-2",
+        "(x+2)/4",
+        "x/4+2",
+        "4x+2"
+      ],
+      "answer_index": 3,
+      "explanation": "Set y=(x-2)/4 and solve for x: x=4y+2, so f inverse (x)=4x+2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_8123641d0af2"
+    },
+    {
+      "question": "If f(x)=x+1 and g(x)=2x, which is (f after g)(x)?",
+      "options": [
+        "2(x+1)",
+        "2x+1",
+        "2x+2",
+        "x+2"
+      ],
+      "answer_index": 1,
+      "explanation": "Apply g first and then f: f(g(x))=f(2x)=2x+1.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b7a23c1a4de1"
+    },
+    {
+      "question": "Let f:{1,2,3}->{a,b} with f(1)=a, f(2)=b, f(3)=a. What is the range?",
+      "options": [
+        "{1,2,3}",
+        "{a}",
+        "{b}",
+        "{a,b}"
+      ],
+      "answer_index": 3,
+      "explanation": "The attained outputs are a and b, so the range is {a,b}.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c1c71bab379f"
+    },
+    {
+      "question": "If f and g are invertible, which expression equals the inverse of their composition f after g?",
+      "options": [
+        "f inverse after g inverse",
+        "f after g",
+        "g after f",
+        "g inverse after f inverse"
+      ],
+      "answer_index": 3,
+      "explanation": "Undo the composition in reverse order: (f after g) inverse = g inverse after f inverse.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_05dbc617cb2f"
+    },
+    {
+      "question": "A relation on A={1,2,3} contains (1,1),(2,2),(3,3) and no other pairs. Which property does it have?",
+      "options": [
+        "not a relation",
+        "onto",
+        "reflexive",
+        "not reflexive"
+      ],
+      "answer_index": 2,
+      "explanation": "Every element is paired with itself, which is the definition of reflexivity.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1ec6c33b8af1"
+    },
+    {
+      "question": "If f(x)=x^2 from real numbers to real numbers, is f one-one?",
+      "options": [
+        "No, because it is not a function",
+        "No, since f(1)=f(-1)",
+        "Yes, because every output is positive",
+        "Yes, because it is onto"
+      ],
+      "answer_index": 1,
+      "explanation": "Distinct inputs 1 and -1 have the same image 1, so f is not one-one.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9b267a6508ba"
+    },
+    {
+      "question": "For f(x)=2x+5 and g(x)=x-1, find (g after f)(2).",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "First f(2)=9; then g(9)=9-1=8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9277cccba2bf"
+    },
+    {
+      "question": "A function f:A->B is one-one when which statement is true?",
+      "options": [
+        "The domain equals the range",
+        "Equal outputs imply equal inputs",
+        "Every codomain element is reached",
+        "Every input maps to itself"
+      ],
+      "answer_index": 1,
+      "explanation": "One-one means f(a)=f(b) implies a=b; distinct inputs cannot share an output.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ab35af83bbfc"
+    }
+  ]
+}

@@ -1,0 +1,1228 @@
+{
+  "title": "Class 12 Maths: all practice",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Maths",
+  "cls": 12,
+  "source": "Combined practice set: existing class-bank questions plus chapter-specific MindGains questions. Chapter sets are based on the current NCERT text; existing records retain their original provenance.",
+  "questions": [
+    {
+      "question": "How many relations are possible from a set with 2 elements to a set with 2 elements?",
+      "options": [
+        "16",
+        "4",
+        "8",
+        "17"
+      ],
+      "answer_index": 0,
+      "explanation": "A relation is any subset of A x B. The product has 4 ordered pairs, so it has 2^4=16 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_a452709412c8"
+    },
+    {
+      "question": "How many relations are possible from a set with 2 elements to a set with 3 elements?",
+      "options": [
+        "65",
+        "64",
+        "8",
+        "32"
+      ],
+      "answer_index": 1,
+      "explanation": "A relation is any subset of A x B. The product has 6 ordered pairs, so it has 2^6=64 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_831e7138ed62"
+    },
+    {
+      "question": "How many relations are possible from a set with 3 elements to a set with 2 elements?",
+      "options": [
+        "65",
+        "64",
+        "9",
+        "32"
+      ],
+      "answer_index": 1,
+      "explanation": "A relation is any subset of A x B. The product has 6 ordered pairs, so it has 2^6=64 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_afa35c22c4a6"
+    },
+    {
+      "question": "How many relations are possible from a set with 1 elements to a set with 4 elements?",
+      "options": [
+        "17",
+        "16",
+        "1",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "A relation is any subset of A x B. The product has 4 ordered pairs, so it has 2^4=16 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_db08c47cb201"
+    },
+    {
+      "question": "How many relations are possible from a set with 3 elements to a set with 3 elements?",
+      "options": [
+        "27",
+        "256",
+        "513",
+        "512"
+      ],
+      "answer_index": 3,
+      "explanation": "A relation is any subset of A x B. The product has 9 ordered pairs, so it has 2^9=512 subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_ad607d78541a"
+    },
+    {
+      "question": "How many functions are possible from a set with 2 elements to a set with 3 elements?",
+      "options": [
+        "8",
+        "10",
+        "11",
+        "9"
+      ],
+      "answer_index": 3,
+      "explanation": "Each of the 2 domain elements can be assigned independently to any of 3 codomain elements, giving 3^2=9 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_09d3413c9b8d"
+    },
+    {
+      "question": "How many functions are possible from a set with 3 elements to a set with 2 elements?",
+      "options": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "answer_index": 0,
+      "explanation": "Each of the 3 domain elements can be assigned independently to any of 2 codomain elements, giving 2^3=8 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_30c767fbb70b"
+    },
+    {
+      "question": "How many functions are possible from a set with 1 elements to a set with 4 elements?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "Each of the 1 domain elements can be assigned independently to any of 4 codomain elements, giving 4^1=4 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_ed528b363d16"
+    },
+    {
+      "question": "How many functions are possible from a set with 4 elements to a set with 2 elements?",
+      "options": [
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "answer_index": 0,
+      "explanation": "Each of the 4 domain elements can be assigned independently to any of 2 codomain elements, giving 2^4=16 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_e4fcdc9edf89"
+    },
+    {
+      "question": "How many functions are possible from a set with 2 elements to a set with 4 elements?",
+      "options": [
+        "15",
+        "17",
+        "18",
+        "16"
+      ],
+      "answer_index": 3,
+      "explanation": "Each of the 2 domain elements can be assigned independently to any of 4 codomain elements, giving 4^2=16 functions.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_8db55038eae1"
+    },
+    {
+      "question": "For A={1,2}, B={a,b}, and R={(1,a),(2,b)}, what type of function is R?",
+      "options": [
+        "onto but not one-one",
+        "neither one-one nor onto",
+        "bijective",
+        "one-one but not onto"
+      ],
+      "answer_index": 2,
+      "explanation": "Each domain element has a different image and both codomain elements are reached, so the function is bijective.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_e2c6fd11a25f"
+    },
+    {
+      "question": "A function maps 1 to p and 2 to q from domain {1,2} to codomain {p,q,r}. Which description is correct?",
+      "options": [
+        "bijective",
+        "neither one-one nor onto",
+        "one-one but not onto",
+        "onto but not one-one"
+      ],
+      "answer_index": 2,
+      "explanation": "The two inputs have distinct images, but r is not reached; it is one-one and not onto.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_9e001c59607a"
+    },
+    {
+      "question": "A function maps three distinct domain elements into a codomain with two elements. Can it be one-one?",
+      "options": [
+        "Yes, every such function is one-one",
+        "Only if it is onto",
+        "It has no range",
+        "No, by the pigeonhole principle"
+      ],
+      "answer_index": 3,
+      "explanation": "At least two domain elements must share an image because there are more inputs than available outputs.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_b55c9c045629"
+    },
+    {
+      "question": "For a function f:A->B, what is the range?",
+      "options": [
+        "The entire domain",
+        "Every subset of the codomain",
+        "The set of all possible functions",
+        "The set of outputs actually attained"
+      ],
+      "answer_index": 3,
+      "explanation": "The range consists of the images f(x) for x in A and is a subset of the codomain.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_ddf72cdd73e9"
+    },
+    {
+      "question": "Which condition guarantees that a function f:A->B has an inverse function from B to A?",
+      "options": [
+        "f is only one-one",
+        "f is only onto",
+        "A and B have different numbers of elements",
+        "f is both one-one and onto"
+      ],
+      "answer_index": 3,
+      "explanation": "Every codomain element needs exactly one preimage, which is equivalent to f being one-one and onto.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_41f16aae2979"
+    },
+    {
+      "question": "On A={1,2,3}, R={(1,1),(2,2),(3,3),(1,2),(2,1)}. Is R reflexive?",
+      "options": [
+        "No, (2,2) is missing",
+        "No, (3,3) is missing",
+        "Yes, every element is related to itself",
+        "No, (1,1) is missing"
+      ],
+      "answer_index": 2,
+      "explanation": "All three diagonal pairs are present, so the relation is reflexive.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_0a4ccaae4957"
+    },
+    {
+      "question": "On A={1,2,3}, R={(1,2),(2,1),(2,3)}. Is R symmetric?",
+      "options": [
+        "No, (1,2) is missing",
+        "Yes, because it is reflexive",
+        "No, (3,2) is missing",
+        "Yes, every pair has its reverse"
+      ],
+      "answer_index": 2,
+      "explanation": "Symmetry requires the reverse of every ordered pair; (2,3) is present but (3,2) is absent.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_ea987eccf60d"
+    },
+    {
+      "question": "On the integers, define aRb when a-b is even. Which property makes this an equivalence relation?",
+      "options": [
+        "It is neither symmetric nor transitive",
+        "It is reflexive, symmetric and transitive",
+        "It is only reflexive",
+        "It is only symmetric"
+      ],
+      "answer_index": 1,
+      "explanation": "a-a=0 is even; reversing a-b preserves evenness; and sums of two even differences are even. Thus it is reflexive, symmetric and transitive.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_0bf5abd580b5"
+    },
+    {
+      "question": "Under the relation aRb when a-b is divisible by 3, which integers are equivalent to 1?",
+      "options": [
+        "All even integers",
+        "All integers divisible by 3",
+        "All integers congruent to 2 modulo 3",
+        "All integers congruent to 1 modulo 3"
+      ],
+      "answer_index": 3,
+      "explanation": "The equivalence class of 1 contains integers whose difference from 1 is a multiple of 3: ..., -5, -2, 1, 4, 7, ... .",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_6146c2e24a93"
+    },
+    {
+      "question": "If f(x)=2x+1 and g(x)=x-3, find (f after g)(4).",
+      "options": [
+        "7",
+        "9",
+        "3",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "First g(4)=1, then f(1)=2(1)+1=3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_12fbd801eb98"
+    },
+    {
+      "question": "If f(x)=x^2 and g(x)=x+2, find (g after f)(3).",
+      "options": [
+        "13",
+        "25",
+        "7",
+        "11"
+      ],
+      "answer_index": 3,
+      "explanation": "First f(3)=9, then g(9)=9+2=11.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_8d5e46bc6b23"
+    },
+    {
+      "question": "For f(x)=3x-6 on the real numbers, what is f inverse (x)?",
+      "options": [
+        "(x+6)/3",
+        "(x-6)/3",
+        "3x+6",
+        "(6-x)/3"
+      ],
+      "answer_index": 0,
+      "explanation": "Set y=3x-6 and solve for x: x=(y+6)/3. Replacing y by x gives the inverse.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_9c5b8005c6d4"
+    },
+    {
+      "question": "For f(x)=(x-2)/4 on the real numbers, what is f inverse (x)?",
+      "options": [
+        "4x-2",
+        "(x+2)/4",
+        "x/4+2",
+        "4x+2"
+      ],
+      "answer_index": 3,
+      "explanation": "Set y=(x-2)/4 and solve for x: x=4y+2, so f inverse (x)=4x+2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_8123641d0af2"
+    },
+    {
+      "question": "If f(x)=x+1 and g(x)=2x, which is (f after g)(x)?",
+      "options": [
+        "2(x+1)",
+        "2x+1",
+        "2x+2",
+        "x+2"
+      ],
+      "answer_index": 1,
+      "explanation": "Apply g first and then f: f(g(x))=f(2x)=2x+1.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_b7a23c1a4de1"
+    },
+    {
+      "question": "Let f:{1,2,3}->{a,b} with f(1)=a, f(2)=b, f(3)=a. What is the range?",
+      "options": [
+        "{1,2,3}",
+        "{a}",
+        "{b}",
+        "{a,b}"
+      ],
+      "answer_index": 3,
+      "explanation": "The attained outputs are a and b, so the range is {a,b}.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_c1c71bab379f"
+    },
+    {
+      "question": "If f and g are invertible, which expression equals the inverse of their composition f after g?",
+      "options": [
+        "f inverse after g inverse",
+        "f after g",
+        "g after f",
+        "g inverse after f inverse"
+      ],
+      "answer_index": 3,
+      "explanation": "Undo the composition in reverse order: (f after g) inverse = g inverse after f inverse.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_05dbc617cb2f"
+    },
+    {
+      "question": "A relation on A={1,2,3} contains (1,1),(2,2),(3,3) and no other pairs. Which property does it have?",
+      "options": [
+        "not a relation",
+        "onto",
+        "reflexive",
+        "not reflexive"
+      ],
+      "answer_index": 2,
+      "explanation": "Every element is paired with itself, which is the definition of reflexivity.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_1ec6c33b8af1"
+    },
+    {
+      "question": "If f(x)=x^2 from real numbers to real numbers, is f one-one?",
+      "options": [
+        "No, because it is not a function",
+        "No, since f(1)=f(-1)",
+        "Yes, because every output is positive",
+        "Yes, because it is onto"
+      ],
+      "answer_index": 1,
+      "explanation": "Distinct inputs 1 and -1 have the same image 1, so f is not one-one.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_9b267a6508ba"
+    },
+    {
+      "question": "For f(x)=2x+5 and g(x)=x-1, find (g after f)(2).",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "First f(2)=9; then g(9)=9-1=8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_9277cccba2bf"
+    },
+    {
+      "question": "A function f:A->B is one-one when which statement is true?",
+      "options": [
+        "The domain equals the range",
+        "Equal outputs imply equal inputs",
+        "Every codomain element is reached",
+        "Every input maps to itself"
+      ],
+      "answer_index": 1,
+      "explanation": "One-one means f(a)=f(b) implies a=b; distinct inputs cannot share an output.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_relations-and-functions_ncq_ab35af83bbfc"
+    },
+    {
+      "question": "Evaluate sin inverse (0).",
+      "options": [
+        "pi/3",
+        "pi/2",
+        "1",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [-pi/2, pi/2] whose sine is 0 is 0.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_d1a58a68f519"
+    },
+    {
+      "question": "Evaluate sin inverse (1/2).",
+      "options": [
+        "0",
+        "pi/3",
+        "pi/2",
+        "pi/6"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [-pi/2, pi/2] whose sine is 1/2 is pi/6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_b17964d145ec"
+    },
+    {
+      "question": "Evaluate sin inverse (sqrt(2)/2).",
+      "options": [
+        "pi/3",
+        "pi/2",
+        "pi/4",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "The principal value in [-pi/2, pi/2] whose sine is sqrt(2)/2 is pi/4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_fab22d1786e4"
+    },
+    {
+      "question": "Evaluate sin inverse (sqrt(3)/2).",
+      "options": [
+        "-pi/2",
+        "pi/3",
+        "0",
+        "pi/2"
+      ],
+      "answer_index": 1,
+      "explanation": "The principal value in [-pi/2, pi/2] whose sine is sqrt(3)/2 is pi/3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_0f8328dcc2c6"
+    },
+    {
+      "question": "Evaluate sin inverse (1).",
+      "options": [
+        "0",
+        "pi/3",
+        "-pi/2",
+        "pi/2"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [-pi/2, pi/2] whose sine is 1 is pi/2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_21b8172a0053"
+    },
+    {
+      "question": "Evaluate cos inverse (1).",
+      "options": [
+        "pi/3",
+        "pi radians",
+        "1",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [0, pi] whose cosine is 1 is 0.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_f131926b995f"
+    },
+    {
+      "question": "Evaluate cos inverse (sqrt(3)/2).",
+      "options": [
+        "0",
+        "pi/3",
+        "pi radians",
+        "pi/6"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [0, pi] whose cosine is sqrt(3)/2 is pi/6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_8df8389f36a7"
+    },
+    {
+      "question": "Evaluate cos inverse (sqrt(2)/2).",
+      "options": [
+        "0",
+        "pi/3",
+        "pi radians",
+        "pi/4"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [0, pi] whose cosine is sqrt(2)/2 is pi/4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_69e8802d2f40"
+    },
+    {
+      "question": "Evaluate cos inverse (1/2).",
+      "options": [
+        "pi/3",
+        "0",
+        "pi radians",
+        "-pi/2"
+      ],
+      "answer_index": 0,
+      "explanation": "The principal value in [0, pi] whose cosine is 1/2 is pi/3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_504c674793f8"
+    },
+    {
+      "question": "Evaluate cos inverse (0).",
+      "options": [
+        "0",
+        "pi/3",
+        "pi radians",
+        "pi/2"
+      ],
+      "answer_index": 3,
+      "explanation": "The principal value in [0, pi] whose cosine is 0 is pi/2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_4d3d29b73a9d"
+    },
+    {
+      "question": "Evaluate tan inverse (0).",
+      "options": [
+        "pi/2",
+        "1",
+        "0",
+        "pi/4"
+      ],
+      "answer_index": 2,
+      "explanation": "The principal value in (-pi/2, pi/2) whose tangent is 0 is 0.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_d6975433180a"
+    },
+    {
+      "question": "Evaluate tan inverse (1).",
+      "options": [
+        "-pi/2",
+        "pi/4",
+        "0",
+        "pi/2"
+      ],
+      "answer_index": 1,
+      "explanation": "The principal value in (-pi/2, pi/2) whose tangent is 1 is pi/4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_6b11244bdff7"
+    },
+    {
+      "question": "Evaluate tan inverse (sqrt(3)).",
+      "options": [
+        "pi/2",
+        "pi/3",
+        "0",
+        "pi/4"
+      ],
+      "answer_index": 1,
+      "explanation": "The principal value in (-pi/2, pi/2) whose tangent is sqrt(3) is pi/3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_a7415c8b1e6f"
+    },
+    {
+      "question": "Evaluate tan inverse (-1).",
+      "options": [
+        "pi/4",
+        "pi/2",
+        "-pi/4",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "The principal value in (-pi/2, pi/2) whose tangent is -1 is -pi/4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_8e4b1da32381"
+    },
+    {
+      "question": "Evaluate tan inverse (sqrt(3)/3).",
+      "options": [
+        "pi/2",
+        "pi/6",
+        "0",
+        "pi/4"
+      ],
+      "answer_index": 1,
+      "explanation": "The principal value in (-pi/2, pi/2) whose tangent is sqrt(3)/3 is pi/6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_bb3351adb962"
+    },
+    {
+      "question": "Evaluate sin inverse(sin(2pi/3)).",
+      "options": [
+        "-pi/2",
+        "pi/3",
+        "pi/2",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "The output must lie in [-pi/2, pi/2]. Reducing 2pi/3 to that principal interval gives pi/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_c724281a4fb9"
+    },
+    {
+      "question": "Evaluate sin inverse(sin(3pi/4)).",
+      "options": [
+        "0",
+        "-pi/2",
+        "pi/4",
+        "pi/2"
+      ],
+      "answer_index": 2,
+      "explanation": "The output must lie in [-pi/2, pi/2]. Reducing 3pi/4 to that principal interval gives pi/4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_7af89a1abd2f"
+    },
+    {
+      "question": "Evaluate sin inverse(sin(5pi/6)).",
+      "options": [
+        "0",
+        "-pi/2",
+        "pi/6",
+        "pi/2"
+      ],
+      "answer_index": 2,
+      "explanation": "The output must lie in [-pi/2, pi/2]. Reducing 5pi/6 to that principal interval gives pi/6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_92048e06378b"
+    },
+    {
+      "question": "Evaluate cos inverse(cos(-pi/3)).",
+      "options": [
+        "pi radians",
+        "-pi/2",
+        "pi/3",
+        "pi/2"
+      ],
+      "answer_index": 2,
+      "explanation": "The principal range of cos inverse is [0, pi]. The angle in that interval with the same cosine is pi/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_beb014042c7e"
+    },
+    {
+      "question": "Evaluate cos inverse(cos(2pi/3)).",
+      "options": [
+        "pi/2",
+        "pi radians",
+        "2pi/3",
+        "pi/3"
+      ],
+      "answer_index": 2,
+      "explanation": "The principal range of cos inverse is [0, pi]. The angle in that interval with the same cosine is 2pi/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_d2a364396e17"
+    },
+    {
+      "question": "Evaluate cos inverse(cos(4pi/3)).",
+      "options": [
+        "pi radians",
+        "2pi/3",
+        "pi/3",
+        "pi/2"
+      ],
+      "answer_index": 1,
+      "explanation": "The principal range of cos inverse is [0, pi]. The angle in that interval with the same cosine is 2pi/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_97247006f58a"
+    },
+    {
+      "question": "Evaluate cos inverse(cos(5pi/6)).",
+      "options": [
+        "5pi/6",
+        "pi/3",
+        "pi/2",
+        "pi radians"
+      ],
+      "answer_index": 0,
+      "explanation": "The principal range of cos inverse is [0, pi]. The angle in that interval with the same cosine is 5pi/6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_785d32792fc1"
+    },
+    {
+      "question": "Find sin inverse(0) + cos inverse(0).",
+      "options": [
+        "pi/4",
+        "pi radians",
+        "pi/2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "For x in [-1,1], sin inverse(x)+cos inverse(x)=pi/2, so the sum is pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_3e4791b63ce2"
+    },
+    {
+      "question": "Find sin inverse(1/2) + cos inverse(1/2).",
+      "options": [
+        "pi/4",
+        "pi radians",
+        "pi/2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "For x in [-1,1], sin inverse(x)+cos inverse(x)=pi/2, so the sum is pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_e278e54fcf34"
+    },
+    {
+      "question": "Find sin inverse(sqrt(2)/2) + cos inverse(sqrt(2)/2).",
+      "options": [
+        "pi/4",
+        "pi radians",
+        "pi/2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "For x in [-1,1], sin inverse(x)+cos inverse(x)=pi/2, so the sum is pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_be739f738eba"
+    },
+    {
+      "question": "Find sin inverse(sqrt(3)/2) + cos inverse(sqrt(3)/2).",
+      "options": [
+        "pi radians",
+        "pi/2",
+        "0",
+        "pi/4"
+      ],
+      "answer_index": 1,
+      "explanation": "For x in [-1,1], sin inverse(x)+cos inverse(x)=pi/2, so the sum is pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_ef1ba0872501"
+    },
+    {
+      "question": "Find sin inverse(1) + cos inverse(1).",
+      "options": [
+        "pi radians",
+        "pi/2",
+        "0",
+        "pi/4"
+      ],
+      "answer_index": 1,
+      "explanation": "For x in [-1,1], sin inverse(x)+cos inverse(x)=pi/2, so the sum is pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_inverse-trigonometric-functions_ncq_a795e3a53394"
+    },
+    {
+      "question": "Add the row matrices [1, 2] and [3, 4].",
+      "options": [
+        "[4, -2]",
+        "[5, 6]",
+        "[3, 8]",
+        "[4, 6]"
+      ],
+      "answer_index": 3,
+      "explanation": "Add corresponding entries: [1+3, 2+4] = [4, 6].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_d99ad31f3665"
+    },
+    {
+      "question": "Add the row matrices [2, -1] and [0, 5].",
+      "options": [
+        "[2, 4]",
+        "[2, -6]",
+        "[3, 4]",
+        "[0, -5]"
+      ],
+      "answer_index": 0,
+      "explanation": "Add corresponding entries: [2+0, -1+5] = [2, 4].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_fcce150d8a12"
+    },
+    {
+      "question": "Add the row matrices [-3, 4] and [2, 1].",
+      "options": [
+        "[-6, 4]",
+        "[-1, 5]",
+        "[-1, 3]",
+        "[0, 5]"
+      ],
+      "answer_index": 1,
+      "explanation": "Add corresponding entries: [-3+2, 4+1] = [-1, 5].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_6b90de8fbc0b"
+    },
+    {
+      "question": "Add the row matrices [5, 0] and [-2, 3].",
+      "options": [
+        "[3, -3]",
+        "[4, 3]",
+        "[-10, 0]",
+        "[3, 3]"
+      ],
+      "answer_index": 3,
+      "explanation": "Add corresponding entries: [5+-2, 0+3] = [3, 3].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_5169e33f86fd"
+    },
+    {
+      "question": "Add the row matrices [3, 1] and [4, -2].",
+      "options": [
+        "[12, -2]",
+        "[7, -1]",
+        "[7, 3]",
+        "[8, -1]"
+      ],
+      "answer_index": 1,
+      "explanation": "Add corresponding entries: [3+4, 1+-2] = [7, -1].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_4fc1efa63835"
+    },
+    {
+      "question": "Multiply the matrix [1, 3; 2, 4] by the scalar 2.",
+      "options": [
+        "[2, 3; 2, 8]",
+        "[3, 5; 4, 6]",
+        "[4, 8; 2, 6]",
+        "[2, 6; 4, 8]"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply every entry by 2 to obtain [2, 6; 4, 8].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_4979007fbd14"
+    },
+    {
+      "question": "Multiply the matrix [2, 5; 1, 3] by the scalar -1.",
+      "options": [
+        "[-1, -3; -2, -5]",
+        "[-2, -5; -1, -3]",
+        "[-2, 5; 1, -3]",
+        "[1, 4; 0, 2]"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply every entry by -1 to obtain [-2, -5; -1, -3].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_8351bfa94bfa"
+    },
+    {
+      "question": "Multiply the matrix [-2, 1; 4, 0] by the scalar 3.",
+      "options": [
+        "[-6, 3; 12, 0]",
+        "[-6, 1; 4, 0]",
+        "[1, 4; 7, 3]",
+        "[12, 0; -6, 3]"
+      ],
+      "answer_index": 0,
+      "explanation": "Multiply every entry by 3 to obtain [-6, 3; 12, 0].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_306f681ac896"
+    },
+    {
+      "question": "Multiply the matrix [1, -1; 2, 3] by the scalar 4.",
+      "options": [
+        "[8, 12; 4, -4]",
+        "[4, -4; 8, 12]",
+        "[4, -1; 2, 12]",
+        "[5, 3; 6, 7]"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply every entry by 4 to obtain [4, -4; 8, 12].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_7b7202198bc6"
+    },
+    {
+      "question": "Multiply the matrix [3, 0; -2, 5] by the scalar 2.",
+      "options": [
+        "[-4, 10; 6, 0]",
+        "[6, 0; -4, 10]",
+        "[6, 0; -2, 10]",
+        "[5, 2; 0, 7]"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiply every entry by 2 to obtain [6, 0; -4, 10].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_bf17fc9736ab"
+    },
+    {
+      "question": "What is the transpose of [1, 2; 3, 4]?",
+      "options": [
+        "[4, 2; 3, 1]",
+        "[1, 2; 3, 4]",
+        "[2, 1; 4, 3]",
+        "[1, 3; 2, 4]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [1, 3; 2, 4].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_413d222703e0"
+    },
+    {
+      "question": "What is the transpose of [2, 0; -1, 5]?",
+      "options": [
+        "[5, 0; -1, 2]",
+        "[2, 0; -1, 5]",
+        "[0, 2; 5, -1]",
+        "[2, -1; 0, 5]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [2, -1; 0, 5].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_c9b58339ab13"
+    },
+    {
+      "question": "What is the transpose of [-3, 1; 4, 2]?",
+      "options": [
+        "[-3, 4; 1, 2]",
+        "[2, 1; 4, -3]",
+        "[-3, 1; 4, 2]",
+        "[1, -3; 2, 4]"
+      ],
+      "answer_index": 0,
+      "explanation": "Transpose interchanges rows and columns, giving [-3, 4; 1, 2].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_5c62d483d0a6"
+    },
+    {
+      "question": "What is the transpose of [5, -2; 0, 3]?",
+      "options": [
+        "[3, -2; 0, 5]",
+        "[5, -2; 0, 3]",
+        "[-2, 5; 3, 0]",
+        "[5, 0; -2, 3]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [5, 0; -2, 3].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_556966c51df4"
+    },
+    {
+      "question": "What is the transpose of [4, 1; 2, -1]?",
+      "options": [
+        "[-1, 1; 2, 4]",
+        "[4, 1; 2, -1]",
+        "[1, 4; -1, 2]",
+        "[4, 2; 1, -1]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transpose interchanges rows and columns, giving [4, 2; 1, -1].",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_2d1efcc3cb73"
+    },
+    {
+      "question": "Multiply [1, 2; 3, 4] by [2, 0; 1, 3].",
+      "options": [
+        "[2, 0; 3, 12]",
+        "[5, 6; 10, 12]",
+        "[4, 7; 10, 12]",
+        "[4, 6; 10, 12]"
+      ],
+      "answer_index": 3,
+      "explanation": "Use row-by-column products: the entries are 1(2)+2(1)=4, 1(0)+2(3)=6, 3(2)+4(1)=10, and 3(0)+4(3)=12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_5d57da1055f9"
+    },
+    {
+      "question": "Multiply [2, 1; 0, 3] by [1, 4; 2, 0].",
+      "options": [
+        "[4, 8; 6, 0]",
+        "[2, 4; 0, 0]",
+        "[5, 8; 6, 0]",
+        "[4, 9; 6, 0]"
+      ],
+      "answer_index": 0,
+      "explanation": "Use row-by-column products: the entries are 2(1)+1(2)=4, 2(4)+1(0)=8, 0(1)+3(2)=6, and 0(4)+3(0)=0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_c4eb50773cdd"
+    },
+    {
+      "question": "Multiply [1, 0; 2, 3] by [3, 1; 2, 1].",
+      "options": [
+        "[4, 1; 12, 5]",
+        "[3, 2; 12, 5]",
+        "[3, 1; 12, 5]",
+        "[3, 0; 4, 3]"
+      ],
+      "answer_index": 2,
+      "explanation": "Use row-by-column products: the entries are 1(3)+0(2)=3, 1(1)+0(1)=1, 2(3)+3(2)=12, and 2(1)+3(1)=5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_5a1a7ef4055d"
+    },
+    {
+      "question": "Multiply [2, 3; 1, 4] by [0, 1; 3, 2].",
+      "options": [
+        "[0, 3; 3, 8]",
+        "[10, 8; 12, 9]",
+        "[9, 9; 12, 9]",
+        "[9, 8; 12, 9]"
+      ],
+      "answer_index": 3,
+      "explanation": "Use row-by-column products: the entries are 2(0)+3(3)=9, 2(1)+3(2)=8, 1(0)+4(3)=12, and 1(1)+4(2)=9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_8d206a154ed5"
+    },
+    {
+      "question": "Multiply [3, 1; 2, 0] by [1, 2; 4, 1].",
+      "options": [
+        "[3, 2; 8, 0]",
+        "[8, 7; 2, 4]",
+        "[7, 8; 2, 4]",
+        "[7, 7; 2, 4]"
+      ],
+      "answer_index": 3,
+      "explanation": "Use row-by-column products: the entries are 3(1)+1(4)=7, 3(2)+1(1)=7, 2(1)+0(4)=2, and 2(2)+0(1)=4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_55946561f01e"
+    },
+    {
+      "question": "Is the matrix [2, 1; 1, 2] symmetric?",
+      "options": [
+        "No, it is not square",
+        "Only when a equals zero",
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric"
+      ],
+      "answer_index": 2,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_f270075093a0"
+    },
+    {
+      "question": "Is the matrix [3, -2; -2, 3] symmetric?",
+      "options": [
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero",
+        "Yes, its transpose equals itself"
+      ],
+      "answer_index": 3,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_6d31f287bfe1"
+    },
+    {
+      "question": "Is the matrix [0, 4; 4, 0] symmetric?",
+      "options": [
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_c45dc1b9caf5"
+    },
+    {
+      "question": "Is the matrix [-1, 5; 5, -1] symmetric?",
+      "options": [
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_d8a275f0c6b2"
+    },
+    {
+      "question": "Is the matrix [6, 2; 2, 6] symmetric?",
+      "options": [
+        "Yes, its transpose equals itself",
+        "No, it is skew-symmetric",
+        "No, it is not square",
+        "Only when a equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The off-diagonal entries match, so the matrix equals its transpose.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_105787243412"
+    },
+    {
+      "question": "Is [0, 2; -2, 0] skew-symmetric?",
+      "options": [
+        "No, it is not square",
+        "Only when b equals zero",
+        "Yes, its transpose is its negative",
+        "No, it is symmetric"
+      ],
+      "answer_index": 2,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_068e471e83ce"
+    },
+    {
+      "question": "Is [0, -3; 3, 0] skew-symmetric?",
+      "options": [
+        "Yes, its transpose is its negative",
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_bcd07b6c2018"
+    },
+    {
+      "question": "Is [0, 5; -5, 0] skew-symmetric?",
+      "options": [
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero",
+        "Yes, its transpose is its negative"
+      ],
+      "answer_index": 3,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_e98c8332ddca"
+    },
+    {
+      "question": "Is [0, 1; -1, 0] skew-symmetric?",
+      "options": [
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero",
+        "Yes, its transpose is its negative"
+      ],
+      "answer_index": 3,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_fd0854d0c893"
+    },
+    {
+      "question": "Is [0, 4; -4, 0] skew-symmetric?",
+      "options": [
+        "Yes, its transpose is its negative",
+        "No, it is symmetric",
+        "No, it is not square",
+        "Only when b equals zero"
+      ],
+      "answer_index": 0,
+      "explanation": "The diagonal entries are zero and the off-diagonal entries are negatives of one another, so A^T=-A.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "rollout_matrices_ncq_3c43513c6b2b"
+    }
+  ]
+}
