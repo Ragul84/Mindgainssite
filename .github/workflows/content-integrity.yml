@@ -22,6 +22,7 @@ jobs:
       # /quiz search: ~95 ranking cases (old failures, typos, abbreviations, Tamil), fresh hashed index, size + speed budgets, every search page linked.
       - run: node scripts/audit/test-search.cjs
       - run: node scripts/audit/sync-counts.cjs --check
+      - run: node scripts/audit/test-ncert-class11-maths.cjs
       - run: python3 scripts/audit/test_math.py
       - run: python3 scripts/audit/run.py
       - run: python3 scripts/audit/key_conflicts.py

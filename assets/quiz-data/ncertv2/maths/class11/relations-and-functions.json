@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Relations and Functions",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Relations and Functions",
+  "chapter": 2,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch02-relations-and-functions",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 2 (Relations and Functions; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh102.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "If A has 2 elements and B has 3 elements, how many ordered pairs are in A cross B?",
+      "options": [
+        "6",
+        "5",
+        "3",
+        "9"
+      ],
+      "answer_index": 0,
+      "explanation": "The Cartesian product has |A| times |B| ordered pairs, so 2 times 3 equals 6.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_d14efbfc36ca"
+    },
+    {
+      "question": "When are ordered pairs (a, b) and (c, d) equal?",
+      "options": [
+        "When a = c and b = d",
+        "When a = d and b = c",
+        "When a + b = c + d",
+        "When the pairs contain the same two symbols"
+      ],
+      "answer_index": 0,
+      "explanation": "Equality of ordered pairs requires equality of corresponding first and second components.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_516b6748339b"
+    },
+    {
+      "question": "If A = {1, 2} and B = {x, y}, which set is A cross B?",
+      "options": [
+        "{(1, x), (1, y), (2, x), (2, y)}",
+        "{(x, 1), (y, 1), (x, 2), (y, 2)}",
+        "{(1, 2), (x, y)}",
+        "{1, 2, x, y}"
+      ],
+      "answer_index": 0,
+      "explanation": "The first coordinate comes from A and the second from B; list every possible combination.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_86e480ad1d16"
+    },
+    {
+      "question": "If A has 3 elements and B has 4, how many ordered pairs are in B cross A?",
+      "options": [
+        "12",
+        "7",
+        "4",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "The number of ordered pairs is the product of the set sizes: 4 times 3 equals 12.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_abe69b160bac"
+    },
+    {
+      "question": "For A = {1, 2} and B = {a, b}, is (1, a) in A cross B?",
+      "options": [
+        "Yes, 1 is in A and a is in B",
+        "No, because A must be second",
+        "No, because a is not a number",
+        "Yes, only if A equals B"
+      ],
+      "answer_index": 0,
+      "explanation": "An ordered pair belongs to A cross B when its first component is in A and its second is in B.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_2572160569d5"
+    },
+    {
+      "question": "A relation from A to B is which kind of set?",
+      "options": [
+        "A subset of A cross B",
+        "A subset of B cross A only",
+        "The union of A and B",
+        "A function from B to A"
+      ],
+      "answer_index": 0,
+      "explanation": "A relation from A to B is a collection of ordered pairs selected from the Cartesian product A cross B.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_36d28a4e66f0"
+    },
+    {
+      "question": "Let A = {1, 2, 3}, B = {2, 4, 6}, and R = {(1, 2), (2, 4)}. What is the domain of R?",
+      "options": [
+        "{1, 2}",
+        "{2, 4}",
+        "{1, 2, 3}",
+        "{2, 4, 6}"
+      ],
+      "answer_index": 0,
+      "explanation": "The domain consists of the first components that actually occur in the relation.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f9bb02055bef"
+    },
+    {
+      "question": "For R = {(1, 2), (2, 4), (3, 4)}, what is the range?",
+      "options": [
+        "{2, 4}",
+        "{1, 2, 3}",
+        "{2, 4, 6}",
+        "{1, 2, 3, 4}"
+      ],
+      "answer_index": 0,
+      "explanation": "The range consists of the second components that occur; repeated 4 is listed once.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e24163f3c080"
+    },
+    {
+      "question": "In a function f from A to B, what must happen to each element of A?",
+      "options": [
+        "It is assigned exactly one element of B",
+        "It may be assigned no element of B",
+        "It must be assigned every element of B",
+        "It must be paired with itself"
+      ],
+      "answer_index": 0,
+      "explanation": "A function assigns one and only one output from the codomain to every input in its domain.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_59ae9a236c28"
+    },
+    {
+      "question": "Which relation from {1, 2} to {a, b} is a function?",
+      "options": [
+        "{(1, a), (2, b)}",
+        "{(1, a), (1, b), (2, a)}",
+        "{(1, a)}",
+        "{(1, a), (2, a), (2, b)}"
+      ],
+      "answer_index": 0,
+      "explanation": "Each input appears exactly once with one output in the first relation; the others omit or give an input multiple outputs.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_71d5574ce2c4"
+    },
+    {
+      "question": "Can two different inputs of a function have the same output?",
+      "options": [
+        "Yes; a function need not be one-to-one",
+        "No; outputs must always be different",
+        "Only if the domain is empty",
+        "Only when the function is onto"
+      ],
+      "answer_index": 0,
+      "explanation": "A function requires one output per input, but distinct inputs may share an output.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5a571fa6588e"
+    },
+    {
+      "question": "For a function f from A to B, which set is called the codomain?",
+      "options": [
+        "The declared target set B",
+        "The set of inputs A",
+        "Only the outputs actually attained",
+        "The set A cross B"
+      ],
+      "answer_index": 0,
+      "explanation": "The codomain is the target set named in the function definition; the range is the subset actually attained.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_123e4aa6be66"
+    },
+    {
+      "question": "If a function f from A to B has range equal to B, the function is called what?",
+      "options": [
+        "Onto",
+        "Into",
+        "One-to-one",
+        "Constant"
+      ],
+      "answer_index": 0,
+      "explanation": "An onto function attains every element of its codomain, so its range equals B.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c54e63534dd4"
+    },
+    {
+      "question": "If a function sends distinct inputs to distinct outputs, it is called what?",
+      "options": [
+        "One-to-one",
+        "Onto",
+        "Many-one",
+        "Constant"
+      ],
+      "answer_index": 0,
+      "explanation": "A one-to-one function never assigns the same output to two different inputs.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_501295bd5899"
+    },
+    {
+      "question": "For f(x) = 2x + 1 on real numbers, what is f(3)?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "Substitute x = 3: f(3) = 2(3) + 1 = 7.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_48ac17cce86b"
+    },
+    {
+      "question": "For f(x) = x^2 on the real numbers, what is f(negative 3)?",
+      "options": [
+        "9",
+        "Negative 9",
+        "6",
+        "Negative 6"
+      ],
+      "answer_index": 0,
+      "explanation": "Squaring negative 3 gives 9.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c9b99836c70c"
+    },
+    {
+      "question": "For f(x) = x^2 from the real numbers to the real numbers, which statement is correct?",
+      "options": [
+        "Its range is all x greater than or equal to 0, so it is into the reals",
+        "Its range is all real numbers, so it is onto the reals",
+        "It is one-to-one on the real numbers",
+        "Its range is all x less than or equal to 0"
+      ],
+      "answer_index": 0,
+      "explanation": "Squares are non-negative and every non-negative real is attained, so the range is not all real numbers.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e86c98fdb20d"
+    },
+    {
+      "question": "For f(x) = 5 on the real numbers, what is its range?",
+      "options": [
+        "The set containing only 5",
+        "All real numbers",
+        "The set containing only 0",
+        "All positive real numbers"
+      ],
+      "answer_index": 0,
+      "explanation": "A constant function always outputs 5, so its range contains only that value.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f74f3adeadb6"
+    },
+    {
+      "question": "For the identity function f(x) = x, what is f(negative 4)?",
+      "options": [
+        "Negative 4",
+        "4",
+        "0",
+        "1"
+      ],
+      "answer_index": 0,
+      "explanation": "The identity function returns its input unchanged.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_67c53ea7942b"
+    },
+    {
+      "question": "For f(x) = x + 2 and g(x) = 3x, what is (f + g)(x)?",
+      "options": [
+        "4x + 2",
+        "3x + 2",
+        "x + 6",
+        "four x"
+      ],
+      "answer_index": 0,
+      "explanation": "Add the outputs: (x + 2) + 3x = 4x + 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6f7194b47d2c"
+    },
+    {
+      "question": "For f(x) = x^2 and g(x) = x, what is (f - g)(x)?",
+      "options": [
+        "x^2 - x",
+        "x - x^2",
+        "x^2 + x",
+        "x^2"
+      ],
+      "answer_index": 0,
+      "explanation": "Subtract the second function value from the first: x^2 - x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a714746c6b52"
+    },
+    {
+      "question": "For f(x) = x + 1 and g(x) = x - 1, what is (fg)(x)?",
+      "options": [
+        "x^2 - 1",
+        "x^2 + 1",
+        "two x",
+        "x - 1"
+      ],
+      "answer_index": 0,
+      "explanation": "The product is (x + 1)(x - 1), which simplifies to x^2 - 1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_1097b6cfc2a9"
+    },
+    {
+      "question": "For f(x) = x + 2 and g(x) = x - 1, where is f/g undefined?",
+      "options": [
+        "At x = 1",
+        "At x = negative 2",
+        "At x = 0",
+        "It is never undefined"
+      ],
+      "answer_index": 0,
+      "explanation": "The quotient is undefined when its denominator x - 1 is zero, which occurs at x = 1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_aa64668e24a0"
+    },
+    {
+      "question": "If f(x) = 2x and g(x) = x + 3, what is (f + g)(2)?",
+      "options": [
+        "9",
+        "7",
+        "10",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "At x = 2, f(2) = 4 and g(2) = 5, so their sum is 9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_e5b8bf5b6e18"
+    },
+    {
+      "question": "Which pair belongs to the relation R = {(x, y) : y = x + 2} from {1, 2} to {3, 4}?",
+      "options": [
+        "(1, 3)",
+        "(1, 4)",
+        "(2, 3)",
+        "(2, 2)"
+      ],
+      "answer_index": 0,
+      "explanation": "For x = 1, the rule gives y = 1 + 2 = 3, producing the pair (1, 3).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_5c2372ad2437"
+    },
+    {
+      "question": "If R = {(1, a), (2, a), (3, b)}, which statement describes R as a function?",
+      "options": [
+        "It is a function with a many-to-one mapping",
+        "It is not a function because two inputs map to a",
+        "It is not a function because b is unused",
+        "It is a one-to-one function"
+      ],
+      "answer_index": 0,
+      "explanation": "Every input has exactly one output; sharing output a is allowed, making this many-to-one.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_3562575d6937"
+    },
+    {
+      "question": "If A has 2 elements and B has 3, how many possible relations are there from A to B?",
+      "options": [
+        "64",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "A cross B has 2 times 3 = 6 ordered pairs; every subset is a relation, giving 2^6 = 64.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_65e1213e0360"
+    },
+    {
+      "question": "For f from {1, 2, 3} to {a, b}, with f(1)=a, f(2)=a and f(3)=b, which is true?",
+      "options": [
+        "f is onto but not one-to-one",
+        "f is one-to-one but not onto",
+        "f is neither onto nor a function",
+        "f is both one-to-one and onto"
+      ],
+      "answer_index": 0,
+      "explanation": "Both codomain elements occur, so f is onto; inputs 1 and 2 share a, so it is not one-to-one.",
+      "difficulty": "hard",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b453314fcb8f"
+    },
+    {
+      "question": "If f(x) = 3x - 2, what is x when f(x) = 10?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "Solve 3x - 2 = 10: adding 2 gives 3x = 12, hence x = 4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_02eaf76e6ad3"
+    },
+    {
+      "question": "If (a + 1, 2b) = (4, 10), what are a and b?",
+      "options": [
+        "a = 3 and b = 5",
+        "a = 5 and b = 3",
+        "a = 4 and b = 10",
+        "a = 2 and b = 5"
+      ],
+      "answer_index": 0,
+      "explanation": "Corresponding coordinates are equal: a + 1 = 4 and 2b = 10, so a = 3 and b = 5.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_ff2138f8114f"
+    }
+  ]
+}

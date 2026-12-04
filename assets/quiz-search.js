@@ -42,7 +42,7 @@
       .quiz-question-copy { font-size: 16px; line-height: 1.6; font-weight: 600; }
       .quiz-question-lead { color: #102c30 !important; font-size: 14px; font-weight: 700; letter-spacing: .01em; }
       .quiz-question-prompt { margin-top: 18px; color: #17363a !important; font-size: 16px; font-weight: 700; line-height: 1.5; }
-      
+
       @media (max-width: 600px) {
         .exam-stmt-row {
           margin: 0 !important;
@@ -87,7 +87,7 @@
         font-size: 12.5px !important;
         margin-top: 4px !important;
       }
-      
+
       @media (max-width: 600px) {
         .quiz-feedback {
           font-size: 12px !important;
@@ -160,6 +160,11 @@
   const player = document.getElementById('quiz-player');
   const startBtn = document.querySelector('[data-start-quiz]');
   if (!player || !startBtn) return;
+  const startLabel = startBtn.querySelector('[data-start-label]');
+  const setStartLabel = (text) => {
+    if (startLabel) startLabel.textContent = text;
+    else startBtn.textContent = text;
+  };
 
   const src      = player.dataset.quizSrc;
   const qEl      = player.querySelector('[data-question]');
@@ -544,10 +549,10 @@
 
   async function begin() {
     startBtn.disabled = true;
-    startBtn.textContent = 'Loading…';
+    setStartLabel('Loading…');
     try { await load(); } catch (e) {
       startBtn.disabled = false;
-      startBtn.textContent = e.message === 'busy' ? 'Busy, try again in a minute' : 'Could not load, tap to retry';
+      setStartLabel(e.message === 'busy' ? 'Busy, try again in a minute' : 'Could not load, tap to retry');
       return;
     }
     order = quiz.questions.map((_, i) => i);   // the Worker already picked and shuffled
@@ -568,7 +573,7 @@
       restartBtn.addEventListener('click', begin);
       player.querySelector('.quiz-status')?.appendChild(restartBtn);
     }
-    startBtn.textContent = 'Restart Quiz';
+    setStartLabel('Restart Quiz');
     startBtn.disabled = false;
     render();
     player.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -580,7 +585,7 @@
   // Keyboard Shortcuts for Speedrunning
   window.addEventListener('keydown', (e) => {
     if (!player || player.hidden) return;
-    
+
     const key = e.key.toLowerCase();
     if (!answered) {
       const keyMap = { 'a': 0, 'b': 1, 'c': 2, 'd': 3, '1': 0, '2': 1, '3': 2, '4': 3 };

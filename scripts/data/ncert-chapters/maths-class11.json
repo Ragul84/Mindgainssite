@@ -1,0 +1,58 @@
+{
+  "subject": "maths",
+  "name": "Maths",
+  "cls": 11,
+  "hub": "/ncert/maths/class11/",
+  "up": "/ncert/maths/",
+  "icon": "chart",
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "sets",
+      "title": "Sets",
+      "summary": "Learn how sets are represented and compared, then use subsets, intervals and Venn diagrams to reason about unions, intersections, differences and complements.",
+      "facts": [
+        "Set-builder notation specifies a membership condition; roster notation lists the distinct elements.",
+        "The empty set contains no elements and is a subset of every set; a finite set has a definite number of elements.",
+        "Equal sets have exactly the same elements regardless of order or repeated listing.",
+        "A set with n distinct elements has 2^n subsets, including itself and the empty set.",
+        "Intervals encode whether real-number endpoints are included or excluded.",
+        "Union means membership in at least one set; intersection means membership in both.",
+        "The complement of A is defined relative to a universal set U and contains U-elements outside A.",
+        "De Morgan's laws exchange union and intersection when taking complements."
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "relations-and-functions",
+      "title": "Relations and Functions",
+      "summary": "Build Cartesian products from ordered pairs, describe relations through their domains and ranges, and test whether mappings satisfy the definition of a function.",
+      "facts": [
+        "An ordered pair (a,b) equals (c,d) exactly when a=c and b=d.",
+        "The Cartesian product A x B contains all ordered pairs with first entry from A and second from B.",
+        "If A and B are finite, |A x B| = |A||B|.",
+        "A relation from A to B is a subset of A x B.",
+        "The domain and range of a relation are the first and second components that occur in its ordered pairs.",
+        "A function assigns exactly one codomain element to every domain element.",
+        "Different inputs may share an output; one-to-one functions do not, while onto functions attain the full codomain.",
+        "Sums, differences, products and quotients of real functions are defined pointwise; a quotient excludes denominator zeros."
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "trigonometric-functions",
+      "title": "Trigonometric Functions",
+      "summary": "Connect angle measure in degrees and radians with unit-circle trigonometric values, quadrant signs, periodicity and the standard sum, difference and double-angle identities.",
+      "facts": [
+        "Anticlockwise rotation gives a positive angle and clockwise rotation a negative angle.",
+        "Radians measure an angle by arc length divided by radius; pi radians equals 180 degrees.",
+        "On the unit circle, cosine is the horizontal coordinate and sine is the vertical coordinate.",
+        "The signs of trigonometric functions depend on the quadrant.",
+        "Sine is odd and cosine is even; both sine and cosine repeat after 2 pi radians.",
+        "Tangent equals sine divided by cosine and is undefined when cosine is zero.",
+        "The identity sin^2(x) + cos^2(x) = 1 yields other standard trigonometric relations.",
+        "Sum, difference and double-angle formulae let us evaluate combined angles from known values."
+      ]
+    }
+  ]
+}

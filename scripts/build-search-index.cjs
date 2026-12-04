@@ -90,7 +90,7 @@ function build() {
       const si = chap.s.push(subject) - 1; chap.l.push(subjName[subject] || subject);
       for (const cdir of fs.readdirSync(path.join(chRoot, subject)).filter((d) => /^class\d+$/.test(d)).sort((a, b) => +a.slice(5) - +b.slice(5))) {
         const cls = +cdir.slice(5), dir = path.join(chRoot, subject, cdir);
-        for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
+        for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.json') && f !== 'all-practice.json').sort()) {
           const b = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
           const slug = file.replace(/\.json$/, ''), topic = b.topic || niceTopic({ title: slug });
           const tf = new Map();

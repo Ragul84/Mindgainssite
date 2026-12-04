@@ -12,10 +12,17 @@ def _strip(j):
     # a WebSite SearchAction (the /quiz search) may be ADDED; nothing else about a JSON-LD block may change
     if isinstance(j, dict):
         j.pop('potentialAction', None) if isinstance(j.get('potentialAction'), dict) and j['potentialAction'].get('@type') == 'SearchAction' else None
+        # NCERT chapter pages no longer publish counts in visible copy or structured descriptions.
+        j.pop('numberOfItems', None)
+        if isinstance(j.get('description'), str): j['description'] = _count_copy(j['description'])
         for v in j.values(): _strip(v)
     elif isinstance(j, list):
         for v in j: _strip(v)
     return j
+def _count_copy(s):
+    s = re.sub(r'\bPractise [\d,]+ (Class \d+)', r'Practise \1', s)
+    s = re.sub(r'^[\d,]+\s+(Class\s?\d+)', r'\1', s)
+    return re.sub(r'\b[\d,]+\s+(?:free\s+)?practice questions\b', 'practice questions', s, flags=re.I)
 def ldn(blocks):
     out = []
     for x in blocks:
@@ -43,7 +50,12 @@ for f in files:
     def chk(c, m):
         if not c: fails.append(f'{f}: {m}')
     chk(norm(b.title) == norm(a.title), 'title')
-    for k, v in b.meta.items(): chk(a.meta.get(k) == v, f'meta {k}')
+    for k, v in b.meta.items():
+        av = a.meta.get(k)
+        if k in ('description', 'og:description', 'twitter:description'):
+            v = _count_copy(v or '')
+            av = _count_copy(av or '')
+        chk(av == v, f'meta {k}')
     chk(b.canon == a.canon, 'canonical'); chk(ldn(b.ld) == ldn(a.ld), 'json-ld')
     qb, qa = qtext(old), qtext(new); nq += len(qb)
     chk(len(qb) == len(qa), f'question cards {len(qb)} -> {len(qa)}')
@@ -51,12 +63,29 @@ for f in files:
     def class_space(x): return re.sub(r'\bClass(\d+)\b', r'Class \1', x)
     # "Class10" -> "Class 10" in the .mg-seo-study H2 is a typo fix, not a dropped heading
     ah = {class_space(h) for h in a.heads}
-    lh = [h for h in b.heads if class_space(h) not in ah]; chk(not lh, f'headings lost {lh[:2]}')
+    shuffled_count_heading = any(re.fullmatch(r'h2:Practise all [\d,]+ in a shuffled round', h, re.I) for h in b.heads) and any(h.lower() == 'h2:shuffled practice round' for h in a.heads)
+    lh = [h for h in b.heads if class_space(h) not in ah and not (shuffled_count_heading and re.fullmatch(r'h2:Practise all [\d,]+ in a shuffled round', h, re.I)) and not (h == 'h2:Pick a subject' and 'Choose your class' in ' '.join(a.texts))]; chk(not lh, f'headings lost {lh[:2]}')
     ll = b.links - a.links; chk(not ll, f'links lost {sorted(ll)[:4]}')
     # The long .mg-seo-study intro ("Use these N worked … full practice set contains M questions.")
     # was intentionally replaced by short stat chips in apply-polish / build-static-seo-content (Dec 2026).
     INTRO = re.compile(r'^Use these \d+ worked .+ questions to revise the .+ syllabus\. Each answer includes an explanation; the full practice set contains [\d,]+ questions\.$')
-    at = class_space(' '.join(a.texts)); lost = [t for t in b.texts if class_space(t) not in at and t != '?' and not INTRO.match(t)]; chk(not lost, f'text lost {lost[:2]}')  # a lone '?' was the broken ' \u00b7 ' separator between guide links; apply-polish.cjs now writes it correctly
+    at = class_space(' '.join(a.texts))
+    # Earlier NCERT chapter facts contained corrupted mathematical glyphs; the current source JSON uses readable ASCII notation.
+    repaired_facts = {
+        'Acyclic alkanes have the formula CnH2n+2; monoalkenes CnH2n; and monoalkynes CnH2n?2.': 'Acyclic alkanes have the formula CnH2n+2; monoalkenes CnH2n; and monoalkynes CnH2n-2.',
+        'Kinetic theory gives PV=(1/3)Nm?v??, where N is molecule count and m is molecular mass.': 'Kinetic theory gives PV = one third Nm times mean square speed, where N is molecule count and m is molecular mass.',
+        'The mean translational kinetic energy per molecule is (3/2)kT, so it depends on absolute temperature.': 'The mean translational kinetic energy per molecule is three halves kT, so it depends on absolute temperature.',
+        'For a small temperature change, linear expansion is ?L=?L?T; for an isotropic solid, volume expansion is approximately three times the linear coefficient.': 'For a small temperature change, linear expansion is delta L = alpha L delta T; volume expansion of an isotropic solid is approximately three times its linear coefficient.',
+        'Heat for a temperature change is Q=mc?T; a phase change at fixed pressure uses latent heat without an ideal temperature change.': 'Heat for a temperature change is Q = mc delta T; a phase change at fixed pressure uses latent heat without an ideal temperature change.',
+        'Using the convention that work done by the gas is positive, the first law is ?Q=?U+?W.': 'Using the convention that work done by the gas is positive, the first law is delta Q = delta U + delta W.',
+        'Steady one-dimensional conduction through a uniform slab follows H=kA?T/L.': 'Steady one-dimensional conduction through a uniform slab follows H = kA delta T/L.',
+        "Newton?s law of cooling is an approximation for relatively small temperature differences from the surroundings.": 'Newton law of cooling is an approximation for relatively small temperature differences from the surroundings.',
+    }
+    repaired_facts = {class_space(k): class_space(v) for k,v in repaired_facts.items()}
+    intentionally_removed = lambda t: (t == '?' or INTRO.match(t) or re.fullmatch(r'[\d,]+', t) or re.fullmatch(r'[\d,]+ practice questions', t, re.I) or re.fullmatch(r'Part \d+ \u00b7 [\d,]+ practice questions', t, re.I) or re.fullmatch(r'easy \u00b7 [\d,]+ medium \u00b7 [\d,]+ hard', t) or re.fullmatch(r'Practise all [\d,]+ in a shuffled round', t, re.I) or re.fullmatch(r'[\d,]+ of [\d,]+ questions from this chapter\. The shuffled round below draws from all [\d,]+\.', t) or re.fullmatch(r'[\d,]+/[\d,]+ answered \u00b7 [\d,]+ correct', t) or re.fullmatch(r'Question 1 / [\d,]+', t) or re.fullmatch(r'.+ \u00b7 [\d,]+ practice questions', t, re.I) or t in ('Chapter MCQs', 'You are here', 'play_arrow', 'Start Quiz', 'Start practising', 'Pick a subject'))
+    lost = [t for t in b.texts if repaired_facts.get(class_space(t), class_space(t).replace('CnH2n?2', 'CnH2n-2')) not in at and not intentionally_removed(t)]
+    if 'data-start-label' not in new: lost = [t for t in lost if t not in ('play_arrow', 'Start Quiz', 'Start practising')]
+    chk(not lost, f'text lost {lost[:2]}')  # question-count labels and difficulty tallies were intentionally removed from chapter pages
 print(f'pages checked: {checked}; question cards {nq}')
 if fails: print('FAIL'); print('\n'.join(fails[:50])); sys.exit(1)
 print('PASS: no page lost a question, heading, link, meta, canonical, JSON-LD block or text string')

@@ -1,0 +1,432 @@
+{
+  "title": "Class 11 Maths: Sets",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Sets",
+  "chapter": 1,
+  "cls": 11,
+  "redis_key": "quiz:ncertv2:maths:class11:ch01-sets",
+  "source": "MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter 1 (Sets; official chapter PDF https://ncert.nic.in/textbook/pdf/kemh101.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "question": "Which roster form gives the real solutions of x^2 - 5x + 6 = 0?",
+      "options": [
+        "{2, 3}",
+        "{negative 2, negative 3}",
+        "{1, 6}",
+        "The empty set"
+      ],
+      "answer_index": 0,
+      "explanation": "Factor the quadratic as (x - 2)(x - 3) = 0, so its real roots are 2 and 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_9983192286b8"
+    },
+    {
+      "question": "Which roster form describes positive integers x for which x^2 < 40?",
+      "options": [
+        "{1, 2, 3, 4, 5, 6}",
+        "{0, 1, 2, 3, 4, 5, 6}",
+        "{1, 2, 3, 4, 5}",
+        "{1, 2, 3, 4, 5, 6, 7}"
+      ],
+      "answer_index": 0,
+      "explanation": "For positive integers, x can be 1 through 6 because 6^2 = 36 < 40 while 7^2 = 49.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_466fdf903307"
+    },
+    {
+      "question": "Which description is not a well-defined set?",
+      "options": [
+        "The vowels in the English alphabet",
+        "The first five positive integers",
+        "The books judged most interesting in a library",
+        "The prime numbers less than twenty"
+      ],
+      "answer_index": 2,
+      "explanation": "?Most interesting? depends on personal judgement, so membership cannot be decided consistently.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_500e54c4f34e"
+    },
+    {
+      "question": "Which set is empty when the universal set is the real numbers?",
+      "options": [
+        "The real x such that x^2 = negative 4",
+        "The real x such that x^2 = 4",
+        "The real x such that x > 3",
+        "The integers"
+      ],
+      "answer_index": 0,
+      "explanation": "No real number has square negative 4; the other descriptions contain real numbers.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7e2156b18439"
+    },
+    {
+      "question": "How many elements are in {2, 2, 5, 7, 7}?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Seven"
+      ],
+      "answer_index": 0,
+      "explanation": "Repeated entries do not create new elements in a set; the distinct elements are 2, 5 and 7.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_bdaa6b90fbec"
+    },
+    {
+      "question": "Which pair of sets is equal?",
+      "options": [
+        "{1, 2, 3} and {3, 2, 1}",
+        "{1, 2} and {1, 2, 3}",
+        "{a, b} and {a, c}",
+        "{0, 1} and {1, 2}"
+      ],
+      "answer_index": 0,
+      "explanation": "Sets are equal when they have exactly the same elements; order does not matter.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0b56aee284fb"
+    },
+    {
+      "question": "If A = {a, e, i, o, u}, which statement is true?",
+      "options": [
+        "e is an element of A",
+        "b is an element of A",
+        "The set {e} cannot be used with A",
+        "A has no elements"
+      ],
+      "answer_index": 0,
+      "explanation": "The symbol for membership means that an object is an element of a set; e is one of the listed vowels.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0eaf72d9b7ae"
+    },
+    {
+      "question": "If A = {1, 3} and B = {1, 2, 3, 4}, which relation holds?",
+      "options": [
+        "A is a proper subset of B",
+        "B is a subset of A",
+        "A equals B",
+        "The intersection of A and B is empty"
+      ],
+      "answer_index": 0,
+      "explanation": "Every element of A belongs to B, and B also has elements not in A, so A is a proper subset.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_cb3458023a04"
+    },
+    {
+      "question": "Which statement about the empty set is always true?",
+      "options": [
+        "The empty set is a subset of every set",
+        "The empty set is an element of every set",
+        "Every set is a subset of the empty set",
+        "The empty set has one element"
+      ],
+      "answer_index": 0,
+      "explanation": "The subset condition is vacuously satisfied because the empty set has no element that could fail membership in another set.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_c86e3ca70a2f"
+    },
+    {
+      "question": "A set has four distinct elements. How many subsets does it have?",
+      "options": [
+        "16",
+        "8",
+        "12",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "A set with n elements has 2^n subsets; here 2^4 = 16.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_319c6c7375ee"
+    },
+    {
+      "question": "Which interval represents the real x such that 2 < x and x <= 5?",
+      "options": [
+        "(2, 5]",
+        "[2, 5)",
+        "(2, 5)",
+        "[2, 5]"
+      ],
+      "answer_index": 0,
+      "explanation": "The strict lower bound excludes 2, while the upper bound includes 5.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b237d0a635f5"
+    },
+    {
+      "question": "Which condition describes the interval [-1, 3)?",
+      "options": [
+        "Real x with -1 <= x and x < 3",
+        "Real x with -1 < x and x <= 3",
+        "Real x with -1 < x and x < 3",
+        "Real x with -1 <= x and x <= 3"
+      ],
+      "answer_index": 0,
+      "explanation": "A square bracket includes its endpoint and a parenthesis excludes it.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_7ecc351c4684"
+    },
+    {
+      "question": "If A = {1, 2, 3} and B = {3, 4}, what is their union?",
+      "options": [
+        "{1, 2, 3, 4}",
+        "{3}",
+        "{1, 2, 4}",
+        "{1, 2, 3, 3, 4}"
+      ],
+      "answer_index": 0,
+      "explanation": "The union collects each element that belongs to either set, listing the common element only once.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b6d718282078"
+    },
+    {
+      "question": "If A = {1, 2, 3} and B = {3, 4}, what is their intersection?",
+      "options": [
+        "{3}",
+        "{1, 2, 3, 4}",
+        "{1, 2}",
+        "The empty set"
+      ],
+      "answer_index": 0,
+      "explanation": "The intersection contains only elements common to both sets; only 3 is common.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_efb9f218f9e8"
+    },
+    {
+      "question": "For A = {1, 2, 3} and B = {3, 4}, what is A minus B?",
+      "options": [
+        "{1, 2}",
+        "{3}",
+        "{4}",
+        "{1, 2, 3, 4}"
+      ],
+      "answer_index": 0,
+      "explanation": "A minus B contains elements of A that are not in B; removing 3 leaves 1 and 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b79d39bcdc13"
+    },
+    {
+      "question": "For A = {1, 2, 3} and B = {3, 4}, what is B minus A?",
+      "options": [
+        "{4}",
+        "{3}",
+        "{1, 2}",
+        "{1, 2, 4}"
+      ],
+      "answer_index": 0,
+      "explanation": "B minus A contains elements of B absent from A; only 4 qualifies.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_6f8975689990"
+    },
+    {
+      "question": "If A is a subset of B, what is the union of A and B?",
+      "options": [
+        "Set B",
+        "Set A",
+        "The empty set",
+        "The intersection of A and B"
+      ],
+      "answer_index": 0,
+      "explanation": "Every element of A already belongs to B, so their union is B.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_65e4ff366a1a"
+    },
+    {
+      "question": "If A and B are disjoint, which statement must hold?",
+      "options": [
+        "Their intersection is the empty set",
+        "Their union is the empty set",
+        "A equals B",
+        "A minus B equals B"
+      ],
+      "answer_index": 0,
+      "explanation": "Disjoint sets have no common elements, which means their intersection is empty.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_b9607098f12b"
+    },
+    {
+      "question": "Let U = {1, 2, 3, 4, 5, 6} and A = {2, 4, 6}. What is the complement of A in U?",
+      "options": [
+        "{1, 3, 5}",
+        "{2, 4, 6}",
+        "{1, 2, 3}",
+        "The empty set"
+      ],
+      "answer_index": 0,
+      "explanation": "The complement relative to U contains the elements of U that are not in A.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a863c97e7df8"
+    },
+    {
+      "question": "For a subset A of universal set U, which identity is correct?",
+      "options": [
+        "The union of A and its complement is U",
+        "The intersection of A and its complement is U",
+        "The union of A and its complement is A",
+        "The complement of A is empty for every A"
+      ],
+      "answer_index": 0,
+      "explanation": "Each element of U is either in A or outside A, so their union is U.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_f131b3c1e3db"
+    },
+    {
+      "question": "The complement of the union of A and B equals which expression?",
+      "options": [
+        "The intersection of the complements of A and B",
+        "The union of the complements of A and B",
+        "The intersection of A and B",
+        "The union of A and B"
+      ],
+      "answer_index": 0,
+      "explanation": "An element lies outside the union exactly when it lies outside both A and B.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_79e5ed052b5f"
+    },
+    {
+      "question": "The complement of the intersection of A and B equals which expression?",
+      "options": [
+        "The union of the complements of A and B",
+        "The intersection of the complements of A and B",
+        "The intersection of A and B",
+        "The union of A and B"
+      ],
+      "answer_index": 0,
+      "explanation": "An element is not in the intersection when it is missing from at least one of the two sets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_54cca0fed7d1"
+    },
+    {
+      "question": "If A = {1, 2}, B = {2, 3} and C = {2, 4}, what is their common intersection?",
+      "options": [
+        "{2}",
+        "{1, 2, 3, 4}",
+        "The empty set",
+        "{1, 3, 4}"
+      ],
+      "answer_index": 0,
+      "explanation": "The only element present in all three sets is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_480880696b50"
+    },
+    {
+      "question": "If A = {a, b, c}, how many proper subsets does A have?",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "3"
+      ],
+      "answer_index": 0,
+      "explanation": "There are 2^3 = 8 subsets in total; excluding A itself leaves seven proper subsets.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_40010416fcda"
+    },
+    {
+      "question": "Let A = {1, 2, 3, 4} and B = {3, 4, 5}. What is A ? B?",
+      "options": [
+        "{3, 4}",
+        "{1, 2, 5}",
+        "{1, 2, 3, 4, 5}",
+        "{ }"
+      ],
+      "answer_index": 0,
+      "explanation": "The common elements are 3 and 4.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_a2f09fa56fd7"
+    },
+    {
+      "question": "If A = {1, 2, 3} and B = {4, 5}, which relation is true?",
+      "options": [
+        "Their intersection is the empty set",
+        "A is a subset of B",
+        "B is a subset of A",
+        "A equals B"
+      ],
+      "answer_index": 0,
+      "explanation": "There is no element common to the two sets, so their intersection is empty.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_0119e0476831"
+    },
+    {
+      "question": "If A = {1, 2, 3, 4} and B = {2, 4}, what is A minus B?",
+      "options": [
+        "{1, 3}",
+        "{2, 4}",
+        "{1, 2, 3, 4}",
+        "The empty set"
+      ],
+      "answer_index": 0,
+      "explanation": "Removing the elements of B from A leaves 1 and 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_3fec04279416"
+    },
+    {
+      "question": "Which is a valid universal set for A = {1, 3, 5} and B = {2, 4, 6}?",
+      "options": [
+        "The integers from 1 through 6",
+        "The odd integers only",
+        "The elements of A only",
+        "The empty set"
+      ],
+      "answer_index": 0,
+      "explanation": "A universal set must contain every element under discussion, including all elements of A and B.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_eb18fcb23902"
+    },
+    {
+      "question": "If A is a subset of U, what is the complement of U relative to itself?",
+      "options": [
+        "The empty set",
+        "Set U",
+        "Set A",
+        "The complement of A"
+      ],
+      "answer_index": 0,
+      "explanation": "A universal set contains every element in the discussion; nothing in it lies outside itself.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_645e2bb8c914"
+    },
+    {
+      "question": "If A = {a, b} and B = {b, c}, which set contains elements in exactly one of A or B?",
+      "options": [
+        "{a, c}",
+        "{b}",
+        "{a, b, c}",
+        "The empty set"
+      ],
+      "answer_index": 0,
+      "explanation": "The elements in exactly one set are a and c; b belongs to both.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf",
+      "id": "ncq_994f40cdca37"
+    }
+  ]
+}
