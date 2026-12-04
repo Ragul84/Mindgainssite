@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
 Maintained from the repository; current status checked 5 Dec 2026.
-Last update: Batch 49 (Class 12 Physics Chapters 1-3) is live; 90 chapter questions. Source commit `2222e01e3e2aac406dfa394cfafaa71f14c5c3ad`; deployed Worker `10acb314-816b-4e69-bed4-b89e4f29957e`; previous Worker `7392d9e5-dbf6-44d9-9861-2fbed8667992`. Use `docs/ncert-chapter-rollout.md` and the manifests in `scripts/data/ncert-chapters/` as the current source of truth. Current status: Class 11 Maths (14), Biology (19), Physics (14) and Chemistry (9) are chapterized; Class 12 Maths (13) and Biology (13) are complete; Physics Chapters 1-3 are live. Class 11/12 History, Geography, Political Science and Economics still have legacy class-level banks but no chapter-page manifests. Class 12 Chemistry is not chapterized. Class-specific English hubs/banks for Classes 11-12 do not exist. This is partial rollout coverage, not complete NCERT coverage.
+Last update: Batch 50 (Class 12 Physics Chapters 1-6) is live; 180 chapter questions. Source commit `7865efc4653a5fd1128771391803143c957bd5a6`; currently active Worker `c81cddbe-47e7-4b93-b7c2-480cf1cb850b` (Cloudflare source metadata unknown; Chapters 4-6 pages/API verified live); previous confirmed Worker `01aeff59-c8f1-4290-9fcf-80420c23aefc`. Use `docs/ncert-chapter-rollout.md` and the manifests in `scripts/data/ncert-chapters/` as the current source of truth. Current status: Class 11 Maths (14), Biology (19), Physics (14) and Chemistry (9) are chapterized; Class 12 Maths (13) and Biology (13) are complete; Physics Chapters 1-6 are live. Class 11/12 History, Geography, Political Science and Economics still have legacy class-level banks but no chapter-page manifests. Class 12 Chemistry is not chapterized. Class-specific English hubs/banks for Classes 11-12 do not exist. This is partial rollout coverage, not complete NCERT coverage.
 Read fully before touching anything.
 
 ## Goal
@@ -122,7 +122,7 @@ Also live: hub section header redesign ("Class N MCQs with answers" + stat line)
 
 ## TODO (current state, verify after every batch)
 
-1. Continue Class 12 Physics with Chapters 4-6 after checking the current official reprint PDFs and printed chapter titles. Chapters 1-3 are live; do not regenerate or replace its legacy class-level bank.
+1. Continue Class 12 Physics with Chapters 7-9 after checking the current official reprint PDFs and printed chapter titles. Chapters 1-6 are live; do not regenerate or replace its legacy class-level bank.
 2. Chapterize Class 12 Chemistry and Classes 11-12 History, Geography, Political Science and Economics only after confirming the official book, current chapter list, and compatible existing hub/bank. These subjects may have playable class-level banks; that does not mean they already have chapter pages or textbook-verified questions.
 3. Class-specific English hubs/banks for Classes 11-12 are absent. Confirm current official books and product fit before creating them.
 4. Never hide or replace existing class-level NCERT quiz banks during rollout. Chapter practice remains additive; combined practice deduplicates compatible repeats and preserves the legacy bank.
