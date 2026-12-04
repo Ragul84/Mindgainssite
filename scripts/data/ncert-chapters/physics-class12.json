@@ -1,0 +1,55 @@
+{
+  "subject": "physics",
+  "name": "Physics",
+  "cls": 12,
+  "hub": "/ncert/physics/class12/",
+  "up": "/ncert/physics/",
+  "icon": "atom",
+  "chapters": [
+    {
+      "n": 1,
+      "slug": "electric-charges-and-fields",
+      "title": "Electric Charges and Fields",
+      "summary": "Build from charge and Coulomb’s law to electric fields, dipoles, flux and Gauss’s law applications.",
+      "facts": [
+        "Electric charge is additive, conserved and quantised in integral multiples of the elementary charge.",
+        "Coulomb force varies inversely with the square of the separation between point charges.",
+        "The electric field is force per unit positive test charge; fields from multiple charges add vectorially.",
+        "Electric field lines do not intersect, and their density indicates field strength.",
+        "An electric dipole has equal and opposite charges; its dipole moment points from negative to positive charge.",
+        "Gauss’s law relates the net electric flux through a closed surface to the enclosed charge."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leph101.pdf"
+    },
+    {
+      "n": 2,
+      "slug": "electrostatic-potential-and-capacitance",
+      "title": "Electrostatic Potential and Capacitance",
+      "summary": "Relate electric fields to potential and energy, then use conductors, dielectrics and capacitors to solve electrostatic problems.",
+      "facts": [
+        "Electric potential is potential energy per unit positive charge and is a scalar.",
+        "Potential differences determine the work needed to move a charge between points.",
+        "An equipotential surface has constant potential; moving a charge along it requires no work.",
+        "A conductor in electrostatic equilibrium is an equipotential and has zero field inside its material.",
+        "Capacitance is charge magnitude per potential difference; a parallel-plate capacitor has C = ε₀A/d in vacuum.",
+        "Capacitors in parallel add capacitances; in series their reciprocal capacitances add."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leph102.pdf"
+    },
+    {
+      "n": 3,
+      "slug": "current-electricity",
+      "title": "Current Electricity",
+      "summary": "Connect charge flow and drift to resistance, power, cells and circuit laws, then apply bridge balance to networks.",
+      "facts": [
+        "Electric current is the rate at which net charge crosses a cross-section.",
+        "Conventional current direction is the direction positive charge would move; electron drift is opposite in a metal.",
+        "For an ohmic conductor at constant temperature, V = IR.",
+        "Resistance of a uniform wire is R = ρl/A, where ρ is resistivity.",
+        "A cell’s terminal voltage while supplying current is V = ε − Ir.",
+        "Kirchhoff’s junction and loop rules express conservation of charge and energy; a balanced Wheatstone bridge has no galvanometer current."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leph103.pdf"
+    }
+  ]
+}

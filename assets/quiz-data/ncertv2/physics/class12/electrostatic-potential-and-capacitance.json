@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Electrostatic Potential and Capacitance",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Electrostatic Potential and Capacitance",
+  "chapter": 2,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch02-electrostatic-potential-and-capacitance",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 2 (Electrostatic Potential and Capacitance; official chapter PDF https://ncert.nic.in/textbook/pdf/leph102.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 2: Electrostatic Potential and Capacitance",
+  "questions": [
+    {
+      "id": "ncq_54b11317ff89",
+      "question": "What is electric potential at a point in terms of potential energy?",
+      "options": [
+        "Potential energy per unit positive charge",
+        "Force per unit area",
+        "Charge per unit potential energy",
+        "Electric field multiplied by charge"
+      ],
+      "answer_index": 0,
+      "explanation": "Electric potential is defined as V = U/q for a positive test charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_36b8c6ef9cc0",
+      "question": "What does a potential difference of 1 volt mean?",
+      "options": [
+        "One newton of force per metre",
+        "One ampere of current per second",
+        "One joule of work or energy per coulomb of charge",
+        "One coulomb of charge per joule"
+      ],
+      "answer_index": 2,
+      "explanation": "One volt is one joule per coulomb: 1 V = 1 J/C.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6597de46cb3f",
+      "question": "What is the electric potential due to a point charge q at distance r in vacuum?",
+      "options": [
+        "kq/r²",
+        "kr/q",
+        "q/(kr²)",
+        "kq/r"
+      ],
+      "answer_index": 3,
+      "explanation": "The potential of a point charge, with zero reference at infinity, is V = kq/r.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_93056a1cfcb2",
+      "question": "A +2 μC point charge is 0.30 m from a point. What potential does it produce there in vacuum?",
+      "options": [
+        "180 kV",
+        "60 kV",
+        "6 kV",
+        "20 kV"
+      ],
+      "answer_index": 1,
+      "explanation": "V = kq/r = (9×10⁹)(2×10⁻⁶)/0.30 = 6×10⁴ V = 60 kV.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_76eae984585f",
+      "question": "How is the net potential due to several point charges found?",
+      "options": [
+        "By adding only the absolute magnitudes",
+        "By taking only the nearest charge",
+        "By algebraically adding their individual potentials",
+        "By multiplying all the potentials"
+      ],
+      "answer_index": 2,
+      "explanation": "Electric potential is a scalar, so individual potentials add algebraically with their signs.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_02a873107345",
+      "question": "At a point on the perpendicular bisector of an ideal electric dipole, what is the potential due to the two charges?",
+      "options": [
+        "The negative-charge potential only",
+        "Twice the positive-charge potential",
+        "zero",
+        "The positive-charge potential only"
+      ],
+      "answer_index": 2,
+      "explanation": "The two charges are equally distant and equal in magnitude but opposite in sign, so their potentials cancel.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a69ea0793a8a",
+      "question": "What is an equipotential surface?",
+      "options": [
+        "A surface containing only positive charges",
+        "A surface where potential changes by one volt per metre",
+        "A surface on which electric potential is constant",
+        "A surface on which electric field is zero everywhere"
+      ],
+      "answer_index": 2,
+      "explanation": "Every point on an equipotential surface has the same electric potential.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_131969071341",
+      "question": "How much work is required to move a charge along an equipotential surface?",
+      "options": [
+        "It equals the charge times the field magnitude",
+        "zero",
+        "It depends on the path length",
+        "It is always positive"
+      ],
+      "answer_index": 1,
+      "explanation": "There is no potential difference between two points on an equipotential, so the work qΔV is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bfd27fd1134f",
+      "question": "In electrostatic conditions, how are electric field lines oriented relative to equipotential surfaces?",
+      "options": [
+        "They lie only inside the surfaces",
+        "They are perpendicular to the surfaces",
+        "They are parallel to the surfaces",
+        "They form a 45-degree angle everywhere"
+      ],
+      "answer_index": 1,
+      "explanation": "The electric field is normal to an equipotential surface; otherwise a tangential field would do work along it.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_946c6e2afd3d",
+      "question": "In one dimension, what relation connects electric field and potential?",
+      "options": [
+        "E = −dV/dr",
+        "E = dV/dr with no sign",
+        "E = V/r²",
+        "E = −r dV/dr"
+      ],
+      "answer_index": 0,
+      "explanation": "The electric field points in the direction of decreasing potential, expressed by E = −dV/dr.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6a41b5de778a",
+      "question": "A charge q is placed at a point with potential V. What is its electrostatic potential energy?",
+      "options": [
+        "V/q",
+        "q plus V",
+        "q × V",
+        "q/V"
+      ],
+      "answer_index": 2,
+      "explanation": "For a charge q at potential V, the potential energy is U = qV.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d2f7b9f66dd5",
+      "question": "What is the potential energy of two point charges q₁ and q₂ separated by r, taking zero at infinity?",
+      "options": [
+        "kr/(q₁q₂)",
+        "q₁q₂/(kr²)",
+        "kq₁q₂/r",
+        "k|q₁q₂|/r²"
+      ],
+      "answer_index": 2,
+      "explanation": "The potential energy is the product q₂V₁, where V₁ = kq₁/r, giving U = kq₁q₂/r.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_11e4fff2a97f",
+      "question": "What is the potential energy of two like point charges when brought closer together from infinity?",
+      "options": [
+        "It is negative",
+        "It is always zero",
+        "It depends only on the distance and not on charge signs",
+        "It is positive"
+      ],
+      "answer_index": 3,
+      "explanation": "For like charges q₁q₂ is positive, so U = kq₁q₂/r is positive relative to zero at infinity.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_995679721e65",
+      "question": "What is the electric field inside the material of a conductor in electrostatic equilibrium?",
+      "options": [
+        "Constant and nonzero",
+        "Directed toward the surface",
+        "Infinite at every point",
+        "zero"
+      ],
+      "answer_index": 3,
+      "explanation": "Free charges rearrange until the field inside the conducting material is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_809ba5f0a365",
+      "question": "What is the potential throughout a conductor in electrostatic equilibrium?",
+      "options": [
+        "It is constant throughout the conductor",
+        "It is zero only at the centre",
+        "It increases linearly with depth",
+        "It is different at every point on the surface"
+      ],
+      "answer_index": 0,
+      "explanation": "With zero electric field inside, the potential is constant throughout the conductor and over its surface.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_85c462ca54ec",
+      "question": "Where does excess charge reside on a conductor in electrostatic equilibrium?",
+      "options": [
+        "Uniformly throughout its volume",
+        "Only at its centre",
+        "Only in the surrounding air",
+        "On its surface"
+      ],
+      "answer_index": 3,
+      "explanation": "The electrostatic field inside the conducting material is zero; excess charge therefore resides on the surface.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_896de9220c7d",
+      "question": "What happens to a dielectric placed in an external electric field?",
+      "options": [
+        "It becomes a perfect conductor in every case",
+        "Its charges disappear",
+        "It creates an equal field in the same direction inside itself",
+        "Its molecules or atoms become polarised"
+      ],
+      "answer_index": 3,
+      "explanation": "The external field slightly separates bound positive and negative charges, polarising the dielectric.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_67922031deb6",
+      "question": "What is the capacitance of a conductor or capacitor defined as?",
+      "options": [
+        "Stored energy divided by the plate area",
+        "The magnitude of charge divided by the potential difference",
+        "Potential difference divided by the charge squared",
+        "Charge multiplied by the electric field"
+      ],
+      "answer_index": 1,
+      "explanation": "Capacitance is C = Q/V, with Q the magnitude of charge on either plate.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6709d95305e1",
+      "question": "A capacitor holds 6 μC at a potential difference of 12 V. What is its capacitance?",
+      "options": [
+        "72 μF",
+        "0.50 μF",
+        "2.0 μF",
+        "18 μF"
+      ],
+      "answer_index": 1,
+      "explanation": "C = Q/V = 6 μC/12 V = 0.50 μF.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_702772aa85c8",
+      "question": "What is the capacitance of a parallel-plate capacitor in vacuum, neglecting edge effects?",
+      "options": [
+        "ε₀A/d",
+        "ε₀d/A",
+        "A/(ε₀d)",
+        "ε₀Ad"
+      ],
+      "answer_index": 0,
+      "explanation": "For plate area A and separation d, the vacuum capacitance is C = ε₀A/d.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_630f4b1dbca4",
+      "question": "If the plate separation of an isolated parallel-plate capacitor is doubled, what happens to its capacitance?",
+      "options": [
+        "It stays the same",
+        "It is halved",
+        "It doubles",
+        "It becomes four times as large"
+      ],
+      "answer_index": 1,
+      "explanation": "Since C = ε₀A/d, doubling d halves the capacitance.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a9659c6bb8ad",
+      "question": "How does filling the space between capacitor plates with a dielectric of relative permittivity K change capacitance?",
+      "options": [
+        "It divides the capacitance by K",
+        "It leaves capacitance unchanged",
+        "It makes capacitance zero",
+        "It multiplies the capacitance by K"
+      ],
+      "answer_index": 3,
+      "explanation": "A dielectric fully filling the gap increases the capacitance by the factor K.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_be3fb836602a",
+      "question": "What is the equivalent capacitance of capacitors C₁ and C₂ connected in parallel?",
+      "options": [
+        "C₁C₂/(C₁ + C₂) only",
+        "C₁ − C₂",
+        "C₁ + C₂",
+        "1/C₁ + 1/C₂"
+      ],
+      "answer_index": 2,
+      "explanation": "Parallel capacitors share the same potential difference and their charges add, giving C_eq = C₁ + C₂.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_427cb3b9b225",
+      "question": "What is the equivalent capacitance of capacitors C₁ and C₂ connected in series?",
+      "options": [
+        "C_eq = C₁C₂",
+        "C_eq = C₁ − C₂",
+        "1/C₁ + 1/C₂ = 1/C_eq",
+        "C_eq = C₁ + C₂"
+      ],
+      "answer_index": 2,
+      "explanation": "Series capacitors carry the same charge while their potential differences add, so reciprocal capacitances add.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3e64e70ee9eb",
+      "question": "What is the equivalent capacitance of 3 μF and 6 μF capacitors connected in series?",
+      "options": [
+        "3 μF",
+        "18 μF",
+        "2 μF",
+        "9 μF"
+      ],
+      "answer_index": 2,
+      "explanation": "For two series capacitors, C_eq = C₁C₂/(C₁+C₂) = (3×6)/(3+6) = 2 μF.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_54db4d15e436",
+      "question": "What is the equivalent capacitance of 3 μF and 6 μF capacitors connected in parallel?",
+      "options": [
+        "9 μF",
+        "2 μF",
+        "3 μF",
+        "18 μF"
+      ],
+      "answer_index": 0,
+      "explanation": "Parallel capacitances add: 3 μF + 6 μF = 9 μF.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_71dbb3db0f5e",
+      "question": "What expression gives the energy stored in a capacitor of capacitance C at voltage V?",
+      "options": [
+        "CV²",
+        "½C/V²",
+        "2CV",
+        "½CV²"
+      ],
+      "answer_index": 3,
+      "explanation": "The stored electrostatic energy is U = ½CV²; equivalent forms are Q²/(2C) and ½QV.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f455dd00fa67",
+      "question": "A 4 μF capacitor is charged to 10 V. How much energy does it store?",
+      "options": [
+        "200 μJ",
+        "20 μJ",
+        "400 μJ",
+        "2 mJ"
+      ],
+      "answer_index": 0,
+      "explanation": "U = ½CV² = ½(4×10⁻⁶)(10²) J = 2×10⁻⁴ J = 200 μJ.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9361324b1790",
+      "question": "What is the magnitude of the charge on either plate of an ideal capacitor?",
+      "options": [
+        "The total charge on each plate is zero",
+        "The two plates carry equal and opposite charges of magnitude Q",
+        "One plate has twice the charge of the other",
+        "Both plates carry positive charge Q"
+      ],
+      "answer_index": 1,
+      "explanation": "Charging transfers charge from one plate to the other, leaving +Q and −Q, equal in magnitude.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_df4d73bf7a99",
+      "question": "For a parallel-plate capacitor with fixed plate area, what happens to capacitance when the plate spacing is reduced to one-third?",
+      "options": [
+        "It does not change",
+        "It becomes three times as large",
+        "It becomes one-third as large",
+        "It becomes nine times as large"
+      ],
+      "answer_index": 1,
+      "explanation": "Because C is inversely proportional to d, changing d to d/3 makes capacitance three times larger.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

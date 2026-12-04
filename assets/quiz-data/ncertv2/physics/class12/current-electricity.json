@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Current Electricity",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Current Electricity",
+  "chapter": 3,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch03-current-electricity",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 3 (Current Electricity; official chapter PDF https://ncert.nic.in/textbook/pdf/leph103.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 3: Current Electricity",
+  "questions": [
+    {
+      "id": "ncq_a241a5c756da",
+      "question": "A net charge of 5 C passes through a wire cross-section in 2 s. What is the average current?",
+      "options": [
+        "3 A",
+        "10 A",
+        "2.5 A",
+        "0.4 A"
+      ],
+      "answer_index": 2,
+      "explanation": "Average current is I = ΔQ/Δt = 5 C/2 s = 2.5 A.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9a093a0235e8",
+      "question": "Which way does conventional current point in a metal wire compared with electron drift?",
+      "options": [
+        "Perpendicular to electron drift",
+        "It has no defined direction",
+        "In the opposite direction",
+        "In the same direction"
+      ],
+      "answer_index": 2,
+      "explanation": "Conventional current is defined in the direction positive charges would move; electrons drift oppositely.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bf01734e61e4",
+      "question": "What does drift velocity describe in a conductor?",
+      "options": [
+        "The velocity of atoms moving with the current",
+        "The average directed velocity of mobile charge carriers due to an electric field",
+        "The random thermal speed of the conductor as a whole",
+        "The speed of the electric field through vacuum"
+      ],
+      "answer_index": 1,
+      "explanation": "Drift velocity is the small average directed motion of charge carriers superimposed on random motion.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d62e5ddd0cb2",
+      "question": "Which relation connects current to carrier density n, charge magnitude e, cross-sectional area A and drift speed v_d?",
+      "options": [
+        "I = nAv_d/e",
+        "I = eA/(nv_d)",
+        "I = neAv_d",
+        "I = neA/v_d"
+      ],
+      "answer_index": 2,
+      "explanation": "In time t, carriers from a length v_dt cross the section; their total charge gives I = neAv_d.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9adee0d3266e",
+      "question": "A conductor has a 2 mm² cross-section and carries 3 A. What is its current density magnitude?",
+      "options": [
+        "6.0 × 10⁶ A/m²",
+        "1.5 × 10⁹ A/m²",
+        "1.5 × 10⁶ A/m²",
+        "1.5 × 10³ A/m²"
+      ],
+      "answer_index": 2,
+      "explanation": "Current density J = I/A = 3/(2×10⁻⁶) = 1.5×10⁶ A/m².",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b9f4709564c2",
+      "question": "For an ohmic conductor at constant temperature, what is the relation between potential difference V and current I?",
+      "options": [
+        "V = I/R",
+        "V = R/I",
+        "V = I²R",
+        "V = IR"
+      ],
+      "answer_index": 3,
+      "explanation": "Ohm’s law states that V is proportional to I at constant temperature; the proportionality constant is R.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bcfbadac3462",
+      "question": "A 4 Ω resistor is connected across 12 V. What current flows through it?",
+      "options": [
+        "3 A",
+        "0.33 A",
+        "8 A",
+        "48 A"
+      ],
+      "answer_index": 0,
+      "explanation": "Using Ohm’s law, I = V/R = 12/4 = 3 A.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a3d7e2ad5e4f",
+      "question": "What is the SI unit of resistance?",
+      "options": [
+        "coulomb",
+        "ohm",
+        "volt",
+        "ampere"
+      ],
+      "answer_index": 1,
+      "explanation": "Resistance is measured in ohms, symbol Ω.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_04d6df066487",
+      "question": "What formula gives the resistance of a uniform wire of resistivity ρ, length l and area A?",
+      "options": [
+        "R = ρl/A",
+        "R = ρA/l",
+        "R = l/(ρA)",
+        "R = ρlA"
+      ],
+      "answer_index": 0,
+      "explanation": "For a uniform conductor, resistance is proportional to length and inversely proportional to cross-sectional area.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_14da5d9dac50",
+      "question": "If the length of a uniform wire is doubled while its material and area stay fixed, what happens to its resistance?",
+      "options": [
+        "It doubles",
+        "It is halved",
+        "It becomes four times as large",
+        "It stays the same"
+      ],
+      "answer_index": 0,
+      "explanation": "R = ρl/A, so doubling l doubles R when ρ and A are unchanged.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bd6ed29e50a4",
+      "question": "If a uniform wire’s cross-sectional area is doubled while its length and material stay fixed, what happens to resistance?",
+      "options": [
+        "It doubles",
+        "It becomes four times as large",
+        "It stays the same",
+        "It is halved"
+      ],
+      "answer_index": 3,
+      "explanation": "Resistance is inversely proportional to area, so doubling A halves R.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_041442d52c24",
+      "question": "Which quantity is a material property independent of the dimensions of a uniform sample at a specified temperature?",
+      "options": [
+        "Resistivity",
+        "Resistance",
+        "Current",
+        "Potential difference"
+      ],
+      "answer_index": 0,
+      "explanation": "Resistivity ρ characterises the material; the sample resistance also depends on length and area.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_25c5efdff7f4",
+      "question": "How are resistors combined in series?",
+      "options": [
+        "Their reciprocal resistances add",
+        "Their conductances multiply",
+        "The equivalent resistance is always smaller than each one",
+        "Their resistances add"
+      ],
+      "answer_index": 3,
+      "explanation": "The same current passes through each series resistor and voltage drops add, giving R_eq = R₁ + R₂ + … .",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_02531d14e93b",
+      "question": "How are resistors combined in parallel?",
+      "options": [
+        "Their voltages add while current stays identical in every branch",
+        "The equivalent resistance exceeds every branch resistance",
+        "Their reciprocal resistances add",
+        "Their resistances add directly"
+      ],
+      "answer_index": 2,
+      "explanation": "Parallel branches share the same voltage and currents add, giving 1/R_eq = Σ(1/R_i).",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8a0f57f445c2",
+      "question": "What is the equivalent resistance of 2 Ω and 4 Ω resistors in series?",
+      "options": [
+        "1.33 Ω",
+        "8 Ω",
+        "6 Ω",
+        "2 Ω"
+      ],
+      "answer_index": 2,
+      "explanation": "For series resistors, R_eq = 2 Ω + 4 Ω = 6 Ω.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c35c9e7a1909",
+      "question": "What is the equivalent resistance of 2 Ω and 4 Ω resistors in parallel?",
+      "options": [
+        "8 Ω",
+        "1.33 Ω",
+        "6 Ω",
+        "2 Ω"
+      ],
+      "answer_index": 1,
+      "explanation": "For parallel resistors, R_eq = (2×4)/(2+4) Ω = 8/6 Ω ≈ 1.33 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c56c2086aa7b",
+      "question": "Which expression gives the electrical power dissipated by a resistor carrying current I with potential drop V?",
+      "options": [
+        "P = V/I",
+        "P = I/V",
+        "P = V + I",
+        "P = VI"
+      ],
+      "answer_index": 3,
+      "explanation": "Electrical power is the rate of energy transfer, P = VI; for an ohmic resistor it is also I²R or V²/R.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_691880f56f0c",
+      "question": "How much energy is dissipated as heat in a resistor R carrying steady current I for time t?",
+      "options": [
+        "IRt",
+        "I²R/t",
+        "It/R",
+        "I²Rt"
+      ],
+      "answer_index": 3,
+      "explanation": "Joule heating gives H = I²Rt for a steady current through a resistance.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9c165ee8e775",
+      "question": "What does the electromotive force (emf) of a cell measure?",
+      "options": [
+        "Energy supplied by the cell per unit charge",
+        "The force on an electron inside the wire",
+        "Charge delivered per unit time",
+        "The internal resistance multiplied by charge"
+      ],
+      "answer_index": 0,
+      "explanation": "Emf is energy supplied per unit charge by the source; despite its name it is a potential difference, not a force.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_19c6cd998321",
+      "question": "A cell with emf 12 V and internal resistance 1 Ω supplies a 5 Ω external resistor. What current flows?",
+      "options": [
+        "1 A",
+        "2.4 A",
+        "12 A",
+        "2 A"
+      ],
+      "answer_index": 3,
+      "explanation": "The total circuit resistance is 5+1 = 6 Ω, so I = ε/(R+r) = 12/6 = 2 A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_afa1b989183d",
+      "question": "When a cell supplies current I through internal resistance r, what is its terminal voltage V?",
+      "options": [
+        "V = ε/r",
+        "V = ε − Ir",
+        "V = ε + Ir",
+        "V = Ir − ε"
+      ],
+      "answer_index": 1,
+      "explanation": "The internal drop Ir is subtracted from emf while the cell delivers current: V = ε − Ir.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_151b5002ac13",
+      "question": "At a junction in a steady circuit, what does Kirchhoff’s junction rule state?",
+      "options": [
+        "The potential difference around every loop is zero",
+        "The resistance entering equals resistance leaving",
+        "The current is the same in every branch",
+        "Total current entering equals total current leaving"
+      ],
+      "answer_index": 3,
+      "explanation": "No charge accumulates at a junction in steady state, so incoming and outgoing current sums are equal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1f6b6b4135c7",
+      "question": "What does Kirchhoff’s loop rule state for a closed circuit loop?",
+      "options": [
+        "Every resistor has the same potential drop",
+        "The algebraic sum of potential changes is zero",
+        "The total current in the loop is zero",
+        "The sum of resistances must be zero"
+      ],
+      "answer_index": 1,
+      "explanation": "Returning to the starting point gives no net change in potential; the algebraic sum of rises and drops is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2924201f8e19",
+      "question": "A Wheatstone bridge is balanced. What current flows through its galvanometer branch?",
+      "options": [
+        "The full battery current",
+        "Half the current in each arm",
+        "A current set only by the galvanometer resistance",
+        "zero"
+      ],
+      "answer_index": 3,
+      "explanation": "At balance the two galvanometer terminals have equal potential, so the galvanometer current is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fbf754b27999",
+      "question": "A balanced Wheatstone bridge has two branches: R₁ above R₂ in one branch and R₃ above R₄ in the other, with the galvanometer joining the midpoints. Which relation holds?",
+      "options": [
+        "R₁ + R₂ = R₃/R₄",
+        "R₁/R₂ = R₃/R₄",
+        "R₁R₂ = R₃ + R₄",
+        "R₁/R₃ = R₂ + R₄"
+      ],
+      "answer_index": 1,
+      "explanation": "At balance the midpoint potentials are equal, giving the divider relation R₁/R₂ = R₃/R₄ for this stated arrangement.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_324f21028cf1",
+      "question": "In a balanced bridge, R₁ is above R₂ in one branch and R₃ above R₄ in the other. If R₁=2 Ω, R₂=4 Ω and R₃=3 Ω, what is R₄?",
+      "options": [
+        "3 Ω",
+        "9 Ω",
+        "6 Ω",
+        "1.5 Ω"
+      ],
+      "answer_index": 2,
+      "explanation": "The balance relation for the stated arrangement is R₁/R₂ = R₃/R₄, so R₄ = R₂R₃/R₁ = (4×3)/2 = 6 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee934ff103ad",
+      "question": "What is the balance condition used by a meter bridge, which is based on the Wheatstone bridge?",
+      "options": [
+        "The galvanometer current is greatest at balance",
+        "The wire length is independent of resistance",
+        "The ratio of the two resistances equals the ratio of the two wire-segment lengths",
+        "The unknown resistance equals the total wire resistance"
+      ],
+      "answer_index": 2,
+      "explanation": "For a uniform bridge wire, resistance is proportional to length; the balanced Wheatstone ratio therefore becomes the ratio of wire-segment lengths.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6305ec59bcf4",
+      "question": "Why does the terminal voltage of a discharging cell fall below its emf?",
+      "options": [
+        "The cell current is always zero",
+        "Some emf is dropped across the cell’s internal resistance",
+        "The external resistor creates extra emf",
+        "The cell’s charge is converted directly into resistance"
+      ],
+      "answer_index": 1,
+      "explanation": "With current flowing, an internal drop Ir appears, so V = ε − Ir.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e282e4b3ebee",
+      "question": "If two resistors are connected in parallel, what is the same across each resistor?",
+      "options": [
+        "The resistance",
+        "The power",
+        "The potential difference",
+        "The current"
+      ],
+      "answer_index": 2,
+      "explanation": "Parallel components share the same two connection points, so their potential differences are equal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4ce45b2e26db",
+      "question": "Which conservation principle underlies Kirchhoff’s loop rule?",
+      "options": [
+        "Conservation of energy",
+        "Conservation of mass",
+        "Conservation of momentum",
+        "Conservation of angular momentum"
+      ],
+      "answer_index": 0,
+      "explanation": "The algebraic sum of potential changes around a closed loop is zero because energy is conserved.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

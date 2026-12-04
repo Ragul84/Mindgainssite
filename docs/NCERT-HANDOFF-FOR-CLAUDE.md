@@ -1,6 +1,6 @@
 # EMERGENCY HANDOFF: NCERT chapter-page rollout (mindgains.ai)
 Written 3 Dec 2026, ~01:00 IST by Grok Bot; checked against the repo and updated at every batch push.
-Last update: Batch 42 (Class 12 Maths Chapters 4-6) is live; Class 12 Maths Chapters 1-6 now have chapter pages (180 questions). Source commit `7f0ae99cadf625d7f1e6190f6b7ef240063b5d02`; manual Worker `99ce6f5a-6a77-44a7-a399-22498b6a7165`; active Worker `b97f824c-cdf3-48cd-ba61-db4f7dc5307b`; rollback baseline `2a7a75c9-95b0-481e-a5c9-499e912721f7`.
+Last reviewed 5 Dec 2026. The previous batch list below is historical and incomplete; use `docs/ncert-chapter-rollout.md` and the manifests in `scripts/data/ncert-chapters/` as the current source of truth. Current repository rollout status: Class 11 Maths (14), Biology (19), Physics (14) and Chemistry (9) are chapterized; Class 12 Maths (13) and Biology (13) are complete; Class 12 Physics Chapters 1-3 are in the current uncommitted batch. Class 11/12 History, Geography, Political Science and Economics still have legacy class-level banks but no chapter-page manifests. Class 12 Chemistry is not chapterized. Class-specific English hubs/banks for Classes 11-12 do not exist. This is a partial repository rollout, not complete NCERT coverage.
 Read fully before touching anything.
 
 ## Goal
@@ -120,14 +120,15 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
-## TODO (in this order)
-1. Class 11 Maths Chapters 1-14, Biology Chapters 1-19, Physics Chapters 1-14 and Chemistry Units 1-9 are live. Class 12 Maths Chapters 1-6 are live (180 questions). Continue reconciling current Class 11-12 chapters and subjects; see docs/ncert-chapter-rollout.md for details.
-2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
-   Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/english/class11/, /ncert/english/class12/. Maths Class 11 and 12 hubs now exist; all other 11-12 hubs exist.
-   Class 12 Maths Chapters 7-13 remain. Verify titles, chapter numbering and edition from current official book text before each batch; do not treat an entire Class 12 subject as complete from partial chapter coverage.
-3. Per batch: fetch/fast-forward main -> build -> full CI + parity -> dry-run -> commit -> fast-forward push -> deploy -> live check
-   (hub 200 + chapter list, 2 chapter pages 200, sitemap count, a round returns 20, search index 200).
-4. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
+## TODO (current state, verify after every batch)
+
+1. Complete and release the active Class 12 Physics Chapters 1-3 batch before starting the next one. The legacy class-level Physics bank remains preserved and is included in mixed practice; chapter pages contain only their own chapter questions.
+2. Continue Class 12 Physics from Chapter 4 using the current official reprint, then chapterize only subjects/chapters that have a verified official source and supported existing product route.
+3. Remaining chapter-level gaps in currently supported senior-school bank subjects: Class 12 Chemistry; Classes 11-12 History, Geography, Political Science and Economics. Their legacy class-level banks are playable but are not proof of chapter-level coverage or textbook verification.
+4. Class-specific English hubs/banks for Classes 11-12 are absent. Confirm official book and product fit before creating these hubs; do not imply they already exist.
+5. Never hide or replace existing class-level NCERT quiz banks during this rollout. New chapter banks are additive; the combined practice generator deduplicates compatible repeats and preserves legacy content.
+6. Per batch: fetch/fast-forward `main` -> verify official chapter source -> prepare original questions -> build -> full CI + parity -> Wrangler dry-run -> commit -> fast-forward push -> deploy from the established PC clone -> live route/API checks -> record commit and exact Worker IDs in `docs/ncert-chapter-rollout.md`.
+7. Do not write to production Redis, Supabase, or other production databases. Website quiz rounds read the committed static banks through the Worker.
 
 ## Box-only working files (Grok's computer; NOT in the repo, NOT on the PC)
 /workspace/mg-quiz-audit/: phase1/ (chapter table, extracted chapter text), phase3/newq/*.py (per-chapter question

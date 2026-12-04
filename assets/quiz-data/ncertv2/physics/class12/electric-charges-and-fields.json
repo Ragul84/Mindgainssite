@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Electric Charges and Fields",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Electric Charges and Fields",
+  "chapter": 1,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch01-electric-charges-and-fields",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 1 (Electric Charges and Fields; official chapter PDF https://ncert.nic.in/textbook/pdf/leph101.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 1: Electric Charges and Fields",
+  "questions": [
+    {
+      "id": "ncq_8643cedcf669",
+      "question": "Two point charges have values 2 μC and 3 μC and are 0.30 m apart in vacuum. What is the magnitude of their Coulomb force?",
+      "options": [
+        "6.0 N",
+        "60 N",
+        "0.60 N",
+        "0.06 N"
+      ],
+      "answer_index": 2,
+      "explanation": "Using F = k|q₁q₂|/r² gives (9×10⁹)(2×10⁻⁶)(3×10⁻⁶)/(0.30)² = 0.60 N.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0bc4e479be53",
+      "question": "If the separation between two point charges is doubled while the charges stay fixed, how does the Coulomb-force magnitude change?",
+      "options": [
+        "It becomes four times as large",
+        "It becomes one-fourth as large",
+        "It becomes half as large",
+        "It doubles"
+      ],
+      "answer_index": 1,
+      "explanation": "Coulomb’s law has F proportional to 1/r². Replacing r by 2r divides the force by four.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9f31b9226292",
+      "question": "Two positive point charges are brought near each other. What is the direction of the electric force on each charge?",
+      "options": [
+        "Neither charge experiences a force",
+        "The charges repel each other",
+        "The charges attract each other",
+        "Both forces point in the same direction"
+      ],
+      "answer_index": 1,
+      "explanation": "Like charges repel; the forces on the two charges have equal magnitude and opposite directions.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2aaa278da0ce",
+      "question": "What does conservation of electric charge mean in an isolated system?",
+      "options": [
+        "Positive charge can be created without negative charge",
+        "Charge changes whenever objects are separated",
+        "Its total charge remains constant",
+        "Every object must remain electrically neutral"
+      ],
+      "answer_index": 2,
+      "explanation": "Charge may be transferred between bodies, but the algebraic total in an isolated system is conserved.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e27c4fa2a399",
+      "question": "Which statement expresses quantisation of electric charge?",
+      "options": [
+        "Only positive charges occur in integral multiples",
+        "The charge of an electron changes with its speed",
+        "A body’s net charge is an integer multiple of the elementary charge",
+        "Charge can take any fractional value without limit"
+      ],
+      "answer_index": 2,
+      "explanation": "The net charge is q = ne, where n is an integer and e is the elementary charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d2d68136a86",
+      "question": "What is the SI unit of electric charge?",
+      "options": [
+        "ampere",
+        "volt",
+        "newton",
+        "coulomb"
+      ],
+      "answer_index": 3,
+      "explanation": "The coulomb is the SI unit of electric charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d5cc701fc5d3",
+      "question": "Which description best fits a conductor in electrostatics?",
+      "options": [
+        "It prevents every charge from moving",
+        "It has no mobile charge carriers",
+        "It permits only neutrons to move",
+        "It contains charges that can move through the material"
+      ],
+      "answer_index": 3,
+      "explanation": "Conductors contain mobile charge carriers; insulators do not allow charge to move freely through the material.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b483303a10d",
+      "question": "A charge of +2 μC is at the origin. What is the magnitude of its electric field 0.30 m away in vacuum?",
+      "options": [
+        "2.0 × 10⁶ N/C",
+        "2.0 × 10⁵ N/C",
+        "2.0 × 10⁴ N/C",
+        "6.0 × 10⁵ N/C"
+      ],
+      "answer_index": 1,
+      "explanation": "For a point charge, E = k|q|/r² = (9×10⁹)(2×10⁻⁶)/(0.30)² = 2.0×10⁵ N/C.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_90b93a2aaeca",
+      "question": "What is the direction of the electric field due to an isolated positive point charge?",
+      "options": [
+        "Radially outward from the charge",
+        "Radially inward toward the charge",
+        "Along a circle centred on the charge",
+        "The field has no direction"
+      ],
+      "answer_index": 0,
+      "explanation": "The field direction is the force direction on a positive test charge, so it points outward from a positive source.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3b4fb32317aa",
+      "question": "How is the electric field at a point defined using a small positive test charge?",
+      "options": [
+        "Force multiplied by the distance from the source",
+        "Force on the test charge divided by its charge",
+        "Charge divided by the force on it",
+        "Potential energy multiplied by charge"
+      ],
+      "answer_index": 1,
+      "explanation": "The electric field is E = F/q₀ for a sufficiently small positive test charge q₀.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_19290e70f197",
+      "question": "Two or more charges produce an electric field at the same point. How is the net field found?",
+      "options": [
+        "By adding only the magnitudes in every case",
+        "By multiplying the individual fields",
+        "By keeping only the field from the largest charge",
+        "By vector addition of the individual fields"
+      ],
+      "answer_index": 3,
+      "explanation": "The superposition principle says the total electric field is the vector sum of fields due to each charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a8b9571a94db",
+      "question": "Why can two electric field lines never cross?",
+      "options": [
+        "A crossing would assign two directions to the field at one point",
+        "The field is always zero where lines meet",
+        "Field lines must form closed circles",
+        "Charges cannot produce fields in the same region"
+      ],
+      "answer_index": 0,
+      "explanation": "At a point the electric field has a single direction, so field lines cannot intersect.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6a9715b589b6",
+      "question": "What does a greater density of electric field lines in a region represent?",
+      "options": [
+        "A greater mass density",
+        "A smaller electric flux through every surface",
+        "A stronger electric field there",
+        "A larger electric potential everywhere"
+      ],
+      "answer_index": 2,
+      "explanation": "Field-line density is used to represent the relative strength of the electric field.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_64ecd2949eb8",
+      "question": "Where do electric field lines begin and end for an isolated positive charge?",
+      "options": [
+        "They begin on the positive charge and extend to infinity",
+        "They begin at infinity and end on the positive charge",
+        "They form closed loops around the charge",
+        "They begin and end on the same positive charge"
+      ],
+      "answer_index": 0,
+      "explanation": "Field lines originate on positive charge and terminate on negative charge or at infinity.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e3d310a93d74",
+      "question": "An electric dipole consists of which charge arrangement?",
+      "options": [
+        "Two unequal charges separated by an infinite distance",
+        "Two equal and opposite charges separated by a small distance",
+        "Two equal positive charges at the same point",
+        "A single charge with no surrounding field"
+      ],
+      "answer_index": 1,
+      "explanation": "An electric dipole is a pair of equal-magnitude opposite charges separated by a small distance.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f605ced79841",
+      "question": "In which direction does the electric dipole moment vector point?",
+      "options": [
+        "Perpendicular to the line joining the charges in every case",
+        "In the direction of the electric field at all points",
+        "From the negative charge toward the positive charge",
+        "From the positive charge toward the negative charge"
+      ],
+      "answer_index": 2,
+      "explanation": "By convention, the dipole moment vector points from the negative charge to the positive charge.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8b66f241afe0",
+      "question": "A dipole has charges ±3 μC separated by 4 mm. What is the magnitude of its dipole moment?",
+      "options": [
+        "1.2 × 10⁻⁵ C m",
+        "1.2 × 10⁻⁸ C m",
+        "1.2 × 10⁻⁹ C m",
+        "7.5 × 10⁻⁷ C m"
+      ],
+      "answer_index": 1,
+      "explanation": "The dipole moment magnitude is p = qd = (3×10⁻⁶)(4×10⁻³) = 1.2×10⁻⁸ C m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_aaf5bc9b4924",
+      "question": "What is the net electric charge of an ideal dipole with charges +q and −q?",
+      "options": [
+        "net charge −q",
+        "net charge 2q",
+        "zero",
+        "net charge +q"
+      ],
+      "answer_index": 2,
+      "explanation": "The equal and opposite charges cancel algebraically, so the dipole’s net charge is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4edfcea4ab8d",
+      "question": "A dipole in a uniform electric field experiences its greatest torque at what angle between p and E?",
+      "options": [
+        "45 degrees",
+        "180 degrees",
+        "90 degrees",
+        "0 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "The torque magnitude is τ = pE sin θ, which is greatest when sin θ = 1 at 90 degrees.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bbba17cd599c",
+      "question": "A dipole with p = 4 × 10⁻⁸ C m is in a 3 × 10⁴ N/C field at 30 degrees. What is the torque magnitude?",
+      "options": [
+        "2.4 × 10⁻³ N m",
+        "6 × 10⁻⁴ N m",
+        "6 × 10⁻⁵ N m",
+        "1.2 × 10⁻³ N m"
+      ],
+      "answer_index": 1,
+      "explanation": "Using τ = pE sin θ gives (4×10⁻⁸)(3×10⁴)(1/2) = 6×10⁻⁴ N m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c0e1988e4ad8",
+      "question": "Which expression defines electric flux through a flat surface in a uniform electric field?",
+      "options": [
+        "Φ = EA cos θ, where θ is between E and the area normal",
+        "Φ = EA sin θ, where θ is between E and the area normal",
+        "Φ = E/A",
+        "Φ = E + A"
+      ],
+      "answer_index": 0,
+      "explanation": "Electric flux is the dot product E·A, so it uses the angle between the field and the surface normal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_16d07e4bfecc",
+      "question": "A 0.20 m² flat surface is in a 100 N/C field. The field makes a 60-degree angle with the surface normal. What is the flux?",
+      "options": [
+        "17.3 N m²/C",
+        "20 N m²/C",
+        "10 N m²/C",
+        "5 N m²/C"
+      ],
+      "answer_index": 2,
+      "explanation": "Φ = EA cos θ = (100)(0.20)cos 60° = 10 N m²/C.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_de00f1790c88",
+      "question": "When is the electric flux through a flat surface zero in a uniform field?",
+      "options": [
+        "When the area is increased",
+        "When the enclosed charge is positive",
+        "When the field is parallel to the surface",
+        "When the field is perpendicular to the surface"
+      ],
+      "answer_index": 2,
+      "explanation": "If the field is parallel to the surface, it is perpendicular to the area normal and E·A is zero.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1d3dd5b30d48",
+      "question": "Gauss’s law relates net flux through a closed surface to which quantity?",
+      "options": [
+        "The total charge outside the surface only",
+        "The surface area multiplied by the potential",
+        "The number of field lines crossing any open surface",
+        "The net charge enclosed by the surface"
+      ],
+      "answer_index": 3,
+      "explanation": "Gauss’s law states that closed-surface flux is the enclosed charge divided by ε₀.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a38ed9900d9f",
+      "question": "A point charge lies outside a closed Gaussian surface. What is its net contribution to the total flux through that surface?",
+      "options": [
+        "It depends only on the surface area",
+        "zero",
+        "q/ε₀",
+        "q/(4πε₀)"
+      ],
+      "answer_index": 1,
+      "explanation": "An external charge can create a field on the surface, but it contributes zero net flux through the closed surface.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_81258a14e949",
+      "question": "For a spherically symmetric charge distribution, how does the field outside the distribution depend on distance r?",
+      "options": [
+        "It varies as 1/r",
+        "It is independent of r",
+        "It varies as r²",
+        "It varies as 1/r²"
+      ],
+      "answer_index": 3,
+      "explanation": "Gauss’s law gives the same outside field as a point charge with the same total charge, so E varies as 1/r².",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_689da5a19364",
+      "question": "Outside a uniformly charged spherical shell, what field does the shell produce?",
+      "options": [
+        "The same field as a point charge equal to the shell’s total charge at its centre",
+        "A uniform field independent of distance",
+        "A zero field at every point",
+        "A field determined only by the shell radius"
+      ],
+      "answer_index": 0,
+      "explanation": "For points outside a spherically symmetric shell, Gauss’s law gives the point-charge field due to its total charge.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_25b05d85c7f6",
+      "question": "What is the electric field inside a uniformly charged thin spherical shell?",
+      "options": [
+        "It increases linearly with distance from the centre",
+        "It has the same magnitude as the outside field",
+        "It is always infinite at the centre",
+        "zero"
+      ],
+      "answer_index": 3,
+      "explanation": "A Gaussian sphere inside the shell encloses no charge; spherical symmetry and Gauss’s law give zero field inside.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7e3b0bb662b2",
+      "question": "For an infinitely long straight line of charge, how does the electric-field magnitude vary with perpendicular distance r?",
+      "options": [
+        "It is independent of r",
+        "It varies as r²",
+        "It varies as 1/r",
+        "It varies as 1/r²"
+      ],
+      "answer_index": 2,
+      "explanation": "A cylindrical Gaussian surface gives E proportional to 1/r for an infinite line of charge.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_81182246b4c0",
+      "question": "For a uniformly charged infinite plane sheet, how does the field magnitude depend on distance from the sheet?",
+      "options": [
+        "It varies as 1/r",
+        "It varies as 1/r²",
+        "It increases linearly with distance",
+        "It is independent of distance"
+      ],
+      "answer_index": 3,
+      "explanation": "A pillbox Gaussian surface gives a constant field magnitude on either side of an ideal infinite sheet.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}
