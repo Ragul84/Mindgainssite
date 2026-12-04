@@ -10,6 +10,7 @@ const expected = [
   'complex-numbers-and-quadratic-equations.json', 'linear-inequalities.json', 'permutations-and-combinations.json',
   'binomial-theorem.json', 'sequences-and-series.json', 'straight-lines.json',
   'conic-sections.json', 'introduction-to-three-dimensional-geometry.json', 'limits-and-derivatives.json',
+  'statistics.json', 'probability.json',
 ];
 const failures = [];
 for (const file of expected) {
@@ -62,10 +63,22 @@ const checks = [
   ['limits-and-derivatives.json', 'Evaluate lim(x -> 0) sin(2x)/x', '2'],
   ['limits-and-derivatives.json', 'If f(x)=x^2, what is f\'(4)?', '8'],
   ['limits-and-derivatives.json', 'If f(x)=x^3 + 2x, find f\'(3).', '29'],
+  ['statistics.json', 'Find the range of the data 2, 4, 6, 8, 10.', '8'],
+  ['statistics.json', 'Find the arithmetic mean of 2, 4, 6, 8.', '5'],
+  ['statistics.json', 'Find the median of 1, 4, 6, 9.', '5'],
+  ['statistics.json', 'Find the population variance of 2, 4, 6, rounded to two decimal places when needed.', '2.67'],
+  ['statistics.json', 'Find the population standard deviation of 1, 1, 5, 5.', '2'],
+  ['statistics.json', 'Find the mean deviation about the mean for 2, 3, 5, 6, 8, rounded to two decimal places.', '1.84'],
+  ['probability.json', 'A fair coin is tossed 3 times. What is the probability of exactly 2 heads?', '3/8'],
+  ['probability.json', 'In an equally likely sample space of 10 outcomes, events A and B contain 3 and 4 outcomes and share 1.', '3/5'],
+  ['probability.json', 'If P(A) = 2/5, what is the probability of the complementary event A\'?', '3/5'],
+  ['probability.json', 'Events A and B are mutually exclusive with P(A)=1/10 and P(B)=2/5.', '1/2'],
+  ['probability.json', 'A fair die is rolled once. What is the event that the result is even?', '{2, 4, 6}'],
+  ['probability.json', 'What is the probability of the sure event S?', '1'],
 ];
 for (const [file, prefix, answer] of checks) {
   const q = byStem(file, prefix);
   if (!q || q.options[q.answer_index] !== answer) failures.push(`${file}: deterministic answer check failed for ${prefix}`);
 }
 if (failures.length) { console.error(failures.join('\n')); process.exit(1); }
-console.log('Class 11 Maths: 360/360 structurally eligible; uniqueness, provenance and deterministic key checks passed.');
+console.log('Class 11 Maths: 420/420 structurally eligible; uniqueness, provenance and deterministic key checks passed.');

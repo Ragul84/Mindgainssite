@@ -170,6 +170,32 @@
         "The power rule gives d(x^n)/dx = n x^(n-1).",
         "A derivative at a point gives the instantaneous rate of change or tangent slope when the derivative exists."
       ]
+    },
+    {
+      "n": 13,
+      "slug": "statistics",
+      "title": "Statistics",
+      "summary": "Practise measures of dispersion alongside central tendency: range, mean deviation, variance and standard deviation for small data sets.",
+      "facts": [
+        "Range is the difference between the maximum and minimum observations.",
+        "Mean deviation averages the absolute deviations from a chosen central value such as the mean or median.",
+        "Population variance averages squared deviations from the arithmetic mean.",
+        "Standard deviation is the positive square root of variance and uses the data’s original units.",
+        "A measure of central tendency alone does not describe how widely observations are spread."
+      ]
+    },
+    {
+      "n": 14,
+      "slug": "probability",
+      "title": "Probability",
+      "summary": "Work with sample spaces and events, complements, mutually exclusive and exhaustive events, equally likely outcomes, and the addition rule for unions.",
+      "facts": [
+        "An event is a subset of the sample space; the impossible event is empty and the sure event is the full sample space.",
+        "The probability of an event lies between 0 and 1, and the probabilities of all sample points sum to 1.",
+        "For equally likely outcomes, probability is favourable outcomes divided by total outcomes.",
+        "P(A union B)=P(A)+P(B)-P(A intersection B).",
+        "For mutually exclusive events, P(A intersection B)=0; an event and its complement have probabilities summing to 1."
+      ]
     }
   ]
 }

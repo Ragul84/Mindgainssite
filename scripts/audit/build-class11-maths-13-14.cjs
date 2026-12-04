@@ -1,0 +1,52 @@
+#!/usr/bin/env node
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const root=path.resolve(__dirname,'../..'),bankDir=path.join(root,'assets/quiz-data/ncertv2/maths/class11');
+const digest=s=>crypto.createHash('sha256').update(s).digest('hex');
+function make(question,answer,wrong,explanation,difficulty='medium'){
+ const display=v=>{let s=String(v);const f=s.match(/^(-?\d+)\/(\d+)$/);if(f){let n=Number(f[1]),d=Number(f[2]),g=(a,b)=>b?g(b,a%b):Math.abs(a);const k=g(n,d);s=`${n/k}/${d/k}`;}return /^-[0-9]+$/.test(s)?`${s} (negative ${s.slice(1)})`:s;};
+ const opts=[display(answer)];for(const v of wrong.map(display))if(!opts.includes(v)&&opts.length<4)opts.push(v);
+ for(let i=1;opts.length<4&&Number.isFinite(Number(answer));i++){const v=display(Number(answer)+i);if(!opts.includes(v))opts.push(v);}
+ if(opts.length<4&&/^\d+\/\d+$/.test(String(answer)))for(let d=2;d<=12&&opts.length<4;d++)for(let n=1;n<d&&opts.length<4;n++){const v=display(`${n}/${d}`);if(!opts.includes(v))opts.push(v);}
+ if(opts.length!==4)throw Error(`Invalid choices for ${question}: ${opts}`);
+ const n=parseInt(digest(question).slice(0,2),16)%4,shuffled=opts.slice(n).concat(opts.slice(0,n));
+ return {question,options:shuffled,answer_index:shuffled.indexOf(display(answer)),explanation,difficulty,qa:'new_maths_ncert_pdf',id:`ncq_${digest(question).slice(0,12)}`};
+}
+const stats=[];
+const rangeCases=[[2,4,6,8,10],[3,7,9,12,15],[11,14,16,20,23],[5,5,8,11,17],[21,24,28,29,34]];
+for(const a of rangeCases){const x=Math.max(...a),y=Math.min(...a),ans=x-y;stats.push(make(`Find the range of the data ${a.join(', ')}.`,ans,[x+y,x-y+1,ans-2],`Range = maximum - minimum = ${x} - ${y} = ${ans}.`,'easy'));}
+const meanCases=[[2,4,6,8],[5,7,9,11],[1,4,7,10],[3,3,6,8],[4,9,11,16]];
+for(const a of meanCases){const sum=a.reduce((x,y)=>x+y,0),ans=sum/a.length;stats.push(make(`Find the arithmetic mean of ${a.join(', ')}.`,ans,[sum,ans+1,ans-1],`Mean = sum of observations / number of observations = ${sum}/${a.length} = ${ans}.`,'easy'));}
+const medianCases=[[1,3,5,7,9],[2,4,6,8,10],[1,4,6,9],[3,5,8,12],[2,3,7,8,11]];
+for(const a of medianCases){const b=[...a].sort((x,y)=>x-y),n=b.length,ans=n%2?b[(n-1)/2]:(b[n/2-1]+b[n/2])/2;stats.push(make(`Find the median of ${a.join(', ')}.`,ans,[b[0],b[n-1],ans+1],n%2?`The data are ordered; the middle observation is ${ans}.`:`For an even number of observations, average the two middle values: (${b[n/2-1]}+${b[n/2]})/2 = ${ans}.`,'easy'));}
+const varianceCases=[[[2,4,6],8/3],[[1,3,5,7],5],[[2,2,4,4],1],[[1,2,3,4,5],2],[[4,6,8,10],5]];
+for(const [a,ans] of varianceCases){const mean=a.reduce((x,y)=>x+y,0)/a.length;const sq=a.reduce((s,x)=>s+(x-mean)**2,0);const value=Number.isInteger(ans)?String(ans):'2.67';stats.push(make(`Find the population variance of ${a.join(', ')}, rounded to two decimal places when needed.`,value,[String(mean),String(Number(value)+1),String(Math.max(...a)-Math.min(...a))],`The mean is ${mean}; the sum of squared deviations is ${sq}. Divide by ${a.length}: variance = ${sq}/${a.length} = ${Number(ans).toFixed(2)}.`));}
+const sdCases=[[[1,1,5,5],2],[[2,2,6,6],2],[[3,3,9,9],3],[[0,0,4,4],2],[[0,0,0,8,8,8],4]];
+for(const [a,ans] of sdCases)stats.push(make(`Find the population standard deviation of ${a.join(', ')}.`,ans,[ans*ans,ans+1,ans-1],`The mean is ${a.reduce((x,y)=>x+y,0)/a.length}; the population variance is ${ans*ans}. Its positive square root, the standard deviation, is ${ans}.`));
+const mdCases=[[[0,2,4,6],2],[[1,3,5,7],2],[[2,4,6,8],2],[[1,2,6,7],2.5],[[2,3,5,6,8],1.84]];
+for(const [a,ans] of mdCases){const mean=a.reduce((x,y)=>x+y,0)/a.length,dev=a.reduce((s,x)=>s+Math.abs(x-mean),0);const expected=Number.isInteger(ans)?String(ans):ans.toFixed(2);stats.push(make(`Find the mean deviation about the mean for ${a.join(', ')}${Number.isInteger(ans)?'.':', rounded to two decimal places.'}`,expected,[String(mean),String(Number(expected)+1),String(Number(expected)-1)],`The mean is ${mean}; the absolute deviations total ${dev}. Mean deviation about the mean = ${dev}/${a.length} = ${Number(ans).toFixed(2)}.`));}
+if(stats.length!==30)throw Error(`Statistics count ${stats.length}`);
+
+const probability=[];
+const P=(q,a,w,e,d='medium')=>probability.push(make(q,a,w,e,d));
+const fraction=(n,d)=>{const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);const g=gcd(n,d);return `${n/g}/${d/g}`;};
+for(const [fav,total] of [[1,2],[2,6],[3,6],[4,8],[5,10]]){const ans=fraction(fav,total);P(`An experiment has ${total} equally likely outcomes, of which ${fav} belong to event A. Find P(A).`,ans,[fraction(fav+1,total),fraction(fav,total+1),fraction(total-fav,total)],`For equally likely outcomes, P(A) = favourable outcomes / total outcomes = ${fav}/${total} = ${ans}.`,'easy');}
+for(const [n,success] of [[2,1],[3,1],[3,2],[4,1],[4,3]]){const total=2**n;P(`A fair coin is tossed ${n} times. What is the probability of exactly ${success} head${success===1?'':'s'}?`,fraction(choose(n,success),total),[fraction(success,total),fraction(choose(n,success)+1,total),fraction(total-choose(n,success),total)],`There are ${total} equally likely sequences. Exactly ${success} heads can be placed in ${n}C${success} = ${choose(n,success)} ways, giving probability ${choose(n,success)}/${total} = ${fraction(choose(n,success),total)}.`);}
+for(const [a,b,inter,total] of [[3,4,1,10],[5,4,2,10],[4,4,0,8],[6,3,2,10],[5,5,1,12]]){const num=a+b-inter,ans=fraction(num,total);P(`In an equally likely sample space of ${total} outcomes, events A and B contain ${a} and ${b} outcomes and share ${inter}. Find P(A union B).`,ans,[fraction(a+b,total),fraction(a+b+inter,total),fraction(total-num,total)],`Use n(A union B)=n(A)+n(B)-n(A intersection B)=${a}+${b}-${inter}=${num}. Divide by ${total}: P(A union B)=${num}/${total}=${ans}.`);}
+for(const [pnum,pden] of [[1,2],[2,5],[3,8],[4,9],[5,12]]){const ans=fraction(pden-pnum,pden);P(`If P(A) = ${fraction(pnum,pden)}, what is the probability of the complementary event A'?`,ans,[fraction(pnum,pden),fraction(pden-pnum+1,pden),fraction(pnum,pden-pnum)],`An event and its complement have probabilities adding to 1. Thus P(A')=1-P(A)=1-${fraction(pnum,pden)}=${ans}.`,'easy');}
+for(const [a,b,total] of [[1,4,10],[2,3,10],[1,2,8],[3,5,12],[2,5,12]]){const ans=fraction(a+b,total);P(`Events A and B are mutually exclusive with P(A)=${fraction(a,total)} and P(B)=${fraction(b,total)}. Find P(A union B).`,ans,[fraction(a*b,total),fraction(a+b+1,total),fraction(total-a-b,total)],`Mutually exclusive events have no common outcomes, so P(A union B)=P(A)+P(B)=${a}/${total}+${b}/${total}=${ans}.`);}
+P('A fair die is rolled once. What is the event that the result is even?','{2, 4, 6}',['{1, 3, 5}','{2, 3, 4}','{1, 2, 3}'],'An event is a subset of the sample space; the even outcomes are 2, 4 and 6.','easy');
+P('A die has sample space {1, 2, 3, 4, 5, 6} and A={2, 4, 6}. What is the complement of A?','{1, 3, 5}',['{2, 4, 6}','{1, 2, 3}','{4, 5, 6}'],'The complement contains sample points in S that are not in A: {1, 3, 5}.','easy');
+P('Two events A and B are mutually exclusive when which condition holds?','A intersection B is empty',['A intersection B equals S','A is a subset of B','A union B is empty'],'Mutually exclusive events cannot occur together, so their intersection is the empty event.','easy');
+P('Events E1, E2 and E3 are exhaustive when which condition holds?','Their union equals the sample space',['Their intersection is the sample space','Each event is empty','They are all mutually exclusive'],'Exhaustive events together cover every possible outcome, so their union is S.','easy');
+P('What is the probability of the sure event S?','1',['0','1/2','Cannot be determined'],'The sure event is the whole sample space, whose probability is 1.','easy');
+if(probability.length!==30)throw Error(`Probability count ${probability.length}`);
+function choose(n,r){let v=1;for(let i=1;i<=r;i++)v=v*(n-r+i)/i;return Math.round(v);}
+const chapters=[
+ {n:13,slug:'statistics',title:'Statistics',summary:'Practise measures of dispersion alongside central tendency: range, mean deviation, variance and standard deviation for small data sets.',facts:['Range is the difference between the maximum and minimum observations.','Mean deviation averages the absolute deviations from a chosen central value such as the mean or median.','Population variance averages squared deviations from the arithmetic mean.','Standard deviation is the positive square root of variance and uses the data’s original units.','A measure of central tendency alone does not describe how widely observations are spread.'],questions:stats,source:'kemh113.pdf'},
+ {n:14,slug:'probability',title:'Probability',summary:'Work with sample spaces and events, complements, mutually exclusive and exhaustive events, equally likely outcomes, and the addition rule for unions.',facts:['An event is a subset of the sample space; the impossible event is empty and the sure event is the full sample space.','The probability of an event lies between 0 and 1, and the probabilities of all sample points sum to 1.','For equally likely outcomes, probability is favourable outcomes divided by total outcomes.','P(A union B)=P(A)+P(B)-P(A intersection B).','For mutually exclusive events, P(A intersection B)=0; an event and its complement have probabilities summing to 1.'],questions:probability,source:'kemh114.pdf'}
+];
+for(const c of chapters){const bank={title:`Class 11 Maths: ${c.title}`,exam:'NCERT',subject:'maths',topic:c.title,chapter:c.n,cls:11,redis_key:`quiz:ncertv2:maths:class11:ch${String(c.n).padStart(2,'0')}-${c.slug}`,source:`MindGains original practice questions based on NCERT Mathematics, Class XI, Reprint 2026-27, Chapter ${c.n} (${c.title}; official chapter PDF https://ncert.nic.in/textbook/pdf/${c.source}). Not previous-year questions.`,questions:c.questions};fs.writeFileSync(path.join(bankDir,`${c.slug}.json`),JSON.stringify(bank,null,2)+'\n');delete c.questions;delete c.source;}
+const manifestPath=path.join(root,'scripts/data/ncert-chapters/maths-class11.json'),manifest=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
+manifest.chapters=manifest.chapters.filter(e=>!chapters.some(c=>c.n===e.n||c.slug===e.slug));manifest.chapters.push(...chapters);fs.writeFileSync(manifestPath,JSON.stringify(manifest,null,2)+'\n');
+console.log('Wrote 60 original questions across NCERT Class 11 Maths Chapters 13-14.');
