@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Biology: Biodiversity and Conservation",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Biodiversity and Conservation",
+  "chapter": 13,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:biology:class12:ch13-biodiversity-and-conservation",
+  "source": "Original MindGains practice questions based on NCERT Biology, Class XII, Reprint 2026-27, Chapter 13 (Biodiversity and Conservation; official chapter PDF https://ncert.nic.in/textbook/pdf/lebo113.pdf). Not previous-year questions.",
+  "source_title": "NCERT Biology Class XII Reprint 2026-27, Chapter 13: Biodiversity and Conservation",
+  "questions": [
+    {
+      "id": "ncq_a5deafcaf6c3",
+      "question": "What does biodiversity include?",
+      "options": [
+        "Only the number of mammals in a region",
+        "Only differences among individuals of one species",
+        "The amount of rainfall in a habitat",
+        "Variation at genetic, species and ecosystem levels"
+      ],
+      "answer_index": 3,
+      "explanation": "Biodiversity is considered at genetic, species and ecosystem levels.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b061b5ed0135",
+      "question": "What is species richness?",
+      "options": [
+        "The number of species present in a defined area",
+        "The number of individuals in one population only",
+        "The total biomass of all organisms",
+        "The rate at which species migrate"
+      ],
+      "answer_index": 0,
+      "explanation": "Species richness counts the number of species in an area.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c8847b6e7cd",
+      "question": "What broad latitudinal pattern in species richness is described in the chapter?",
+      "options": [
+        "Species richness is generally greater in tropical regions than in temperate or polar regions",
+        "Species richness always increases toward the poles",
+        "Tropical regions contain no endemic species",
+        "All latitudes have identical richness"
+      ],
+      "answer_index": 0,
+      "explanation": "The chapter describes a latitudinal gradient with greater species richness in the tropics.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_db7a62323a78",
+      "question": "Who described the increase in species richness towards the tropics after studying plants across geographic regions?",
+      "options": [
+        "Louis Pasteur",
+        "Alexander von Humboldt",
+        "Charles Lyell",
+        "Gregor Mendel"
+      ],
+      "answer_index": 1,
+      "explanation": "Humboldt observed that species richness increased towards the tropics in his studies.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_39afe4fbb72c",
+      "question": "Which is a proposed explanation for higher tropical species richness?",
+      "options": [
+        "A complete absence of competition",
+        "More frequent worldwide glaciation",
+        "Lower solar energy throughout the year",
+        "Longer uninterrupted evolutionary time and relatively stable climates"
+      ],
+      "answer_index": 3,
+      "explanation": "The chapter discusses long evolutionary time and climatic stability as possible contributors.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fcaba25de877",
+      "question": "What does the species-area relationship describe?",
+      "options": [
+        "Species richness tends to increase as the sampled area increases",
+        "Species richness always falls when area increases",
+        "Only the body size of organisms changes with area",
+        "Area has no relation to species counts"
+      ],
+      "answer_index": 0,
+      "explanation": "Larger areas generally contain more species, though the relationship follows a characteristic curve.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_113c3bd1202a",
+      "question": "Which equation represents the species-area relationship on logarithmic axes?",
+      "options": [
+        "S = C − Z + A",
+        "log A = log S + C/Z",
+        "S = log C × log Z",
+        "log S = log C + Z log A"
+      ],
+      "answer_index": 3,
+      "explanation": "The log-transformed relationship is log S = log C + Z log A.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_600c5f71bb8b",
+      "question": "In the species-area equation, what does A represent?",
+      "options": [
+        "The area sampled",
+        "The age of a species",
+        "The number of populations",
+        "The atmospheric oxygen level"
+      ],
+      "answer_index": 0,
+      "explanation": "A denotes the geographic area over which species are counted.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b15db5250fae",
+      "question": "What is an endemic species?",
+      "options": [
+        "A species introduced everywhere by people",
+        "A species that lives only in zoos",
+        "A species with no natural habitat",
+        "A species native to and restricted to a particular geographic region"
+      ],
+      "answer_index": 3,
+      "explanation": "Endemic species have a restricted native distribution.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d8c7c57095c4",
+      "question": "Why can a region with many endemic species be a conservation priority?",
+      "options": [
+        "Loss there could cause global extinction of species found nowhere else",
+        "Endemic species cannot become extinct",
+        "Such regions contain no human settlements",
+        "Every endemic species is already protected"
+      ],
+      "answer_index": 0,
+      "explanation": "Restricted-range species may face global extinction if their only habitat is lost.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_13dc38a975e8",
+      "question": "Which set contains major causes of biodiversity loss discussed in the chapter?",
+      "options": [
+        "Cloud cover, soil pH, rainfall and wind alone",
+        "Habitat loss and fragmentation, overexploitation, alien species invasion and co-extinction",
+        "Photosynthesis, pollination, succession and nutrient cycling",
+        "Mutation, meiosis, fertilisation and germination only"
+      ],
+      "answer_index": 1,
+      "explanation": "The chapter highlights habitat loss, overuse, invasive alien species and co-extinctions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_897e389a708b",
+      "question": "How does habitat fragmentation threaten biodiversity?",
+      "options": [
+        "It increases every population’s gene flow",
+        "It prevents all invasive species from entering",
+        "It creates unlimited habitat for specialist species",
+        "It breaks continuous habitat into smaller isolated patches"
+      ],
+      "answer_index": 3,
+      "explanation": "Fragmentation isolates populations, reduces habitat area and can increase extinction risk.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8a8048e9f6c5",
+      "question": "What is overexploitation?",
+      "options": [
+        "Movement of an organism into a new habitat",
+        "Natural decomposition of dead biomass",
+        "Harvesting organisms faster than populations can recover",
+        "Protecting species in a reserve"
+      ],
+      "answer_index": 2,
+      "explanation": "Overexploitation occurs when use or harvest exceeds sustainable replacement.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_76313588b3ba",
+      "question": "How can an invasive alien species harm native biodiversity?",
+      "options": [
+        "It can only survive in a laboratory",
+        "It prevents habitat change",
+        "It may outcompete, prey on or otherwise disrupt native species",
+        "It always improves all native populations"
+      ],
+      "answer_index": 2,
+      "explanation": "Introduced species can become invasive and reduce native populations through competition, predation or other effects.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3553099649be",
+      "question": "What is co-extinction?",
+      "options": [
+        "Extinction caused only by volcanic eruptions",
+        "A species becoming dormant during winter",
+        "Two species evolving identical traits",
+        "The extinction of one species following the loss of a species with which it is closely associated"
+      ],
+      "answer_index": 3,
+      "explanation": "Co-extinction can occur when the loss of a host, pollinator or other partner causes the associated species to disappear.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2c7e8e99f311",
+      "question": "What does the rivet-popper hypothesis illustrate about species loss?",
+      "options": [
+        "Removing species can weaken ecosystem functioning, much like removing rivets from an aircraft",
+        "Every species has no effect on ecosystem function",
+        "Species loss always increases ecosystem stability",
+        "Only the last species removed matters"
+      ],
+      "answer_index": 0,
+      "explanation": "The analogy illustrates that losing species can compromise ecosystem function and resilience.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c5ee8497d42b",
+      "question": "What is a biodiversity hotspot?",
+      "options": [
+        "Any region with many introduced crop varieties",
+        "A place where temperatures are always highest",
+        "A region with no human activity",
+        "A region with high endemism that faces substantial habitat loss or threat"
+      ],
+      "answer_index": 3,
+      "explanation": "Hotspots combine exceptional endemism with high levels of threat, including habitat loss.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f89394dc43f0",
+      "question": "What is in-situ conservation?",
+      "options": [
+        "Protecting species in their natural habitats and ecosystems",
+        "Maintaining organisms only in seed banks",
+        "Breeding animals only in zoos",
+        "Storing DNA in a laboratory freezer"
+      ],
+      "answer_index": 0,
+      "explanation": "In-situ conservation protects organisms within their natural habitats, for example in protected areas.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d749a9f64a64",
+      "question": "Which is an example of ex-situ conservation?",
+      "options": [
+        "A biosphere reserve",
+        "A botanical garden or zoological park",
+        "A national park protecting natural habitat",
+        "A sacred grove maintained in place"
+      ],
+      "answer_index": 1,
+      "explanation": "Ex-situ conservation maintains organisms outside their natural habitats, for example in gardens or zoos.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b5098498fb0f",
+      "question": "What is the purpose of a seed bank?",
+      "options": [
+        "To increase predation on crop pests",
+        "To replace all natural ecosystems",
+        "To measure animal migration directly",
+        "To conserve seeds outside their natural habitat for future use or restoration"
+      ],
+      "answer_index": 3,
+      "explanation": "Seed banks preserve plant genetic material outside the original habitat.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0445889aab29",
+      "question": "What are sacred groves?",
+      "options": [
+        "Community-protected forest patches that conserve local biodiversity",
+        "Commercial plantations of one crop",
+        "Artificial lakes used only for irrigation",
+        "Zoos designed for large mammals"
+      ],
+      "answer_index": 0,
+      "explanation": "Sacred groves are forest patches protected by local communities and can preserve biodiversity in situ.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1dd82c7f6f90",
+      "question": "Which protected-area type can include a large landscape with core, buffer and transition zones?",
+      "options": [
+        "A single-species seed bank",
+        "An aquarium",
+        "A crop field",
+        "A biosphere reserve"
+      ],
+      "answer_index": 3,
+      "explanation": "Biosphere reserves use zones to combine conservation with compatible research and human activities.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_71ba46c6c68c",
+      "question": "What is the primary goal of a national park?",
+      "options": [
+        "Maximising timber extraction",
+        "Introducing alien species for tourism",
+        "Replacing native species with crops",
+        "Protecting wildlife and natural ecosystems under designated legal protection"
+      ],
+      "answer_index": 3,
+      "explanation": "National parks protect natural habitats and wildlife under legal restrictions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6a220fbb941c",
+      "question": "Why are pollinators important to biodiversity and food production?",
+      "options": [
+        "They fix nitrogen in all soils",
+        "They replace plant producers in food webs",
+        "They support reproduction in many flowering plants and contribute to ecosystem services",
+        "They decompose every dead animal"
+      ],
+      "answer_index": 2,
+      "explanation": "Pollination supports plant reproduction and contributes to agricultural and natural ecosystem functioning.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1712aeb1ccd7",
+      "question": "Which statement best describes the ecosystem-service value of biodiversity?",
+      "options": [
+        "It removes the need for agriculture",
+        "Biodiversity supports processes such as pollination, nutrient cycling and climate regulation",
+        "It has value only as a source of timber",
+        "It prevents every natural disaster"
+      ],
+      "answer_index": 1,
+      "explanation": "Biodiversity supports ecosystem processes and services that benefit human societies.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a833342da0b3",
+      "question": "Why may species with small geographic ranges face greater extinction risk?",
+      "options": [
+        "A local disturbance can affect much or all of their total habitat",
+        "They always have larger populations",
+        "Their habitat is necessarily protected",
+        "They can move across continents without barriers"
+      ],
+      "answer_index": 0,
+      "explanation": "Restricted ranges mean a local habitat loss can affect a large share of the species’ total distribution.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_208162a8bfbf",
+      "question": "What does genetic diversity within a species help provide?",
+      "options": [
+        "Variation that can support adaptation to changing conditions",
+        "Identical responses in every individual",
+        "A guarantee that no population will decline",
+        "The elimination of natural selection"
+      ],
+      "answer_index": 0,
+      "explanation": "Genetic variation can increase the potential for populations to respond to environmental change.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ccd65a1311a1",
+      "question": "Which conservation approach protects species together with their ecological interactions?",
+      "options": [
+        "In-situ ecosystem conservation",
+        "Preserving one isolated gene sequence only",
+        "Keeping a single specimen in a display case",
+        "Harvesting all populations equally"
+      ],
+      "answer_index": 0,
+      "explanation": "Protecting habitats in situ also conserves interactions among species and ecosystem processes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_10bab48021da",
+      "question": "How can sustainable use contribute to biodiversity conservation?",
+      "options": [
+        "It allows resources to be used at rates compatible with long-term population persistence",
+        "It requires extracting every available individual",
+        "It removes the need to monitor populations",
+        "It prevents any local community from using resources"
+      ],
+      "answer_index": 0,
+      "explanation": "Sustainable use aims to maintain populations and ecosystem functions while meeting human needs.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d82b0e7b5ee8",
+      "question": "What is the central reason conservation strategies need local participation?",
+      "options": [
+        "Local communities can help protect habitats and sustain conservation practices over time",
+        "Communities remove the need for scientific evidence",
+        "Only local people can identify every species",
+        "Participation makes habitat protection unnecessary"
+      ],
+      "answer_index": 0,
+      "explanation": "Community involvement can strengthen protection and align conservation with local knowledge and needs.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

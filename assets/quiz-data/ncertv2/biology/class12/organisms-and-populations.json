@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Biology: Organisms and Populations",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Organisms and Populations",
+  "chapter": 11,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:biology:class12:ch11-organisms-and-populations",
+  "source": "Original MindGains practice questions based on NCERT Biology, Class XII, Reprint 2026-27, Chapter 11 (Organisms and Populations; official chapter PDF https://ncert.nic.in/textbook/pdf/lebo111.pdf). Not previous-year questions.",
+  "source_title": "NCERT Biology Class XII Reprint 2026-27, Chapter 11: Organisms and Populations",
+  "questions": [
+    {
+      "id": "ncq_746df3dac2b8",
+      "question": "What is a population in ecology?",
+      "options": [
+        "Individuals of the same species living in a defined area at a given time",
+        "All species on Earth regardless of place",
+        "A group containing only one organism",
+        "All abiotic components in a habitat"
+      ],
+      "answer_index": 0,
+      "explanation": "A population comprises individuals of one species occupying an area at a particular time.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f682d7f18467",
+      "question": "Which is a population attribute rather than an attribute of one individual?",
+      "options": [
+        "The body length of one plant",
+        "The colour of one animal",
+        "Birth rate per capita",
+        "The age of one organism"
+      ],
+      "answer_index": 2,
+      "explanation": "Natality and other population measures describe a group rather than a single individual.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_728ee45f3bd8",
+      "question": "What does natality mean in population ecology?",
+      "options": [
+        "Movement of individuals out of an area",
+        "The total amount of biomass in soil",
+        "The addition of new individuals through births during a period",
+        "Loss of individuals through death"
+      ],
+      "answer_index": 2,
+      "explanation": "Natality is the birth rate that adds individuals to a population.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0211cf38a9f8",
+      "question": "What does mortality mean for a population?",
+      "options": [
+        "The total number of species in an ecosystem",
+        "The fraction of energy lost as heat",
+        "The loss of individuals through death during a period",
+        "The addition of individuals through immigration"
+      ],
+      "answer_index": 2,
+      "explanation": "Mortality removes individuals from a population.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_544bc6d54e6e",
+      "question": "How does immigration affect the local population size?",
+      "options": [
+        "It adds individuals arriving from elsewhere",
+        "It removes individuals that leave the area",
+        "It always reduces natality",
+        "It measures deaths only"
+      ],
+      "answer_index": 0,
+      "explanation": "Immigration is the movement of individuals into the population.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fcc200483f67",
+      "question": "What is emigration?",
+      "options": [
+        "Movement of individuals out of a population area",
+        "Movement into a population area",
+        "Production of new individuals by birth",
+        "Increase in resource availability"
+      ],
+      "answer_index": 0,
+      "explanation": "Emigration reduces local population size by moving individuals away.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_050f439f18a2",
+      "question": "Why can population density be measured using biomass instead of a head count?",
+      "options": [
+        "Biomass is always identical to number of individuals",
+        "It excludes plant populations",
+        "It measures only the age of organisms",
+        "It can better represent abundance for organisms that are difficult to count individually"
+      ],
+      "answer_index": 3,
+      "explanation": "Biomass or percentage cover may be more informative than counts for some organisms.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_db534bb01b1e",
+      "question": "Which expression describes exponential population growth under effectively unlimited resources?",
+      "options": [
+        "dN/dt = r + N",
+        "dN/dt = rN",
+        "dN/dt = K − N",
+        "dN/dt = N/rK"
+      ],
+      "answer_index": 1,
+      "explanation": "When resources are unlimited, growth rate is proportional to population size: dN/dt = rN.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_072ac410525a",
+      "question": "In dN/dt = rN, what does r represent?",
+      "options": [
+        "Immigration minus emigration only",
+        "Intrinsic rate of natural increase",
+        "Carrying capacity",
+        "Population biomass"
+      ],
+      "answer_index": 1,
+      "explanation": "The intrinsic rate r summarises the potential per-capita increase under the specified conditions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_23073f12748b",
+      "question": "What does carrying capacity K represent in the logistic growth model?",
+      "options": [
+        "The rate of emigration from a habitat",
+        "The maximum population size that the environment can sustain over time",
+        "The number of offspring produced by one organism",
+        "The population size at birth"
+      ],
+      "answer_index": 1,
+      "explanation": "K is the sustainable population limit under the available environmental resources.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_22e66442525c",
+      "question": "Which equation represents logistic population growth?",
+      "options": [
+        "dN/dt = K + N",
+        "dN/dt = r/K",
+        "dN/dt = rN(K − N)/K",
+        "dN/dt = rN only"
+      ],
+      "answer_index": 2,
+      "explanation": "The logistic model incorporates resource limitation through the factor (K−N)/K.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_bf30321bf8d8",
+      "question": "Why does logistic population growth slow as N approaches K?",
+      "options": [
+        "Immigration is always zero",
+        "Resources become limiting as the population nears carrying capacity",
+        "The population stops reproducing at all sizes",
+        "The intrinsic growth rate becomes infinite"
+      ],
+      "answer_index": 1,
+      "explanation": "As N approaches K, the logistic limitation factor shrinks and net growth slows.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2709e18d605c",
+      "question": "Which population growth curve is typically J-shaped?",
+      "options": [
+        "A population declining to extinction only",
+        "Exponential growth under favourable, effectively unlimited resources",
+        "Logistic growth at carrying capacity",
+        "A stable population with no births"
+      ],
+      "answer_index": 1,
+      "explanation": "Exponential increase produces a J-shaped curve when conditions permit rapid growth.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_add3ea32fca0",
+      "question": "What is a life-history trait?",
+      "options": [
+        "A temporary weather event",
+        "The number of ecosystems on a continent",
+        "A DNA sequence that is never expressed",
+        "A characteristic such as age at reproduction, number of offspring or parental investment"
+      ],
+      "answer_index": 3,
+      "explanation": "Life-history strategies include timing of reproduction, fecundity and survival investment.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fce5b95674b9",
+      "question": "Which pattern is typical of organisms that produce many small offspring with little parental care?",
+      "options": [
+        "High potential fecundity with low investment per offspring",
+        "One offspring with lifelong care in every case",
+        "No reproduction during the lifespan",
+        "A fixed population density of one"
+      ],
+      "answer_index": 0,
+      "explanation": "Some species invest in many offspring, with relatively low parental care per offspring.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b916077ba4bb",
+      "question": "What is an age pyramid used to represent?",
+      "options": [
+        "The energy transfer between trophic levels",
+        "The number of habitats in a region",
+        "The shape of a single animal’s body",
+        "The distribution of individuals among pre-reproductive, reproductive and post-reproductive ages"
+      ],
+      "answer_index": 3,
+      "explanation": "Age pyramids show population structure by age groups and help indicate growth trends.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_124e01a3d860",
+      "question": "What is predation as an interspecific interaction?",
+      "options": [
+        "One benefits while the other is unaffected",
+        "Both species are harmed by competition",
+        "One species benefits by capturing and consuming another species",
+        "Both species benefit equally"
+      ],
+      "answer_index": 2,
+      "explanation": "Predation benefits the predator and harms the prey.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3865d1544072",
+      "question": "What are the effects of parasitism on the parasite and host?",
+      "options": [
+        "The parasite benefits and the host is harmed",
+        "Both benefit",
+        "The parasite is harmed and the host benefits",
+        "Neither is affected"
+      ],
+      "answer_index": 0,
+      "explanation": "Parasites obtain resources from hosts, generally harming but not immediately killing them.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6778c6c93a22",
+      "question": "Which interaction is represented by +/+?",
+      "options": [
+        "Amensalism",
+        "Mutualism",
+        "Competition",
+        "Parasitism"
+      ],
+      "answer_index": 1,
+      "explanation": "In mutualism, both interacting species benefit.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9e709950141b",
+      "question": "Which interaction is represented by +/0?",
+      "options": [
+        "Competition",
+        "Parasitism",
+        "Commensalism",
+        "Mutualism"
+      ],
+      "answer_index": 2,
+      "explanation": "Commensalism benefits one species while the other is not significantly affected.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0ee82fced0f4",
+      "question": "Which interaction is represented by −/−?",
+      "options": [
+        "Commensalism",
+        "Mutualism",
+        "Competition",
+        "Predation"
+      ],
+      "answer_index": 2,
+      "explanation": "Competition negatively affects both species when they share limiting resources.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_e84c1d0214ff",
+      "question": "What is the competitive exclusion principle?",
+      "options": [
+        "Two species competing for the same limiting resource cannot coexist indefinitely under identical conditions",
+        "Predators always eliminate their prey",
+        "Competition benefits both species equally",
+        "Species with different niches cannot coexist"
+      ],
+      "answer_index": 0,
+      "explanation": "Gause’s principle predicts exclusion when species compete for the same limiting resource in the same niche.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8cd3fd860957",
+      "question": "How can resource partitioning reduce interspecific competition?",
+      "options": [
+        "Species use different portions or times of a shared resource",
+        "Both species use exactly the same resource in the same way",
+        "One species stops feeding permanently",
+        "The resource becomes unlimited"
+      ],
+      "answer_index": 0,
+      "explanation": "Partitioning differences in resource use can allow competing species to coexist.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_20db58bcdb54",
+      "question": "Which example is mutualism?",
+      "options": [
+        "A mycorrhizal fungus and a plant root exchange nutrients and carbon compounds",
+        "A tapeworm obtains nutrients from a human host",
+        "A tiger hunts a deer",
+        "Two birds compete for the same nesting cavity"
+      ],
+      "answer_index": 0,
+      "explanation": "Mycorrhizae benefit plants through nutrient uptake while receiving carbohydrates from the plant.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_11adcff0f3d2",
+      "question": "How does camouflage benefit many prey organisms?",
+      "options": [
+        "It guarantees that predators cannot reproduce",
+        "It turns prey into parasites",
+        "It eliminates natural selection",
+        "It can reduce detection by predators"
+      ],
+      "answer_index": 3,
+      "explanation": "Camouflage can reduce the likelihood of detection and capture.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8a38da3a3d13",
+      "question": "What is a brood parasite?",
+      "options": [
+        "A parasite that lives in plant roots",
+        "A microbe that decomposes nest material",
+        "An organism that lays eggs in another species’ nest, leaving the host to rear them",
+        "A predator that eats adult birds only"
+      ],
+      "answer_index": 2,
+      "explanation": "Brood parasitism exploits the parental care of another species.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fe750506e88b",
+      "question": "Why can predators be important in an ecosystem?",
+      "options": [
+        "They eliminate competition among all species",
+        "They convert consumers into producers",
+        "They can regulate prey populations and influence community structure",
+        "They always cause prey extinction"
+      ],
+      "answer_index": 2,
+      "explanation": "Predation can regulate prey and influence the composition of biological communities.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ab88ef89a33d",
+      "question": "What is commensalism between a cattle egret and grazing cattle?",
+      "options": [
+        "The egret parasitises cattle blood",
+        "The egret benefits by catching insects disturbed by cattle, while cattle are little affected",
+        "Both species compete for grass",
+        "Cattle benefit by eating the egret"
+      ],
+      "answer_index": 1,
+      "explanation": "The egret gains access to insects stirred up by grazing cattle; the cattle are largely unaffected.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1c2d14bad3e3",
+      "question": "What is amensalism?",
+      "options": [
+        "One species is harmed while the other is not significantly affected",
+        "Both species benefit",
+        "Both species are harmed equally",
+        "One benefits while the other is unaffected"
+      ],
+      "answer_index": 0,
+      "explanation": "Amensalism describes a −/0 interaction.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d6868a8db937",
+      "question": "How can a population be described as growing even if births are balanced by deaths?",
+      "options": [
+        "The population has no individuals",
+        "The habitat has no resources",
+        "Immigration may exceed emigration",
+        "Natality must be zero"
+      ],
+      "answer_index": 2,
+      "explanation": "Net population change also depends on immigration and emigration, not only births and deaths.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

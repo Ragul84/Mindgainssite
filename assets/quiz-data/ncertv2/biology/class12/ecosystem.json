@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Biology: Ecosystem",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Ecosystem",
+  "chapter": 12,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:biology:class12:ch12-ecosystem",
+  "source": "Original MindGains practice questions based on NCERT Biology, Class XII, Reprint 2026-27, Chapter 12 (Ecosystem; official chapter PDF https://ncert.nic.in/textbook/pdf/lebo112.pdf). Not previous-year questions.",
+  "source_title": "NCERT Biology Class XII Reprint 2026-27, Chapter 12: Ecosystem",
+  "questions": [
+    {
+      "id": "ncq_9a4194fd5525",
+      "question": "What is an ecosystem?",
+      "options": [
+        "A list of fossils from one rock layer",
+        "A single organism without abiotic surroundings",
+        "A functional unit where organisms interact with each other and with the physical environment",
+        "A group of one species isolated from its habitat"
+      ],
+      "answer_index": 2,
+      "explanation": "An ecosystem includes interactions among living organisms and the surrounding physical environment.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_959f161c4cd9",
+      "question": "Which is an abiotic component of an ecosystem?",
+      "options": [
+        "A decomposer fungus",
+        "A herbivore",
+        "A flowering plant",
+        "Soil mineral nutrients"
+      ],
+      "answer_index": 3,
+      "explanation": "Abiotic components include physical and chemical factors such as soil, water, light and nutrients.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_55eefa286820",
+      "question": "What is a producer in an ecosystem?",
+      "options": [
+        "An organism that feeds only on herbivores",
+        "A decomposer that absorbs dead organic matter",
+        "A parasite that obtains food from a host",
+        "An organism that converts inorganic resources into organic matter, usually using light energy"
+      ],
+      "answer_index": 3,
+      "explanation": "Producers such as green plants synthesise organic material from inorganic inputs.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_28a7b1b02612",
+      "question": "What does gross primary productivity (GPP) measure?",
+      "options": [
+        "The total rate at which producers fix organic matter through photosynthesis",
+        "The organic matter left after plant respiration",
+        "The energy consumed only by carnivores",
+        "The rate of decomposition in soil"
+      ],
+      "answer_index": 0,
+      "explanation": "GPP is the total photosynthetic production before subtracting the producers’ respiration.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a3962382e7df",
+      "question": "How is net primary productivity (NPP) calculated?",
+      "options": [
+        "NPP = GPP × respiration",
+        "NPP = GPP − plant respiration",
+        "NPP = GPP + plant respiration",
+        "NPP = respiration − GPP"
+      ],
+      "answer_index": 1,
+      "explanation": "NPP is the organic material remaining after producers use some fixed energy in respiration.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8e57edad4ada",
+      "question": "Which trophic level contains primary consumers?",
+      "options": [
+        "Green plants that photosynthesise",
+        "Fungi that decompose dead matter only",
+        "Herbivores that feed on producers",
+        "Carnivores that feed on top predators"
+      ],
+      "answer_index": 2,
+      "explanation": "Primary consumers feed directly on producers.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_181d8ac9cb38",
+      "question": "What is standing crop?",
+      "options": [
+        "The mass of living material present at a trophic level at a given time",
+        "The total rainfall over an ecosystem",
+        "The amount of energy used in respiration annually",
+        "The number of decomposer species in a habitat"
+      ],
+      "answer_index": 0,
+      "explanation": "Standing crop refers to the biomass present in a trophic level at a particular time.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b7188841904c",
+      "question": "Which process begins the decomposition of detritus by breaking it into smaller particles?",
+      "options": [
+        "Photosynthesis",
+        "Fragmentation",
+        "Humification",
+        "Mineralisation"
+      ],
+      "answer_index": 1,
+      "explanation": "Detritivores fragment detritus into smaller particles, increasing the surface available to microbes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a358888f599e",
+      "question": "What is leaching during decomposition?",
+      "options": [
+        "Dead leaves are broken by sunlight only",
+        "Water dissolves soluble nutrients and carries them into deeper soil layers",
+        "Detritus is converted directly into animal tissue",
+        "Fungi release oxygen into the atmosphere"
+      ],
+      "answer_index": 1,
+      "explanation": "Soluble inorganic nutrients can be washed down through soil during leaching.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc30d2b2858d",
+      "question": "What is catabolism in decomposition?",
+      "options": [
+        "Microbial enzymes break complex organic matter into simpler substances",
+        "Producers convert carbon dioxide into glucose",
+        "Animals migrate to a new habitat",
+        "Nutrients are locked permanently in rock"
+      ],
+      "answer_index": 0,
+      "explanation": "Bacteria and fungi enzymatically degrade complex detritus during catabolism.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_63844e3c8010",
+      "question": "What is humification?",
+      "options": [
+        "Movement of nutrients into a food chain",
+        "Formation of dark, amorphous, relatively resistant humus from decomposed organic matter",
+        "Conversion of humus into atmospheric nitrogen",
+        "Breakdown of glucose during respiration"
+      ],
+      "answer_index": 1,
+      "explanation": "Humification produces humus, which resists rapid microbial decomposition.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ffa0604518d9",
+      "question": "What is mineralisation?",
+      "options": [
+        "Movement of water into the atmosphere",
+        "Release of inorganic nutrients from organic matter during decomposition",
+        "Formation of new leaves by producers",
+        "Transfer of energy to a higher trophic level"
+      ],
+      "answer_index": 1,
+      "explanation": "Mineralisation releases inorganic nutrients from humus and other organic material.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_e27edef8cebc",
+      "question": "How do temperature and moisture affect decomposition?",
+      "options": [
+        "They have no effect on decomposer activity",
+        "Only moonlight controls decomposition",
+        "Warm, moist and aerobic conditions generally speed decomposition",
+        "Cold, dry and anaerobic conditions always speed it up"
+      ],
+      "answer_index": 2,
+      "explanation": "Decomposition is faster in warm, moist and adequately oxygenated conditions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c6a1964624b5",
+      "question": "What happens to energy as it moves from one trophic level to the next?",
+      "options": [
+        "It increases at every trophic transfer",
+        "It changes into mineral nutrients and is reused as energy",
+        "Much is lost as heat and through metabolic processes",
+        "It is completely recycled to the producer level"
+      ],
+      "answer_index": 2,
+      "explanation": "Energy transfer is inefficient; organisms use much of the energy and release heat.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fb90e9d41b8b",
+      "question": "What does the ten-percent law describe?",
+      "options": [
+        "The fraction of sunlight reflected by plants",
+        "An approximate fraction of energy transferred from one trophic level to the next",
+        "The fraction of nutrients returned by decomposers",
+        "The percentage of species that become extinct annually"
+      ],
+      "answer_index": 1,
+      "explanation": "The ten-percent law is an approximate rule for energy transfer between trophic levels.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_cf8f5b094386",
+      "question": "Why is the pyramid of energy always upright?",
+      "options": [
+        "Energy is recycled without losses",
+        "Available energy decreases at successive trophic levels",
+        "There are always fewer producers than consumers",
+        "Biomass must increase at each level"
+      ],
+      "answer_index": 1,
+      "explanation": "Energy is lost between trophic levels, so higher levels contain less available energy.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9fd796b94c6c",
+      "question": "Why can the pyramid of biomass be inverted in some aquatic ecosystems?",
+      "options": [
+        "Decomposers make no contribution to aquatic food webs",
+        "Phytoplankton have a low standing crop but reproduce rapidly and support consumers",
+        "Fish biomass is always zero",
+        "Aquatic producers do not photosynthesise"
+      ],
+      "answer_index": 1,
+      "explanation": "Rapid turnover allows a small standing crop of phytoplankton to support a larger consumer biomass.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a94eec3c73fa",
+      "question": "What does a pyramid of numbers represent?",
+      "options": [
+        "The mass of each species’ DNA",
+        "The rate of nutrient leaching",
+        "The number of ecosystems in a biome",
+        "The number of organisms at each trophic level"
+      ],
+      "answer_index": 3,
+      "explanation": "Pyramids of numbers display organism counts across trophic levels.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_45613fe4cf8a",
+      "question": "Which statement about food chains is correct?",
+      "options": [
+        "They show every interaction in an ecosystem",
+        "They describe only abiotic components",
+        "They recycle energy to sunlight",
+        "They represent a simplified pathway of feeding and energy transfer"
+      ],
+      "answer_index": 3,
+      "explanation": "A food chain shows one simplified sequence of feeding links.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ecb663d2ab3",
+      "question": "What is a food web?",
+      "options": [
+        "A diagram of soil horizons",
+        "A measure of population density",
+        "A network of interconnected food chains in a community",
+        "A single producer-consumer pathway only"
+      ],
+      "answer_index": 2,
+      "explanation": "Food webs represent multiple feeding relationships among organisms.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_467219dc2238",
+      "question": "Why are decomposers important to ecosystems?",
+      "options": [
+        "They prevent all plant growth",
+        "They feed only on living producers",
+        "They break down dead organic matter and return nutrients to the environment",
+        "They create energy from nothing"
+      ],
+      "answer_index": 2,
+      "explanation": "Decomposers recycle matter by breaking down detritus and releasing nutrients.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_083efeaabacb",
+      "question": "Which organisms are major decomposers in many ecosystems?",
+      "options": [
+        "Bacteria and fungi",
+        "Large herbivores only",
+        "Top carnivores only",
+        "Photosynthetic algae alone"
+      ],
+      "answer_index": 0,
+      "explanation": "Microbes such as bacteria and fungi carry out much of decomposition.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b2f301ce7606",
+      "question": "Which order matches the common stages of decomposition?",
+      "options": [
+        "Leaching, predation, succession, humification, migration",
+        "Catabolism, pollination, leaching, respiration, mineralisation",
+        "Fragmentation, leaching, catabolism, humification, mineralisation",
+        "Mineralisation, photosynthesis, pollination, fragmentation, catabolism"
+      ],
+      "answer_index": 2,
+      "explanation": "These stages describe the breakdown and nutrient release processes in detritus decomposition.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_0b89e6954a96",
+      "question": "What is the principal energy source for most ecosystems?",
+      "options": [
+        "The decomposer food chain",
+        "Solar radiation",
+        "Heat from animal bodies",
+        "Mineral nutrients in soil"
+      ],
+      "answer_index": 1,
+      "explanation": "Most ecosystems are powered by sunlight captured by photosynthetic producers.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_44b3ba1efdb1",
+      "question": "Why does a food chain usually contain only a limited number of trophic transfers?",
+      "options": [
+        "Energy available declines greatly at each transfer",
+        "Predators cannot eat consumers",
+        "Producers disappear after one day",
+        "Nutrients cannot enter a food web"
+      ],
+      "answer_index": 0,
+      "explanation": "Low energy-transfer efficiency limits how many trophic levels can be supported.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_84be1944b134",
+      "question": "What is secondary productivity?",
+      "options": [
+        "The rate of formation of new organic matter by consumers",
+        "The total light energy received by producers",
+        "The rate of humus formation",
+        "The biomass of decomposers at death"
+      ],
+      "answer_index": 0,
+      "explanation": "Secondary productivity is the rate at which consumers produce new biomass.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b08c5889b3a3",
+      "question": "What does the pyramid of biomass compare?",
+      "options": [
+        "Biomass at different trophic levels at a specified time",
+        "Only the energy lost as heat each second",
+        "The number of genes in each population",
+        "The volume of water in soil layers"
+      ],
+      "answer_index": 0,
+      "explanation": "A biomass pyramid compares standing biomass across trophic levels.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0f51ac4f7da",
+      "question": "Which statement about matter and energy in ecosystems is correct?",
+      "options": [
+        "Nutrients can cycle, while energy flows through the ecosystem and is dissipated as heat",
+        "Both matter and energy are recycled completely",
+        "Energy cycles but matter flows one-way",
+        "Neither matter nor energy changes form"
+      ],
+      "answer_index": 0,
+      "explanation": "Matter cycles through ecosystems, whereas energy flows and is eventually lost as heat.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f5c7928111aa",
+      "question": "What is the principal contribution of producers to an ecosystem?",
+      "options": [
+        "They return all energy as sunlight",
+        "They consume only decomposer biomass",
+        "They prevent nutrient cycling",
+        "They introduce organic matter and captured energy into food webs"
+      ],
+      "answer_index": 3,
+      "explanation": "Producers capture external energy and make organic compounds available to consumers.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_43800fdc838b",
+      "question": "Which trophic-level sequence is correct for grassland grazing?",
+      "options": [
+        "Grasshopper → grass → snake → frog",
+        "Grass → grasshopper → frog → snake",
+        "Snake → grass → frog → grasshopper",
+        "Frog → snake → grasshopper → grass"
+      ],
+      "answer_index": 1,
+      "explanation": "A grazing chain begins with a producer, followed by herbivores and then higher consumers.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

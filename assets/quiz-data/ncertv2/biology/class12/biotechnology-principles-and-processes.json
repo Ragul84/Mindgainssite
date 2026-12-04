@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Biology: Biotechnology: Principles and Processes",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Biotechnology: Principles and Processes",
+  "chapter": 9,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:biology:class12:ch09-biotechnology-principles-and-processes",
+  "source": "Original MindGains practice questions based on NCERT Biology, Class XII, Reprint 2026-27, Chapter 9 (Biotechnology: Principles and Processes; official chapter PDF https://ncert.nic.in/textbook/pdf/lebo109.pdf). Not previous-year questions.",
+  "source_title": "NCERT Biology Class XII Reprint 2026-27, Chapter 9: Biotechnology: Principles and Processes",
+  "questions": [
+    {
+      "id": "ncq_8870f5e3434c",
+      "question": "What is biotechnology in the broad sense used in the chapter?",
+      "options": [
+        "Using living organisms or their components to make useful products and processes",
+        "Studying fossils without using organisms",
+        "Classifying only flowering plants",
+        "Producing metals by smelting"
+      ],
+      "answer_index": 0,
+      "explanation": "The chapter describes biotechnology as using organisms, cells or enzymes to make useful products and processes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_e98fdc2d4140",
+      "question": "Which two core techniques are central to modern biotechnology in the chapter?",
+      "options": [
+        "Selective breeding and field irrigation",
+        "Microscopy and fossil dating",
+        "Fermentation and ecological succession only",
+        "Genetic engineering and maintenance of sterile conditions for growing desired cells"
+      ],
+      "answer_index": 3,
+      "explanation": "Modern biotechnology combines genetic engineering with sterile growth conditions for desired cells or organisms.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b477ca757292",
+      "question": "What makes a DNA sequence palindromic in the restriction-enzyme context?",
+      "options": [
+        "The sequence reads the same in the 5′ to 3′ direction on both complementary strands",
+        "Both strands have identical bases at every position",
+        "The sequence contains only purines",
+        "It has no complementary strand"
+      ],
+      "answer_index": 0,
+      "explanation": "A restriction palindrome has matching 5′→3′ sequence reads on the two complementary strands.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4694444754ac",
+      "question": "Which sequence is recognised by EcoRI?",
+      "options": [
+        "AAGCTT",
+        "CTGCAG",
+        "GAATTC",
+        "GGATCC"
+      ],
+      "answer_index": 2,
+      "explanation": "EcoRI recognises the palindromic sequence GAATTC and cuts at a defined position within it.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_57142967ad85",
+      "question": "What are sticky ends produced by some restriction enzymes?",
+      "options": [
+        "DNA segments without phosphate groups",
+        "Short single-stranded overhangs that can base-pair with complementary ends",
+        "Blunt DNA ends with no exposed bases",
+        "RNA primers attached to a protein"
+      ],
+      "answer_index": 1,
+      "explanation": "Staggered cuts create short overhangs that can anneal to complementary sequences.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6f1e5f54b6b9",
+      "question": "Which bond is sealed when DNA ligase joins compatible DNA fragments?",
+      "options": [
+        "A glycosidic bond between separate proteins",
+        "A phosphodiester bond in the sugar-phosphate backbone",
+        "A hydrogen bond between amino acids",
+        "A peptide bond in the vector protein"
+      ],
+      "answer_index": 1,
+      "explanation": "DNA ligase joins DNA fragments by sealing the sugar-phosphate backbone.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4af84ef6310",
+      "question": "What is the origin of replication (ori) in a cloning vector?",
+      "options": [
+        "A DNA sequence from which replication can begin in the host",
+        "A site where the insert is translated",
+        "A promoter that stops transcription",
+        "A protein that digests host DNA"
+      ],
+      "answer_index": 0,
+      "explanation": "The ori permits replication of the vector in the host and influences copy number.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b406c5fad357",
+      "question": "Why is a selectable marker included in a cloning vector?",
+      "options": [
+        "To identify or select host cells carrying the vector",
+        "To make the inserted gene longer",
+        "To digest the vector at every base",
+        "To replace the origin of replication"
+      ],
+      "answer_index": 0,
+      "explanation": "A selectable marker distinguishes transformants from cells that did not receive the vector.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_604220df83ea",
+      "question": "What is a cloning site in a vector?",
+      "options": [
+        "A location with one or a small number of suitable restriction sites for inserting DNA",
+        "The site where ribosomes attach to mRNA",
+        "The origin of cell division",
+        "A region that prevents vector replication"
+      ],
+      "answer_index": 0,
+      "explanation": "A cloning site provides restriction-enzyme recognition sites used to insert foreign DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f86d0757d952",
+      "question": "Why is the lacZ marker sometimes used to distinguish recombinant from non-recombinant bacterial colonies?",
+      "options": [
+        "Insertion can disrupt lacZ, changing the colony’s colour response on indicator medium",
+        "The gene makes all colonies antibiotic resistant",
+        "It causes bacterial cells to glow in darkness",
+        "It removes the vector origin"
+      ],
+      "answer_index": 0,
+      "explanation": "Insertional inactivation of lacZ can produce a different colour phenotype from an intact marker.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a726202f5f89",
+      "question": "What is the first major step in PCR after reaction components are mixed?",
+      "options": [
+        "Cooling to digest primers",
+        "Denaturation of double-stranded DNA by heating",
+        "Translation of DNA into protein",
+        "Ligation of every DNA fragment"
+      ],
+      "answer_index": 1,
+      "explanation": "Heating separates the DNA strands during the denaturation step.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c985a37d9626",
+      "question": "At which PCR stage do primers bind to complementary template sequences?",
+      "options": [
+        "Denaturation",
+        "Extension",
+        "Elution",
+        "Annealing"
+      ],
+      "answer_index": 3,
+      "explanation": "During annealing, primers hybridise to their complementary target sites.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c576afcdc4b4",
+      "question": "What happens during the extension step of PCR?",
+      "options": [
+        "Restriction enzymes cut every DNA strand",
+        "RNA is translated into protein",
+        "The sample is separated by electrophoresis",
+        "A thermostable DNA polymerase extends primers by adding nucleotides"
+      ],
+      "answer_index": 3,
+      "explanation": "DNA polymerase extends each annealed primer to synthesise a complementary DNA strand.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_00f768f7fbfd",
+      "question": "Why is Taq polymerase used in PCR?",
+      "options": [
+        "It remains functional through repeated high-temperature cycles",
+        "It cuts DNA at palindromic sites",
+        "It supplies the primers",
+        "It binds amino acids to tRNA"
+      ],
+      "answer_index": 0,
+      "explanation": "Taq polymerase is thermostable and can function after the repeated heating steps.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a73c29358b4b",
+      "question": "What is the purpose of primers in PCR?",
+      "options": [
+        "They stain DNA under ultraviolet light",
+        "They define the target region and provide starting points for DNA synthesis",
+        "They digest the template DNA",
+        "They stop polymerase after one cycle"
+      ],
+      "answer_index": 1,
+      "explanation": "Primers bind at target boundaries and provide a free end from which polymerase extends DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6846d4e1d245",
+      "question": "Which technique separates DNA fragments mainly according to size through a gel matrix?",
+      "options": [
+        "Agarose gel electrophoresis",
+        "Centrifugation by cell density",
+        "Paper chromatography of amino acids",
+        "Differential staining of proteins only"
+      ],
+      "answer_index": 0,
+      "explanation": "DNA fragments migrate through agarose under an electric field, with smaller fragments generally moving farther.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9385979cf816",
+      "question": "In gel electrophoresis, which direction do negatively charged DNA fragments migrate?",
+      "options": [
+        "They move randomly in every direction",
+        "Towards the positive electrode (anode)",
+        "Towards the negative electrode (cathode)",
+        "They remain at the loading well"
+      ],
+      "answer_index": 1,
+      "explanation": "The phosphate backbone makes DNA negatively charged, so it migrates towards the anode.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2ea980ef311b",
+      "question": "How are separated DNA fragments commonly visualised in the chapter’s gel method?",
+      "options": [
+        "Using a pH indicator under infrared light",
+        "Measuring the gel’s temperature",
+        "Staining with ethidium bromide and viewing under ultraviolet light",
+        "Adding iodine and viewing in sunlight"
+      ],
+      "answer_index": 2,
+      "explanation": "Ethidium bromide-stained DNA fluoresces under UV illumination.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d84a5deaca2",
+      "question": "What does elution mean after DNA fragments are separated on a gel?",
+      "options": [
+        "Copying the fragment into RNA",
+        "Removing the vector origin",
+        "Converting DNA into a protein",
+        "Recovering a selected DNA fragment from the gel piece"
+      ],
+      "answer_index": 3,
+      "explanation": "The desired band is excised and the DNA is recovered from the gel matrix.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_305948c5e5c6",
+      "question": "Why are bacterial cells treated with calcium ions in a common transformation method?",
+      "options": [
+        "To make cells competent to take up DNA under suitable conditions",
+        "To digest plasmid DNA before entry",
+        "To induce meiosis in bacteria",
+        "To remove the cell membrane permanently"
+      ],
+      "answer_index": 0,
+      "explanation": "Calcium treatment followed by a brief heat shock can facilitate uptake of recombinant DNA by competent cells.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a329dbc58d6c",
+      "question": "What does transformation mean in recombinant DNA work?",
+      "options": [
+        "Separation of a cell into daughter cells",
+        "Introduction of foreign DNA into a host cell",
+        "Removal of DNA from a cell by heat",
+        "Production of RNA from a protein"
+      ],
+      "answer_index": 1,
+      "explanation": "Transformation is the uptake of foreign DNA by a host cell.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7b2dfa7534c1",
+      "question": "Why is a host cell often grown under sterile conditions during recombinant DNA work?",
+      "options": [
+        "To force every cell to lose its vector",
+        "To avoid contamination and allow the intended cells to grow reliably",
+        "To prevent DNA replication",
+        "To make restriction enzymes inactive"
+      ],
+      "answer_index": 1,
+      "explanation": "Sterility reduces contamination by unwanted microorganisms during cell growth.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fd7878cfea85",
+      "question": "What is the role of a bioreactor in large-scale biotechnology?",
+      "options": [
+        "It sequences every DNA base without reagents",
+        "It replaces the need for host cells",
+        "It converts all proteins into DNA",
+        "It provides controlled conditions for growing cells and producing a desired product"
+      ],
+      "answer_index": 3,
+      "explanation": "Bioreactors maintain suitable conditions for large-scale cell culture and product formation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_bcc41396f535",
+      "question": "Which design feature helps a stirred-tank bioreactor mix its contents?",
+      "options": [
+        "An agitator or impeller",
+        "A restriction enzyme column",
+        "A glass capillary electrophoresis gel",
+        "A pollen tube"
+      ],
+      "answer_index": 0,
+      "explanation": "An agitator mixes the contents and helps distribute nutrients and oxygen.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_38de08a08c9c",
+      "question": "Why is aeration provided in many stirred-tank bioreactors?",
+      "options": [
+        "To supply oxygen and support mixing in aerobic cultures",
+        "To stop all cellular respiration",
+        "To cleave DNA at restriction sites",
+        "To remove every dissolved nutrient"
+      ],
+      "answer_index": 0,
+      "explanation": "Aeration supplies oxygen to aerobic cultures and supports gas transfer.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1bfa01b32f39",
+      "question": "What is downstream processing?",
+      "options": [
+        "Selecting a promoter before transcription",
+        "Separation, purification and formulation of the product after production",
+        "The first step of gene isolation",
+        "Copying DNA before transformation"
+      ],
+      "answer_index": 1,
+      "explanation": "Products are recovered and purified, then formulated and quality-checked during downstream processing.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_48c4e31df20b",
+      "question": "Why must recombinant products undergo quality control?",
+      "options": [
+        "To check product identity, purity, safety and consistency",
+        "To make the product’s DNA longer",
+        "To increase contamination deliberately",
+        "To remove the need for purification"
+      ],
+      "answer_index": 0,
+      "explanation": "Biotechnology products require testing for quality and safety before use.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8a2c12f46046",
+      "question": "What is recombinant DNA?",
+      "options": [
+        "A protein produced by a ribosome",
+        "RNA that has no nucleotide sequence",
+        "DNA formed by joining genetic material from different sources",
+        "DNA copied without a template"
+      ],
+      "answer_index": 2,
+      "explanation": "Recombinant DNA combines DNA fragments from different sources into one molecule.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1623911f6fa0",
+      "question": "Why are restriction enzymes and DNA ligase often used together in cloning?",
+      "options": [
+        "Ligase cuts the vector and restriction enzymes seal it",
+        "Both enzymes amplify DNA through PCR",
+        "Restriction enzymes make compatible DNA ends and ligase joins the fragments",
+        "Both enzymes translate the insert"
+      ],
+      "answer_index": 2,
+      "explanation": "Restriction enzymes cut DNA at defined sites; ligase joins compatible insert and vector ends.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_deca9ba2b990",
+      "question": "Which sequence gives the usual order of PCR stages in one cycle?",
+      "options": [
+        "Annealing, ligation, fermentation",
+        "Elution, denaturation, cell division",
+        "Denaturation, primer annealing, extension",
+        "Extension, translation, denaturation"
+      ],
+      "answer_index": 2,
+      "explanation": "A PCR cycle separates strands, allows primers to bind, then extends the primers to copy target DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

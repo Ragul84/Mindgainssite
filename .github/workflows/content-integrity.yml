@@ -30,6 +30,7 @@ jobs:
       - run: node scripts/audit/test-ncert-class12-maths-13.cjs
       - run: node scripts/audit/test-ncert-class12-biology-1-4.cjs
       - run: node scripts/audit/test-ncert-class12-biology-5-8.cjs
+      - run: node scripts/audit/test-ncert-class12-biology-9-13.cjs
       - run: node scripts/audit/test-ncert-canaries.cjs
       - run: python3 scripts/audit/test_math.py
       - run: python3 scripts/audit/run.py
