@@ -115,15 +115,15 @@ Commit: `git add` banks dir, chapter json, `ncert/<s>/class<N>`, `assets/mg-sear
 | 33 | Class 11 Chemistry (Units 1-3: Some Basic Concepts of Chemistry; Structure of Atom; Classification of Elements and Periodicity in Properties; 30 original paraphrased questions each from official 2026-27 PDFs kech101-kech103; live 2026-12-04; commit 6650c8d75c06895958db3c4a405d3055ef3c3318; Worker 0c822c7d-7885-4aba-a45f-a26be96da59b; rollback d9b8128f-a81e-4aea-b9cf-81ca719dce53) | 3 | 90 |
 | 34 | Class 11 Chemistry (Units 4-6: Chemical Bonding and Molecular Structure; Thermodynamics; Equilibrium; 30 original paraphrased questions each from official 2026-27 PDFs kech104-kech106; live 2026-12-04; commit 3e10ce562fb7fa46fe5a761f7e29598d13366621; Worker 2b37f7b9-2e6a-4d9d-b13d-1c29b0596813; rollback 498a3079-8445-4d12-b650-aa0166e19c52) | 3 | 90 |
 | 35 | Class 11 Chemistry (Units 7-9: Redox Reactions; Organic Chemistry: Some Basic Principles and Techniques; Hydrocarbons; 30 original paraphrased questions each from official 2026-27 PDFs kech201-kech203; live 2026-12-04; commit be1cf3874eba530bc4980c82c6f81ccfb4929c3e; manual Worker f1d8cd70-17c8-4576-a778-3d3d1d6b6150; active Worker 941e7dbb-3e3d-451d-bdf4-8d25aa626b51; rollback f1b45171-1729-46d0-b173-753d6a8cf910) | 3 | 90 |
+| 36 | Class 12 Maths (Chapters 1-3: Relations and Functions; Inverse Trigonometric Functions; Matrices; 30 original questions each based on NCERT Mathematics Part I Reprint 2026-27 PDFs lemh101-lemh103; live 2026-12-04; source commit d7bd37a8048f1d73f779c933cf3b1c9d68ab99db; active Worker 4929ad95-074d-4d3a-ac62-066ad1efb67a; rollback a98fc433-a093-469e-8786-41bfe85a47c5) | 3 | 90 |
 <!-- HANDOFF_DONE_END -->
 Also live: hub section header redesign ("Class N MCQs with answers" + stat line); round top-up fix.
 
 ## TODO (in this order)
-1. Class 11 Biology Chapters 1-19 are complete (570 questions). Class 11 Physics Chapters 1-14 are live (420 questions). Class 11 Chemistry Units 1-9 are live (270 questions). Continue reconciling the remaining current Class 11-12 book chapters. See docs/ncert-chapter-rollout.md.
+1. Class 11 Maths Chapters 1-14, Biology Chapters 1-19, Physics Chapters 1-14 and Chemistry Units 1-9 are live. Class 12 Maths Chapters 1-3 are live (90 questions). Continue reconciling current Class 11-12 chapters and subjects; see docs/ncert-chapter-rollout.md for details.
 2. Keep reconciling current official Classes 11-12 books across Physics, Chemistry, Biology, Maths, English, History, Geography, Political Science and Economics; only publish chapters whose official text, current title and existing product fit are verified. Do not use the older 535-chapter table without reconciling current editions.
-   Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/maths/class11/, /ncert/maths/class12/,
-   /ncert/english/class11/, /ncert/english/class12/. All other 11-12 hubs exist.
-   Physics Class 11 Chapters 1-14 and Chemistry Class 11 Units 1-9 are live. Reconcile remaining current Class 11-12 books and verify chapter numbering and edition from official book text before preparing each batch.
+   Hubs MISSING (create matching current URL scheme + add to sitemap): /ncert/english/class11/, /ncert/english/class12/. Maths Class 11 and 12 hubs now exist; all other 11-12 hubs exist.
+   Class 12 Maths Chapters 4-13 remain. Verify titles, chapter numbering and edition from current official book text before each batch; do not treat an entire Class 12 subject as complete from partial chapter coverage.
 3. Per batch: fetch/fast-forward main -> build -> full CI + parity -> dry-run -> commit -> fast-forward push -> deploy -> live check
    (hub 200 + chapter list, 2 chapter pages 200, sitemap count, a round returns 20, search index 200).
 4. Add a row to docs/ncert-chapter-rollout.md and update DONE/TODO here at every batch push.
