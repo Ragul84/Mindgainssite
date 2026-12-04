@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Biology: Molecular Basis of Inheritance",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Molecular Basis of Inheritance",
+  "chapter": 5,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:biology:class12:ch05-molecular-basis-of-inheritance",
+  "source": "Original MindGains practice questions based on NCERT Biology, Class XII, Reprint 2026-27, Chapter 5 (Molecular Basis of Inheritance; official chapter PDF https://ncert.nic.in/textbook/pdf/lebo105.pdf). Not previous-year questions.",
+  "source_title": "NCERT Biology Class XII Reprint 2026-27, Chapter 5: Molecular Basis of Inheritance",
+  "questions": [
+    {
+      "id": "ncq_8ca5e89afdbf",
+      "question": "Which three components form a DNA nucleotide?",
+      "options": [
+        "Deoxyribose, phosphate and a nitrogenous base",
+        "Ribose, amino acid and phosphate",
+        "Glucose, phosphate and fatty acid",
+        "Deoxyribose, glycerol and amino acid"
+      ],
+      "answer_index": 0,
+      "explanation": "A DNA nucleotide contains deoxyribose sugar, phosphate and one nitrogenous base.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d3a268e2a79",
+      "question": "Which base pair has three hydrogen bonds in double-stranded DNA?",
+      "options": [
+        "Adenine and thymine",
+        "Adenine and uracil",
+        "Guanine and thymine",
+        "Guanine and cytosine"
+      ],
+      "answer_index": 3,
+      "explanation": "Guanine pairs with cytosine through three hydrogen bonds; A–T has two.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_357ecbc34966",
+      "question": "In a double-stranded DNA molecule, if adenine is 20% of the bases, what percentage is guanine?",
+      "options": [
+        "20%",
+        "40%",
+        "60%",
+        "30%"
+      ],
+      "answer_index": 3,
+      "explanation": "Adenine equals thymine, so A+T is 40%; the remaining 60% is split equally between G and C.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6eeba325f2ab",
+      "question": "What feature makes the two DNA strands antiparallel?",
+      "options": [
+        "One strand has no phosphate groups",
+        "They use different sets of bases",
+        "They run in opposite 5′ to 3′ orientations",
+        "They contain different sugars"
+      ],
+      "answer_index": 2,
+      "explanation": "The two strands have opposite polarity: one runs 5′→3′ and the other 3′→5′.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e26ac9036b9",
+      "question": "Which level of DNA packaging is associated with a nucleosome?",
+      "options": [
+        "DNA attached to a lipid bilayer",
+        "A chromosome without proteins",
+        "DNA wrapped around a histone octamer",
+        "RNA wrapped around a ribosome"
+      ],
+      "answer_index": 2,
+      "explanation": "A nucleosome consists of DNA wound around a core of eight histone proteins.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4a33fc29d499",
+      "question": "Which result from Griffith’s experiment indicated a heritable change in bacteria?",
+      "options": [
+        "Heat-killed non-virulent bacteria caused disease",
+        "The mice transformed bacteria into viruses",
+        "Heat-killed virulent bacteria transformed living non-virulent bacteria",
+        "Living non-virulent bacteria killed the mice by themselves"
+      ],
+      "answer_index": 2,
+      "explanation": "The mixture of heat-killed virulent and living non-virulent bacteria killed mice, and live virulent bacteria were recovered.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_22bb49fc4778",
+      "question": "In Avery, MacLeod and McCarty’s experiment, which treatment prevented bacterial transformation?",
+      "options": [
+        "RNase treatment",
+        "Lipase treatment",
+        "DNase treatment",
+        "Protease treatment"
+      ],
+      "answer_index": 2,
+      "explanation": "Destroying DNA with DNase prevented transformation; protein- and RNA-destroying treatments did not.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_531bb1492b8e",
+      "question": "In the Hershey–Chase experiment, which label traced phage DNA?",
+      "options": [
+        "Radioactive nitrogen-15 in lipids",
+        "Radioactive phosphorus-32",
+        "Radioactive sulfur-35",
+        "Radioactive carbon-14 in the protein coat"
+      ],
+      "answer_index": 1,
+      "explanation": "DNA contains phosphorus but no sulfur, so phosphorus-32 labelled the phage DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_63c7866fc5f9",
+      "question": "Why was sulfur-35 used to label the protein coat in the Hershey–Chase experiment?",
+      "options": [
+        "Sulfur is part of the phosphate backbone",
+        "Sulfur occurs in some amino acids in proteins but not in DNA",
+        "Sulfur is present only in DNA bases",
+        "Sulfur labels bacterial cell walls selectively"
+      ],
+      "answer_index": 1,
+      "explanation": "Sulfur is found in cysteine and methionine residues but is absent from DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9b30c9f83d36",
+      "question": "What does the RNA-world hypothesis propose?",
+      "options": [
+        "DNA cannot store genetic information",
+        "RNA may have preceded DNA and proteins as both information carrier and catalyst",
+        "RNA evolved only after modern cells",
+        "Proteins copied DNA before nucleic acids existed"
+      ],
+      "answer_index": 1,
+      "explanation": "Some RNA molecules can store sequence information and catalyse reactions, supporting an early RNA role.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_ee169cb63557",
+      "question": "What is the defining outcome of semiconservative DNA replication?",
+      "options": [
+        "One daughter molecule is all old and the other all new",
+        "Each daughter molecule contains two newly made strands",
+        "Each daughter DNA molecule contains one parental strand and one newly made strand",
+        "Both daughter molecules contain only old strands"
+      ],
+      "answer_index": 2,
+      "explanation": "Each replicated double helix retains one template strand and pairs it with a newly synthesised strand.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_cc97488c085f",
+      "question": "Which observation in the Meselson–Stahl experiment supported semiconservative replication after one generation in light nitrogen?",
+      "options": [
+        "DNA formed a single intermediate-density band",
+        "DNA formed only a heavy band",
+        "DNA separated into heavy and light bands",
+        "No DNA band was detected"
+      ],
+      "answer_index": 0,
+      "explanation": "After one generation, each molecule had one heavy and one light strand, producing intermediate density.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7d06ca5310b9",
+      "question": "Which enzyme joins Okazaki fragments on the lagging strand?",
+      "options": [
+        "RNA polymerase",
+        "Helicase",
+        "Topoisomerase",
+        "DNA ligase"
+      ],
+      "answer_index": 3,
+      "explanation": "DNA ligase seals adjacent DNA fragments by forming phosphodiester bonds.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3a6c073d617b",
+      "question": "Why are Okazaki fragments formed during DNA replication?",
+      "options": [
+        "Helicase can unwind only short DNA sections",
+        "DNA ligase copies the lagging strand backwards",
+        "DNA polymerase synthesises only in the 5′ to 3′ direction",
+        "The leading strand is made without a template"
+      ],
+      "answer_index": 2,
+      "explanation": "The antiparallel template orientation requires discontinuous synthesis of the lagging strand in short 5′→3′ segments.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1b24000444e8",
+      "question": "Which direction does RNA polymerase read the DNA template strand?",
+      "options": [
+        "The enzyme does not use a template",
+        "3′ to 5′",
+        "5′ to 3′",
+        "From the middle toward both ends"
+      ],
+      "answer_index": 1,
+      "explanation": "RNA polymerase reads the template 3′→5′ and builds the RNA strand 5′→3′.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f7a64e5b0665",
+      "question": "In a transcription unit, what is the role of the promoter?",
+      "options": [
+        "It carries amino acids to the ribosome",
+        "It provides the site where RNA polymerase binds to begin transcription",
+        "It terminates translation",
+        "It joins exons after splicing"
+      ],
+      "answer_index": 1,
+      "explanation": "The promoter is the DNA sequence recognised for initiation of transcription.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9da49476b3f2",
+      "question": "Which RNA carries the codon sequence used to specify a polypeptide?",
+      "options": [
+        "tRNA",
+        "rRNA",
+        "snRNA only",
+        "mRNA"
+      ],
+      "answer_index": 3,
+      "explanation": "Messenger RNA carries coding information from DNA to the translation machinery.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_e4dd0e6ba9ed",
+      "question": "Which property describes the genetic code’s degeneracy?",
+      "options": [
+        "Several codons can specify the same amino acid",
+        "One codon specifies several unrelated amino acids",
+        "Every amino acid has only one codon",
+        "Codons overlap by default"
+      ],
+      "answer_index": 0,
+      "explanation": "The code is degenerate because many amino acids are encoded by more than one codon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9d6aed55bd0c",
+      "question": "Which codon is the usual initiation codon in the standard genetic code?",
+      "options": [
+        "UAA",
+        "UGA",
+        "UAG",
+        "AUG"
+      ],
+      "answer_index": 3,
+      "explanation": "AUG generally initiates translation and encodes methionine.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a9edd70469a6",
+      "question": "Which set contains the three termination codons?",
+      "options": [
+        "AUG, UAA and UGG",
+        "UUU, UUC and UUA",
+        "GUG, GUA and GCA",
+        "UAA, UAG and UGA"
+      ],
+      "answer_index": 3,
+      "explanation": "UAA, UAG and UGA are stop codons; they do not encode an amino acid.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f37429d53923",
+      "question": "What is the main role of tRNA during translation?",
+      "options": [
+        "It breaks peptide bonds after synthesis",
+        "It brings a specific amino acid and pairs its anticodon with an mRNA codon",
+        "It copies the DNA template into mRNA",
+        "It forms the nuclear membrane"
+      ],
+      "answer_index": 1,
+      "explanation": "A tRNA carries an amino acid and uses its anticodon to recognise a complementary mRNA codon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_42180f406a8b",
+      "question": "Which enzyme attaches the correct amino acid to its corresponding tRNA?",
+      "options": [
+        "RNA helicase",
+        "Peptidase only",
+        "Aminoacyl-tRNA synthetase",
+        "DNA ligase"
+      ],
+      "answer_index": 2,
+      "explanation": "Aminoacyl-tRNA synthetases charge tRNAs with their matching amino acids.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_391444190e2e",
+      "question": "What is the central dogma in its basic form?",
+      "options": [
+        "Protein → RNA → DNA only",
+        "RNA → lipid → DNA",
+        "DNA → carbohydrate → RNA",
+        "DNA → RNA → protein"
+      ],
+      "answer_index": 3,
+      "explanation": "The basic information flow is DNA transcription to RNA followed by translation into protein.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_919e0178242a",
+      "question": "In the lac operon, what happens when lactose is available?",
+      "options": [
+        "The repressor permanently binds the promoter",
+        "RNA polymerase is destroyed",
+        "The structural genes are removed from DNA",
+        "Lactose-derived inducer binds the repressor, allowing transcription of structural genes"
+      ],
+      "answer_index": 3,
+      "explanation": "The inducer inactivates the repressor so RNA polymerase can transcribe the operon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9cebc857149f",
+      "question": "Which lac-operon structural gene encodes β-galactosidase?",
+      "options": [
+        "The lac z (lacZ) gene",
+        "The lac y (lacY) gene",
+        "The lac a (lacA) gene",
+        "The lac i regulatory gene"
+      ],
+      "answer_index": 0,
+      "explanation": "The lac z gene encodes β-galactosidase, which acts on lactose.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_16b2293f0885",
+      "question": "What is the function of the lac y gene product?",
+      "options": [
+        "It cuts DNA at palindromic sites",
+        "It synthesises the cell wall",
+        "Permease helps transport lactose into the cell",
+        "It represses RNA polymerase"
+      ],
+      "answer_index": 2,
+      "explanation": "The y gene encodes permease, which facilitates lactose entry.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_afada130ab8b",
+      "question": "Which approach was central to the Human Genome Project’s sequencing strategy?",
+      "options": [
+        "Using only one gene from each chromosome",
+        "Sequencing many DNA fragments and assembling them with computational analysis",
+        "Reading intact chromosomes with a light microscope",
+        "Translating all proteins and inferring every nucleotide directly"
+      ],
+      "answer_index": 1,
+      "explanation": "The project used large-scale sequencing and computational assembly/analysis of overlapping DNA fragments.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_668066ce3ed5",
+      "question": "What does VNTR stand for in DNA fingerprinting?",
+      "options": [
+        "Verified Nucleotide Translation Rules",
+        "Variable Nitrogen Transfer Reactions",
+        "Variable Number Tandem Repeats",
+        "Very Numerous Transcription Regions"
+      ],
+      "answer_index": 2,
+      "explanation": "VNTRs are repeat regions whose copy number varies among individuals.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_4517ee53d935",
+      "question": "Why can VNTR regions help distinguish individuals?",
+      "options": [
+        "Every person has an identical repeat count at all VNTR loci",
+        "VNTRs occur only in mitochondrial RNA",
+        "They encode the same protein in every tissue",
+        "The number of repeat units often varies between individuals"
+      ],
+      "answer_index": 3,
+      "explanation": "Variation in repeat-number patterns creates distinguishable DNA profiles.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6148107efea2",
+      "question": "Which statement best distinguishes transcription from translation?",
+      "options": [
+        "Transcription builds proteins; translation copies DNA",
+        "Both processes copy DNA into DNA",
+        "Translation occurs before mRNA is formed",
+        "Transcription makes RNA from a DNA template; translation uses mRNA to build a polypeptide"
+      ],
+      "answer_index": 3,
+      "explanation": "Transcription produces RNA; ribosomes translate mRNA codons into an amino-acid sequence.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}

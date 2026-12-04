@@ -26,6 +26,9 @@ const GROUPS = [
 ];
 const GDIR = path.join(__dirname, 'data', 'ncert-chapters');
 if (fs.existsSync(GDIR)) for (const f of fs.readdirSync(GDIR).filter((x) => x.endsWith('.json')).sort()) GROUPS.push(JSON.parse(fs.readFileSync(path.join(GDIR, f), 'utf8')));
+const onlyGroup = process.argv.find((x) => x.startsWith('--only='))?.slice('--only='.length);
+const SELECTED_GROUPS = onlyGroup ? GROUPS.filter((x) => `${x.subject}-class${x.cls}` === onlyGroup) : GROUPS;
+if (onlyGroup && !SELECTED_GROUPS.length) throw new Error(`Unknown NCERT chapter group: ${onlyGroup}`);
 const L = 'ABCD';
 const SHOW = 10; // representative questions on the page (DESIGN.md: 5-10); the full chapter set is in the shuffled round
 const bankPath = (S, slug) => `/assets/quiz-data/ncertv2/${S.subject}/class${S.cls}/${slug}.json`;
@@ -108,6 +111,7 @@ function chapterPage(S, c, i, list) {
     `<p class="note" id="src">These are practice questions written by MindGains for the current NCERT ${K} ${S.name} syllabus. They are not previous year board questions. Spot a mistake? Write to <a href="mailto:contact@mindgains.ai">contact@mindgains.ai</a>.</p>`;
   let html = D.page({ url, title, desc, crumbs, body, ld });
   html = html.replace('</head>', `${EXTRA_CSS}\n</head>`).replace('</body>', `${QS_TAG}\n</body>`);
+  html = html.replace(/[ \t]+$/gm, '');
   const f = path.join(ROOT, url, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html);
   return { url, n };
 }
@@ -228,7 +232,7 @@ function addHub(S, rows, H) {
 }
 
 const urls = [], urls10 = [];
-for (const S of GROUPS) {
+for (const S of SELECTED_GROUPS) {
   const list = S.chapters;
   const rows = list.map((c, i) => ({ c, ...chapterPage(S, c, i, list) }));
   addHub(S, rows);

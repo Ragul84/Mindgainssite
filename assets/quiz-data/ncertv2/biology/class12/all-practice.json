@@ -6573,6 +6573,1686 @@
       "explanation": "Genotype describes alleles, while phenotype describes observable characteristics arising from genotype and environment.",
       "difficulty": "medium",
       "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_8ca5e89afdbf",
+      "question": "Which three components form a DNA nucleotide?",
+      "options": [
+        "Deoxyribose, phosphate and a nitrogenous base",
+        "Ribose, amino acid and phosphate",
+        "Glucose, phosphate and fatty acid",
+        "Deoxyribose, glycerol and amino acid"
+      ],
+      "answer_index": 0,
+      "explanation": "A DNA nucleotide contains deoxyribose sugar, phosphate and one nitrogenous base.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_8d3a268e2a79",
+      "question": "Which base pair has three hydrogen bonds in double-stranded DNA?",
+      "options": [
+        "Adenine and thymine",
+        "Adenine and uracil",
+        "Guanine and thymine",
+        "Guanine and cytosine"
+      ],
+      "answer_index": 3,
+      "explanation": "Guanine pairs with cytosine through three hydrogen bonds; A–T has two.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_357ecbc34966",
+      "question": "In a double-stranded DNA molecule, if adenine is 20% of the bases, what percentage is guanine?",
+      "options": [
+        "20%",
+        "40%",
+        "60%",
+        "30%"
+      ],
+      "answer_index": 3,
+      "explanation": "Adenine equals thymine, so A+T is 40%; the remaining 60% is split equally between G and C.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_6eeba325f2ab",
+      "question": "What feature makes the two DNA strands antiparallel?",
+      "options": [
+        "One strand has no phosphate groups",
+        "They use different sets of bases",
+        "They run in opposite 5′ to 3′ orientations",
+        "They contain different sugars"
+      ],
+      "answer_index": 2,
+      "explanation": "The two strands have opposite polarity: one runs 5′→3′ and the other 3′→5′.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_2e26ac9036b9",
+      "question": "Which level of DNA packaging is associated with a nucleosome?",
+      "options": [
+        "DNA attached to a lipid bilayer",
+        "A chromosome without proteins",
+        "DNA wrapped around a histone octamer",
+        "RNA wrapped around a ribosome"
+      ],
+      "answer_index": 2,
+      "explanation": "A nucleosome consists of DNA wound around a core of eight histone proteins.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_4a33fc29d499",
+      "question": "Which result from Griffith’s experiment indicated a heritable change in bacteria?",
+      "options": [
+        "Heat-killed non-virulent bacteria caused disease",
+        "The mice transformed bacteria into viruses",
+        "Heat-killed virulent bacteria transformed living non-virulent bacteria",
+        "Living non-virulent bacteria killed the mice by themselves"
+      ],
+      "answer_index": 2,
+      "explanation": "The mixture of heat-killed virulent and living non-virulent bacteria killed mice, and live virulent bacteria were recovered.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_22bb49fc4778",
+      "question": "In Avery, MacLeod and McCarty’s experiment, which treatment prevented bacterial transformation?",
+      "options": [
+        "RNase treatment",
+        "Lipase treatment",
+        "DNase treatment",
+        "Protease treatment"
+      ],
+      "answer_index": 2,
+      "explanation": "Destroying DNA with DNase prevented transformation; protein- and RNA-destroying treatments did not.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_531bb1492b8e",
+      "question": "In the Hershey–Chase experiment, which label traced phage DNA?",
+      "options": [
+        "Radioactive nitrogen-15 in lipids",
+        "Radioactive phosphorus-32",
+        "Radioactive sulfur-35",
+        "Radioactive carbon-14 in the protein coat"
+      ],
+      "answer_index": 1,
+      "explanation": "DNA contains phosphorus but no sulfur, so phosphorus-32 labelled the phage DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_63c7866fc5f9",
+      "question": "Why was sulfur-35 used to label the protein coat in the Hershey–Chase experiment?",
+      "options": [
+        "Sulfur is part of the phosphate backbone",
+        "Sulfur occurs in some amino acids in proteins but not in DNA",
+        "Sulfur is present only in DNA bases",
+        "Sulfur labels bacterial cell walls selectively"
+      ],
+      "answer_index": 1,
+      "explanation": "Sulfur is found in cysteine and methionine residues but is absent from DNA.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_9b30c9f83d36",
+      "question": "What does the RNA-world hypothesis propose?",
+      "options": [
+        "DNA cannot store genetic information",
+        "RNA may have preceded DNA and proteins as both information carrier and catalyst",
+        "RNA evolved only after modern cells",
+        "Proteins copied DNA before nucleic acids existed"
+      ],
+      "answer_index": 1,
+      "explanation": "Some RNA molecules can store sequence information and catalyse reactions, supporting an early RNA role.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_ee169cb63557",
+      "question": "What is the defining outcome of semiconservative DNA replication?",
+      "options": [
+        "One daughter molecule is all old and the other all new",
+        "Each daughter molecule contains two newly made strands",
+        "Each daughter DNA molecule contains one parental strand and one newly made strand",
+        "Both daughter molecules contain only old strands"
+      ],
+      "answer_index": 2,
+      "explanation": "Each replicated double helix retains one template strand and pairs it with a newly synthesised strand.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_cc97488c085f",
+      "question": "Which observation in the Meselson–Stahl experiment supported semiconservative replication after one generation in light nitrogen?",
+      "options": [
+        "DNA formed a single intermediate-density band",
+        "DNA formed only a heavy band",
+        "DNA separated into heavy and light bands",
+        "No DNA band was detected"
+      ],
+      "answer_index": 0,
+      "explanation": "After one generation, each molecule had one heavy and one light strand, producing intermediate density.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_7d06ca5310b9",
+      "question": "Which enzyme joins Okazaki fragments on the lagging strand?",
+      "options": [
+        "RNA polymerase",
+        "Helicase",
+        "Topoisomerase",
+        "DNA ligase"
+      ],
+      "answer_index": 3,
+      "explanation": "DNA ligase seals adjacent DNA fragments by forming phosphodiester bonds.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_3a6c073d617b",
+      "question": "Why are Okazaki fragments formed during DNA replication?",
+      "options": [
+        "Helicase can unwind only short DNA sections",
+        "DNA ligase copies the lagging strand backwards",
+        "DNA polymerase synthesises only in the 5′ to 3′ direction",
+        "The leading strand is made without a template"
+      ],
+      "answer_index": 2,
+      "explanation": "The antiparallel template orientation requires discontinuous synthesis of the lagging strand in short 5′→3′ segments.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_1b24000444e8",
+      "question": "Which direction does RNA polymerase read the DNA template strand?",
+      "options": [
+        "The enzyme does not use a template",
+        "3′ to 5′",
+        "5′ to 3′",
+        "From the middle toward both ends"
+      ],
+      "answer_index": 1,
+      "explanation": "RNA polymerase reads the template 3′→5′ and builds the RNA strand 5′→3′.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_f7a64e5b0665",
+      "question": "In a transcription unit, what is the role of the promoter?",
+      "options": [
+        "It carries amino acids to the ribosome",
+        "It provides the site where RNA polymerase binds to begin transcription",
+        "It terminates translation",
+        "It joins exons after splicing"
+      ],
+      "answer_index": 1,
+      "explanation": "The promoter is the DNA sequence recognised for initiation of transcription.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_9da49476b3f2",
+      "question": "Which RNA carries the codon sequence used to specify a polypeptide?",
+      "options": [
+        "tRNA",
+        "rRNA",
+        "snRNA only",
+        "mRNA"
+      ],
+      "answer_index": 3,
+      "explanation": "Messenger RNA carries coding information from DNA to the translation machinery.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_e4dd0e6ba9ed",
+      "question": "Which property describes the genetic code’s degeneracy?",
+      "options": [
+        "Several codons can specify the same amino acid",
+        "One codon specifies several unrelated amino acids",
+        "Every amino acid has only one codon",
+        "Codons overlap by default"
+      ],
+      "answer_index": 0,
+      "explanation": "The code is degenerate because many amino acids are encoded by more than one codon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_9d6aed55bd0c",
+      "question": "Which codon is the usual initiation codon in the standard genetic code?",
+      "options": [
+        "UAA",
+        "UGA",
+        "UAG",
+        "AUG"
+      ],
+      "answer_index": 3,
+      "explanation": "AUG generally initiates translation and encodes methionine.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_a9edd70469a6",
+      "question": "Which set contains the three termination codons?",
+      "options": [
+        "AUG, UAA and UGG",
+        "UUU, UUC and UUA",
+        "GUG, GUA and GCA",
+        "UAA, UAG and UGA"
+      ],
+      "answer_index": 3,
+      "explanation": "UAA, UAG and UGA are stop codons; they do not encode an amino acid.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_f37429d53923",
+      "question": "What is the main role of tRNA during translation?",
+      "options": [
+        "It breaks peptide bonds after synthesis",
+        "It brings a specific amino acid and pairs its anticodon with an mRNA codon",
+        "It copies the DNA template into mRNA",
+        "It forms the nuclear membrane"
+      ],
+      "answer_index": 1,
+      "explanation": "A tRNA carries an amino acid and uses its anticodon to recognise a complementary mRNA codon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_42180f406a8b",
+      "question": "Which enzyme attaches the correct amino acid to its corresponding tRNA?",
+      "options": [
+        "RNA helicase",
+        "Peptidase only",
+        "Aminoacyl-tRNA synthetase",
+        "DNA ligase"
+      ],
+      "answer_index": 2,
+      "explanation": "Aminoacyl-tRNA synthetases charge tRNAs with their matching amino acids.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_391444190e2e",
+      "question": "What is the central dogma in its basic form?",
+      "options": [
+        "Protein → RNA → DNA only",
+        "RNA → lipid → DNA",
+        "DNA → carbohydrate → RNA",
+        "DNA → RNA → protein"
+      ],
+      "answer_index": 3,
+      "explanation": "The basic information flow is DNA transcription to RNA followed by translation into protein.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_919e0178242a",
+      "question": "In the lac operon, what happens when lactose is available?",
+      "options": [
+        "The repressor permanently binds the promoter",
+        "RNA polymerase is destroyed",
+        "The structural genes are removed from DNA",
+        "Lactose-derived inducer binds the repressor, allowing transcription of structural genes"
+      ],
+      "answer_index": 3,
+      "explanation": "The inducer inactivates the repressor so RNA polymerase can transcribe the operon.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_9cebc857149f",
+      "question": "Which lac-operon structural gene encodes β-galactosidase?",
+      "options": [
+        "The lac z (lacZ) gene",
+        "The lac y (lacY) gene",
+        "The lac a (lacA) gene",
+        "The lac i regulatory gene"
+      ],
+      "answer_index": 0,
+      "explanation": "The lac z gene encodes β-galactosidase, which acts on lactose.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_16b2293f0885",
+      "question": "What is the function of the lac y gene product?",
+      "options": [
+        "It cuts DNA at palindromic sites",
+        "It synthesises the cell wall",
+        "Permease helps transport lactose into the cell",
+        "It represses RNA polymerase"
+      ],
+      "answer_index": 2,
+      "explanation": "The y gene encodes permease, which facilitates lactose entry.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_afada130ab8b",
+      "question": "Which approach was central to the Human Genome Project’s sequencing strategy?",
+      "options": [
+        "Using only one gene from each chromosome",
+        "Sequencing many DNA fragments and assembling them with computational analysis",
+        "Reading intact chromosomes with a light microscope",
+        "Translating all proteins and inferring every nucleotide directly"
+      ],
+      "answer_index": 1,
+      "explanation": "The project used large-scale sequencing and computational assembly/analysis of overlapping DNA fragments.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_668066ce3ed5",
+      "question": "What does VNTR stand for in DNA fingerprinting?",
+      "options": [
+        "Verified Nucleotide Translation Rules",
+        "Variable Nitrogen Transfer Reactions",
+        "Variable Number Tandem Repeats",
+        "Very Numerous Transcription Regions"
+      ],
+      "answer_index": 2,
+      "explanation": "VNTRs are repeat regions whose copy number varies among individuals.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_4517ee53d935",
+      "question": "Why can VNTR regions help distinguish individuals?",
+      "options": [
+        "Every person has an identical repeat count at all VNTR loci",
+        "VNTRs occur only in mitochondrial RNA",
+        "They encode the same protein in every tissue",
+        "The number of repeat units often varies between individuals"
+      ],
+      "answer_index": 3,
+      "explanation": "Variation in repeat-number patterns creates distinguishable DNA profiles.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_molecular-basis-of-inheritance_ncq_6148107efea2",
+      "question": "Which statement best distinguishes transcription from translation?",
+      "options": [
+        "Transcription builds proteins; translation copies DNA",
+        "Both processes copy DNA into DNA",
+        "Translation occurs before mRNA is formed",
+        "Transcription makes RNA from a DNA template; translation uses mRNA to build a polypeptide"
+      ],
+      "answer_index": 3,
+      "explanation": "Transcription produces RNA; ribosomes translate mRNA codons into an amino-acid sequence.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_c47eb8daf138",
+      "question": "What did the Miller–Urey experiment demonstrate?",
+      "options": [
+        "Simple organic compounds could form under simulated early-Earth conditions",
+        "Living cells arose directly in the apparatus",
+        "Modern plants evolved from bacteria in a week",
+        "Oxygen was the dominant gas in the early atmosphere"
+      ],
+      "answer_index": 0,
+      "explanation": "The experiment produced organic compounds such as amino acids under a reducing gas mixture and electrical discharge.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_d366a14d9ac2",
+      "question": "Which observation is commonly used as evidence for evolution from a common ancestry?",
+      "options": [
+        "A single trait in unrelated individuals",
+        "Homologous structures with similar basic anatomy but different functions",
+        "Analogous structures with different anatomy only",
+        "Organs with no developmental relationship"
+      ],
+      "answer_index": 1,
+      "explanation": "Homologous structures share an underlying plan inherited from a common ancestor, though functions may differ.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_42dc21bb947c",
+      "question": "What do analogous structures usually indicate?",
+      "options": [
+        "No evolutionary change",
+        "Direct inheritance of the same structure from a recent ancestor",
+        "Convergent evolution under similar functional demands",
+        "A recent shared ancestor with identical anatomy"
+      ],
+      "answer_index": 2,
+      "explanation": "Analogous structures perform similar functions but evolved independently in different lineages.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_23728df33e28",
+      "question": "The forelimbs of humans, whales and bats share a basic skeletal plan. This is an example of what?",
+      "options": [
+        "Genetic drift",
+        "Homology",
+        "Analogy",
+        "Artificial selection"
+      ],
+      "answer_index": 1,
+      "explanation": "Their forelimbs share the same structural plan despite different functions, indicating common ancestry.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_cc98402f62c6",
+      "question": "Which pair is an example of analogous structures?",
+      "options": [
+        "Wings of insects and birds",
+        "Forelimbs of whales and humans",
+        "Thorns of Bougainvillea and tendrils of Cucurbita",
+        "Vertebrate forelimbs with the same bone plan"
+      ],
+      "answer_index": 0,
+      "explanation": "Bird and insect wings enable flight but have different origins and structural plans.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_9f83ea93ffe4",
+      "question": "What is adaptive radiation?",
+      "options": [
+        "A sudden increase in population size without variation",
+        "Diversification of related organisms from a common ancestor into different ecological niches",
+        "Random extinction of all species in a habitat",
+        "Evolution of the same species in one unchanged niche"
+      ],
+      "answer_index": 1,
+      "explanation": "Adaptive radiation produces multiple forms adapted to distinct ecological opportunities.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_de7df5e5ae35",
+      "question": "Darwin’s finches are used to illustrate which evolutionary pattern?",
+      "options": [
+        "Germ-line mutation only",
+        "Convergent evolution between plants",
+        "Adaptive radiation",
+        "Artificial hybridisation"
+      ],
+      "answer_index": 2,
+      "explanation": "Galápagos finches diversified from a common ancestral form and adapted to different food sources.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_a040a5221682",
+      "question": "In natural selection, which individuals tend to leave more offspring?",
+      "options": [
+        "Those whose heritable traits improve reproductive success in their environment",
+        "Those that are always physically largest",
+        "Those with acquired traits regardless of inheritance",
+        "Those that do not reproduce"
+      ],
+      "answer_index": 0,
+      "explanation": "Natural selection acts through differential survival and reproduction of heritable variants.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_0a8427639bdf",
+      "question": "How did industrial melanism in peppered moths illustrate natural selection?",
+      "options": [
+        "Pollution created identical mutations in every moth",
+        "All light moths became a new species immediately",
+        "The frequency of colour forms shifted with background and predation conditions",
+        "Moths intentionally changed colour when pollution rose"
+      ],
+      "answer_index": 2,
+      "explanation": "Camouflage differences affected predation as environments changed, altering form frequencies.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_d10fe41a5e0d",
+      "question": "Which evolutionary mechanism introduces new alleles into a population through migration?",
+      "options": [
+        "Genetic drift",
+        "Assortative mating only",
+        "Artificial selection",
+        "Gene flow"
+      ],
+      "answer_index": 3,
+      "explanation": "Gene flow occurs when migrants and their alleles enter or leave a population.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_7cd4e04f851f",
+      "question": "What is genetic drift?",
+      "options": [
+        "A chance-driven change in allele frequencies, especially pronounced in small populations",
+        "A directed change caused by organisms choosing useful mutations",
+        "The movement of genes during transcription",
+        "A mechanism that always increases genetic diversity"
+      ],
+      "answer_index": 0,
+      "explanation": "Genetic drift is random sampling change in allele frequencies and can be strong in small populations.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_4b36faa16b09",
+      "question": "A small group establishes a new population with allele frequencies different from the source population. This is the:",
+      "options": [
+        "Homologous response",
+        "Founder effect",
+        "Bottleneck effect only after population expansion",
+        "Hardy–Weinberg equilibrium"
+      ],
+      "answer_index": 1,
+      "explanation": "The founder effect is drift caused by a new population started by a small subset of a source population.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_5cb1793029be",
+      "question": "A sharp population decline leaves a random subset of the original gene pool. This is the:",
+      "options": [
+        "Bottleneck effect",
+        "Adaptive radiation",
+        "Gene duplication",
+        "Directional selection by definition"
+      ],
+      "answer_index": 0,
+      "explanation": "A bottleneck reduces population size and may randomly change allele frequencies and genetic diversity.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_01efd3d3d8b1",
+      "question": "For two alleles with frequencies p and q, what relation holds in a population with only those two alleles?",
+      "options": [
+        "p × q = 1",
+        "p − q = 1",
+        "p² + q² = 1 always",
+        "p + q = 1"
+      ],
+      "answer_index": 3,
+      "explanation": "Allele frequencies sum to one when the locus has two alleles.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_d1786b51e707",
+      "question": "Under Hardy–Weinberg equilibrium, what is the expected heterozygote frequency?",
+      "options": [
+        "p squared (p²)",
+        "q squared (q²)",
+        "p + q",
+        "2 × p × q"
+      ],
+      "answer_index": 3,
+      "explanation": "For two alleles, genotype frequencies are p², 2pq and q²; heterozygotes occur at 2pq.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_75b1c2fff728",
+      "question": "If a recessive allele has frequency q = 0.2 in Hardy–Weinberg equilibrium, what is the expected recessive homozygote frequency?",
+      "options": [
+        "0.2",
+        "0.16",
+        "0.32",
+        "0.04"
+      ],
+      "answer_index": 3,
+      "explanation": "The recessive homozygote frequency is q², so 0.2² = 0.04.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_020120ce0e6a",
+      "question": "Which condition is required for Hardy–Weinberg equilibrium in the ideal model?",
+      "options": [
+        "Continuous migration",
+        "A very small population with random sampling",
+        "Random mating with no mutation, migration, selection or genetic drift",
+        "Strong natural selection"
+      ],
+      "answer_index": 2,
+      "explanation": "The ideal equilibrium assumes random mating and no evolutionary forces such as selection, mutation, migration or drift.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_7e0bdb59c5b7",
+      "question": "Which process can increase genetic variation by creating new alleles?",
+      "options": [
+        "Non-random mating alone",
+        "Genetic drift in every case",
+        "Mutation",
+        "Natural selection without mutation"
+      ],
+      "answer_index": 2,
+      "explanation": "Mutation creates new alleles; recombination reshuffles existing variants.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_cd4389c2a245",
+      "question": "Crossing over during meiosis contributes to evolution primarily by:",
+      "options": [
+        "Removing all mutations from a population",
+        "Changing the chromosome number in every gamete",
+        "Stopping independent assortment",
+        "Recombining alleles into new combinations"
+      ],
+      "answer_index": 3,
+      "explanation": "Recombination creates new allele combinations on which selection can act.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_cee36809ab9d",
+      "question": "Which type of selection favours one extreme phenotype and shifts the population mean?",
+      "options": [
+        "Disruptive selection",
+        "Random fertilisation only",
+        "Directional selection",
+        "Stabilising selection"
+      ],
+      "answer_index": 2,
+      "explanation": "Directional selection favours one end of a trait distribution.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_f7f1b08a7fbe",
+      "question": "Which selection pattern favours intermediate phenotypes over extremes?",
+      "options": [
+        "Founder effect",
+        "Stabilising selection",
+        "Directional selection",
+        "Disruptive selection"
+      ],
+      "answer_index": 1,
+      "explanation": "Stabilising selection increases the relative success of intermediate phenotypes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_522669c2875d",
+      "question": "Which selection pattern can favour both extremes over an intermediate phenotype?",
+      "options": [
+        "Directional selection",
+        "Gene flow",
+        "Disruptive selection",
+        "Stabilising selection"
+      ],
+      "answer_index": 2,
+      "explanation": "Disruptive selection favours both ends of a distribution and can increase divergence.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_a14f7ca8c0b7",
+      "question": "What does fossil succession through rock strata help establish?",
+      "options": [
+        "The exact DNA sequence of extinct organisms",
+        "That all fossils formed at the same time",
+        "That evolution occurs only in the present",
+        "The order and change of life forms through geological time"
+      ],
+      "answer_index": 3,
+      "explanation": "Fossils in successive strata provide a historical record of past organisms and change over time.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_c3d165d21bf4",
+      "question": "Which evidence compares similarities in DNA or proteins among organisms?",
+      "options": [
+        "Artificial selection",
+        "Molecular evidence",
+        "Biogeographic evidence only",
+        "Embryological evidence only"
+      ],
+      "answer_index": 1,
+      "explanation": "Molecular comparisons reveal degrees of relatedness through shared sequence features.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_42797f98b51a",
+      "question": "What does the modern synthetic theory combine?",
+      "options": [
+        "Only fossil classification",
+        "Cell theory and spontaneous generation",
+        "Natural selection with genetics and population-level mechanisms of variation",
+        "Only Lamarckian use and disuse"
+      ],
+      "answer_index": 2,
+      "explanation": "The synthesis connects Darwinian selection with Mendelian genetics, mutation, recombination and population change.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_18356f1289a7",
+      "question": "What is the main role of recombination in evolution?",
+      "options": [
+        "It reshuffles existing alleles into new combinations",
+        "It always creates a new gene",
+        "It guarantees that every offspring is fitter",
+        "It removes natural selection"
+      ],
+      "answer_index": 0,
+      "explanation": "Recombination generates variation in allele combinations without necessarily creating new alleles.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_486369c301cb",
+      "question": "Which statement about acquired traits is most consistent with modern evolutionary genetics?",
+      "options": [
+        "A trait must have a heritable basis to be passed through generations by natural selection",
+        "Every acquired skill is inherited by offspring",
+        "Environmental effects cannot influence phenotype",
+        "Only body size can be inherited"
+      ],
+      "answer_index": 0,
+      "explanation": "Selection changes inherited variation; acquired changes that do not affect heritable material are not directly transmitted.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_d013a5102948",
+      "question": "Which group is among the closest living relatives of humans mentioned in the chapter’s evolutionary account?",
+      "options": [
+        "Chimpanzees and bonobos",
+        "Modern lemurs only",
+        "Domestic dogs",
+        "Crocodiles"
+      ],
+      "answer_index": 0,
+      "explanation": "Humans share a relatively recent common ancestor with other African apes, including chimpanzees and bonobos.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_02d49e10742a",
+      "question": "What is a population in evolutionary biology?",
+      "options": [
+        "A single individual and its tissues",
+        "All species that share one habitat",
+        "A group of interbreeding individuals of the same species in a defined area",
+        "All organisms on Earth"
+      ],
+      "answer_index": 2,
+      "explanation": "Allele frequencies and evolutionary change are conventionally described at the population level.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_evolution_ncq_1b17e164a9d8",
+      "question": "Which pair describes two mechanisms that can change allele frequencies without producing adaptation in every case?",
+      "options": [
+        "Mitosis and cytokinesis",
+        "Genetic drift and gene flow",
+        "Only stabilising selection and artificial selection",
+        "Translation and transcription"
+      ],
+      "answer_index": 1,
+      "explanation": "Drift is chance-driven and gene flow moves alleles between populations; neither guarantees local adaptation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_5be84fcee472",
+      "question": "Which disease is caused by Salmonella typhi?",
+      "options": [
+        "Ringworm",
+        "Typhoid",
+        "Malaria",
+        "AIDS"
+      ],
+      "answer_index": 1,
+      "explanation": "Typhoid is a bacterial disease caused by Salmonella typhi.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_ab772c266a67",
+      "question": "Which pathogen causes pneumonia described in the chapter?",
+      "options": [
+        "Entamoeba histolytica",
+        "Bacteria such as Streptococcus pneumoniae or Haemophilus influenzae",
+        "Plasmodium vivax",
+        "Wuchereria bancrofti"
+      ],
+      "answer_index": 1,
+      "explanation": "The chapter identifies bacteria including Streptococcus pneumoniae and Haemophilus influenzae as pneumonia agents.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_a9df7e74b616",
+      "question": "Which organism causes malaria?",
+      "options": [
+        "Salmonella",
+        "Ascaris",
+        "Trichophyton",
+        "Plasmodium"
+      ],
+      "answer_index": 3,
+      "explanation": "Malaria is caused by protozoan parasites of the genus Plasmodium.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_558202131185",
+      "question": "Which mosquito transmits malaria to humans?",
+      "options": [
+        "Male Anopheles",
+        "Female Aedes only",
+        "Housefly",
+        "Female Anopheles"
+      ],
+      "answer_index": 3,
+      "explanation": "The female Anopheles mosquito transmits malaria parasites during blood feeding.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_5e7de6a67b73",
+      "question": "Which stage of Plasmodium is introduced into humans by an infected mosquito?",
+      "options": [
+        "Bacterial spores",
+        "Adult worms",
+        "Sporozoites",
+        "Merozoites from the mosquito gut"
+      ],
+      "answer_index": 2,
+      "explanation": "Infective sporozoites enter the human host through the bite of an infected female Anopheles.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_85cfe758bc25",
+      "question": "Which disease is transmitted by the Aedes mosquito and is commonly associated with high fever and severe joint pain?",
+      "options": [
+        "Typhoid",
+        "Ascariasis",
+        "Ringworm",
+        "Chikungunya"
+      ],
+      "answer_index": 3,
+      "explanation": "Chikungunya is a mosquito-borne viral disease associated with fever and often marked joint pain.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_1cc8372d1e81",
+      "question": "What is a major route of typhoid transmission?",
+      "options": [
+        "Contaminated food or water carrying the pathogen",
+        "Bites from Anopheles mosquitoes",
+        "Direct inheritance from parents",
+        "Exposure to pollen"
+      ],
+      "answer_index": 0,
+      "explanation": "Typhoid commonly spreads through food or water contaminated with Salmonella typhi.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_60cc409842a5",
+      "question": "Which feature is characteristic of innate immunity?",
+      "options": [
+        "It provides immediate, non-specific defence mechanisms",
+        "It requires prior exposure to every pathogen",
+        "It uses only antibodies",
+        "It is inherited only after vaccination"
+      ],
+      "answer_index": 0,
+      "explanation": "Innate immunity includes broad barriers and responses that do not depend on prior antigen-specific exposure.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_06323db674fa",
+      "question": "Which is an example of a physical barrier in innate immunity?",
+      "options": [
+        "Antibodies in response to a specific vaccine",
+        "Antigen-specific T-cell receptors only",
+        "Skin",
+        "Memory B cells"
+      ],
+      "answer_index": 2,
+      "explanation": "Intact skin forms a physical barrier against entry of pathogens.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_6a6d4d25b2db",
+      "question": "What distinguishes acquired immunity from innate immunity?",
+      "options": [
+        "It is present only in plants",
+        "It contains no lymphocytes",
+        "It can be antigen-specific and develop immunological memory",
+        "It acts identically against all microbes"
+      ],
+      "answer_index": 2,
+      "explanation": "Acquired immunity uses specific lymphocyte responses and can respond more rapidly after prior exposure.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_941b152ad86e",
+      "question": "What is active immunity?",
+      "options": [
+        "Protection produced by the person’s own immune response after antigen exposure",
+        "Immediate protection from transferred antibodies only",
+        "Protection from skin and mucus alone",
+        "Immunity that cannot form memory"
+      ],
+      "answer_index": 0,
+      "explanation": "Active immunity follows infection or vaccination and involves the host producing an adaptive response.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_324843fd4689",
+      "question": "What is passive immunity?",
+      "options": [
+        "Permanent resistance to every infection",
+        "A barrier formed by keratin",
+        "Temporary protection from antibodies transferred from another source",
+        "Immunity produced only by one’s own memory cells"
+      ],
+      "answer_index": 2,
+      "explanation": "Passive immunity transfers ready-made antibodies and generally does not create the recipient’s own memory response.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_fa1e8803be84",
+      "question": "Why can vaccination protect against later infection by a pathogen?",
+      "options": [
+        "It changes the pathogen’s genes in all hosts",
+        "It guarantees lifelong immunity in every case",
+        "It can establish immune memory against relevant antigens",
+        "It removes every pathogen from the environment"
+      ],
+      "answer_index": 2,
+      "explanation": "Vaccination can prime antigen-specific responses and memory, though protection varies by vaccine and pathogen.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_ef9f6fe211c9",
+      "question": "Which immune cells can produce antibodies after activation?",
+      "options": [
+        "Mature neurons",
+        "B lymphocytes (plasma cells)",
+        "Red blood cells",
+        "Platelets"
+      ],
+      "answer_index": 1,
+      "explanation": "Activated B cells can differentiate into plasma cells that secrete antibodies.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_fa65d6787fb5",
+      "question": "What is the general function of antibodies?",
+      "options": [
+        "They digest all host cells",
+        "They carry oxygen through the blood",
+        "They bind specific antigens and help neutralise or mark them for immune action",
+        "They replicate viruses directly"
+      ],
+      "answer_index": 2,
+      "explanation": "Antibodies recognise specific antigens and can neutralise them or promote their clearance.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_d86c25dbef5e",
+      "question": "What is an allergy?",
+      "options": [
+        "An exaggerated immune response to an ordinarily harmless environmental antigen",
+        "A lack of all immune responses",
+        "A bacterial infection of the blood",
+        "A chromosome mutation in every case"
+      ],
+      "answer_index": 0,
+      "explanation": "Allergies are hypersensitive immune responses to substances that are usually harmless to most people.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_8783ccf68e4d",
+      "question": "Which cells release histamine during many allergic reactions?",
+      "options": [
+        "Platelets only",
+        "Mast cells",
+        "Red blood cells",
+        "Osteocytes"
+      ],
+      "answer_index": 1,
+      "explanation": "Mast cells release histamine and other mediators that contribute to allergic symptoms.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_1fd38cacf709",
+      "question": "Which lymphocytes are central targets of HIV?",
+      "options": [
+        "Neurons only",
+        "CD4 helper T cells",
+        "Red blood cells",
+        "Platelets"
+      ],
+      "answer_index": 1,
+      "explanation": "HIV infects CD4-positive helper T cells, compromising coordination of immune responses.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_85bd8ecebc08",
+      "question": "Which test detects antibodies against HIV rather than directly counting viruses?",
+      "options": [
+        "A blood-pressure measurement",
+        "A malaria smear",
+        "A haemoglobin electrophoresis",
+        "An antibody-based screening test such as ELISA"
+      ],
+      "answer_index": 3,
+      "explanation": "The chapter discusses ELISA as a test used to detect HIV antibodies.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_71f49a2a895a",
+      "question": "Which statement about HIV transmission is accurate?",
+      "options": [
+        "It spreads through casual handshakes",
+        "It spreads by sharing ordinary meals",
+        "It spreads through mosquito bites",
+        "It can spread through infected blood, sexual contact, shared contaminated needles, or parent-to-child transmission"
+      ],
+      "answer_index": 3,
+      "explanation": "HIV transmission involves specific exchange routes such as infected blood and sexual fluids, not casual contact.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_3dbac5f12d25",
+      "question": "What is metastasis?",
+      "options": [
+        "The formation of antibodies against a tumour",
+        "Normal programmed cell death",
+        "A temporary increase in cell size",
+        "Spread of cancer cells from the original site to distant parts of the body"
+      ],
+      "answer_index": 3,
+      "explanation": "Metastasis is the movement and establishment of malignant cells at secondary sites.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_ab4369490ec4",
+      "question": "Which change is commonly associated with cancer cells?",
+      "options": [
+        "A requirement for fertilisation before every division",
+        "Loss of normal control over cell division",
+        "Permanent inability to divide",
+        "Conversion into red blood cells"
+      ],
+      "answer_index": 1,
+      "explanation": "Cancer involves abnormal, uncontrolled proliferation due to changes in cellular regulation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_fe42fd143f2c",
+      "question": "Which broad approach may form part of cancer treatment depending on diagnosis?",
+      "options": [
+        "Self-prescribed hormones only",
+        "No diagnostic evaluation",
+        "Surgery, radiotherapy, chemotherapy or targeted approaches under medical care",
+        "Antibiotics for every tumour"
+      ],
+      "answer_index": 2,
+      "explanation": "Treatment depends on cancer type and stage; clinicians may use surgery, radiation, drug therapies or combinations.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_06b930cb6bf7",
+      "question": "What is the usual character of the immune response when the body encounters a pathogen for the first time?",
+      "options": [
+        "An antibody-free response with no lymphocytes",
+        "A response that occurs only after recovery",
+        "A primary response of relatively low intensity",
+        "A secondary response that is always stronger"
+      ],
+      "answer_index": 2,
+      "explanation": "The first encounter produces a primary response; a later encounter with the same pathogen can trigger a more intense secondary response.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_e5b5275ad899",
+      "question": "What is addiction in the context of substance use?",
+      "options": [
+        "Any single medically supervised dose",
+        "A temporary memory response after vaccination",
+        "A type of bacterial disease",
+        "A compulsive pattern of use that can persist despite harmful consequences"
+      ],
+      "answer_index": 3,
+      "explanation": "Addiction involves compulsive use and difficulty stopping despite adverse consequences.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_ca14e0093820",
+      "question": "What does dependence refer to in substance use?",
+      "options": [
+        "An inherited blood group",
+        "A temporary increase in appetite only",
+        "A state in which stopping use can cause withdrawal symptoms or strong physiological/psychological effects",
+        "A normal immune response to vaccination"
+      ],
+      "answer_index": 2,
+      "explanation": "Dependence may involve withdrawal or other effects when substance use is reduced or stopped.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_aeba977a7f0d",
+      "question": "Which action is appropriate for a person concerned about substance misuse?",
+      "options": [
+        "Rely on unverified online remedies",
+        "Avoid all discussion and support",
+        "Seek support from qualified health professionals and trusted support services",
+        "Stop prescribed treatment abruptly without advice"
+      ],
+      "answer_index": 2,
+      "explanation": "Professional assessment and supportive interventions are safer than unsupervised or stigmatising approaches.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_82438a443c34",
+      "question": "What is the main purpose of public-health vaccination programmes?",
+      "options": [
+        "To replace sanitation and all other prevention",
+        "To change inherited genes",
+        "To reduce the risk and spread of vaccine-preventable diseases",
+        "To treat every infection after it begins"
+      ],
+      "answer_index": 2,
+      "explanation": "Vaccination programmes build immunity at individual and population levels and help reduce disease burden.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_0f5f8479fa72",
+      "question": "Which statement best describes immunological memory?",
+      "options": [
+        "Every later infection is impossible",
+        "Some adaptive immune cells persist and respond more rapidly after re-exposure to an antigen",
+        "All antibodies remain unchanged forever in blood",
+        "Innate barriers permanently store pathogen DNA"
+      ],
+      "answer_index": 1,
+      "explanation": "Memory B and T cells can produce a faster or stronger response upon later antigen exposure.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_human-health-and-disease_ncq_f1f9794a6470",
+      "question": "Why should vaccine and treatment advice be taken from qualified health professionals?",
+      "options": [
+        "Every vaccine is identical in schedule and eligibility",
+        "Online anecdotes replace clinical evidence",
+        "All adverse events can be predicted without assessment",
+        "Recommendations depend on evidence, individual risks and current medical guidance"
+      ],
+      "answer_index": 3,
+      "explanation": "Clinical guidance accounts for the product, schedule, patient factors and evolving evidence.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_274193944c08",
+      "question": "Which microbes help convert milk into curd?",
+      "options": [
+        "Bacteriophages only",
+        "Lactic acid bacteria such as Lactobacillus",
+        "Methanogens only",
+        "Plasmodium parasites"
+      ],
+      "answer_index": 1,
+      "explanation": "Lactic acid bacteria multiply in milk and produce acid that coagulates milk proteins into curd.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_347f4bb16ee8",
+      "question": "How can lactic acid bacteria improve curd as described in the chapter?",
+      "options": [
+        "They increase vitamin B12 content and may inhibit some disease-causing microbes",
+        "They remove all proteins from milk",
+        "They convert calcium into iron",
+        "They sterilise the digestive tract permanently"
+      ],
+      "answer_index": 0,
+      "explanation": "The chapter notes increased vitamin B12 and inhibitory effects on some harmful microbes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_002e12028efb",
+      "question": "Which microorganism is commonly used in bread-making and alcoholic fermentation?",
+      "options": [
+        "Saccharomyces cerevisiae",
+        "Rhizobium leguminosarum",
+        "Methanobacterium",
+        "Trichoderma polysporum"
+      ],
+      "answer_index": 0,
+      "explanation": "The yeast Saccharomyces cerevisiae ferments sugars and is used in baking and brewing.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_738ef90e9b12",
+      "question": "What causes bread dough to rise during yeast fermentation?",
+      "options": [
+        "Nitrogen gas from protein breakdown",
+        "Carbon dioxide released during fermentation",
+        "Oxygen released by nitrogen fixation",
+        "Methane trapped by photosynthesis"
+      ],
+      "answer_index": 1,
+      "explanation": "Yeast fermentation releases carbon dioxide, which expands the dough.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_ee84531cadc0",
+      "question": "Which microbe is used to produce citric acid industrially?",
+      "options": [
+        "Plasmodium falciparum",
+        "Anabaena",
+        "Aspergillus niger",
+        "Lactobacillus only"
+      ],
+      "answer_index": 2,
+      "explanation": "Aspergillus niger is cited for industrial production of citric acid.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_c5271f247607",
+      "question": "Which mould is named in the NCERT account of Fleming’s penicillin discovery?",
+      "options": [
+        "Aspergillus niger",
+        "Rhizobium leguminosarum",
+        "Methanobacterium",
+        "Penicillium notatum"
+      ],
+      "answer_index": 3,
+      "explanation": "Fleming named penicillin after the mould Penicillium notatum that inhibited Staphylococci on a culture plate.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_1a24fdfd77bb",
+      "question": "Which microorganism is used for commercial production of cyclosporin A?",
+      "options": [
+        "Lactobacillus bulgaricus",
+        "Anabaena azollae",
+        "Trichoderma polysporum",
+        "Aspergillus niger"
+      ],
+      "answer_index": 2,
+      "explanation": "Trichoderma polysporum is used to produce the immunosuppressive compound cyclosporin A.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_752b8a8d81ce",
+      "question": "Which microbe produces statins used to lower blood cholesterol?",
+      "options": [
+        "Methanobacterium",
+        "Rhizobium",
+        "Penicillium chrysogenum",
+        "Monascus purpureus"
+      ],
+      "answer_index": 3,
+      "explanation": "Monascus purpureus produces statins that inhibit cholesterol synthesis.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_33adaba65163",
+      "question": "What is the main purpose of primary sewage treatment?",
+      "options": [
+        "Nitrogen fixation",
+        "Physical removal of floating and suspended solids",
+        "Complete disinfection of all dissolved nutrients",
+        "Production of methane from purified water"
+      ],
+      "answer_index": 1,
+      "explanation": "Primary treatment uses physical processes such as filtration and sedimentation to remove solids.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_33742f0ef484",
+      "question": "What happens during secondary sewage treatment?",
+      "options": [
+        "The sewage is exposed to antibiotics",
+        "Microbial communities oxidise much of the organic matter in wastewater",
+        "All water is converted to drinking water immediately",
+        "Only plastic waste is removed by hand"
+      ],
+      "answer_index": 1,
+      "explanation": "Secondary treatment uses microbes to reduce organic load, often in aeration tanks.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_a2748a7a7ccd",
+      "question": "What are microbial flocs in an aeration tank?",
+      "options": [
+        "Oil droplets surrounded by algae",
+        "Crystals of dissolved salts",
+        "Aggregates of bacteria associated with fungal filaments",
+        "Clusters of virus particles only"
+      ],
+      "answer_index": 2,
+      "explanation": "Flocs are mesh-like aggregates of bacteria with fungal filaments that help consume organic matter.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_9329596987cc",
+      "question": "What does BOD measure in sewage treatment?",
+      "options": [
+        "The acidity of pure water only",
+        "The oxygen needed by microbes to oxidise organic matter in water",
+        "The total number of human cells in water",
+        "The amount of nitrogen in clean air"
+      ],
+      "answer_index": 1,
+      "explanation": "Biochemical oxygen demand estimates oxygen consumption from microbial decomposition of organic matter.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_f72712fbeb8c",
+      "question": "What generally happens to BOD as sewage is effectively treated biologically?",
+      "options": [
+        "It measures only dissolved oxygen and cannot change",
+        "It decreases as organic matter is reduced",
+        "It always rises to infinity",
+        "It becomes identical to water temperature"
+      ],
+      "answer_index": 1,
+      "explanation": "Microbial treatment lowers the biodegradable organic load, reducing BOD.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_f0647bafcc32",
+      "question": "What is activated sludge?",
+      "options": [
+        "The microbial-rich sediment formed after aeration and settling of sewage",
+        "Untreated household garbage",
+        "A pure culture of one bacterial species",
+        "A chemical disinfectant added to drinking water"
+      ],
+      "answer_index": 0,
+      "explanation": "Microbial flocs settle as activated sludge after aeration; part may be returned to seed treatment.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_07c67be21033",
+      "question": "Where does anaerobic digestion of sludge take place?",
+      "options": [
+        "Inside a plant leaf",
+        "In a digester containing anaerobic microbes",
+        "In an oxygen-rich aeration tank only",
+        "On exposed dry soil"
+      ],
+      "answer_index": 1,
+      "explanation": "Sludge is sent to anaerobic digesters where microbes break down organic matter without oxygen.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_0545c437e980",
+      "question": "Which microbes produce methane during biogas generation?",
+      "options": [
+        "Lactic acid bacteria only",
+        "Viruses",
+        "Nitrogen-fixing root nodules",
+        "Methanogens"
+      ],
+      "answer_index": 3,
+      "explanation": "Methanogenic archaea such as Methanobacterium produce methane during anaerobic digestion.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_c8b987a36318",
+      "question": "Why can dung be used in a biogas plant?",
+      "options": [
+        "It contains organic matter that anaerobic microbes can digest",
+        "It is a source of pure methane already",
+        "It sterilises the digester",
+        "It supplies oxygen for combustion"
+      ],
+      "answer_index": 0,
+      "explanation": "Dung provides biodegradable material for methanogenic communities in anaerobic digesters.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_2e985261433d",
+      "question": "What is a biological control agent?",
+      "options": [
+        "A machine that measures BOD",
+        "A pathogen deliberately spread without control",
+        "A living organism or its product used to manage a pest or pathogen",
+        "A synthetic fertiliser used to add nitrogen"
+      ],
+      "answer_index": 2,
+      "explanation": "Biocontrol uses natural enemies or microbial agents to suppress pests and plant diseases.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_2dbb25fc6434",
+      "question": "How does Bacillus thuringiensis help control certain insect pests?",
+      "options": [
+        "It infects plant roots with nitrogen-fixing nodules",
+        "It produces methane in crop leaves",
+        "It removes all insects from an ecosystem instantly",
+        "Its toxin becomes active in the insect gut and damages gut cells"
+      ],
+      "answer_index": 3,
+      "explanation": "Bt produces insecticidal proteins that act in susceptible insect larvae after ingestion.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_4ee9bea9fb6b",
+      "question": "Which organism is used as a biocontrol fungus against some plant pathogens?",
+      "options": [
+        "Anopheles species",
+        "Salmonella typhi",
+        "Trichoderma species",
+        "Plasmodium species"
+      ],
+      "answer_index": 2,
+      "explanation": "Trichoderma species are used against several plant pathogens in soil and on roots.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_c88866c29c40",
+      "question": "Which baculoviruses are useful in biological pest management?",
+      "options": [
+        "Nucleopolyhedroviruses",
+        "Human immunodeficiency viruses",
+        "Bacteriophages that infect Rhizobium",
+        "Plant mosaic viruses"
+      ],
+      "answer_index": 0,
+      "explanation": "Nucleopolyhedroviruses are host-specific insect pathogens used as biocontrol agents.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_85be0038adf1",
+      "question": "What is a biofertiliser?",
+      "options": [
+        "A pesticide that kills all soil microbes",
+        "A synthetic growth hormone only",
+        "A chemical that blocks nitrogen fixation",
+        "A microorganism that improves nutrient availability to plants"
+      ],
+      "answer_index": 3,
+      "explanation": "Biofertilisers use beneficial microbes to improve nutrient supply, especially nitrogen or phosphorus availability.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_c52db072928b",
+      "question": "How does Rhizobium benefit leguminous plants?",
+      "options": [
+        "It produces antibiotics in the leaves",
+        "It converts oxygen into methane",
+        "It prevents all fungal disease",
+        "It fixes atmospheric nitrogen in association with root nodules"
+      ],
+      "answer_index": 3,
+      "explanation": "Rhizobium forms a symbiotic association in legume root nodules and fixes atmospheric nitrogen.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_8d65f0ed9520",
+      "question": "Which pair contains nitrogen-fixing cyanobacteria mentioned as biofertilisers?",
+      "options": [
+        "Plasmodium and Trypanosoma",
+        "Aspergillus and Penicillium",
+        "Saccharomyces and Candida",
+        "Anabaena and Nostoc"
+      ],
+      "answer_index": 3,
+      "explanation": "Anabaena and Nostoc are nitrogen-fixing cyanobacteria used in agricultural systems.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_69479d306416",
+      "question": "What is the association between Azolla and Anabaena used for in agriculture?",
+      "options": [
+        "It produces penicillin in wheat grains",
+        "It treats human malaria",
+        "It removes all organic matter from sewage",
+        "It contributes nitrogen to rice-field ecosystems"
+      ],
+      "answer_index": 3,
+      "explanation": "Anabaena associated with the water fern Azolla fixes nitrogen and can serve as a biofertiliser in rice cultivation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_2e3d06251333",
+      "question": "Which type of microbes are used to make mycorrhizal associations?",
+      "options": [
+        "Methanogens living in leaves",
+        "Bacteria that digest pollen only",
+        "Fungi associated with plant roots",
+        "Viruses associated with flowers"
+      ],
+      "answer_index": 2,
+      "explanation": "Mycorrhizae are root associations with fungi that can improve phosphorus and water uptake.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_68a7360acf2b",
+      "question": "How can mycorrhizal fungi benefit plants?",
+      "options": [
+        "They can improve phosphorus uptake and help plants tolerate some stresses",
+        "They replace photosynthesis entirely",
+        "They turn all minerals into glucose",
+        "They prevent roots from absorbing water"
+      ],
+      "answer_index": 0,
+      "explanation": "Mycorrhizal associations enhance nutrient uptake, particularly phosphorus, and may improve stress tolerance.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_17412b7b02bd",
+      "question": "Which process in wastewater treatment uses oxygen supplied by aeration?",
+      "options": [
+        "Dry composting only",
+        "Microbial oxidation of organic matter in secondary treatment",
+        "Anaerobic methane production in the digester",
+        "Primary sedimentation"
+      ],
+      "answer_index": 1,
+      "explanation": "Aeration supports aerobic microbial communities that oxidise organic pollutants.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_75e6f19440de",
+      "question": "Why are microbes valuable in industrial processes?",
+      "options": [
+        "They always produce identical products regardless of conditions",
+        "They eliminate the need for process controls",
+        "They only cause contamination",
+        "They can produce useful foods, chemicals, enzymes and medicines at scale"
+      ],
+      "answer_index": 3,
+      "explanation": "Selected microbial strains are used to produce valuable compounds under controlled fermentation conditions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "rollout_microbes-in-human-welfare_ncq_18f412f65bdf",
+      "question": "Who identified penicillin after observing that a mould inhibited Staphylococci on a culture plate?",
+      "options": [
+        "Alexander Fleming",
+        "Joseph Lister",
+        "Louis Pasteur",
+        "Robert Koch"
+      ],
+      "answer_index": 0,
+      "explanation": "Alexander Fleming noticed that Staphylococci did not grow near a contaminating mould and identified the antibacterial substance as penicillin.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
     }
   ]
 }
