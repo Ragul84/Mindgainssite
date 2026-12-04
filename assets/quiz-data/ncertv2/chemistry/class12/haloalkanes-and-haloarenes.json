@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Haloalkanes and Haloarenes",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Haloalkanes and Haloarenes",
+  "chapter": 6,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch06-haloalkanes-and-haloarenes",
+  "source": "MindGains original practice questions based on NCERT Chemistry Part II, Class XII, Reprint 2026-27, Chapter 6 (Haloalkanes and Haloarenes; official chapter PDF https://ncert.nic.in/textbook/pdf/lech201.pdf). Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part II, Class XII Reprint 2026-27, Chapter 6: Haloalkanes and Haloarenes",
+  "questions": [
+    {
+      "id": "ncq_72937b8a4308",
+      "question": "What is a haloalkane?",
+      "options": [
+        "A compound containing no carbon–halogen bond",
+        "A compound with oxygen bonded to an alkyl group",
+        "A compound with halogen attached to an sp³ carbon of an alkyl group",
+        "A compound with halogen attached directly to an aromatic sp² carbon"
+      ],
+      "answer_index": 2,
+      "explanation": "Haloalkanes have a C–X bond at an sp³-hybridised carbon.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e92b4e84646",
+      "question": "What is a haloarene?",
+      "options": [
+        "A compound with no aromatic ring",
+        "A compound with a halogen bonded only to oxygen",
+        "A compound with halogen attached directly to an aromatic ring carbon",
+        "A compound with halogen on a saturated terminal carbon only"
+      ],
+      "answer_index": 2,
+      "explanation": "In haloarenes the halogen is bonded directly to an aromatic sp² carbon.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_07c91f48a9dc",
+      "question": "What is the common name for CH₃CH₂Br?",
+      "options": [
+        "Dibromoethane",
+        "Bromoethane",
+        "Bromomethane",
+        "1-bromopropane"
+      ],
+      "answer_index": 1,
+      "explanation": "The two-carbon alkyl group is ethyl, so its IUPAC name is bromoethane.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9f66a3153ef5",
+      "question": "Why is the carbon–halogen bond polar?",
+      "options": [
+        "The bond contains an ionic lattice",
+        "Halogen is more electronegative than carbon",
+        "Carbon is more electronegative than every halogen",
+        "The two atoms have identical electronegativity"
+      ],
+      "answer_index": 1,
+      "explanation": "The bonding electron pair is drawn toward the more electronegative halogen.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_863aec82b97c",
+      "question": "In a nucleophilic substitution, what does the nucleophile do?",
+      "options": [
+        "Acts as a catalyst without forming a bond",
+        "Adds a halogen to the aromatic ring only",
+        "Replaces the halide or another leaving group at carbon",
+        "Removes a proton from the nucleus"
+      ],
+      "answer_index": 2,
+      "explanation": "A nucleophile donates an electron pair to carbon as the leaving group departs.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2660c502782d",
+      "question": "Which substrate often reacts fastest by SN2 under comparable conditions?",
+      "options": [
+        "A highly hindered tertiary aryl halide",
+        "A quaternary carbon with four carbon groups",
+        "A primary haloalkane",
+        "A tertiary haloalkane"
+      ],
+      "answer_index": 2,
+      "explanation": "SN2 attack is hindered by crowding, so primary substrates are often more reactive.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_70fd1e878a2f",
+      "question": "Which substrate often favours an SN1 pathway under suitable polar conditions?",
+      "options": [
+        "A tertiary haloalkane",
+        "A methyl halide",
+        "A primary haloalkane without stabilisation",
+        "A compound with no leaving group"
+      ],
+      "answer_index": 0,
+      "explanation": "Tertiary carbocations are relatively stabilised, favouring the SN1 pathway.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ed755ed20ca2",
+      "question": "What is the defining kinetic feature of an SN2 reaction?",
+      "options": [
+        "The rate depends only on substrate concentration",
+        "The reaction has a free carbocation intermediate",
+        "The rate is independent of both reactants",
+        "The rate depends on both substrate and nucleophile concentrations"
+      ],
+      "answer_index": 3,
+      "explanation": "A bimolecular rate-determining event gives rate=k[substrate][nucleophile].",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8ba707b969ec",
+      "question": "What is the defining intermediate in an SN1 reaction?",
+      "options": [
+        "A cyclic peroxide intermediate",
+        "A carbocation",
+        "A carbanion at the leaving-group carbon",
+        "A free halogen atom only"
+      ],
+      "answer_index": 1,
+      "explanation": "SN1 ionisation first forms a carbocation before nucleophile attack.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_39fe2443ccc0",
+      "question": "What stereochemical outcome is characteristic of SN2 attack at a chiral carbon?",
+      "options": [
+        "Retention through a planar carbocation",
+        "Racemisation in every case",
+        "No stereochemical change is possible",
+        "Inversion of configuration"
+      ],
+      "answer_index": 3,
+      "explanation": "Backside attack in the concerted SN2 mechanism inverts the stereochemical arrangement.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_91ea007e7345",
+      "question": "What stereochemical result can occur when a chiral substrate reacts by SN1?",
+      "options": [
+        "Complete inversion only in every case",
+        "No product formation",
+        "A change in atomic number",
+        "Racemisation or partial racemisation"
+      ],
+      "answer_index": 3,
+      "explanation": "The planar carbocation can be attacked from either face, often giving racemisation.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_331c23e402d5",
+      "question": "What is commonly formed when a haloalkane is heated with aqueous KOH?",
+      "options": [
+        "An arene by ring expansion",
+        "An alcohol by nucleophilic substitution",
+        "An alkene only by elimination",
+        "An alkane by reduction"
+      ],
+      "answer_index": 1,
+      "explanation": "Aqueous hydroxide substitutes for the halide to form an alcohol.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7a6c8d1f5dfc",
+      "question": "What is commonly promoted by alcoholic KOH and heat in a haloalkane reaction?",
+      "options": [
+        "Oxidation to a carboxylic acid",
+        "Addition of a second halogen",
+        "Elimination to form an alkene",
+        "Substitution to form an alcohol only"
+      ],
+      "answer_index": 2,
+      "explanation": "Alcoholic base and heat favour dehydrohalogenation.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9613bd011b8f",
+      "question": "What is the Finkelstein reaction used for?",
+      "options": [
+        "Oxidising an alcohol to a ketone",
+        "Preparing an aryl fluoride from benzene",
+        "Converting an alkyl chloride or bromide to an alkyl iodide using iodide salt",
+        "Converting an alkyl halide to an alcohol using water"
+      ],
+      "answer_index": 2,
+      "explanation": "Finkelstein halogen exchange commonly uses NaI in acetone to prepare alkyl iodides.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ab6a678c2f96",
+      "question": "What is the Swarts reaction used for?",
+      "options": [
+        "Reducing a haloarene to an alkane",
+        "Preparing alkyl fluorides by halogen exchange",
+        "Preparing alkyl iodides with sodium iodide",
+        "Converting an alkene to an alcohol"
+      ],
+      "answer_index": 1,
+      "explanation": "Metal fluorides can replace halogen in an alkyl halide to form an alkyl fluoride.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c311692227a",
+      "question": "Why are haloarenes less reactive than haloalkanes toward nucleophilic substitution?",
+      "options": [
+        "Resonance gives the aryl C–X bond partial double-bond character",
+        "The aromatic carbon has no electrons",
+        "Halogen atoms cannot leave any molecule",
+        "The ring has no pi electrons"
+      ],
+      "answer_index": 0,
+      "explanation": "Resonance strengthens the aryl C–X bond and makes bond cleavage harder.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_157f9b95c70d",
+      "question": "What happens to the C–X bond length and strength in chlorobenzene compared with a typical alkyl chloride?",
+      "options": [
+        "It is longer and weaker",
+        "It is absent",
+        "It has the same length and no polarity",
+        "It is shorter and stronger"
+      ],
+      "answer_index": 3,
+      "explanation": "Resonance gives partial double-bond character, shortening and strengthening the bond.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2985e22ea6dc",
+      "question": "What is the Sandmeyer reaction commonly used to prepare from an aryl diazonium salt?",
+      "options": [
+        "Alcohols using aqueous hydroxide",
+        "Alkanes using hydrogen gas only",
+        "Aryl nitro compounds using water",
+        "Aryl chlorides or bromides using copper(I) halides"
+      ],
+      "answer_index": 3,
+      "explanation": "Copper(I) chloride or bromide replaces the diazonium group with halogen.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_479090b73e7b",
+      "question": "What is produced when an alkyl halide undergoes Wurtz reaction with sodium in dry ether?",
+      "options": [
+        "A carboxylic acid",
+        "A higher alkane formed by coupling alkyl groups",
+        "An alcohol",
+        "An alkyl fluoride"
+      ],
+      "answer_index": 1,
+      "explanation": "Wurtz coupling joins two alkyl groups using sodium in dry ether.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1c5c501d6e4a",
+      "question": "Which bond is cleaved during nucleophilic substitution of a haloalkane?",
+      "options": [
+        "The carbon–halogen bond",
+        "The carbon–carbon bond in every case",
+        "The carbon–hydrogen bond only",
+        "The halogen nucleus"
+      ],
+      "answer_index": 0,
+      "explanation": "The leaving halide departs as a new carbon–nucleophile bond forms.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_26cc0a2d8e18",
+      "question": "How does the rate of SN1 reaction generally respond to increasing nucleophile concentration when substrate is fixed?",
+      "options": [
+        "It becomes zero",
+        "It depends only on solvent mass",
+        "It is largely independent of nucleophile concentration",
+        "It doubles whenever nucleophile doubles"
+      ],
+      "answer_index": 2,
+      "explanation": "The slow ionisation step involves substrate alone, so the ideal SN1 rate law omits nucleophile concentration.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d84bb3dedc8",
+      "question": "How does the rate of SN2 reaction respond to increasing nucleophile concentration when substrate is fixed?",
+      "options": [
+        "It is independent of nucleophile concentration",
+        "It decreases to zero",
+        "It depends only on product concentration",
+        "It increases in proportion to nucleophile concentration"
+      ],
+      "answer_index": 3,
+      "explanation": "The nucleophile participates in the single rate-determining SN2 step.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9ecbcdca1e70",
+      "question": "Why are allylic and benzylic halides often reactive in substitution reactions?",
+      "options": [
+        "They are always tertiary",
+        "Their halogens are bonded to oxygen",
+        "Their carbocation or transition-state character can be stabilised by resonance",
+        "They contain no carbon–halogen bond"
+      ],
+      "answer_index": 2,
+      "explanation": "Adjacent pi systems can stabilise developing charge in suitable substitution pathways.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fa3324a651ee",
+      "question": "What is formed when bromine adds across an alkene in an inert nonpolar solvent?",
+      "options": [
+        "A carboxylic acid",
+        "A tertiary alcohol",
+        "A vicinal dibromoalkane",
+        "A monobromoalkene only"
+      ],
+      "answer_index": 2,
+      "explanation": "The two bromine atoms add to the two carbons of the former double bond.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e40f0759c47",
+      "question": "Which statement about the C–X bond in a haloalkane is correct?",
+      "options": [
+        "Carbon is partially negative because it attracts electrons more strongly",
+        "Both atoms always carry full ionic charges",
+        "It is polar, with carbon partially positive and halogen partially negative",
+        "It is nonpolar in every haloalkane"
+      ],
+      "answer_index": 2,
+      "explanation": "Halogen attracts the shared electron pair, creating partial charges across C–X.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b94143287347",
+      "question": "What is the major type of substitution in electrophilic halogenation of an aromatic ring?",
+      "options": [
+        "Nucleophilic addition to the aromatic pi system",
+        "Free-radical elimination of the ring",
+        "SN2 substitution at an sp³ carbon",
+        "Electrophilic aromatic substitution"
+      ],
+      "answer_index": 3,
+      "explanation": "A Lewis-acid catalyst helps generate an electrophile that substitutes on the aromatic ring.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7a3ca29f6928",
+      "question": "Why do chlorobenzene reactions often give ortho and para substitution products?",
+      "options": [
+        "The ring has no resonance",
+        "Chlorine is a strong meta-only director",
+        "Chlorine directs electrophilic substitution to ortho and para positions despite deactivation",
+        "Chlorine makes every ring position identical"
+      ],
+      "answer_index": 2,
+      "explanation": "Lone-pair donation directs ortho/para even though chlorine deactivates the ring inductively.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_c02d1c6066ff",
+      "question": "What is the approximate carbon hybridisation at the carbon bearing halogen in an alkyl halide?",
+      "options": [
+        "sp³",
+        "sp²",
+        "sp hybridised",
+        "d²sp³"
+      ],
+      "answer_index": 0,
+      "explanation": "An alkyl halide has halogen bonded to a saturated tetrahedral carbon.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f5ded0301752",
+      "question": "What is the approximate carbon hybridisation at the carbon bearing halogen in a haloarene?",
+      "options": [
+        "sp³",
+        "sp hybridised",
+        "d²sp³",
+        "sp²"
+      ],
+      "answer_index": 3,
+      "explanation": "In an aryl halide the carbon is part of the aromatic sp²-hybridised ring.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6ae0243b91c7",
+      "question": "What can heating a haloalkane with alcoholic base produce by removal of HX?",
+      "options": [
+        "A ketone",
+        "A haloarene",
+        "An alkene",
+        "An alkane with one more carbon"
+      ],
+      "answer_index": 2,
+      "explanation": "Elimination removes a hydrogen and halide from adjacent carbons to form a double bond.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

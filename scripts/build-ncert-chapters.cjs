@@ -241,6 +241,12 @@ for (const S of SELECTED_GROUPS) {
   if (S.cls === 10) urls10.push(...rows.map((r) => r.url));
   console.log(`${S.subject}/class${S.cls}`, rows.map((r) => `${r.c.n}:${r.n}`).join(' '));
 }
-fs.writeFileSync(path.join(__dirname, 'data', 'ncert-class10-chapter-urls.json'), JSON.stringify(urls10, null, 1) + '\n');
-fs.writeFileSync(path.join(__dirname, 'data', 'ncert-chapter-urls.json'), JSON.stringify(urls, null, 1) + '\n');
+const allUrlsFile = path.join(__dirname, 'data', 'ncert-chapter-urls.json');
+// A selected build may generate just one group, but these index files are global inventories.
+// Recompute them from every loaded chapter manifest so a prior --only build cannot erase other groups.
+const allUrls = GROUPS.flatMap((S) => S.chapters.map((c) => `${S.hub}${c.slug}/`));
+fs.writeFileSync(allUrlsFile, JSON.stringify([...new Set(allUrls)], null, 1) + '\n');
+const class10File = path.join(__dirname, 'data', 'ncert-class10-chapter-urls.json');
+const allUrls10 = GROUPS.filter((S) => S.cls === 10).flatMap((S) => S.chapters.map((c) => `${S.hub}${c.slug}/`));
+fs.writeFileSync(class10File, JSON.stringify([...new Set(allUrls10)], null, 1) + '\n');
 console.log('pages', urls.length);

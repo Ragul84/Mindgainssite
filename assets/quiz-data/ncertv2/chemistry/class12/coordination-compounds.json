@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: Coordination Compounds",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "Coordination Compounds",
+  "chapter": 5,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch05-coordination-compounds",
+  "source": "MindGains original practice questions based on NCERT Chemistry Part I, Class XII, Reprint 2026-27, Chapter 5 (Coordination Compounds; official chapter PDF https://ncert.nic.in/textbook/pdf/lech105.pdf). Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part I, Class XII Reprint 2026-27, Chapter 5: Coordination Compounds",
+  "questions": [
+    {
+      "id": "ncq_c12f71472c52",
+      "question": "In a coordination entity, what is a ligand?",
+      "options": [
+        "The metal atom at the centre",
+        "A solvent molecule that cannot bind",
+        "A proton transferred from the complex",
+        "An ion or molecule that donates an electron pair to the central atom or ion"
+      ],
+      "answer_index": 3,
+      "explanation": "Ligands act as Lewis bases and coordinate to the central metal through donor atoms.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e92ca10df0e2",
+      "question": "What is the coordination number of cobalt in [Co(NH₃)₆]³⁺?",
+      "options": [
+        "Three",
+        "One",
+        "Twelve",
+        "Six"
+      ],
+      "answer_index": 3,
+      "explanation": "Six ammonia ligands each bind through one donor atom.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7f1d836ec3b1",
+      "question": "What is the coordination number of iron in [Fe(CN)₆]⁴⁻?",
+      "options": [
+        "Twelve",
+        "Six",
+        "Four",
+        "Two"
+      ],
+      "answer_index": 1,
+      "explanation": "There are six monodentate cyanide ligands attached to iron.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4b0894eace89",
+      "question": "What is the oxidation state of cobalt in [Co(NH₃)₅Cl]Cl₂?",
+      "options": [
+        "Plus four",
+        "Plus three",
+        "Plus one",
+        "Plus two"
+      ],
+      "answer_index": 1,
+      "explanation": "The complex ion has charge +2; NH₃ is neutral and coordinated chloride is −1, so Co is +3.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a322bb96b20e",
+      "question": "What is the oxidation state of iron in [Fe(CN)₆]⁴⁻?",
+      "options": [
+        "Plus four",
+        "Plus two",
+        "0",
+        "Plus three"
+      ],
+      "answer_index": 1,
+      "explanation": "Six cyanide ligands contribute −6; to give overall −4, Fe must be +2.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bb61fd738185",
+      "question": "What is the oxidation state of nickel in [Ni(CO)₄]?",
+      "options": [
+        "Minus four",
+        "0",
+        "Plus two",
+        "Plus four"
+      ],
+      "answer_index": 1,
+      "explanation": "The complex is neutral and carbon monoxide is a neutral ligand, so Ni is zero.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_56b505cfe654",
+      "question": "Which ligand is monodentate?",
+      "options": [
+        "Oxalate, which can bind through two oxygen atoms",
+        "A ligand attached through four donor atoms",
+        "Ammonia, NH₃",
+        "Ethylenediamine, which has two donor atoms"
+      ],
+      "answer_index": 2,
+      "explanation": "Ammonia coordinates through one nitrogen donor atom.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e9ff274d2508",
+      "question": "What does a bidentate ligand do?",
+      "options": [
+        "Donates no electron pairs",
+        "Coordinates to two different metal atoms only",
+        "Forms exactly two complexes in solution",
+        "Coordinates through two donor atoms to the same metal centre"
+      ],
+      "answer_index": 3,
+      "explanation": "Bidentate ligands have two donor sites that can bind a central metal.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca63333b8dd7",
+      "question": "What does the coordination number count?",
+      "options": [
+        "The oxidation state of the ligand",
+        "The number of counterions outside brackets",
+        "The number of donor atoms directly bonded to the central metal",
+        "The total number of atoms in the entire formula"
+      ],
+      "answer_index": 2,
+      "explanation": "Coordination number counts direct metal-donor atom connections, not simply ligand molecules.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ccf238854a6b",
+      "question": "What is a coordination sphere?",
+      "options": [
+        "The central metal and ligands enclosed within square brackets",
+        "Only counterions outside the brackets",
+        "The solvent surrounding a crystal",
+        "The full periodic table row of the metal"
+      ],
+      "answer_index": 0,
+      "explanation": "The bracketed coordination entity is the coordination sphere.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7750f2de2009",
+      "question": "In Werner’s theory, what do primary valences mainly correspond to?",
+      "options": [
+        "The colour of a complex",
+        "Oxidation state and ionisable ions",
+        "Coordination geometry only",
+        "The number of ligand donor atoms only"
+      ],
+      "answer_index": 1,
+      "explanation": "Primary valences are ionisable and are associated with oxidation state.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_259e84ef3a49",
+      "question": "In Werner’s theory, what do secondary valences correspond to?",
+      "options": [
+        "The number of electrons in the nucleus",
+        "Only the charge outside the coordination sphere",
+        "The mass number of the metal",
+        "Coordination number and fixed spatial arrangement"
+      ],
+      "answer_index": 3,
+      "explanation": "Secondary valences describe the number of groups directly coordinated and their geometry.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ba790052e2c",
+      "question": "What is a coordination compound isomer?",
+      "options": [
+        "A solution with a different temperature",
+        "A compound with the same overall formula but a different arrangement of atoms or ligands",
+        "A compound with a different element count and no relation",
+        "A mixture of unrelated salts"
+      ],
+      "answer_index": 1,
+      "explanation": "Isomers share a formula but differ in connectivity or spatial arrangement.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_8ebaeba4422d",
+      "question": "What is linkage isomerism?",
+      "options": [
+        "The metal changes its proton number",
+        "The complex loses all counterions",
+        "A ligand binds through different possible donor atoms",
+        "Ligands exchange places only outside the complex"
+      ],
+      "answer_index": 2,
+      "explanation": "Ambidentate ligands can attach through different donor atoms, creating linkage isomers.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a41c5e708347",
+      "question": "What is geometrical isomerism in coordination compounds?",
+      "options": [
+        "Different spatial arrangements such as cis and trans forms",
+        "Different isotopes of the central metal",
+        "Different oxidation states with different formulas",
+        "Different solvent concentrations"
+      ],
+      "answer_index": 0,
+      "explanation": "Cis/trans arrangements can occur when ligands occupy different positions around a metal.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cc3596fcdc61",
+      "question": "What is optical isomerism?",
+      "options": [
+        "Non-superimposable mirror-image forms of a complex",
+        "Complexes with different numbers of protons",
+        "A change in ligand colour under light only",
+        "A mixture of cis and trans forms only"
+      ],
+      "answer_index": 0,
+      "explanation": "Optical isomers are chiral mirror images that cannot be superimposed.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_560070578fe8",
+      "question": "How is an anionic coordination entity generally named?",
+      "options": [
+        "The metal name always ends in “-ium”",
+        "The complex is named as a simple acid",
+        "The metal name ends in “-ate”",
+        "The ligand names are omitted"
+      ],
+      "answer_index": 2,
+      "explanation": "Anionic complexes use the metal’s Latin-derived form with the suffix “-ate” in standard nomenclature.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f5e044355cf5",
+      "question": "What is the correct order when naming ligands in a complex?",
+      "options": [
+        "Descending ligand charge only",
+        "By ligand size from largest to smallest",
+        "The metal is named before all ligands in every case",
+        "Alphabetical order by ligand name before the metal name"
+      ],
+      "answer_index": 3,
+      "explanation": "Ligand names are listed alphabetically, with prefixes indicating their counts.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_676a229079c0",
+      "question": "What is the oxidation state of chromium in [Cr(H₂O)₄Cl₂]⁺?",
+      "options": [
+        "Plus four",
+        "Plus three",
+        "Plus one",
+        "Plus two"
+      ],
+      "answer_index": 1,
+      "explanation": "Water is neutral and two chlorides total −2; to give +1 overall, Cr is +3.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4883c49de4b",
+      "question": "What is the coordination number of platinum in [Pt(NH₃)₂Cl₂]?",
+      "options": [
+        "Four",
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "answer_index": 0,
+      "explanation": "Two ammonia and two chloride donor atoms bind platinum.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_94daeeda0784",
+      "question": "Which geometry is commonly associated with coordination number six?",
+      "options": [
+        "Octahedral",
+        "Linear only",
+        "Trigonal planar only",
+        "Tetrahedral only"
+      ],
+      "answer_index": 0,
+      "explanation": "Six surrounding donor atoms commonly form an octahedral arrangement.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_cb6c19f240a0",
+      "question": "Which geometry is commonly associated with coordination number four?",
+      "options": [
+        "Always trigonal bipyramidal",
+        "Tetrahedral or square planar, depending on the complex",
+        "Always linear",
+        "Always octahedral"
+      ],
+      "answer_index": 1,
+      "explanation": "Four-coordinate complexes commonly adopt tetrahedral or square-planar geometry.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_de48ca7de9e5",
+      "question": "How do strong-field ligands generally affect d-electron splitting?",
+      "options": [
+        "They remove the metal nucleus",
+        "They always produce zero unpaired electrons",
+        "They produce a larger crystal-field splitting",
+        "They make all d orbitals identical in energy"
+      ],
+      "answer_index": 2,
+      "explanation": "Strong-field ligands create a larger separation between d orbital energy levels.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6cd8f83af60a",
+      "question": "What does a paramagnetic coordination complex contain?",
+      "options": [
+        "One or more unpaired electrons",
+        "Only paired electrons",
+        "No metal ion",
+        "Only neutral ligands"
+      ],
+      "answer_index": 0,
+      "explanation": "Unpaired electrons give a net magnetic moment and paramagnetic behaviour.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_978e8321d8dc",
+      "question": "What does a diamagnetic coordination complex contain in its electronic configuration?",
+      "options": [
+        "Only protons in d orbitals",
+        "All electrons are paired",
+        "At least one unpaired electron",
+        "No electrons at all"
+      ],
+      "answer_index": 1,
+      "explanation": "Paired electron spins cancel, giving diamagnetic behaviour.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_7092fcd66169",
+      "question": "What is the oxidation state of iron in [Fe(CN)₆]³⁻?",
+      "options": [
+        "Plus three",
+        "0",
+        "Plus two",
+        "Plus six"
+      ],
+      "answer_index": 0,
+      "explanation": "Six CN⁻ ligands contribute −6; iron must be +3 to give total charge −3.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_4f32192f2089",
+      "question": "What is the charge on [Co(NH₃)₆] when cobalt is in oxidation state +3?",
+      "options": [
+        "Plus six",
+        "Plus three",
+        "0",
+        "Minus three"
+      ],
+      "answer_index": 1,
+      "explanation": "All ammonia ligands are neutral, so the entity charge equals the cobalt oxidation state.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_713f28afd372",
+      "question": "Which property is explained by ligand-field splitting of d orbitals?",
+      "options": [
+        "The atomic number of the metal",
+        "The mass of each ligand",
+        "The number of neutrons in the nucleus",
+        "Selective absorption of visible light and complex colour"
+      ],
+      "answer_index": 3,
+      "explanation": "The energy gap between d levels can match visible photon energies.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_02a0f860f5f7",
+      "question": "What is a chelate complex?",
+      "options": [
+        "A complex without a central metal",
+        "A salt with no coordinate bonds",
+        "A complex containing a multidentate ligand that forms a ring with the metal",
+        "A complex with only monodentate ligands"
+      ],
+      "answer_index": 2,
+      "explanation": "A multidentate ligand binds at multiple sites and can form a ring-like chelate.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_1c66ea699d9b",
+      "question": "Why are many coordination compounds important in biological systems?",
+      "options": [
+        "Metal complexes participate in processes such as oxygen transport and enzyme activity",
+        "They replace all biological water",
+        "They contain no metal ions",
+        "They prevent every redox reaction"
+      ],
+      "answer_index": 0,
+      "explanation": "Biological examples include metal-containing haemoglobin and enzyme cofactors.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}

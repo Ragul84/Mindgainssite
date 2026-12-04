@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Chemistry: The d- and f-Block Elements",
+  "exam": "NCERT",
+  "subject": "chemistry",
+  "topic": "The d- and f-Block Elements",
+  "chapter": 4,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:chemistry:class12:ch04-the-d-and-f-block-elements",
+  "source": "MindGains original practice questions based on NCERT Chemistry Part I, Class XII, Reprint 2026-27, Chapter 4 (The d- and f-Block Elements; official chapter PDF https://ncert.nic.in/textbook/pdf/lech104.pdf). Not previous-year questions.",
+  "source_title": "NCERT Chemistry Part I, Class XII Reprint 2026-27, Chapter 4: The d- and f-Block Elements",
+  "questions": [
+    {
+      "id": "ncq_25b1b4e8ec11",
+      "question": "Which feature is characteristic of a transition element in its atom or a common ion?",
+      "options": [
+        "A completely filled p subshell only",
+        "A nucleus with no neutrons",
+        "A permanently empty d subshell in every oxidation state",
+        "A partially filled d subshell"
+      ],
+      "answer_index": 3,
+      "explanation": "Transition elements are associated with partially filled d orbitals in atoms or common cations.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_30b2cda0db72",
+      "question": "Why do many transition elements show variable oxidation states?",
+      "options": [
+        "The ns and (n−1)d electrons have similar energies",
+        "Their p electrons are always removed first",
+        "Their nuclei change proton number during reactions",
+        "All their valence electrons have identical energy"
+      ],
+      "answer_index": 0,
+      "explanation": "Because ns and (n−1)d levels are close in energy, different numbers of these electrons can participate.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d6ee77d3aff4",
+      "question": "What is the oxidation state of manganese in KMnO₄?",
+      "options": [
+        "Plus four",
+        "Plus six",
+        "Plus seven",
+        "Plus two"
+      ],
+      "answer_index": 2,
+      "explanation": "Potassium is +1 and four oxygens total −8, so manganese is +7.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_88b432ead6fe",
+      "question": "What is the oxidation state of chromium in K₂Cr₂O₇?",
+      "options": [
+        "Plus six",
+        "Plus two",
+        "Plus three",
+        "Plus seven"
+      ],
+      "answer_index": 0,
+      "explanation": "Two potassium ions contribute +2 and seven oxygen atoms −14; the two chromium atoms sum to +12.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0892d7796b5a",
+      "question": "Why are many transition-metal ions coloured?",
+      "options": [
+        "They can absorb visible light during transitions between d energy levels",
+        "Their nuclei emit visible light continuously",
+        "They contain no electrons in d orbitals",
+        "They always have identical energy levels"
+      ],
+      "answer_index": 0,
+      "explanation": "Partially occupied d levels can support electronic transitions that absorb parts of visible light.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fbcd843a4f7f",
+      "question": "Why are some d⁰ or d¹⁰ transition-metal ions often colourless in simple aqueous compounds?",
+      "options": [
+        "They absorb every visible wavelength equally",
+        "They lack the usual d–d transitions between partially occupied d levels",
+        "They have no protons",
+        "They cannot dissolve in water"
+      ],
+      "answer_index": 1,
+      "explanation": "With empty or full d subshells, the common d–d transitions are unavailable.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_e5bbdf1cf4fc",
+      "question": "What commonly causes paramagnetism in transition-metal ions?",
+      "options": [
+        "A completely paired electron configuration only",
+        "A positive oxidation state by itself",
+        "The presence of a salt bridge",
+        "One or more unpaired electrons"
+      ],
+      "answer_index": 3,
+      "explanation": "Unpaired electron spins give a net magnetic moment and paramagnetic response.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_da1c20959434",
+      "question": "What is a common catalytic role of transition metals and their compounds?",
+      "options": [
+        "They are consumed in exactly the same amount as product",
+        "They stop reactants from colliding",
+        "They provide pathways or surfaces that help reactions proceed faster",
+        "They permanently change the reaction equation"
+      ],
+      "answer_index": 2,
+      "explanation": "Transition-metal catalysts can offer alternative pathways or adsorption sites.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_09835ccd6d75",
+      "question": "Why can transition metals form many coordination compounds?",
+      "options": [
+        "Their ions have no charge",
+        "They have no valence electrons",
+        "Their nuclei form covalent bonds with water",
+        "Their ions can bind ligands through available orbitals and accept electron pairs"
+      ],
+      "answer_index": 3,
+      "explanation": "Metal ions act as Lewis acids and coordinate donor ligands.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_a658ade5c285",
+      "question": "What are interstitial compounds in transition-metal chemistry?",
+      "options": [
+        "Two salts crystallise without mixing",
+        "Electrons leave the metal permanently",
+        "Small atoms occupy spaces in a metal lattice",
+        "Metal ions occupy the nucleus of another atom"
+      ],
+      "answer_index": 2,
+      "explanation": "Small atoms such as carbon or nitrogen can occupy interstitial sites in a metal structure.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_56f86aa8cb4d",
+      "question": "What is an alloy?",
+      "options": [
+        "A dilute gas in a solvent",
+        "A compound containing only oxygen",
+        "A metallic material containing two or more elements, at least one of which is a metal",
+        "A pure non-metal molecule"
+      ],
+      "answer_index": 2,
+      "explanation": "Alloying mixes elements in a metallic solid to alter properties.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f73bd45e8f6",
+      "question": "What is the general outer electronic configuration pattern of d-block elements?",
+      "options": [
+        "np¹⁻⁶ only",
+        "(n−1)d¹⁻¹⁰ ns⁰⁻²",
+        "ns² np⁶ only",
+        "(n+1)f¹⁻¹⁴ ns²"
+      ],
+      "answer_index": 1,
+      "explanation": "The differentiating electrons enter the (n−1)d subshell, with ns electrons also present.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_14e3d28641cf",
+      "question": "Which oxidation state is especially common for scandium in its compounds?",
+      "options": [
+        "Plus three",
+        "Minus three",
+        "+1 only",
+        "Plus seven"
+      ],
+      "answer_index": 0,
+      "explanation": "Scandium commonly loses its two 4s and one 3d electron to form Sc³⁺.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_ccfb37a479a3",
+      "question": "What is the electron configuration of a d⁰ transition-metal ion with respect to its d subshell?",
+      "options": [
+        "It has no d electrons",
+        "It has five d electrons",
+        "It has ten d electrons",
+        "It has one d electron in each orbital"
+      ],
+      "answer_index": 0,
+      "explanation": "The superscript zero denotes an empty d subshell.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9d564a36e91e",
+      "question": "What is the main oxidising species in aqueous permanganate reactions?",
+      "options": [
+        "Potassium ion",
+        "Mn²⁺ only",
+        "Superoxide ion",
+        "MnO₄⁻"
+      ],
+      "answer_index": 3,
+      "explanation": "The permanganate ion accepts electrons and is reduced in redox reactions.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_fd7312f24ba6",
+      "question": "What is the oxidation state of manganese in MnO₄⁻?",
+      "options": [
+        "Plus two",
+        "Plus four",
+        "Plus six",
+        "Plus seven"
+      ],
+      "answer_index": 3,
+      "explanation": "Four oxygens contribute −8 and the ion has charge −1, so Mn is +7.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_552d03644845",
+      "question": "What is the oxidation state of chromium in Cr₂O₇²⁻?",
+      "options": [
+        "Plus two",
+        "Plus three",
+        "Plus seven",
+        "Plus six"
+      ],
+      "answer_index": 3,
+      "explanation": "Seven oxygens contribute −14; the two chromium atoms together are +12.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_42edd53a054a",
+      "question": "In acidic solution, to what oxidation state is permanganate commonly reduced during oxidation reactions?",
+      "options": [
+        "Plus six",
+        "0",
+        "Plus two",
+        "Plus seven"
+      ],
+      "answer_index": 2,
+      "explanation": "In acidic medium MnO₄⁻ is commonly reduced to Mn²⁺.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1a29ea164b4",
+      "question": "What product is commonly formed when dichromate ion is reduced in acidic medium?",
+      "options": [
+        "Cr⁶⁺",
+        "Cr metal in every case",
+        "CrO₄²⁻ only",
+        "Cr³⁺"
+      ],
+      "answer_index": 3,
+      "explanation": "Dichromate acts as an oxidant and chromium is reduced from +6 to +3.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_3a769a56afc6",
+      "question": "What does lanthanoid contraction describe?",
+      "options": [
+        "A loss of all 4f electrons",
+        "The splitting of every lanthanoid nucleus",
+        "Gradual decrease in lanthanoid ionic radii with increasing atomic number",
+        "Gradual increase in atomic radii across the series"
+      ],
+      "answer_index": 2,
+      "explanation": "Increasing nuclear charge is imperfectly shielded by 4f electrons, shrinking the ions across the series.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_9c6ad13c430e",
+      "question": "Why is shielding by 4f electrons relatively ineffective across the lanthanoid series?",
+      "options": [
+        "The 4f electrons shield increasing nuclear charge poorly",
+        "The 4f orbitals are outside the atom",
+        "The nucleus loses protons across the series",
+        "All 4f electrons are removed from neutral atoms"
+      ],
+      "answer_index": 0,
+      "explanation": "Poor shielding lets effective nuclear charge rise across the lanthanoids.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_784142e4e4ff",
+      "question": "Which comparison between lanthanoids and actinoids is generally correct?",
+      "options": [
+        "Actinoids show a wider range of oxidation states",
+        "Lanthanoids are all radioactive and actinoids are all stable",
+        "Actinoids never form complexes",
+        "Lanthanoids have no f electrons"
+      ],
+      "answer_index": 0,
+      "explanation": "The 5f, 7s and 6d levels in actinoids are close enough to support more oxidation states.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_24ec33eef8a4",
+      "question": "Why are many actinoids radioactive?",
+      "options": [
+        "Their nuclei are generally unstable at high proton numbers",
+        "They contain no neutrons",
+        "They have completely filled 5f orbitals",
+        "They are all short-lived ions in solution"
+      ],
+      "answer_index": 0,
+      "explanation": "The heavy actinoid nuclei commonly undergo spontaneous radioactive decay.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc2c14680f62",
+      "question": "What is the usual trend in atomic size across a transition series?",
+      "options": [
+        "A modest decrease followed by relatively small changes",
+        "A tenfold increase at every step",
+        "A steady decrease to zero",
+        "No change in any property"
+      ],
+      "answer_index": 0,
+      "explanation": "Increasing nuclear charge is partly offset by added d-electron shielding, so size changes are modest.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_6885b5c926d6",
+      "question": "Which statement about transition-metal enthalpies of atomisation is commonly true?",
+      "options": [
+        "They are often high because of strong metallic bonding",
+        "They are always zero",
+        "They are lower than those of every alkali metal",
+        "They do not depend on bonding"
+      ],
+      "answer_index": 0,
+      "explanation": "Unpaired d electrons can contribute to strong metal-metal bonding and high atomisation enthalpy.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_14bbe6716e9d",
+      "question": "What is the usual effect of an unpaired d electron on magnetic behaviour?",
+      "options": [
+        "It contributes to paramagnetism",
+        "It makes the ion diamagnetic by itself",
+        "It removes the ion’s electric charge",
+        "It prevents all ligand bonding"
+      ],
+      "answer_index": 0,
+      "explanation": "Unpaired spins contribute to the magnetic moment.",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_d7e4c32822d5",
+      "question": "Which type of compound is potassium dichromate, K₂Cr₂O₇, commonly used as in redox chemistry?",
+      "options": [
+        "A catalyst that cannot be consumed",
+        "An oxidising agent",
+        "A reducing agent in every reaction",
+        "A neutral solvent"
+      ],
+      "answer_index": 1,
+      "explanation": "Cr(VI) in dichromate can accept electrons and be reduced to Cr(III).",
+      "difficulty": "easy",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_2a8d644c39fd",
+      "question": "Why can transition elements form coloured ions in different ligand environments?",
+      "options": [
+        "Ligands remove all d electrons",
+        "The metal ion becomes a different element",
+        "Ligands alter the energy separation between d levels",
+        "Ligands change the nuclear proton number"
+      ],
+      "answer_index": 2,
+      "explanation": "The ligand field changes d-orbital energies and therefore the wavelengths absorbed.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_b4507ce08048",
+      "question": "Why do transition metals often form alloys readily with one another?",
+      "options": [
+        "Their atomic sizes and crystal structures are often similar",
+        "Their atoms have no valence electrons",
+        "They are all gases at room temperature",
+        "They cannot mix in a metallic lattice"
+      ],
+      "answer_index": 0,
+      "explanation": "Similar metallic radii allow atoms of one transition metal to substitute for another in a lattice.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    },
+    {
+      "id": "ncq_0176c476a00b",
+      "question": "What is one consequence of the similar radii of zirconium and hafnium?",
+      "options": [
+        "They cannot form compounds",
+        "One is a noble gas",
+        "They have opposite nuclear charges",
+        "They have very similar chemical properties and are difficult to separate"
+      ],
+      "answer_index": 3,
+      "explanation": "Lanthanoid contraction makes the later 5d element hafnium similar in size to zirconium.",
+      "difficulty": "medium",
+      "qa": "new_chemistry_ncert_pdf"
+    }
+  ]
+}
