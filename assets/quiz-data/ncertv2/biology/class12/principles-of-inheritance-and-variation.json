@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Biology: Principles of Inheritance and Variation",
+  "exam": "NCERT",
+  "subject": "biology",
+  "topic": "Principles of Inheritance and Variation",
+  "chapter": 4,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:biology:class12:ch04-principles-of-inheritance-and-variation",
+  "source": "Original MindGains practice questions based on NCERT Biology, Class XII, Reprint 2026-27, Chapter 4 (Principles of Inheritance and Variation; official chapter PDF https://ncert.nic.in/textbook/pdf/lebo104.pdf). Not previous-year questions.",
+  "source_title": "NCERT Biology Class XII Reprint 2026-27, Chapter 4: Principles of Inheritance and Variation",
+  "questions": [
+    {
+      "id": "ncq_f2c404eea442",
+      "question": "Which organism did Mendel use for his classic inheritance experiments?",
+      "options": [
+        "Maize only",
+        "Bacterium",
+        "Garden pea (Pisum sativum)",
+        "Fruit fly"
+      ],
+      "answer_index": 2,
+      "explanation": "Mendel studied inheritance using garden pea plants.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c8f88296ab88",
+      "question": "In a simple monohybrid cross with complete dominance, what phenotype ratio is expected in the F2 generation?",
+      "options": [
+        "3 dominant : 1 recessive",
+        "1 dominant : 1 recessive",
+        "1 : 2 : 1 by phenotype",
+        "9 : 3 : 3 : 1"
+      ],
+      "answer_index": 0,
+      "explanation": "The F2 phenotype ratio is 3:1 when one allele is completely dominant.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_e3f18ede1744",
+      "question": "For a monohybrid cross between two heterozygotes, what genotype ratio is expected?",
+      "options": [
+        "9 : 3 : 3 : 1",
+        "1 homozygous dominant : 2 heterozygous : 1 homozygous recessive",
+        "3 : 1",
+        "1 : 1"
+      ],
+      "answer_index": 1,
+      "explanation": "A heterozygote cross produces genotypes in the ratio 1:2:1.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0375ee7281c",
+      "question": "What is the purpose of a test cross?",
+      "options": [
+        "To infer an unknown dominant-phenotype genotype using a homozygous recessive partner",
+        "To test whether a trait is acquired",
+        "To measure mutation rate directly",
+        "To identify the sex of an embryo"
+      ],
+      "answer_index": 0,
+      "explanation": "A test cross distinguishes homozygous dominant from heterozygous genotypes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c4d4866fc7e2",
+      "question": "Which principle explains why the two alleles of a gene separate into different gametes?",
+      "options": [
+        "Law of segregation",
+        "Law of dominance only",
+        "Law of linkage",
+        "Law of mutation"
+      ],
+      "answer_index": 0,
+      "explanation": "The law of segregation states that paired alleles separate during gamete formation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9d4a56671f04",
+      "question": "Which F2 phenotype ratio is classically associated with a dihybrid cross showing independent assortment?",
+      "options": [
+        "3 : 1",
+        "1 : 2 : 1",
+        "1 : 1",
+        "9 : 3 : 3 : 1"
+      ],
+      "answer_index": 3,
+      "explanation": "A standard dihybrid cross yields the 9:3:3:1 phenotype ratio under independent assortment.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1ba46395ad0",
+      "question": "What is incomplete dominance?",
+      "options": [
+        "Both alleles are always completely hidden",
+        "Only one allele enters a gamete",
+        "A gene changes its chromosome number",
+        "The heterozygote shows an intermediate phenotype"
+      ],
+      "answer_index": 3,
+      "explanation": "In incomplete dominance, neither allele fully masks the other, giving an intermediate heterozygote.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_1c103516af0c",
+      "question": "What is codominance?",
+      "options": [
+        "Both alleles are expressed in the heterozygote",
+        "The heterozygote is always intermediate",
+        "One allele is deleted",
+        "The trait is controlled by one sex chromosome only"
+      ],
+      "answer_index": 0,
+      "explanation": "Codominant alleles are both expressed in a heterozygous individual.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_39b697c444ee",
+      "question": "How many common alleles determine the ABO blood-group system?",
+      "options": [
+        "Two alleles only",
+        "Four alleles",
+        "One allele",
+        "Three alleles: IA, IB and i"
+      ],
+      "answer_index": 3,
+      "explanation": "The ABO system is controlled by three alleles, IA, IB and i.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_48254b29e4d4",
+      "question": "Which relationship exists between IA and IB in the ABO blood-group system?",
+      "options": [
+        "They are codominant",
+        "Both are recessive to i",
+        "They show incomplete dominance only",
+        "They are linked on different chromosomes"
+      ],
+      "answer_index": 0,
+      "explanation": "IA and IB are codominant and both are expressed in blood group AB.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_fe2cf423d1ef",
+      "question": "How many phenotypic blood groups occur in the standard ABO system?",
+      "options": [
+        "Six",
+        "Eight",
+        "Four",
+        "Three"
+      ],
+      "answer_index": 2,
+      "explanation": "The ABO phenotypes are A, B, AB and O.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_6762d97b3b41",
+      "question": "What is linkage in genetics?",
+      "options": [
+        "The fusion of two gametes",
+        "The tendency of genes on the same chromosome to be inherited together",
+        "The separation of alleles during meiosis",
+        "The formation of new species in one generation"
+      ],
+      "answer_index": 1,
+      "explanation": "Genes located on the same chromosome may be inherited together because of linkage.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_9ce4d2ac12fb",
+      "question": "What can crossing over produce between linked genes?",
+      "options": [
+        "Recombinant combinations",
+        "Only parental combinations",
+        "New chromosomes without genes",
+        "A change in ploidy in every gamete"
+      ],
+      "answer_index": 0,
+      "explanation": "Crossing over can produce recombinants among genes on the same chromosome.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_3633f5a434ec",
+      "question": "What type of variation often results from polygenic inheritance?",
+      "options": [
+        "No variation",
+        "A fixed chromosome trisomy",
+        "Continuous variation",
+        "Only two discrete phenotypes"
+      ],
+      "answer_index": 2,
+      "explanation": "Multiple genes with additive effects can produce a continuous range of phenotypes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_12c82aeeb099",
+      "question": "In humans, which sex-chromosome combination is typical of a female?",
+      "options": [
+        "XO (single X chromosome)",
+        "ZZ (two Z chromosomes)",
+        "XX (two X chromosomes)",
+        "XY (one X and one Y)"
+      ],
+      "answer_index": 2,
+      "explanation": "Human females typically have two X chromosomes.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c4438630c61d",
+      "question": "Why is the human male described as heterogametic?",
+      "options": [
+        "He produces X-bearing and Y-bearing sperm",
+        "He has two different autosomes only",
+        "He produces eggs with X and Y chromosomes",
+        "He has no sex chromosomes"
+      ],
+      "answer_index": 0,
+      "explanation": "Males produce two sperm types with respect to sex chromosomes, X-bearing and Y-bearing.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_bf67034e211d",
+      "question": "Which sex chromosomes are typical of human males?",
+      "options": [
+        "ZW (one Z and one W)",
+        "XY (one X and one Y)",
+        "XX (two X chromosomes)",
+        "XO (single X chromosome)"
+      ],
+      "answer_index": 1,
+      "explanation": "Human males typically have one X and one Y chromosome.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_c26653a968b6",
+      "question": "Which amino-acid substitution is associated with sickle-cell anaemia in beta-globin?",
+      "options": [
+        "Alanine replaces valine at the tenth position",
+        "Tryptophan replaces leucine at the third position",
+        "Valine replaces glutamic acid at the sixth position",
+        "Glycine replaces lysine at the first position"
+      ],
+      "answer_index": 2,
+      "explanation": "The beta-globin chain has valine instead of glutamic acid at its sixth position.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_baf30745f63a",
+      "question": "Which genetic change causes the haemoglobin difference in sickle-cell anaemia?",
+      "options": [
+        "Deletion of both sex chromosomes",
+        "A change in the mitochondrial genome only",
+        "A single base substitution in the beta-globin gene",
+        "A whole extra chromosome 21"
+      ],
+      "answer_index": 2,
+      "explanation": "A point mutation in the beta-globin gene changes the encoded amino acid.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_7137c7d78a15",
+      "question": "Which chromosomal condition is associated with trisomy 21?",
+      "options": [
+        "Turner syndrome",
+        "Klinefelter syndrome",
+        "Haemophilia",
+        "Down syndrome"
+      ],
+      "answer_index": 3,
+      "explanation": "Down syndrome is associated with an extra copy of chromosome 21.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_21704c05266a",
+      "question": "Which sex-chromosome constitution is associated with Turner syndrome?",
+      "options": [
+        "XXY (one extra X chromosome)",
+        "XXX (one extra X chromosome)",
+        "XYY (one extra Y chromosome)",
+        "XO (single X chromosome)"
+      ],
+      "answer_index": 3,
+      "explanation": "Turner syndrome is associated with a single X chromosome (45,X or XO notation in the textbook context).",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_faa170448fe9",
+      "question": "Which sex-chromosome constitution is associated with Klinefelter syndrome?",
+      "options": [
+        "XYY (one extra Y chromosome)",
+        "YY (two Y chromosomes)",
+        "XXY (one extra X chromosome)",
+        "XO (single X chromosome)"
+      ],
+      "answer_index": 2,
+      "explanation": "Klinefelter syndrome is associated with an additional X chromosome in a male, commonly XXY.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2dcb8bfb9c3d",
+      "question": "What is a mutation?",
+      "options": [
+        "The normal separation of homologous chromosomes",
+        "The fusion of gametes",
+        "The movement of pollen to a stigma",
+        "A heritable change in genetic material or its sequence"
+      ],
+      "answer_index": 3,
+      "explanation": "A mutation is a change in genetic material that can create new variation.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_b2115ec567ab",
+      "question": "Which scientist proposed the chromosome theory of inheritance with Sutton?",
+      "options": [
+        "Charles Darwin",
+        "Robert Hooke",
+        "Theodore Boveri",
+        "Gregor Mendel alone"
+      ],
+      "answer_index": 2,
+      "explanation": "Sutton and Boveri independently connected chromosome behaviour with Mendelian inheritance.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_14cd14560c0d",
+      "question": "Which cellular event explains segregation of alleles into different gametes?",
+      "options": [
+        "Separation of homologous chromosomes during meiosis",
+        "DNA replication after fertilisation",
+        "Cytokinesis in a somatic cell only",
+        "Mitosis of the zygote"
+      ],
+      "answer_index": 0,
+      "explanation": "Homologous chromosomes carrying allele pairs separate during meiosis.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_d0870326258f",
+      "question": "What does a dominant allele determine in a heterozygote under complete dominance?",
+      "options": [
+        "The expressed phenotype",
+        "The gamete chromosome number",
+        "The phenotype of every future generation",
+        "The mutation rate"
+      ],
+      "answer_index": 0,
+      "explanation": "Under complete dominance, the dominant allele determines the heterozygote phenotype.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_2fccf5d133a5",
+      "question": "Which cross is expected to produce a 1:1 phenotype ratio for a single gene with complete dominance?",
+      "options": [
+        "Homozygous dominant crossed with homozygous recessive",
+        "Heterozygote crossed with homozygous recessive",
+        "Two homozygous dominant parents",
+        "Two heterozygotes"
+      ],
+      "answer_index": 1,
+      "explanation": "A test cross of Aa × aa gives equal numbers of dominant- and recessive-phenotype offspring.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_f6ee79d2029a",
+      "question": "If genes assort independently, what is the expected gamete ratio from an AaBb individual?",
+      "options": [
+        "Two parental gamete types in a 3:1 ratio",
+        "Only gametes with one dominant and one recessive allele",
+        "AB : Ab : aB : ab = 1 : 1 : 1 : 1",
+        "Only gametes with both dominant alleles"
+      ],
+      "answer_index": 2,
+      "explanation": "Independent assortment yields four gamete types in equal proportions.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_243effbc5dfb",
+      "question": "What is the genotype of a homozygous recessive individual for a gene represented by A and a?",
+      "options": [
+        "aa (two recessive alleles)",
+        "AA (two dominant alleles)",
+        "Aa (heterozygous)",
+        "A (one allele only)"
+      ],
+      "answer_index": 0,
+      "explanation": "Homozygous recessive means the individual carries two copies of the recessive allele.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    },
+    {
+      "id": "ncq_deda40751a60",
+      "question": "What is the key difference between genotype and phenotype?",
+      "options": [
+        "They mean exactly the same thing",
+        "Phenotype is always inherited unchanged",
+        "Genotype is genetic constitution; phenotype is the observable expression",
+        "Genotype is the environment; phenotype is the chromosome number"
+      ],
+      "answer_index": 2,
+      "explanation": "Genotype describes alleles, while phenotype describes observable characteristics arising from genotype and environment.",
+      "difficulty": "medium",
+      "qa": "new_biology_ncert_pdf"
+    }
+  ]
+}
