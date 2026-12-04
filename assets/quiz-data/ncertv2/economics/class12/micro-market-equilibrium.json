@@ -1,0 +1,434 @@
+{
+  "title": "Class 12 Economics: Introductory Microeconomics — Market Equilibrium",
+  "exam": "NCERT",
+  "subject": "economics",
+  "topic": "Market Equilibrium",
+  "book": "Introductory Microeconomics",
+  "chapter": 5,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:economics:class12:micro-market-equilibrium",
+  "source": "MindGains original practice questions based on the official NCERT Introductory Microeconomics, Class XII, Chapter 5: Market Equilibrium PDF https://ncert.nic.in/textbook/pdf/leec205.pdf. NCERT Introductory Microeconomics Class XII, Reprint 2026-27. Not previous-year questions.",
+  "source_title": "NCERT Introductory Microeconomics, Class XII, Chapter 5: Market Equilibrium",
+  "questions": [
+    {
+      "id": "ncq_ce836d4cfcf8",
+      "question": "What condition defines market equilibrium?",
+      "options": [
+        "Price is always zero",
+        "Every buyer purchases the same quantity",
+        "Quantity demanded equals quantity supplied",
+        "Demand is zero"
+      ],
+      "answer_index": 2,
+      "explanation": "At equilibrium, the planned quantities bought and sold are equal at the market price.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9305a66ada38",
+      "question": "Demand is Qd=50−2P and supply is Qs=10+2P. What is the equilibrium price?",
+      "options": [
+        "40 monetary units",
+        "10 monetary units",
+        "5 monetary units",
+        "20 monetary units"
+      ],
+      "answer_index": 1,
+      "explanation": "Set 50−2P=10+2P; then 40=4P and P=10.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc1780313cde",
+      "question": "For Qd=50−2P and Qs=10+2P, what is equilibrium quantity?",
+      "options": [
+        "30 units",
+        "10 units",
+        "20 units",
+        "50 units"
+      ],
+      "answer_index": 0,
+      "explanation": "At P=10, Qd=50−20=30 and Qs=10+20=30.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f061d4d556e3",
+      "question": "What is excess demand?",
+      "options": [
+        "Quantity demanded exceeds quantity supplied at the current price",
+        "Quantity supplied exceeds quantity demanded",
+        "Total demand is zero",
+        "Market demand equals firm cost"
+      ],
+      "answer_index": 0,
+      "explanation": "Excess demand, or shortage, is Qd−Qs when Qd is larger.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_43f4680462d1",
+      "question": "What is excess supply?",
+      "options": [
+        "The market price equals zero",
+        "Quantity supplied exceeds quantity demanded at the current price",
+        "Quantity demanded exceeds quantity supplied",
+        "No firms produce"
+      ],
+      "answer_index": 1,
+      "explanation": "Excess supply, or surplus, occurs when sellers plan to sell more than buyers plan to buy.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8a097561683d",
+      "question": "At a price below equilibrium, the standard demand-supply model predicts:",
+      "options": [
+        "No buyers",
+        "A vertical demand curve",
+        "Excess demand",
+        "Excess supply"
+      ],
+      "answer_index": 2,
+      "explanation": "Below equilibrium, quantity demanded exceeds quantity supplied.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fe4bc75d8830",
+      "question": "At a price above equilibrium, the standard demand-supply model predicts:",
+      "options": [
+        "A shortage of every good",
+        "No sellers",
+        "Excess supply",
+        "Excess demand"
+      ],
+      "answer_index": 2,
+      "explanation": "Above equilibrium, quantity supplied exceeds quantity demanded.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0cc98110bffb",
+      "question": "What usually happens to market price when there is excess demand and prices can adjust?",
+      "options": [
+        "There is upward pressure on price",
+        "There is downward pressure on price",
+        "Price must stay fixed forever",
+        "Supply becomes zero"
+      ],
+      "answer_index": 0,
+      "explanation": "Buyers compete for limited available units, creating pressure for price to rise.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_547700ec229f",
+      "question": "What usually happens to market price when there is excess supply and prices can adjust?",
+      "options": [
+        "There is downward pressure on price",
+        "There is upward pressure on price",
+        "Price must double",
+        "Demand becomes zero"
+      ],
+      "answer_index": 0,
+      "explanation": "Unsold inventories can lead sellers to lower prices.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_43c19ae30529",
+      "question": "What is a movement along a demand curve caused by?",
+      "options": [
+        "A change in the price of a substitute",
+        "A change in the good’s own price",
+        "A change in consumer income",
+        "A change in tastes"
+      ],
+      "answer_index": 1,
+      "explanation": "An own-price change changes quantity demanded along the existing curve.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b488be149a30",
+      "question": "What is one likely cause of a rightward shift in demand for a normal good?",
+      "options": [
+        "An increase in consumer income",
+        "A fall in the good’s own price only",
+        "A rise in production cost",
+        "A decrease in the number of buyers"
+      ],
+      "answer_index": 0,
+      "explanation": "Higher income tends to increase demand for a normal good at each price.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fb56186e1423",
+      "question": "What is one likely cause of a leftward shift in supply?",
+      "options": [
+        "An increase in the number of sellers",
+        "An increase in input prices",
+        "An improvement in production technology",
+        "A subsidy that lowers production cost"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher input cost makes supply lower at each market price, other things equal.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_91a12ab56076",
+      "question": "What does a simultaneous rightward shift of demand and supply guarantee about equilibrium quantity?",
+      "options": [
+        "It must decrease",
+        "It must remain unchanged",
+        "It becomes zero",
+        "It tends to increase"
+      ],
+      "answer_index": 3,
+      "explanation": "Both shifts raise quantity in the standard model, though their effects on price can oppose each other.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2f26a02cc9b9",
+      "question": "If demand shifts right while supply stays fixed, what generally happens to equilibrium price and quantity?",
+      "options": [
+        "Price rises and quantity falls",
+        "Both tend to rise",
+        "Both tend to fall",
+        "Price falls and quantity rises"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher demand raises the equilibrium price and traded quantity along the supply curve.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_984570682c0f",
+      "question": "If supply shifts right while demand stays fixed, what generally happens to equilibrium price and quantity?",
+      "options": [
+        "Price tends to fall and quantity to rise",
+        "Both tend to rise",
+        "Price rises and quantity falls",
+        "Both tend to fall"
+      ],
+      "answer_index": 0,
+      "explanation": "Greater supply lowers price and increases quantity along the demand curve.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a227332677a7",
+      "question": "What is a price ceiling?",
+      "options": [
+        "The market-clearing price by definition",
+        "A tax on every producer",
+        "A legally imposed maximum price",
+        "A minimum price sellers must receive"
+      ],
+      "answer_index": 2,
+      "explanation": "A ceiling sets a legal upper limit on the price charged.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e1a11b6c2ef3",
+      "question": "When is a price ceiling binding in the standard model?",
+      "options": [
+        "When it is set above equilibrium",
+        "When it equals every firm’s fixed cost",
+        "Only when demand is zero",
+        "When it is set below the equilibrium price"
+      ],
+      "answer_index": 3,
+      "explanation": "A ceiling above equilibrium does not constrain the market outcome; a lower ceiling does.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d55dfaf49ea5",
+      "question": "What can a binding price ceiling create?",
+      "options": [
+        "A surplus in every case",
+        "An increase in equilibrium supply",
+        "A fall in demand to zero",
+        "A shortage"
+      ],
+      "answer_index": 3,
+      "explanation": "At the capped low price, quantity demanded can exceed quantity supplied.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_abc36dca3039",
+      "question": "What is a price floor?",
+      "options": [
+        "A tax on consumer income",
+        "A legally imposed minimum price",
+        "A legally imposed maximum price",
+        "The quantity firms produce"
+      ],
+      "answer_index": 1,
+      "explanation": "A floor sets a lower bound on the price that may be charged or paid.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ac831f89ae2a",
+      "question": "When is a price floor binding in the standard model?",
+      "options": [
+        "When it is set above the equilibrium price",
+        "When it is below equilibrium",
+        "When it equals zero in every market",
+        "Only when supply is perfectly elastic"
+      ],
+      "answer_index": 0,
+      "explanation": "A floor above equilibrium prevents the market price from falling to the clearing level.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_053c4c79f709",
+      "question": "What can a binding price floor create?",
+      "options": [
+        "A shortage in every case",
+        "A fall in supply to zero",
+        "A shift in demand to the right",
+        "A surplus"
+      ],
+      "answer_index": 3,
+      "explanation": "At the supported high price, quantity supplied can exceed quantity demanded.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_073013d7acea",
+      "question": "What is a support price for an agricultural product commonly intended to do?",
+      "options": [
+        "Make supply perfectly inelastic",
+        "Provide a guaranteed minimum price to producers",
+        "Set a maximum price for consumers",
+        "Remove the product from the market"
+      ],
+      "answer_index": 1,
+      "explanation": "A support price functions as a price floor intended to protect producer returns.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b6c6b80651f9",
+      "question": "If demand rises and supply falls simultaneously, what can be said about equilibrium price in the standard model?",
+      "options": [
+        "It must remain unchanged",
+        "It must become zero",
+        "It tends to rise",
+        "It tends to fall"
+      ],
+      "answer_index": 2,
+      "explanation": "Both changes put upward pressure on equilibrium price, though quantity effects oppose.",
+      "difficulty": "hard",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1076a7a927b6",
+      "question": "If demand rises and supply falls simultaneously, what can be said about equilibrium quantity?",
+      "options": [
+        "The direction is ambiguous without knowing the relative shift sizes",
+        "It must rise",
+        "It must fall",
+        "It must equal the old quantity"
+      ],
+      "answer_index": 0,
+      "explanation": "Higher demand raises quantity, while lower supply reduces it; the net effect depends on magnitudes.",
+      "difficulty": "hard",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0d66ce9e5c26",
+      "question": "What is the horizontal sum of individual demand curves called?",
+      "options": [
+        "Total supply",
+        "Average revenue",
+        "A firm’s production function",
+        "Market demand"
+      ],
+      "answer_index": 3,
+      "explanation": "At each price, quantities demanded by all consumers are added horizontally.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_147addfe9acb",
+      "question": "What is the horizontal sum of firms’ supply curves called?",
+      "options": [
+        "Market supply",
+        "Market demand",
+        "Total fixed cost",
+        "The consumer budget line"
+      ],
+      "answer_index": 0,
+      "explanation": "At each price, quantities supplied by firms are added horizontally.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4a4b9df32c28",
+      "question": "A shortage exists when quantity demanded is 80 and quantity supplied is 55. Excess demand equals:",
+      "options": [
+        "80 units",
+        "135 units",
+        "25 units",
+        "55 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Excess demand is Qd−Qs=80−55=25.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c80a6a2f7e67",
+      "question": "A surplus exists when quantity supplied is 90 and quantity demanded is 65. Excess supply equals:",
+      "options": [
+        "25 units",
+        "65 units",
+        "90 units",
+        "155 units"
+      ],
+      "answer_index": 0,
+      "explanation": "Excess supply is Qs−Qd=90−65=25.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_29e7cd6ff91d",
+      "question": "What distinguishes a shift of supply from movement along supply?",
+      "options": [
+        "Both are caused only by the market price",
+        "A shift can occur only if demand is zero",
+        "Movement along supply changes technology",
+        "A change in a non-price determinant shifts the curve; own-price change moves along it"
+      ],
+      "answer_index": 3,
+      "explanation": "Input prices, technology or the number of sellers can shift supply; own price changes quantity supplied along the curve.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_be0b261ea42e",
+      "question": "If a binding price ceiling is enforced, which non-price outcome may occur because the legal price cannot rise to clear the market?",
+      "options": [
+        "A perfectly balanced market in every case",
+        "A disappearance of consumer demand",
+        "Non-price rationing or queues can emerge",
+        "A guaranteed increase in supply"
+      ],
+      "answer_index": 2,
+      "explanation": "When a shortage persists at the capped price, goods may be allocated by queues, rules or other mechanisms.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    }
+  ]
+}

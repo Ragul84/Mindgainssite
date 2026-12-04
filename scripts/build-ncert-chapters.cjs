@@ -214,6 +214,11 @@ function addHub(S, rows, H) {
     html = html.replace(/(<section class="quiz-player" id="quiz-player" data-quiz-src=")[^"]+/, `$1${combined.asset}`);
     html = html.replace(/Question 1 \/ [\d,]+/g, 'Question 1 / 20');
     html = html.replace(/(\d[\d,]*)\s+free practice questions/g, `${combined.total.toLocaleString('en-IN')} practice questions`);
+    // Class hubs may carry old hand-written counts in descriptions and the visible "full set" stat.
+    // Keep these synchronized with the merged legacy + chapter bank that powers the all-practice quiz.
+    const count = combined.total.toLocaleString('en-IN');
+    html = html.replace(/(content="Practice )[\d,]+( Class\s?\d+ MCQs for NCERT\.)/g, `$1${count}$2`);
+    html = html.replace(/(<b>)[\d,]+(<\/b> in the full set)/g, `$1${count}$2`);
     html = html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (match, open, raw, close) => {
       let data; try { data = JSON.parse(raw); } catch { return match; }
       if (data.url !== SITE + S.hub) return match;

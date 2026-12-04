@@ -1,0 +1,434 @@
+{
+  "title": "Class 12 Economics: Introductory Microeconomics — Theory of Consumer Behaviour",
+  "exam": "NCERT",
+  "subject": "economics",
+  "topic": "Theory of Consumer Behaviour",
+  "book": "Introductory Microeconomics",
+  "chapter": 2,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:economics:class12:consumer-behaviour",
+  "source": "MindGains original practice questions based on the official NCERT Introductory Microeconomics, Class XII, Chapter 2: Theory of Consumer Behaviour PDF https://ncert.nic.in/textbook/pdf/leec202.pdf. NCERT Introductory Microeconomics Class XII, Reprint 2026-27. Not previous-year questions.",
+  "source_title": "NCERT Introductory Microeconomics, Class XII, Chapter 2: Theory of Consumer Behaviour",
+  "questions": [
+    {
+      "id": "ncq_b4dfab8d97f0",
+      "question": "What does utility mean in consumer theory?",
+      "options": [
+        "The satisfaction a consumer derives from consuming goods or services",
+        "The money price of a good",
+        "The cost paid by a producer",
+        "The number of firms in a market"
+      ],
+      "answer_index": 0,
+      "explanation": "Utility is a model-based measure of the satisfaction associated with consumption.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7737d68c48bf",
+      "question": "What is marginal utility?",
+      "options": [
+        "The change in income after saving",
+        "The change in total utility from consuming one additional unit",
+        "Total expenditure on all goods",
+        "The price paid for the first unit"
+      ],
+      "answer_index": 1,
+      "explanation": "Marginal utility measures the extra utility from one more unit of consumption.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b2cd1b7a1297",
+      "question": "What does the law of diminishing marginal utility state?",
+      "options": [
+        "Price must rise with consumption",
+        "Income falls whenever consumption rises",
+        "Additional units often provide smaller extra utility, other things equal",
+        "Total utility must fall after every unit"
+      ],
+      "answer_index": 2,
+      "explanation": "The law describes diminishing additional satisfaction as consumption of a good increases, under stated assumptions.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e129a9124718",
+      "question": "What is an indifference curve?",
+      "options": [
+        "Combinations with the same market price only",
+        "A producer’s cost schedule",
+        "The boundary of a country’s PPF",
+        "Combinations of two goods that provide the same utility level"
+      ],
+      "answer_index": 3,
+      "explanation": "Each point on an indifference curve represents a bundle the consumer ranks equally in the model.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2013a4aca424",
+      "question": "Why are standard indifference curves downward sloping?",
+      "options": [
+        "To keep utility unchanged, more of one good is traded for less of the other",
+        "Both goods must always increase together",
+        "Prices are required to be zero",
+        "Income is not limited"
+      ],
+      "answer_index": 0,
+      "explanation": "With goods that provide utility, maintaining the same satisfaction generally requires a trade-off between them.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1618e456c02f",
+      "question": "What does a convex indifference curve commonly reflect?",
+      "options": [
+        "A fixed quantity supplied",
+        "A straight-line production function",
+        "Diminishing marginal rate of substitution",
+        "Increasing utility from every price rise"
+      ],
+      "answer_index": 2,
+      "explanation": "Convexity reflects a declining willingness to give up one good for additional units of another.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6fcc437edf49",
+      "question": "What is the consumer’s budget equation for two goods X and Y?",
+      "options": [
+        "Income = quantity demanded minus supply",
+        "PxX + PyY = income when the entire budget is spent",
+        "X + Y = price",
+        "Px + Py = income for every bundle"
+      ],
+      "answer_index": 1,
+      "explanation": "Expenditure on each good sums to income along the budget line.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ff529e5cd536",
+      "question": "A consumer has income ₹20, with Px=₹2 and Py=₹4. If X=4, what is the maximum affordable Y on the budget line?",
+      "options": [
+        "6 units",
+        "3 units",
+        "2 units",
+        "4 units"
+      ],
+      "answer_index": 1,
+      "explanation": "The budget equation is 2(4)+4Y=20, so Y=3.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d285296958df",
+      "question": "What is the slope of a budget line when X is on the horizontal axis and Y on the vertical axis?",
+      "options": [
+        "Income divided by Px plus Py",
+        "Plus Px multiplied by Py",
+        "Minus Px divided by Py",
+        "Minus Py divided by income"
+      ],
+      "answer_index": 2,
+      "explanation": "Rearranging PyY=M−PxX gives slope −Px/Py.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cab399a745b0",
+      "question": "What happens to the budget line if income rises and prices remain fixed?",
+      "options": [
+        "It becomes a demand curve",
+        "It does not change under any condition",
+        "It shifts outward in a parallel way",
+        "It rotates inward around the origin"
+      ],
+      "answer_index": 2,
+      "explanation": "Higher income expands the set of affordable bundles without changing the price ratio.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_914cc9447c73",
+      "question": "What happens to the budget line if the price of X falls while income and Py remain fixed?",
+      "options": [
+        "Both intercepts move inward equally",
+        "Its Y-intercept falls to zero",
+        "The line becomes vertical",
+        "Its X-intercept moves outward while its Y-intercept stays the same"
+      ],
+      "answer_index": 3,
+      "explanation": "The consumer can afford more X, but the affordable maximum of Y is unchanged.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_21fcb06ed8c6",
+      "question": "Under the cardinal utility approach, an interior consumer equilibrium is associated with:",
+      "options": [
+        "Equal total utility from every good",
+        "Equal prices for all goods",
+        "Zero utility from the last unit",
+        "Equal marginal utility per rupee across goods"
+      ],
+      "answer_index": 3,
+      "explanation": "The consumer allocates spending until marginal utility per unit of expenditure is equal across goods.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b9ba7fb65d37",
+      "question": "If MUx=20 and Px=₹5, what is MUx per rupee?",
+      "options": [
+        "15 utility units per rupee",
+        "25 utility units per rupee",
+        "100 utility units per rupee",
+        "4 utility units per rupee"
+      ],
+      "answer_index": 3,
+      "explanation": "Marginal utility per rupee is 20 divided by 5, which equals 4.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3432d76af676",
+      "question": "What is the law of demand?",
+      "options": [
+        "Other things equal, a higher price is associated with a lower quantity demanded",
+        "A higher price always raises supply and demand equally",
+        "Income never affects demand",
+        "Demand is fixed regardless of price"
+      ],
+      "answer_index": 0,
+      "explanation": "The law describes an inverse relation between own price and quantity demanded, holding other influences constant.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b34ee899ddb9",
+      "question": "A change in a good’s own price, with other factors fixed, causes:",
+      "options": [
+        "A change in consumer preferences by definition",
+        "Movement along its demand curve",
+        "A shift of the demand curve itself",
+        "A shift of the supply curve only"
+      ],
+      "answer_index": 1,
+      "explanation": "Own-price changes alter quantity demanded along a given demand curve.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e3103a956f29",
+      "question": "An increase in consumer income usually shifts demand for a normal good:",
+      "options": [
+        "Into a vertical line",
+        "To the right",
+        "To the left",
+        "Nowhere in every case"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher income tends to raise demand for a normal good at each price.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_eb14de4a6eb1",
+      "question": "What is an inferior good in consumer theory?",
+      "options": [
+        "A good that has no substitutes",
+        "A good whose demand tends to fall as income rises",
+        "A good whose quality is legally below standard",
+        "A good with zero price elasticity"
+      ],
+      "answer_index": 1,
+      "explanation": "For an inferior good, higher income tends to reduce demand, other things equal.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7a74d957aad1",
+      "question": "If the price of tea rises and demand for coffee rises, tea and coffee are likely:",
+      "options": [
+        "Unrelated necessities only",
+        "Public goods",
+        "Substitutes",
+        "Complements"
+      ],
+      "answer_index": 2,
+      "explanation": "Consumers can switch toward coffee when tea becomes relatively more expensive.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_61d9bfc66e21",
+      "question": "If the price of printers rises and demand for printer ink falls, printers and ink are likely:",
+      "options": [
+        "Substitutes",
+        "Inferior goods by definition",
+        "Unrelated goods",
+        "Complements"
+      ],
+      "answer_index": 3,
+      "explanation": "The goods are often consumed together, so a higher printer price can reduce demand for ink.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_87983342228c",
+      "question": "What does price elasticity of demand measure?",
+      "options": [
+        "The number of buyers in a market",
+        "The percentage responsiveness of quantity demanded to a percentage price change",
+        "The rupee value of total sales only",
+        "A firm’s fixed cost"
+      ],
+      "answer_index": 1,
+      "explanation": "Elasticity compares proportional changes in quantity demanded and price.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e6f815ee69b",
+      "question": "If price rises by 10% and quantity demanded falls by 20%, the absolute price elasticity is:",
+      "options": [
+        "10",
+        "30",
+        "2",
+        "0.5"
+      ],
+      "answer_index": 2,
+      "explanation": "The absolute elasticity is 20% divided by 10%, giving 2.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bdb1749af79b",
+      "question": "What does unitary price elasticity mean?",
+      "options": [
+        "Quantity never responds to price",
+        "Price and quantity always move in the same direction",
+        "Total expenditure must be zero",
+        "The absolute percentage change in quantity demanded equals the percentage price change"
+      ],
+      "answer_index": 3,
+      "explanation": "Unit elasticity has an absolute elasticity value of one.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_35a4da439064",
+      "question": "For a linear demand curve, price elasticity generally changes along the curve because:",
+      "options": [
+        "The slope changes at every point",
+        "Income becomes negative",
+        "Demand becomes supply",
+        "The price and quantity levels used in the percentage calculation change"
+      ],
+      "answer_index": 3,
+      "explanation": "Even with a constant slope, the ratio of price to quantity varies along a straight demand curve.",
+      "difficulty": "hard",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d2bfacd56c74",
+      "question": "When demand is elastic, a small price reduction tends to:",
+      "options": [
+        "Leave quantity unchanged",
+        "Make the good inferior",
+        "Increase total expenditure on the good",
+        "Reduce total expenditure in every case"
+      ],
+      "answer_index": 2,
+      "explanation": "With elastic demand, the proportional increase in quantity exceeds the proportional price fall.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a906c034c9e4",
+      "question": "What is total utility?",
+      "options": [
+        "The utility of one additional unit only",
+        "The market value of a firm",
+        "The amount of money remaining in a budget",
+        "The overall utility from the quantity consumed"
+      ],
+      "answer_index": 3,
+      "explanation": "Total utility aggregates satisfaction across the units consumed in the model.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_73c62aef21d4",
+      "question": "What is the budget set?",
+      "options": [
+        "The set of prices chosen by a government",
+        "All bundles of goods the consumer can afford",
+        "Only bundles on the indifference curve",
+        "All goods produced by firms"
+      ],
+      "answer_index": 1,
+      "explanation": "The budget set consists of bundles whose expenditure does not exceed income.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5d90f66731f9",
+      "question": "What happens to the demand curve for an inferior good if income rises, other things equal?",
+      "options": [
+        "It must shift right",
+        "It rotates into the supply curve",
+        "It disappears from the market",
+        "It tends to shift left"
+      ],
+      "answer_index": 3,
+      "explanation": "Demand for an inferior good tends to decline when income increases.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2d5a21089fe7",
+      "question": "What does market demand represent?",
+      "options": [
+        "The vertical sum of all market prices",
+        "The quantity supplied by one firm",
+        "The income of all consumers combined",
+        "The horizontal sum of individual consumers’ quantities demanded at each price"
+      ],
+      "answer_index": 3,
+      "explanation": "At each price, quantities demanded by consumers are added to obtain market demand.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2e5f5bb1cc01",
+      "question": "If total utility rises from 40 to 47 after one additional unit, marginal utility of that unit is:",
+      "options": [
+        "47 utility units",
+        "87 utility units",
+        "7 utility units",
+        "40 utility units"
+      ],
+      "answer_index": 2,
+      "explanation": "Marginal utility is the change in total utility: 47−40=7.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c843d09a312e",
+      "question": "Why do standard consumer models assume consumers have a budget constraint?",
+      "options": [
+        "Income and prices limit the bundles they can afford",
+        "All consumers have identical preferences",
+        "Goods have no scarcity",
+        "Utility can be measured in rupees exactly"
+      ],
+      "answer_index": 0,
+      "explanation": "The budget constraint captures limited purchasing power at given prices.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    }
+  ]
+}

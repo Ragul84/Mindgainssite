@@ -1,0 +1,434 @@
+{
+  "title": "Class 12 Economics: Introductory Microeconomics — Production and Costs",
+  "exam": "NCERT",
+  "subject": "economics",
+  "topic": "Production and Costs",
+  "book": "Introductory Microeconomics",
+  "chapter": 3,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:economics:class12:production-and-costs",
+  "source": "MindGains original practice questions based on the official NCERT Introductory Microeconomics, Class XII, Chapter 3: Production and Costs PDF https://ncert.nic.in/textbook/pdf/leec203.pdf. NCERT Introductory Microeconomics Class XII, Reprint 2026-27. Not previous-year questions.",
+  "source_title": "NCERT Introductory Microeconomics, Class XII, Chapter 3: Production and Costs",
+  "questions": [
+    {
+      "id": "ncq_8bf8fe2b2ddb",
+      "question": "What does a production function describe?",
+      "options": [
+        "The number of firms in an industry",
+        "The maximum output obtainable from given inputs and technology",
+        "The price consumers are willing to pay",
+        "The total income of a household"
+      ],
+      "answer_index": 1,
+      "explanation": "A production function maps input combinations to the output they can produce with current technology.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_05eba686468f",
+      "question": "What is a fixed factor of production in the short run?",
+      "options": [
+        "An input with no cost",
+        "An input that is always labour",
+        "An input whose productivity is zero",
+        "An input whose quantity cannot be changed during the period considered"
+      ],
+      "answer_index": 3,
+      "explanation": "The short run is defined as a period in which at least one factor is fixed.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7e13bb164b13",
+      "question": "How is the long run distinguished in production theory?",
+      "options": [
+        "Output is always zero",
+        "Only labour can change",
+        "All inputs can be varied",
+        "Every input is fixed"
+      ],
+      "answer_index": 2,
+      "explanation": "In the long run, the firm can adjust all factors of production.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_53927b47ba1a",
+      "question": "How is average product of labour calculated?",
+      "options": [
+        "Change in output divided by price",
+        "Total product divided by labour employed",
+        "Labour divided by total product",
+        "Total cost divided by output"
+      ],
+      "answer_index": 1,
+      "explanation": "Average product is output per unit of the input, here TP/L.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_da60303d86fe",
+      "question": "A firm produces 90 units using 3 workers. What is average product per worker?",
+      "options": [
+        "87 units",
+        "93 units",
+        "30 units",
+        "27 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Average product is 90 divided by 3, which equals 30.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1da09180363b",
+      "question": "How is marginal product of labour measured?",
+      "options": [
+        "Total output divided by price",
+        "The total wage bill per worker",
+        "The change in cost from one more unit of output",
+        "The change in total output from an additional unit of labour"
+      ],
+      "answer_index": 3,
+      "explanation": "Marginal product is the increment to output from adding one unit of an input, holding other factors fixed.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0960e9f10d37",
+      "question": "Total product rises from 50 to 62 when labour increases by one worker. Marginal product is:",
+      "options": [
+        "50 units",
+        "62 units",
+        "112 units",
+        "12 units"
+      ],
+      "answer_index": 3,
+      "explanation": "Marginal product is the output change, 62−50=12.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_982b18c5575d",
+      "question": "What does the law of diminishing marginal product describe?",
+      "options": [
+        "Marginal product eventually falls as more variable input is added to fixed inputs",
+        "Total product must fall from the first worker",
+        "Every input becomes fixed",
+        "Average cost is always constant"
+      ],
+      "answer_index": 0,
+      "explanation": "With some inputs fixed, additional units of the variable factor can eventually add less output.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1eebcb4e952d",
+      "question": "When marginal product is greater than average product, average product tends to:",
+      "options": [
+        "Remain fixed in every case",
+        "Become equal to total product",
+        "Rise",
+        "Fall immediately to zero"
+      ],
+      "answer_index": 2,
+      "explanation": "An increment above the current average pulls the average upward.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e3343bd4619d",
+      "question": "When marginal product is below average product, average product tends to:",
+      "options": [
+        "Equal marginal cost",
+        "Fall",
+        "Rise without limit",
+        "Become negative automatically"
+      ],
+      "answer_index": 1,
+      "explanation": "An increment below the current average pulls the average downward.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_73efd33dc2eb",
+      "question": "What does increasing returns to scale mean?",
+      "options": [
+        "Costs remain exactly zero",
+        "Output rises by a larger proportion than all inputs when all inputs increase proportionally",
+        "Output rises by a smaller proportion than inputs",
+        "Only one input changes"
+      ],
+      "answer_index": 1,
+      "explanation": "Returns to scale compare proportional output changes with proportional changes in all inputs.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_45d773717b06",
+      "question": "What does constant returns to scale mean?",
+      "options": [
+        "Output does not respond to any input",
+        "Output changes twice as much in every case",
+        "Only fixed cost changes",
+        "Output changes in the same proportion as all inputs"
+      ],
+      "answer_index": 3,
+      "explanation": "Under constant returns, scaling all inputs by a factor scales output by the same factor.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6e5c962c3501",
+      "question": "What is total fixed cost in the short run?",
+      "options": [
+        "The sum of wages only",
+        "Revenue from selling output",
+        "Cost that does not vary with output over the relevant range",
+        "Cost per unit of variable input"
+      ],
+      "answer_index": 2,
+      "explanation": "Fixed cost remains constant as output changes in the short run.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8006e6d7f926",
+      "question": "How is total cost calculated?",
+      "options": [
+        "Total fixed cost plus total variable cost",
+        "Total revenue minus price",
+        "Average cost divided by output",
+        "Marginal cost minus fixed cost"
+      ],
+      "answer_index": 0,
+      "explanation": "Total cost is the sum of fixed and variable costs.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_628d570ce3cc",
+      "question": "A firm has fixed cost ₹100 and variable cost ₹50. Total cost is:",
+      "options": [
+        "₹100",
+        "₹5,000",
+        "₹150",
+        "₹50"
+      ],
+      "answer_index": 2,
+      "explanation": "Total cost adds fixed and variable costs: ₹100+₹50=₹150.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_979e1ed25cab",
+      "question": "How is average fixed cost calculated?",
+      "options": [
+        "Revenue divided by labour",
+        "Total fixed cost divided by output",
+        "Total variable cost divided by output",
+        "Change in cost divided by output"
+      ],
+      "answer_index": 1,
+      "explanation": "AFC is fixed cost per unit of output.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9b5ba583ce18",
+      "question": "What generally happens to average fixed cost as output increases?",
+      "options": [
+        "It becomes total variable cost",
+        "It falls because fixed cost is spread over more units",
+        "It rises in direct proportion to output",
+        "It remains equal to total fixed cost"
+      ],
+      "answer_index": 1,
+      "explanation": "With fixed cost unchanged, dividing it by a larger output lowers AFC.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_db98ff529b19",
+      "question": "How is average variable cost calculated?",
+      "options": [
+        "Change in revenue divided by price",
+        "Total variable cost divided by output",
+        "Total fixed cost divided by output",
+        "Total output divided by variable cost"
+      ],
+      "answer_index": 1,
+      "explanation": "AVC is variable cost per unit of output.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_640fe56834ed",
+      "question": "How is average total cost related to AFC and AVC?",
+      "options": [
+        "ATC equals AFC plus AVC",
+        "ATC equals AFC minus AVC",
+        "ATC equals marginal cost times output",
+        "ATC equals total revenue divided by output"
+      ],
+      "answer_index": 0,
+      "explanation": "Average total cost is total cost per unit, which is the sum of fixed and variable costs per unit.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a347f2896d79",
+      "question": "Total cost rises from ₹200 to ₹230 when output rises by one unit. Marginal cost of that unit is:",
+      "options": [
+        "₹430",
+        "₹30",
+        "₹200",
+        "₹230"
+      ],
+      "answer_index": 1,
+      "explanation": "Marginal cost is the change in total cost, 230−200=30.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_15d13b81a74e",
+      "question": "What does the short run mean for a firm’s production decision?",
+      "options": [
+        "No costs can change",
+        "All factors can be adjusted freely",
+        "Production must stop",
+        "At least one factor cannot be varied"
+      ],
+      "answer_index": 3,
+      "explanation": "The short run has at least one fixed factor, though variable inputs and output can change.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2a9f0bf68247",
+      "question": "What is the relationship between total product and marginal product?",
+      "options": [
+        "They are always identical",
+        "Marginal product is total cost divided by output",
+        "Marginal product is the change in total product when input changes",
+        "Total product is the change in marginal product"
+      ],
+      "answer_index": 2,
+      "explanation": "MP measures the incremental output represented by a change in TP.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_19abbd4c5af4",
+      "question": "If marginal cost is below average total cost, average total cost tends to:",
+      "options": [
+        "Rise",
+        "Remain unchanged in every case",
+        "Equal fixed cost",
+        "Fall"
+      ],
+      "answer_index": 3,
+      "explanation": "A marginal value below the current average pulls that average down.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cd8911e537a2",
+      "question": "If marginal cost is above average total cost, average total cost tends to:",
+      "options": [
+        "Fall",
+        "Become zero",
+        "Equal marginal product",
+        "Rise"
+      ],
+      "answer_index": 3,
+      "explanation": "A marginal value above the average pulls the average upward.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7c40e7756096",
+      "question": "Which cost remains zero when output is zero in the short run?",
+      "options": [
+        "Total variable cost",
+        "Total fixed cost",
+        "Average fixed cost",
+        "The firm’s rent in every case"
+      ],
+      "answer_index": 0,
+      "explanation": "Variable cost is associated with variable inputs and is normally zero when no output is produced.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c5e0ee02f904",
+      "question": "What is the shape of the total fixed cost curve as output changes in the short run?",
+      "options": [
+        "A line rising from the origin",
+        "A vertical line",
+        "A demand curve",
+        "A horizontal line"
+      ],
+      "answer_index": 3,
+      "explanation": "Total fixed cost does not vary with output over the short-run range.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_755c0c8b104d",
+      "question": "Why can marginal cost eventually rise in the short run?",
+      "options": [
+        "Fixed cost must become negative",
+        "The firm’s technology disappears",
+        "Average fixed cost must rise",
+        "Diminishing marginal product can make additional output more costly"
+      ],
+      "answer_index": 3,
+      "explanation": "When additional variable input yields less extra output, more input cost is needed per additional unit.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e7a9c7574e07",
+      "question": "What do economies of scale describe?",
+      "options": [
+        "A firm’s fixed cost in the short run",
+        "A fall in long-run average cost as scale of production increases",
+        "A rise in price as demand falls",
+        "A fall in total output when labour rises"
+      ],
+      "answer_index": 1,
+      "explanation": "Economies of scale are reductions in long-run average cost as the firm expands scale.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_824ee7bb805b",
+      "question": "Which is an example of a variable cost for a bakery?",
+      "options": [
+        "A fixed annual licence fee",
+        "The owner’s already-paid registration cost",
+        "Flour used to make the bread",
+        "Rent on a fixed shop space in the short run"
+      ],
+      "answer_index": 2,
+      "explanation": "Flour use changes with the quantity of bread produced.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e045dba62260",
+      "question": "A firm has total cost ₹240 at 12 units of output. Average total cost is:",
+      "options": [
+        "₹20 per unit",
+        "₹12 per unit",
+        "₹228 per unit",
+        "₹2,880 per unit"
+      ],
+      "answer_index": 0,
+      "explanation": "Divide total cost by 12 units: average total cost is ₹240÷12=₹20 per unit.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    }
+  ]
+}

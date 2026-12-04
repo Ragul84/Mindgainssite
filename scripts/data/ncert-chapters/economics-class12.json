@@ -1,0 +1,96 @@
+{
+  "subject": "economics",
+  "name": "Economics",
+  "cls": 12,
+  "hub": "/ncert/economics/class12/",
+  "up": "/ncert/economics/",
+  "icon": "chart",
+  "alsoHubs": [],
+  "chapters": [
+    {
+      "n": 1,
+      "bookChapter": 1,
+      "book": "Introductory Microeconomics",
+      "slug": "micro-introduction",
+      "title": "Introduction",
+      "summary": "Use simple exchange and production examples to understand scarcity, choice, opportunity cost, production possibilities and the central economic problems.",
+      "facts": [
+        "Scarcity means available resources are limited relative to wants.",
+        "Opportunity cost is the value of the next best alternative given up.",
+        "An economy must decide what to produce, how to produce and for whom to produce.",
+        "A production possibilities frontier shows feasible combinations of two goods with given resources and technology.",
+        "A point inside the frontier can indicate underused resources; a point outside is not currently attainable.",
+        "Positive statements can be checked against evidence; normative statements express value judgements."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leec201.pdf"
+    },
+    {
+      "n": 2,
+      "bookChapter": 2,
+      "book": "Introductory Microeconomics",
+      "slug": "consumer-behaviour",
+      "title": "Theory of Consumer Behaviour",
+      "summary": "Connect utility, budget constraints, consumer choice, demand and elasticity, distinguishing movements along a demand curve from shifts in demand.",
+      "facts": [
+        "A budget set contains affordable combinations given income and prices.",
+        "On a budget line, expenditure on the goods uses the consumer’s entire budget.",
+        "The law of demand describes an inverse relation between price and quantity demanded, other things equal.",
+        "A change in a good’s own price causes movement along its demand curve; other demand determinants can shift the curve.",
+        "Price elasticity of demand measures proportional responsiveness of quantity demanded to price.",
+        "Normal goods tend to have higher demand as income rises; inferior goods tend to have lower demand as income rises."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leec202.pdf"
+    },
+    {
+      "n": 3,
+      "bookChapter": 3,
+      "book": "Introductory Microeconomics",
+      "slug": "production-and-costs",
+      "title": "Production and Costs",
+      "summary": "Relate inputs to output and distinguish short-run production, marginal product, returns to scale and the firm’s main cost measures.",
+      "facts": [
+        "A production function describes the maximum output possible from given inputs and technology.",
+        "In the short run at least one input is fixed; in the long run all inputs can be varied.",
+        "Average product equals total product divided by the variable input quantity.",
+        "Marginal product measures the change in output from an additional unit of an input.",
+        "Marginal cost is the change in total cost from producing one additional unit.",
+        "Average total cost equals average fixed cost plus average variable cost."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leec203.pdf"
+    },
+    {
+      "n": 4,
+      "bookChapter": 4,
+      "book": "Introductory Microeconomics",
+      "slug": "firm-under-perfect-competition",
+      "title": "The Theory of the Firm under Perfect Competition",
+      "summary": "Understand price-taking firms, revenue, profit maximisation, the firm’s supply curve and short-run shutdown and break-even conditions.",
+      "facts": [
+        "A perfectly competitive firm takes the market price as given.",
+        "For a price-taking firm, average revenue and marginal revenue equal the market price.",
+        "Profit equals total revenue minus total cost.",
+        "An interior profit maximum commonly satisfies MR=MC where marginal cost is rising.",
+        "A firm’s short-run shutdown decision compares price with average variable cost.",
+        "The firm’s short-run supply curve follows the rising portion of marginal cost above minimum AVC."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leec204.pdf"
+    },
+    {
+      "n": 5,
+      "bookChapter": 5,
+      "book": "Introductory Microeconomics",
+      "slug": "micro-market-equilibrium",
+      "title": "Market Equilibrium",
+      "summary": "Use demand and supply to find equilibrium, explain adjustment from excess demand or supply, and analyse price ceilings and floors.",
+      "facts": [
+        "Market equilibrium occurs where quantity demanded equals quantity supplied.",
+        "A price below equilibrium creates excess demand under the usual model.",
+        "A price above equilibrium creates excess supply under the usual model.",
+        "Changes in determinants other than a good’s own price shift demand or supply curves.",
+        "A binding price ceiling below equilibrium can create a shortage.",
+        "A binding price floor above equilibrium can create a surplus."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leec205.pdf"
+    }
+  ]
+}

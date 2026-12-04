@@ -1,0 +1,434 @@
+{
+  "title": "Class 12 Economics: Introductory Microeconomics — The Theory of the Firm under Perfect Competition",
+  "exam": "NCERT",
+  "subject": "economics",
+  "topic": "The Theory of the Firm under Perfect Competition",
+  "book": "Introductory Microeconomics",
+  "chapter": 4,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:economics:class12:firm-under-perfect-competition",
+  "source": "MindGains original practice questions based on the official NCERT Introductory Microeconomics, Class XII, Chapter 4: The Theory of the Firm under Perfect Competition PDF https://ncert.nic.in/textbook/pdf/leec204.pdf. NCERT Introductory Microeconomics Class XII, Reprint 2026-27. Not previous-year questions.",
+  "source_title": "NCERT Introductory Microeconomics, Class XII, Chapter 4: The Theory of the Firm under Perfect Competition",
+  "questions": [
+    {
+      "id": "ncq_ac7ae838964f",
+      "question": "What does it mean that a perfectly competitive firm is a price taker?",
+      "options": [
+        "It accepts the market price and cannot set it alone",
+        "It can choose any price without losing buyers",
+        "It sells only to one consumer",
+        "It produces without costs"
+      ],
+      "answer_index": 0,
+      "explanation": "A single competitive firm is too small relative to the market to influence the market price.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c3c9114e1b8a",
+      "question": "Which is a standard feature of perfect competition?",
+      "options": [
+        "Entry is permanently prohibited",
+        "Many buyers and sellers with a homogeneous product",
+        "One seller controls the whole market",
+        "Products are unique by definition"
+      ],
+      "answer_index": 1,
+      "explanation": "The model includes many participants and a product buyers regard as homogeneous.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c1738048f2d5",
+      "question": "How is total revenue calculated?",
+      "options": [
+        "Price divided by quantity sold",
+        "Total cost plus fixed cost",
+        "Marginal cost multiplied by labour",
+        "Price multiplied by quantity sold"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply unit price by quantity sold to get total revenue: TR=P×Q.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ed74794e8661",
+      "question": "A competitive firm sells 10 units at ₹8 each. Total revenue is:",
+      "options": [
+        "₹18",
+        "Two rupees",
+        "₹800",
+        "₹80"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply the ₹8 price by 10 units: total revenue is 8×10=₹80.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ca23ed0f3d09",
+      "question": "How is average revenue calculated?",
+      "options": [
+        "Quantity divided by price",
+        "Marginal revenue minus price",
+        "Total revenue divided by quantity sold",
+        "Total cost divided by labour"
+      ],
+      "answer_index": 2,
+      "explanation": "AR is revenue per unit, TR/Q.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c2f20d072d88",
+      "question": "For a price-taking firm, average revenue is equal to:",
+      "options": [
+        "Fixed cost",
+        "The market quantity",
+        "The market price",
+        "Average total cost in every case"
+      ],
+      "answer_index": 2,
+      "explanation": "With a constant price, revenue per unit equals that price.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cbce7124c745",
+      "question": "For a price-taking firm, marginal revenue is equal to:",
+      "options": [
+        "The firm’s profit",
+        "The market price",
+        "Average fixed cost",
+        "Total cost"
+      ],
+      "answer_index": 1,
+      "explanation": "Selling one more unit at the given market price adds that amount to total revenue.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d773a650b00",
+      "question": "What is a firm’s economic profit in the basic accounting identity?",
+      "options": [
+        "Total cost minus total revenue",
+        "Price plus quantity",
+        "Marginal revenue plus fixed cost",
+        "Total revenue minus total cost"
+      ],
+      "answer_index": 3,
+      "explanation": "Profit is the difference between total revenue and total cost.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f741e9595f32",
+      "question": "What is a common first-order condition for an interior profit-maximising output?",
+      "options": [
+        "Marginal product equals average revenue",
+        "Marginal revenue equals marginal cost",
+        "Average revenue equals fixed cost",
+        "Price equals total cost"
+      ],
+      "answer_index": 1,
+      "explanation": "At the profit maximum, the gain from an additional unit equals its marginal cost, with the appropriate second-order condition.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_67328d93f50a",
+      "question": "Why is the condition MR=MC alone not always enough to identify a maximum?",
+      "options": [
+        "Price must equal total cost",
+        "The marginal cost must cross marginal revenue in the appropriate rising direction",
+        "Average fixed cost must be zero",
+        "Output must be negative"
+      ],
+      "answer_index": 1,
+      "explanation": "The second-order condition distinguishes a maximum from other stationary points; the standard crossing is MC rising through MR.",
+      "difficulty": "hard",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_32683db2bd7b",
+      "question": "If a competitive firm’s price is ₹12, what is its marginal revenue for one more unit sold?",
+      "options": [
+        "Six rupees",
+        "₹24",
+        "₹12",
+        "Zero rupees"
+      ],
+      "answer_index": 2,
+      "explanation": "For a price taker, MR=P=12.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc156d070232",
+      "question": "What is the break-even condition for a firm?",
+      "options": [
+        "Price equals average total cost at its output",
+        "Price equals zero",
+        "Marginal cost equals total fixed cost",
+        "Average variable cost exceeds price"
+      ],
+      "answer_index": 0,
+      "explanation": "At break-even, total revenue equals total cost, so P=ATC for a price-taking firm.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9cdcb586fb5a",
+      "question": "When should a competitive firm shut down in the short run under the standard model?",
+      "options": [
+        "When price is below minimum average variable cost",
+        "Whenever price is below average fixed cost",
+        "Whenever total revenue is positive",
+        "Whenever marginal cost is rising"
+      ],
+      "answer_index": 0,
+      "explanation": "Below minimum AVC the firm cannot cover variable cost, so producing increases its loss relative to shutdown.",
+      "difficulty": "hard",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cca3d322384c",
+      "question": "What does the shutdown point compare?",
+      "options": [
+        "Price with minimum average variable cost",
+        "Price with total fixed cost",
+        "Marginal revenue with average fixed cost",
+        "Output with market demand"
+      ],
+      "answer_index": 0,
+      "explanation": "The short-run shutdown threshold occurs where price covers minimum AVC.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_72b69f27eb92",
+      "question": "What is the short-run supply curve of a competitive firm?",
+      "options": [
+        "The demand curve of one consumer",
+        "The horizontal axis below shutdown",
+        "The rising part of marginal cost above minimum AVC",
+        "The entire average total cost curve"
+      ],
+      "answer_index": 2,
+      "explanation": "The firm produces where P=MC only when price covers variable cost.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0a6ebe195a31",
+      "question": "What is normal profit in the economic-cost framework?",
+      "options": [
+        "Total revenue before costs",
+        "A tax paid to government",
+        "The minimum return needed to keep resources in their current use",
+        "A guaranteed accounting loss"
+      ],
+      "answer_index": 2,
+      "explanation": "Normal profit is included as an opportunity cost and is part of total economic cost.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e96fd35173b3",
+      "question": "If total revenue is ₹500 and total cost is ₹430, profit is:",
+      "options": [
+        "₹930",
+        "₹430",
+        "−₹70",
+        "₹70"
+      ],
+      "answer_index": 3,
+      "explanation": "Profit equals total revenue minus total cost: ₹500−₹430=₹70.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b39f73963191",
+      "question": "Why is a competitive firm’s demand curve horizontal at the market price?",
+      "options": [
+        "Consumers have no preferences",
+        "It can sell its small output at the market price but cannot raise price above it and keep buyers",
+        "Market demand is always horizontal",
+        "The firm controls the market"
+      ],
+      "answer_index": 1,
+      "explanation": "The firm faces a perfectly elastic demand at the market price under the model assumptions.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8dd956e65699",
+      "question": "What happens to total revenue if a price-taking firm sells one more unit?",
+      "options": [
+        "It falls by average fixed cost",
+        "It rises by total cost",
+        "It stays unchanged in every case",
+        "It rises by the market price"
+      ],
+      "answer_index": 3,
+      "explanation": "With price fixed, each additional unit adds P to total revenue.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0b7e6204e01e",
+      "question": "What is marginal revenue?",
+      "options": [
+        "Profit per unit of labour",
+        "The change in total revenue from selling one additional unit",
+        "Total revenue divided by fixed cost",
+        "The change in total cost from hiring a worker"
+      ],
+      "answer_index": 1,
+      "explanation": "MR measures the additional revenue from one more unit sold.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b3c643c7d859",
+      "question": "A firm has TR ₹300 and TC ₹340. Its economic profit is:",
+      "options": [
+        "₹300",
+        "−₹40",
+        "₹40",
+        "₹640"
+      ],
+      "answer_index": 1,
+      "explanation": "Profit=300−340=−40, a loss of 40.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0d6b4215c57",
+      "question": "At the break-even output, what is the relation between TR and TC?",
+      "options": [
+        "They are equal",
+        "TR is zero and TC is positive",
+        "TR is below variable cost",
+        "TC is necessarily zero"
+      ],
+      "answer_index": 0,
+      "explanation": "Break-even means the firm covers all economic costs, including normal profit.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_915da148a629",
+      "question": "What is the market supply curve under the standard model?",
+      "options": [
+        "The vertical sum of all market prices",
+        "The demand curve of the largest firm",
+        "Total fixed cost across firms",
+        "The horizontal sum of firms’ supply quantities at each price"
+      ],
+      "answer_index": 3,
+      "explanation": "At each price, quantities supplied by individual firms are added horizontally.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ce663a5781a1",
+      "question": "What does free entry and exit imply in a long-run competitive equilibrium?",
+      "options": [
+        "Every firm earns a permanent monopoly profit",
+        "Market price is unrelated to cost",
+        "Economic profit tends toward zero as entry and exit adjust the number of firms",
+        "Firms are unable to enter or exit"
+      ],
+      "answer_index": 2,
+      "explanation": "Entry responds to positive economic profit and exit to losses, moving the market toward zero economic profit.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1e7aa228cf94",
+      "question": "Which condition indicates that a competitive firm should expand output at its current quantity?",
+      "options": [
+        "Average fixed cost equals price",
+        "Total cost is positive",
+        "Marginal revenue exceeds marginal cost",
+        "Marginal cost exceeds marginal revenue"
+      ],
+      "answer_index": 2,
+      "explanation": "An additional unit adds more revenue than cost when MR>MC, increasing profit.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0631ad706d50",
+      "question": "Which condition indicates the firm should reduce output at the margin?",
+      "options": [
+        "Price equals marginal revenue",
+        "Total revenue is positive",
+        "Marginal cost exceeds marginal revenue",
+        "Marginal revenue exceeds marginal cost"
+      ],
+      "answer_index": 2,
+      "explanation": "If MC>MR, the next unit costs more than it adds to revenue.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0c58294a4824",
+      "question": "What is average variable cost?",
+      "options": [
+        "Variable cost per unit of output",
+        "Fixed cost per unit of labour",
+        "Revenue per unit sold",
+        "Change in total cost from one unit"
+      ],
+      "answer_index": 0,
+      "explanation": "Divide total variable cost by output to find average variable cost: AVC=TVC/Q.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_01e6607fc221",
+      "question": "If a firm produces zero output in the short run, which cost can remain positive?",
+      "options": [
+        "Total variable cost for the output produced",
+        "Marginal revenue",
+        "Sales revenue",
+        "Total fixed cost"
+      ],
+      "answer_index": 3,
+      "explanation": "Fixed obligations such as rent can remain even when production stops temporarily.",
+      "difficulty": "easy",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2f801a43b010",
+      "question": "Why can a competitive firm continue producing despite an economic loss in the short run?",
+      "options": [
+        "Because losses increase profit",
+        "It may cover variable cost and part of fixed cost, losing less than if it shuts down",
+        "Because fixed cost becomes zero",
+        "Because price is always above average total cost"
+      ],
+      "answer_index": 1,
+      "explanation": "If P is at least AVC, producing can contribute toward fixed cost and reduce the short-run loss.",
+      "difficulty": "hard",
+      "qa": "new_economics_ncert_pdf"
+    },
+    {
+      "id": "ncq_38f6e76596d6",
+      "question": "What does a perfectly elastic demand curve faced by one competitive firm mean?",
+      "options": [
+        "A small price increase can cause buyers to switch to other sellers",
+        "The firm can sell any quantity at any price",
+        "Demand is completely unresponsive to price",
+        "The firm’s output is fixed by law"
+      ],
+      "answer_index": 0,
+      "explanation": "The firm takes market price; buyers can purchase the homogeneous good from other sellers.",
+      "difficulty": "medium",
+      "qa": "new_economics_ncert_pdf"
+    }
+  ]
+}
