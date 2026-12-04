@@ -18,6 +18,24 @@ for (const exam of fs.readdirSync(source)) {
     }
   }
 }
+// Chapter rollouts publish a combined bank at ncertv2/<subject>/class<N>/all-practice.json.
+// For those hubs this is the live practice set; the older ncert/<subject>/class<N>.json is only its legacy subset.
+const ncertv2 = path.join(source,'ncertv2');
+if (fs.existsSync(ncertv2)) {
+  for (const subject of fs.readdirSync(ncertv2)) {
+    const subjectDir = path.join(ncertv2,subject);
+    if (!fs.statSync(subjectDir).isDirectory()) continue;
+    for (const clsDirName of fs.readdirSync(subjectDir)) {
+      const match = /^class(\d+)$/.exec(clsDirName);
+      if (!match) continue;
+      const bankFile = path.join(subjectDir,clsDirName,'all-practice.json');
+      const hubUrl = `/ncert/${subject}/${clsDirName}/`;
+      if (!fs.existsSync(bankFile) || !fs.existsSync(path.join(root,hubUrl.slice(1),'index.html'))) continue;
+      const bank = JSON.parse(fs.readFileSync(bankFile,'utf8'));
+      counts.set(hubUrl,bank.questions.filter(usable).length);
+    }
+  }
+}
 for (const entry of index.filter(e=>e.type==='Topic' && counts.has(e.url))) {
   entry.copy=entry.copy.replace(/[\d,]+ questions\b/,counts.get(entry.url).toLocaleString('en-IN')+' questions');
 }

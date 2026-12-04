@@ -83,6 +83,45 @@
         "A sign change of f'(x) from positive to negative indicates a local maximum; a change from negative to positive indicates a local minimum.",
         "For absolute extrema on a closed interval, compare function values at interior critical points and at both endpoints."
       ]
+    },
+    {
+      "n": 7,
+      "slug": "integrals",
+      "title": "Integrals",
+      "summary": "Practise standard antiderivatives, substitution, trigonometric identities, partial fractions, integration by parts, definite integrals and their properties.",
+      "facts": [
+        "An antiderivative F of f satisfies F'(x)=f(x); an indefinite integral includes an arbitrary constant C.",
+        "Substitution reverses the chain rule by replacing an inner function and its differential.",
+        "Partial fractions can simplify suitable rational functions before integration.",
+        "Integration by parts follows integral u dv = uv - integral v du.",
+        "The Fundamental Theorem of Calculus evaluates a definite integral using an antiderivative at its endpoints."
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "application-of-integrals",
+      "title": "Application of Integrals",
+      "summary": "Find areas bounded by simple curves, lines, circles, parabolas and ellipses using vertical or horizontal strips.",
+      "facts": [
+        "For a nonnegative curve y=f(x), vertical strips give area integral f(x) dx between the stated x-limits.",
+        "When x is expressed as a function of y, horizontal strips give area integral x dy between the stated y-limits.",
+        "For area between two curves, integrate the upper curve minus the lower curve over the interval.",
+        "A semicircle has half the area of its circle; a quadrant has one quarter of the circle's area.",
+        "The area of an ellipse with semiaxes a and b is pi ab; a quadrant has area pi ab/4."
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "differential-equations",
+      "title": "Differential Equations",
+      "summary": "Identify order and degree, form equations from solution families, and solve first-order equations by separation, homogeneous substitution and integrating factors.",
+      "facts": [
+        "The order is the order of the highest derivative present in the equation.",
+        "The degree is the power of the highest-order derivative after the equation is polynomial in its derivatives.",
+        "A general solution contains arbitrary constants; initial conditions select a particular solution.",
+        "A separable equation can be rearranged so each variable and its differential occur on opposite sides.",
+        "For y'+P(x)y=Q(x), an integrating factor is exp(integral P(x) dx)."
+      ]
     }
   ]
 }

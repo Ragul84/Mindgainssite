@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Integrals",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Integrals",
+  "chapter": 7,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch07-integrals",
+  "source": "Original MindGains practice based on NCERT Mathematics Part II, Class XII, Reprint 2026-27, Chapter 7 (Integrals; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh201.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_ab8d5301629d",
+      "question": "Find the indefinite integral of x^2.",
+      "options": [
+        "x^3 + C",
+        "x^3/3 + C",
+        "x^2/2 + C",
+        "2x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Apply the power rule: increase the exponent by one and divide by the new exponent.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_66beb51f6538",
+      "question": "Find the indefinite integral of 3x^2 + 2x - 4.",
+      "options": [
+        "x^3 + 2x^2 - 4 + C",
+        "x^3 + x^2 + 4x + C",
+        "x^3 + x^2 - 4x + C",
+        "3x^3 + x^2 - 4x + C"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrate each term: 3x^2 gives x^3, 2x gives x^2, and -4 gives -4x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_fe0791c24686",
+      "question": "Find the indefinite integral of 1/x for x not equal to zero.",
+      "options": [
+        "x ln|x| + C",
+        "-ln|x| + C",
+        "ln|x| + C",
+        "1/x^2 + C"
+      ],
+      "answer_index": 2,
+      "explanation": "The standard antiderivative of 1/x on either side of zero is ln|x| + C.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_b43d2f38843e",
+      "question": "Find the indefinite integral of e^(2x).",
+      "options": [
+        "e^(2x)/2 + C",
+        "2e^(2x) + C",
+        "e^x/2 + C",
+        "e^(2x) + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Since the derivative of e^(2x) is 2e^(2x), divide by 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4d4c27a719cd",
+      "question": "Find the indefinite integral of sin x.",
+      "options": [
+        "cos x + C",
+        "-sin x + C",
+        "sin x + C",
+        "-cos x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of -cos x is sin x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_0944bcbc9119",
+      "question": "Find the indefinite integral of cos x.",
+      "options": [
+        "-sin x + C",
+        "cos x + C",
+        "-cos x + C",
+        "sin x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of sin x is cos x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_61a890745e14",
+      "question": "Find the indefinite integral of sec^2 x.",
+      "options": [
+        "sec x + C",
+        "cot x + C",
+        "-tan x + C",
+        "tan x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of tan x is sec^2 x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3671e78b5906",
+      "question": "Find the indefinite integral of 1/(1 + x^2).",
+      "options": [
+        "ln(1 + x^2) + C",
+        "-tan^-1 x + C",
+        "tan^-1 x + C",
+        "sin^-1 x + C"
+      ],
+      "answer_index": 2,
+      "explanation": "The derivative of tan^-1 x is 1/(1 + x^2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c1be53f7f484",
+      "question": "Find the indefinite integral of 1/sqrt(1 - x^2), for |x| < 1.",
+      "options": [
+        "cos^-1 x + C",
+        "tan^-1 x + C",
+        "sqrt(1 - x^2) + C",
+        "sin^-1 x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "This is the standard derivative form for sin^-1 x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1887566fef92",
+      "question": "Find the indefinite integral of 1/sqrt(x), for x > 0.",
+      "options": [
+        "2sqrt(x) + C",
+        "sqrt(x) + C",
+        "2x^(3/2)/3 + C",
+        "ln(x) + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Rewrite the integrand as x^(-1/2); its antiderivative is x^(1/2)/(1/2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4988affe8a22",
+      "question": "Find the indefinite integral of 2x(x^2 + 1)^3.",
+      "options": [
+        "(x^2 + 1)^4 + C",
+        "(x^2 + 1)^3/4 + C",
+        "2(x^2 + 1)^4 + C",
+        "(x^2 + 1)^4/4 + C"
+      ],
+      "answer_index": 3,
+      "explanation": "Let u = x^2 + 1, so du = 2x dx; integrating u^3 gives u^4/4 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_23388c5a70e1",
+      "question": "Find the indefinite integral of 3(3x + 2)^4.",
+      "options": [
+        "3(3x + 2)^5/5 + C",
+        "(3x + 2)^5/5 + C",
+        "(3x + 2)^5 + C",
+        "(3x + 2)^4/4 + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Let u = 3x + 2, so du = 3 dx; integrating u^4 gives u^5/5 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_45ce3f6d19e7",
+      "question": "Find the indefinite integral of 2x e^(x^2).",
+      "options": [
+        "2e^(x^2) + C",
+        "x e^(x^2) + C",
+        "e^(2x) + C",
+        "e^(x^2) + C"
+      ],
+      "answer_index": 3,
+      "explanation": "With u = x^2, du = 2x dx, so the integral is e^u + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_2b311afe2b78",
+      "question": "Find the indefinite integral of 2x/(x^2 + 4).",
+      "options": [
+        "tan^-1(x/2) + C",
+        "ln(x^2 + 4) + C",
+        "2ln(x^2 + 4) + C",
+        "1/(x^2 + 4) + C"
+      ],
+      "answer_index": 1,
+      "explanation": "The numerator is the derivative of the denominator, so the integral is ln(x^2 + 4) + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_c0195f470a33",
+      "question": "Find the indefinite integral of cos x/(1 + sin x), on an interval where it is defined.",
+      "options": [
+        "ln|1 + sin x| + C",
+        "sin x/(1 + cos x) + C",
+        "1/(1 + sin x) + C",
+        "-ln|1 + sin x| + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Set u = 1 + sin x; then du = cos x dx and the integral is ln|u| + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_af9f653336eb",
+      "question": "Find the indefinite integral of sin x cos x.",
+      "options": [
+        "-sin^2 x/2 + C",
+        "sin^2 x/2 + C",
+        "cos^2 x/2 + C",
+        "sin(2x) + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Use u = sin x and du = cos x dx; the integral becomes u^2/2 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_e8b58525005a",
+      "question": "Find the indefinite integral of sin^2 x.",
+      "options": [
+        "x/2 - sin(2x)/4 + C",
+        "x/2 + sin(2x)/4 + C",
+        "sin^3 x/3 + C",
+        "x - sin(2x)/2 + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Use sin^2 x = (1 - cos 2x)/2, then integrate each term.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a66c89e4f778",
+      "question": "Find the indefinite integral of cos^2 x.",
+      "options": [
+        "cos^3 x/3 + C",
+        "x + sin(2x)/2 + C",
+        "x/2 + sin(2x)/4 + C",
+        "x/2 - sin(2x)/4 + C"
+      ],
+      "answer_index": 2,
+      "explanation": "Use cos^2 x = (1 + cos 2x)/2, then integrate each term.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_236d869d39d0",
+      "question": "Find the indefinite integral of 1/(x^2 - 1), for x not equal to plus or minus 1.",
+      "options": [
+        "1/(x - 1) + C",
+        "ln|(x - 1)/(x + 1)|/2 + C",
+        "ln|x^2 - 1| + C",
+        "ln|(x + 1)/(x - 1)|/2 + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Use partial fractions: 1/(x^2 - 1) = 1/2[1/(x - 1) - 1/(x + 1)].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_e41aba6c5deb",
+      "question": "Find the indefinite integral of 1/((x + 1)(x + 2)).",
+      "options": [
+        "ln|x + 1| - ln|x + 2| + C",
+        "ln|x + 1| + ln|x + 2| + C",
+        "1/(x + 1) - 1/(x + 2) + C",
+        "ln|x + 2| - ln|x + 1| + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Partial fractions give 1/(x + 1) - 1/(x + 2); integrate the two terms.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_780570312a2d",
+      "question": "Find the indefinite integral of 1/(x^2 + 4).",
+      "options": [
+        "tan^-1(x/2)/2 + C",
+        "tan^-1(x/2) + C",
+        "2tan^-1(x/2) + C",
+        "ln(x^2 + 4) + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Use the standard form integral dx/(x^2 + a^2) = (1/a)tan^-1(x/a) + C, with a = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_8c086c5f52b2",
+      "question": "Find the indefinite integral of x e^x.",
+      "options": [
+        "e^x(x - 1) + C",
+        "xe^x + C",
+        "e^x(x + 1) + C",
+        "e^x - x + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Integration by parts with u = x and dv = e^x dx gives xe^x - integral(e^x dx).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a0836d8f6f42",
+      "question": "Find the indefinite integral of x sin x.",
+      "options": [
+        "-x cos x + sin x + C",
+        "x cos x - sin x + C",
+        "-x sin x - cos x + C",
+        "x sin x + cos x + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Integration by parts with u = x and dv = sin x dx gives -x cos x + integral(cos x dx).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4694ab5a738d",
+      "question": "Find the indefinite integral of ln x, for x > 0.",
+      "options": [
+        "x/ln x + C",
+        "x ln x + x + C",
+        "x ln x - x + C",
+        "ln x + C"
+      ],
+      "answer_index": 2,
+      "explanation": "By parts, take u = ln x and dv = dx; the result is x ln x - integral(1 dx).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_76294e3fb527",
+      "question": "Find the indefinite integral of x ln x, for x > 0.",
+      "options": [
+        "x ln x - x + C",
+        "x^2 ln x/2 + x^2/4 + C",
+        "x^2 ln x/2 - x^2/4 + C",
+        "x^2 ln x - x^2/2 + C"
+      ],
+      "answer_index": 2,
+      "explanation": "By parts with u = ln x and dv = x dx, the result is (x^2/2)ln x - x^2/4 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9ada753b9f1",
+      "question": "Evaluate the definite integral of x from 0 to 2.",
+      "options": [
+        "1",
+        "4",
+        "8",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "An antiderivative is x^2/2; its values at 2 and 0 differ by 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_4e984df15f66",
+      "question": "Evaluate the definite integral of 2x from 1 to 3.",
+      "options": [
+        "4",
+        "10",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "An antiderivative is x^2; 3^2 - 1^2 = 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_d2fb50fc6b11",
+      "question": "Evaluate the definite integral of sin x from 0 to pi.",
+      "options": [
+        "1",
+        "pi units",
+        "2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "An antiderivative is -cos x; -cos(pi) - [-cos(0)] = 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f90e7f1d7c72",
+      "question": "What is the definite integral of x^3 from -1 to 1?",
+      "options": [
+        "1/2",
+        "2",
+        "-1/2",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "x^3 is an odd function and the limits are symmetric about zero, so the integral is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_a03e99ca9f79",
+      "question": "What is the definite integral of x^2 from -2 to 2?",
+      "options": [
+        "16/3",
+        "8/3",
+        "4",
+        "16/9"
+      ],
+      "answer_index": 0,
+      "explanation": "x^2 is even, so the integral is 2 times integral from 0 to 2: 2(8/3) = 16/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    }
+  ]
+}

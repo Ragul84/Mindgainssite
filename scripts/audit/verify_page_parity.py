@@ -22,6 +22,8 @@ def _strip(j):
 def _count_copy(s):
     s = re.sub(r'\bPractise [\d,]+ (Class \d+)', r'Practise \1', s)
     s = re.sub(r'^[\d,]+\s+(Class\s?\d+)', r'\1', s)
+    s = re.sub(r'\bPractice [\d,]+ (Class\s?\d+ MCQ questions)', r'Practice <COUNT> \1', s, flags=re.I)
+    s = re.sub(r'\bTake the full [\d,]+(-question )', r'Take the full <COUNT>\1', s, flags=re.I)
     return re.sub(r'\b[\d,]+\s+(?:free\s+)?practice questions\b', 'practice questions', s, flags=re.I)
 def ldn(blocks):
     out = []
@@ -83,7 +85,7 @@ for f in files:
     }
     repaired_facts = {class_space(k): class_space(v) for k,v in repaired_facts.items()}
     intentionally_removed = lambda t: (t == '?' or INTRO.match(t) or re.fullmatch(r'[\d,]+', t) or re.fullmatch(r'[\d,]+ practice questions', t, re.I) or re.fullmatch(r'Part \d+ \u00b7 [\d,]+ practice questions', t, re.I) or re.fullmatch(r'easy \u00b7 [\d,]+ medium \u00b7 [\d,]+ hard', t) or re.fullmatch(r'Practise all [\d,]+ in a shuffled round', t, re.I) or re.fullmatch(r'[\d,]+ of [\d,]+ questions from this chapter\. The shuffled round below draws from all [\d,]+\.', t) or re.fullmatch(r'[\d,]+/[\d,]+ answered \u00b7 [\d,]+ correct', t) or re.fullmatch(r'Question 1 / [\d,]+', t) or re.fullmatch(r'.+ \u00b7 [\d,]+ practice questions', t, re.I) or t in ('Chapter MCQs', 'You are here', 'play_arrow', 'Start Quiz', 'Start practising', 'Pick a subject'))
-    lost = [t for t in b.texts if repaired_facts.get(class_space(t), class_space(t).replace('CnH2n?2', 'CnH2n-2')) not in at and not intentionally_removed(t)]
+    lost = [t for t in b.texts if class_space(_count_copy(repaired_facts.get(class_space(t), class_space(t).replace('CnH2n?2', 'CnH2n-2')))) not in class_space(_count_copy(at)) and not intentionally_removed(t)]
     if 'data-start-label' not in new: lost = [t for t in lost if t not in ('play_arrow', 'Start Quiz', 'Start practising')]
     chk(not lost, f'text lost {lost[:2]}')  # question-count labels and difficulty tallies were intentionally removed from chapter pages
 print(f'pages checked: {checked}; question cards {nq}')

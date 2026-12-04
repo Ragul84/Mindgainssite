@@ -2483,6 +2483,1266 @@
       "explanation": "For a closed interval, compare values at critical points inside it and at both endpoints.",
       "difficulty": "easy",
       "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_ab8d5301629d",
+      "question": "Find the indefinite integral of x^2.",
+      "options": [
+        "x^3 + C",
+        "x^3/3 + C",
+        "x^2/2 + C",
+        "2x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Apply the power rule: increase the exponent by one and divide by the new exponent.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_66beb51f6538",
+      "question": "Find the indefinite integral of 3x^2 + 2x - 4.",
+      "options": [
+        "x^3 + 2x^2 - 4 + C",
+        "x^3 + x^2 + 4x + C",
+        "x^3 + x^2 - 4x + C",
+        "3x^3 + x^2 - 4x + C"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrate each term: 3x^2 gives x^3, 2x gives x^2, and -4 gives -4x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_fe0791c24686",
+      "question": "Find the indefinite integral of 1/x for x not equal to zero.",
+      "options": [
+        "x ln|x| + C",
+        "-ln|x| + C",
+        "ln|x| + C",
+        "1/x^2 + C"
+      ],
+      "answer_index": 2,
+      "explanation": "The standard antiderivative of 1/x on either side of zero is ln|x| + C.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_b43d2f38843e",
+      "question": "Find the indefinite integral of e^(2x).",
+      "options": [
+        "e^(2x)/2 + C",
+        "2e^(2x) + C",
+        "e^x/2 + C",
+        "e^(2x) + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Since the derivative of e^(2x) is 2e^(2x), divide by 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_4d4c27a719cd",
+      "question": "Find the indefinite integral of sin x.",
+      "options": [
+        "cos x + C",
+        "-sin x + C",
+        "sin x + C",
+        "-cos x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of -cos x is sin x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_0944bcbc9119",
+      "question": "Find the indefinite integral of cos x.",
+      "options": [
+        "-sin x + C",
+        "cos x + C",
+        "-cos x + C",
+        "sin x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of sin x is cos x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_61a890745e14",
+      "question": "Find the indefinite integral of sec^2 x.",
+      "options": [
+        "sec x + C",
+        "cot x + C",
+        "-tan x + C",
+        "tan x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of tan x is sec^2 x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_3671e78b5906",
+      "question": "Find the indefinite integral of 1/(1 + x^2).",
+      "options": [
+        "ln(1 + x^2) + C",
+        "-tan^-1 x + C",
+        "tan^-1 x + C",
+        "sin^-1 x + C"
+      ],
+      "answer_index": 2,
+      "explanation": "The derivative of tan^-1 x is 1/(1 + x^2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_c1be53f7f484",
+      "question": "Find the indefinite integral of 1/sqrt(1 - x^2), for |x| < 1.",
+      "options": [
+        "cos^-1 x + C",
+        "tan^-1 x + C",
+        "sqrt(1 - x^2) + C",
+        "sin^-1 x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "This is the standard derivative form for sin^-1 x.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_1887566fef92",
+      "question": "Find the indefinite integral of 1/sqrt(x), for x > 0.",
+      "options": [
+        "2sqrt(x) + C",
+        "sqrt(x) + C",
+        "2x^(3/2)/3 + C",
+        "ln(x) + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Rewrite the integrand as x^(-1/2); its antiderivative is x^(1/2)/(1/2).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_4988affe8a22",
+      "question": "Find the indefinite integral of 2x(x^2 + 1)^3.",
+      "options": [
+        "(x^2 + 1)^4 + C",
+        "(x^2 + 1)^3/4 + C",
+        "2(x^2 + 1)^4 + C",
+        "(x^2 + 1)^4/4 + C"
+      ],
+      "answer_index": 3,
+      "explanation": "Let u = x^2 + 1, so du = 2x dx; integrating u^3 gives u^4/4 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_23388c5a70e1",
+      "question": "Find the indefinite integral of 3(3x + 2)^4.",
+      "options": [
+        "3(3x + 2)^5/5 + C",
+        "(3x + 2)^5/5 + C",
+        "(3x + 2)^5 + C",
+        "(3x + 2)^4/4 + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Let u = 3x + 2, so du = 3 dx; integrating u^4 gives u^5/5 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_45ce3f6d19e7",
+      "question": "Find the indefinite integral of 2x e^(x^2).",
+      "options": [
+        "2e^(x^2) + C",
+        "x e^(x^2) + C",
+        "e^(2x) + C",
+        "e^(x^2) + C"
+      ],
+      "answer_index": 3,
+      "explanation": "With u = x^2, du = 2x dx, so the integral is e^u + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_2b311afe2b78",
+      "question": "Find the indefinite integral of 2x/(x^2 + 4).",
+      "options": [
+        "tan^-1(x/2) + C",
+        "ln(x^2 + 4) + C",
+        "2ln(x^2 + 4) + C",
+        "1/(x^2 + 4) + C"
+      ],
+      "answer_index": 1,
+      "explanation": "The numerator is the derivative of the denominator, so the integral is ln(x^2 + 4) + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_c0195f470a33",
+      "question": "Find the indefinite integral of cos x/(1 + sin x), on an interval where it is defined.",
+      "options": [
+        "ln|1 + sin x| + C",
+        "sin x/(1 + cos x) + C",
+        "1/(1 + sin x) + C",
+        "-ln|1 + sin x| + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Set u = 1 + sin x; then du = cos x dx and the integral is ln|u| + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_af9f653336eb",
+      "question": "Find the indefinite integral of sin x cos x.",
+      "options": [
+        "-sin^2 x/2 + C",
+        "sin^2 x/2 + C",
+        "cos^2 x/2 + C",
+        "sin(2x) + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Use u = sin x and du = cos x dx; the integral becomes u^2/2 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_e8b58525005a",
+      "question": "Find the indefinite integral of sin^2 x.",
+      "options": [
+        "x/2 - sin(2x)/4 + C",
+        "x/2 + sin(2x)/4 + C",
+        "sin^3 x/3 + C",
+        "x - sin(2x)/2 + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Use sin^2 x = (1 - cos 2x)/2, then integrate each term.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_a66c89e4f778",
+      "question": "Find the indefinite integral of cos^2 x.",
+      "options": [
+        "cos^3 x/3 + C",
+        "x + sin(2x)/2 + C",
+        "x/2 + sin(2x)/4 + C",
+        "x/2 - sin(2x)/4 + C"
+      ],
+      "answer_index": 2,
+      "explanation": "Use cos^2 x = (1 + cos 2x)/2, then integrate each term.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_236d869d39d0",
+      "question": "Find the indefinite integral of 1/(x^2 - 1), for x not equal to plus or minus 1.",
+      "options": [
+        "1/(x - 1) + C",
+        "ln|(x - 1)/(x + 1)|/2 + C",
+        "ln|x^2 - 1| + C",
+        "ln|(x + 1)/(x - 1)|/2 + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Use partial fractions: 1/(x^2 - 1) = 1/2[1/(x - 1) - 1/(x + 1)].",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_e41aba6c5deb",
+      "question": "Find the indefinite integral of 1/((x + 1)(x + 2)).",
+      "options": [
+        "ln|x + 1| - ln|x + 2| + C",
+        "ln|x + 1| + ln|x + 2| + C",
+        "1/(x + 1) - 1/(x + 2) + C",
+        "ln|x + 2| - ln|x + 1| + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Partial fractions give 1/(x + 1) - 1/(x + 2); integrate the two terms.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_780570312a2d",
+      "question": "Find the indefinite integral of 1/(x^2 + 4).",
+      "options": [
+        "tan^-1(x/2)/2 + C",
+        "tan^-1(x/2) + C",
+        "2tan^-1(x/2) + C",
+        "ln(x^2 + 4) + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Use the standard form integral dx/(x^2 + a^2) = (1/a)tan^-1(x/a) + C, with a = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_8c086c5f52b2",
+      "question": "Find the indefinite integral of x e^x.",
+      "options": [
+        "e^x(x - 1) + C",
+        "xe^x + C",
+        "e^x(x + 1) + C",
+        "e^x - x + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Integration by parts with u = x and dv = e^x dx gives xe^x - integral(e^x dx).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_a0836d8f6f42",
+      "question": "Find the indefinite integral of x sin x.",
+      "options": [
+        "-x cos x + sin x + C",
+        "x cos x - sin x + C",
+        "-x sin x - cos x + C",
+        "x sin x + cos x + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Integration by parts with u = x and dv = sin x dx gives -x cos x + integral(cos x dx).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_4694ab5a738d",
+      "question": "Find the indefinite integral of ln x, for x > 0.",
+      "options": [
+        "x/ln x + C",
+        "x ln x + x + C",
+        "x ln x - x + C",
+        "ln x + C"
+      ],
+      "answer_index": 2,
+      "explanation": "By parts, take u = ln x and dv = dx; the result is x ln x - integral(1 dx).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_76294e3fb527",
+      "question": "Find the indefinite integral of x ln x, for x > 0.",
+      "options": [
+        "x ln x - x + C",
+        "x^2 ln x/2 + x^2/4 + C",
+        "x^2 ln x/2 - x^2/4 + C",
+        "x^2 ln x - x^2/2 + C"
+      ],
+      "answer_index": 2,
+      "explanation": "By parts with u = ln x and dv = x dx, the result is (x^2/2)ln x - x^2/4 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_f9ada753b9f1",
+      "question": "Evaluate the definite integral of x from 0 to 2.",
+      "options": [
+        "1",
+        "4",
+        "8",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "An antiderivative is x^2/2; its values at 2 and 0 differ by 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_4e984df15f66",
+      "question": "Evaluate the definite integral of 2x from 1 to 3.",
+      "options": [
+        "4",
+        "10",
+        "8",
+        "6"
+      ],
+      "answer_index": 2,
+      "explanation": "An antiderivative is x^2; 3^2 - 1^2 = 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_d2fb50fc6b11",
+      "question": "Evaluate the definite integral of sin x from 0 to pi.",
+      "options": [
+        "1",
+        "pi units",
+        "2",
+        "0"
+      ],
+      "answer_index": 2,
+      "explanation": "An antiderivative is -cos x; -cos(pi) - [-cos(0)] = 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_f90e7f1d7c72",
+      "question": "What is the definite integral of x^3 from -1 to 1?",
+      "options": [
+        "1/2",
+        "2",
+        "-1/2",
+        "0"
+      ],
+      "answer_index": 3,
+      "explanation": "x^3 is an odd function and the limits are symmetric about zero, so the integral is zero.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_integrals_ncq_a03e99ca9f79",
+      "question": "What is the definite integral of x^2 from -2 to 2?",
+      "options": [
+        "16/3",
+        "8/3",
+        "4",
+        "16/9"
+      ],
+      "answer_index": 0,
+      "explanation": "x^2 is even, so the integral is 2 times integral from 0 to 2: 2(8/3) = 16/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_7ec987beede7",
+      "question": "Find the area under y = x from x = 0 to x = 2.",
+      "options": [
+        "4 square units",
+        "8 square units",
+        "2 square units",
+        "1 square unit"
+      ],
+      "answer_index": 2,
+      "explanation": "Area = integral from 0 to 2 of x dx = [x^2/2] from 0 to 2 = 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_80e1fdfd5756",
+      "question": "Find the area under y = x^2 from x = 0 to x = 2.",
+      "options": [
+        "8/3 square units",
+        "4/3 square units",
+        "2 square units",
+        "8 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "Area = integral from 0 to 2 of x^2 dx = [x^3/3] from 0 to 2 = 8/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_ee1af764e9bd",
+      "question": "Find the area under y = 2x + 1 from x = 0 to x = 3.",
+      "options": [
+        "10 square units",
+        "15 square units",
+        "12 square units",
+        "9 square units"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrate 2x + 1: [x^2 + x] from 0 to 3 = 9 + 3 = 12.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_0100a9af2440",
+      "question": "Find the area under the constant curve y = 3 from x = 1 to x = 5.",
+      "options": [
+        "15 square units",
+        "9 square units",
+        "4 square units",
+        "12 square units"
+      ],
+      "answer_index": 3,
+      "explanation": "The region is a rectangle of width 4 and height 3, so its area is 12.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_a0227ae1d262",
+      "question": "Find the area under y = 4 - x from x = 0 to x = 4.",
+      "options": [
+        "8 square units",
+        "4 square units",
+        "12 square units",
+        "16 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "The graph and x-axis form a triangle with base 4 and height 4; area = 8.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_881e55cabae6",
+      "question": "Find the area under y = sin x from x = 0 to x = pi.",
+      "options": [
+        "2 square units",
+        "1 square unit",
+        "pi square units",
+        "0 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "The integral is [-cos x] from 0 to pi = 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_f319093d96bb",
+      "question": "Find the area under y = cos x from x = 0 to x = pi/2.",
+      "options": [
+        "2 square units",
+        "1 square unit",
+        "pi/2 square units",
+        "0 square units"
+      ],
+      "answer_index": 1,
+      "explanation": "The integral is [sin x] from 0 to pi/2 = 1.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_255ab76bd62a",
+      "question": "Find the area under y = 1/x from x = 1 to x = 2.",
+      "options": [
+        "2 square units",
+        "ln 3 square units",
+        "1/2 square unit",
+        "ln 2 square units"
+      ],
+      "answer_index": 3,
+      "explanation": "The area is [ln x] from 1 to 2 = ln 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_d586752147f1",
+      "question": "Find the area under y = sqrt(x) from x = 0 to x = 4.",
+      "options": [
+        "8/3 square units",
+        "4 square units",
+        "16 square units",
+        "16/3 square units"
+      ],
+      "answer_index": 3,
+      "explanation": "Integrate x^(1/2): (2/3)x^(3/2); at x = 4 this is 16/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_6b2634fdc085",
+      "question": "Find the area under y = 2sqrt(x) from x = 0 to x = 4.",
+      "options": [
+        "32 square units",
+        "32/3 square units",
+        "16/3 square units",
+        "8 square units"
+      ],
+      "answer_index": 1,
+      "explanation": "Twice the preceding integral gives 2(16/3) = 32/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_4ce8bf08a02e",
+      "question": "Find the area under y = 4 - x^2 from x = 0 to x = 2.",
+      "options": [
+        "16/3 square units",
+        "8/3 square units",
+        "32/3 square units",
+        "4 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "Integrate 4 - x^2: [4x - x^3/3] from 0 to 2 = 8 - 8/3 = 16/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_5e339d7d303f",
+      "question": "Find the area under y = 1 - x^2 from x = -1 to x = 1.",
+      "options": [
+        "1 square unit",
+        "4 square units",
+        "4/3 square units",
+        "2/3 square units"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrate 1 - x^2: [x - x^3/3] from -1 to 1 = 4/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_2360a14856b6",
+      "question": "Find the area under y = 4x - x^2 from x = 0 to x = 4.",
+      "options": [
+        "32 square units",
+        "32/3 square units",
+        "16/3 square units",
+        "8 square units"
+      ],
+      "answer_index": 1,
+      "explanation": "Integrate 4x - x^2: [2x^2 - x^3/3] from 0 to 4 = 32 - 64/3 = 32/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_fd42d8d52a6e",
+      "question": "Find the area between y = x and y = x^2 from x = 0 to x = 1.",
+      "options": [
+        "1/3 square unit",
+        "1/2 square unit",
+        "2/3 square unit",
+        "1/6 square unit"
+      ],
+      "answer_index": 3,
+      "explanation": "On this interval x is above x^2; integrate x - x^2 from 0 to 1 to get 1/2 - 1/3 = 1/6.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_9ea6529283e7",
+      "question": "Find the area between y = 2x and y = x^2 from x = 0 to x = 2.",
+      "options": [
+        "8/3 square units",
+        "4 square units",
+        "4/3 square units",
+        "2/3 square unit"
+      ],
+      "answer_index": 2,
+      "explanation": "On this interval 2x is above x^2; integrate 2x - x^2 from 0 to 2 to get 4 - 8/3 = 4/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_ee1689187d5c",
+      "question": "Find the area between y = 4 and y = x^2 from x = 0 to x = 2.",
+      "options": [
+        "8/3 square units",
+        "8 square units",
+        "16/3 square units",
+        "32/3 square units"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrate 4 - x^2 from 0 to 2 to obtain 8 - 8/3 = 16/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_846728d4349e",
+      "question": "Find the area between y = 4 and y = x^2 from x = -2 to x = 2.",
+      "options": [
+        "32/3 square units",
+        "16/3 square units",
+        "8 square units",
+        "16 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "The integrand 4 - x^2 is even; double its integral from 0 to 2, giving 32/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_5a78d42981c1",
+      "question": "Find the area between y = 2x and y = x from x = 0 to x = 3.",
+      "options": [
+        "3 square units",
+        "6 square units",
+        "9/2 square units",
+        "9 square units"
+      ],
+      "answer_index": 2,
+      "explanation": "The vertical gap is x; integrate x from 0 to 3 to get 9/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_5e76fb86441f",
+      "question": "Find the area between y = x + 1 and the x-axis from x = -1 to x = 1.",
+      "options": [
+        "3 square units",
+        "4 square units",
+        "2 square units",
+        "1 square unit"
+      ],
+      "answer_index": 2,
+      "explanation": "The line meets the x-axis at -1 and reaches height 2 at x = 1; the triangular area is 2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_c3faab12b29e",
+      "question": "Find the area under the upper semicircle y = sqrt(4 - x^2) from x = -2 to x = 2.",
+      "options": [
+        "pi/2 square unit",
+        "2pi square units",
+        "pi square units",
+        "4pi square units"
+      ],
+      "answer_index": 1,
+      "explanation": "This region is a semicircle of radius 2, so its area is half of pi(2^2) = 2pi.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_c6f57ca7bbaf",
+      "question": "Find the area under y = sqrt(4 - x^2) from x = 0 to x = 2.",
+      "options": [
+        "pi/2 square unit",
+        "4pi square units",
+        "pi square units",
+        "2pi square units"
+      ],
+      "answer_index": 2,
+      "explanation": "This is a quarter circle of radius 2, with area pi(2^2)/4 = pi.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_9bf4d6425a93",
+      "question": "Find the area under the upper semicircle y = sqrt(9 - x^2) from x = -3 to x = 3.",
+      "options": [
+        "9pi/4 square units",
+        "9pi/2 square units",
+        "9pi square units",
+        "3pi square units"
+      ],
+      "answer_index": 1,
+      "explanation": "The region is half a circle of radius 3; area = pi(3^2)/2 = 9pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_5cee15c538ce",
+      "question": "Find the area under y = sqrt(1 - x^2) from x = -1 to x = 1.",
+      "options": [
+        "pi/2 square unit",
+        "pi square units",
+        "1/2 square unit",
+        "2pi square units"
+      ],
+      "answer_index": 0,
+      "explanation": "The curve is the upper half of a unit circle, so its area is pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_b8478af593f3",
+      "question": "Find the area enclosed by x^2/9 + y^2/4 = 1 in the first quadrant.",
+      "options": [
+        "3pi/2 square units",
+        "6pi square units",
+        "3pi square units",
+        "3pi/4 square unit"
+      ],
+      "answer_index": 0,
+      "explanation": "The first-quadrant region is one quarter of an ellipse with semiaxes 3 and 2; area = pi(3)(2)/4 = 3pi/2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_504031c0c1e7",
+      "question": "Using horizontal strips, find the area for x = 2y from y = 0 to y = 3.",
+      "options": [
+        "9 square units",
+        "6 square units",
+        "12 square units",
+        "18 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "A horizontal strip has width x = 2y; integrate 2y from 0 to 3 to get 9.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_0af73d04f3ec",
+      "question": "Using horizontal strips, find the area for x = y^2 from y = 0 to y = 2.",
+      "options": [
+        "2 square units",
+        "4 square units",
+        "8/3 square units",
+        "4/3 square units"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrate the horizontal width y^2 from 0 to 2: [y^3/3] = 8/3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_5bcf46448d10",
+      "question": "Find the area enclosed by y = 2x, x = 0 and x = 2, above the x-axis.",
+      "options": [
+        "8 square units",
+        "4 square units",
+        "2 square units",
+        "6 square units"
+      ],
+      "answer_index": 1,
+      "explanation": "Integrate 2x from 0 to 2, or use a triangle with base 2 and height 4: area = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_317adb7febe7",
+      "question": "Find the area between y = 4 and y = 2x from x = 0 to x = 2.",
+      "options": [
+        "2 square units",
+        "6 square units",
+        "8 square units",
+        "4 square units"
+      ],
+      "answer_index": 3,
+      "explanation": "The vertical gap is 4 - 2x; its integral from 0 to 2 is 8 - 4 = 4.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_2c7eea7858b2",
+      "question": "Find the area under y = 3x + 2 from x = 1 to x = 3.",
+      "options": [
+        "16 square units",
+        "12 square units",
+        "18 square units",
+        "20 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "Integrate 3x + 2: [3x^2/2 + 2x] from 1 to 3 = 19.5 - 3.5 = 16.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_application-of-integrals_ncq_3064d58083ab",
+      "question": "For a nonnegative curve y = f(x) on [a,b], which definite integral gives the area between the curve and the x-axis?",
+      "options": [
+        "The integral of f(x) dx from a to b.",
+        "The integral of x dx from a to b.",
+        "The integral of f'(x) dx from a to b.",
+        "The integral of f(x) dy from a to b."
+      ],
+      "answer_index": 0,
+      "explanation": "Vertical strips have height f(x) and width dx, so adding their areas gives the integral of f(x) dx.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_5957dfb25fa8",
+      "question": "What is the order of y'' + (y')^2 + 2y = 0?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "The highest derivative present is the second derivative y''.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_bcc84d6019bc",
+      "question": "What is the degree of (y'')^3 + (y')^2 + y = 0?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "The equation is polynomial in derivatives; the highest-order derivative y'' has power 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_0530f3a45f4b",
+      "question": "What is the order of y''' + y = 0?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "The highest derivative present is the third derivative.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_83d0c10ed4c0",
+      "question": "What is the degree of (y')^2 + y = 0?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "The highest-order derivative is y' and its power is 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_0997e4622133",
+      "question": "For sin(dy/dx) + y = 0, can the degree be defined in the usual polynomial form?",
+      "options": [
+        "Yes; the degree is 1.",
+        "Yes; the degree is 2.",
+        "Yes; the degree is 1/2.",
+        "No; the equation is not polynomial in the derivative."
+      ],
+      "answer_index": 3,
+      "explanation": "Degree is defined for an equation polynomial in its derivatives; the sine of the derivative is not polynomial in it.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_894f551fc8a3",
+      "question": "A differential equation is an equation involving which quantities?",
+      "options": [
+        "Only constants and independent variables.",
+        "Only algebraic powers of the independent variable.",
+        "A function value but never its derivatives.",
+        "A dependent variable and one or more of its derivatives."
+      ],
+      "answer_index": 3,
+      "explanation": "A differential equation relates a dependent variable to one or more derivatives with respect to an independent variable.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_54edb0af0d7b",
+      "question": "What does a general solution of a differential equation usually contain?",
+      "options": [
+        "Arbitrary constants.",
+        "Only fixed numerical values.",
+        "No functions or constants.",
+        "Only the independent variable."
+      ],
+      "answer_index": 0,
+      "explanation": "A general solution represents a family of solutions and contains arbitrary constants.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_08c0e7eed563",
+      "question": "What makes a solution particular rather than general?",
+      "options": [
+        "Conditions fix the arbitrary constants.",
+        "It has a higher derivative order.",
+        "It contains no dependent variable.",
+        "It must be a polynomial."
+      ],
+      "answer_index": 0,
+      "explanation": "Initial or boundary conditions determine the constants in the general solution.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_bf14250141f6",
+      "question": "Solve dy/dx = 3x^2.",
+      "options": [
+        "y = x^3/3 + C",
+        "y = x^3 + C",
+        "y = 3x^3 + C",
+        "y = x^2 + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Integrate both sides with respect to x: integral of 3x^2 is x^3 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_1763bed62cba",
+      "question": "Solve dy/dx = 2x.",
+      "options": [
+        "y = x^2/2 + C",
+        "y = x^2 + C",
+        "y = 2x^2 + C",
+        "y = x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Integrating 2x with respect to x gives x^2 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_af60cb07f8b2",
+      "question": "Solve dy/dx = 2y.",
+      "options": [
+        "y = C + 2e^x",
+        "y = Ce^(2x)",
+        "y = Ce^(-2x)",
+        "y = 2x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Separate variables: dy/y = 2 dx; integrating gives ln|y| = 2x + constant, so y = Ce^(2x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_bca39c5db670",
+      "question": "Solve dy/dx = -3y.",
+      "options": [
+        "y = Ce^(-3x)",
+        "y = Ce^(3x)",
+        "y = -3x + C",
+        "y = C - 3e^x"
+      ],
+      "answer_index": 0,
+      "explanation": "Separate variables: dy/y = -3 dx; exponentiating gives y = Ce^(-3x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_74069b3f992c",
+      "question": "Solve dy/dx = y/x, for x not equal to zero.",
+      "options": [
+        "y = Cx",
+        "y = C/x",
+        "y = x + C",
+        "y = Ce^x"
+      ],
+      "answer_index": 0,
+      "explanation": "Separate variables: dy/y = dx/x; hence ln|y| = ln|x| + constant and y = Cx.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_3d46d2d4a629",
+      "question": "Solve dy/dx = x/y.",
+      "options": [
+        "y = x + C",
+        "y^2 = 2x + C",
+        "y = x^2 + C",
+        "y^2 = x^2 + C"
+      ],
+      "answer_index": 3,
+      "explanation": "Separate variables: y dy = x dx; integrating gives y^2/2 = x^2/2 + constant.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_8eb87a433202",
+      "question": "For dy/dx = x(1 + y^2), what relation follows after separating variables?",
+      "options": [
+        "dy/y = x dx",
+        "dy = x(1 + y^2)",
+        "dy/(1 + y^2) = x dx",
+        "(1 + y^2)dy = dx/x"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide both sides by 1 + y^2 and multiply by dx to separate y and x.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_f4400ba336dd",
+      "question": "Solve dy/dx = x(1 + y^2).",
+      "options": [
+        "tan^-1(y) = x^2/2 + C",
+        "tan^-1(y) = x + C",
+        "y = x^2/2 + C",
+        "ln(1 + y^2) = x^2 + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Separate variables and integrate: integral dy/(1+y^2) = integral x dx.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_6e4f137dbd14",
+      "question": "Solve y' + 2y = 0.",
+      "options": [
+        "y = 2x + C",
+        "y = C - 2x",
+        "y = Ce^(-2x)",
+        "y = Ce^(2x)"
+      ],
+      "answer_index": 2,
+      "explanation": "Separate variables to get dy/y = -2 dx, giving y = Ce^(-2x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_d5ad817de853",
+      "question": "Solve y' + 2y = 4.",
+      "options": [
+        "y = 4 + Ce^(-2x)",
+        "y = 2 + Ce^(2x)",
+        "y = 2x + C",
+        "y = 2 + Ce^(-2x)"
+      ],
+      "answer_index": 3,
+      "explanation": "The constant particular solution is y = 2; the homogeneous solution is Ce^(-2x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_07ac8e2df31a",
+      "question": "Solve y' - y = 0.",
+      "options": [
+        "y = C - x",
+        "y = Ce^x",
+        "y = Ce^(-x)",
+        "y = x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Rearrange to y' = y; its solutions are y = Ce^x.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_88988896aeeb",
+      "question": "Solve y' + y = e^x.",
+      "options": [
+        "y = e^x/2 + Ce^(-x)",
+        "y = e^x + Ce^(-x)",
+        "y = e^x/2 + Ce^x",
+        "y = xe^x + C"
+      ],
+      "answer_index": 0,
+      "explanation": "The integrating factor is e^x. Then (e^x y)' = e^(2x); integrating and dividing by e^x gives the stated family.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_5ff497e08cbd",
+      "question": "Solve y' + 3y = x.",
+      "options": [
+        "y = x/3 - 1/9 + C",
+        "y = x/3 - 1/9 + Ce^(-3x)",
+        "y = x/3 + 1/9 + Ce^(3x)",
+        "y = x - 3 + Ce^(-3x)"
+      ],
+      "answer_index": 1,
+      "explanation": "With integrating factor e^(3x), integrate x e^(3x), then divide by e^(3x) to obtain x/3 - 1/9 + Ce^(-3x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_59fdb44b3f37",
+      "question": "Solve x(dy/dx) + y = 0, for x not equal to zero.",
+      "options": [
+        "y = Cx",
+        "y = Cx^2",
+        "y = Ce^x",
+        "y = C/x"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide by x: y' + y/x = 0. The integrating factor is x, so (xy)' = 0 and y = C/x.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_3fb91f3b907c",
+      "question": "The family y = Cx^2 satisfies which differential equation?",
+      "options": [
+        "d^2y/dx^2 + y = 0",
+        "x(dy/dx) - 2y = 0",
+        "x(dy/dx) + 2y = 0",
+        "dy/dx - 2y = 0"
+      ],
+      "answer_index": 1,
+      "explanation": "Differentiate y = Cx^2 to get y' = 2Cx; substituting gives xy' - 2y = 0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_8b423eb0b3d9",
+      "question": "The family y = A cos x + B sin x satisfies which differential equation?",
+      "options": [
+        "dy/dx - y = 0",
+        "d^2y/dx^2 + y = 0",
+        "dy/dx + y = 0",
+        "d^2y/dx^2 - y = 0"
+      ],
+      "answer_index": 1,
+      "explanation": "The second derivative of both sin x and cos x is the negative of the original function.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_2f719b15037d",
+      "question": "Solve dy/dx = 2x with y(0) = 3.",
+      "options": [
+        "y = x^2 + 1",
+        "y = x^2 + 3",
+        "y = x^2 - 3",
+        "y = 2x + 3"
+      ],
+      "answer_index": 1,
+      "explanation": "The general solution is y = x^2 + C; substituting x = 0 and y = 3 gives C = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_98707249db6f",
+      "question": "Solve dy/dx = 2y with y(1) = 2.",
+      "options": [
+        "y = 2e^(2x - 2)",
+        "y = 2e^(2x)",
+        "y = 2e^(-2x + 2)",
+        "y = 2x"
+      ],
+      "answer_index": 0,
+      "explanation": "The general solution is y = Ce^(2x). The condition at x = 1 gives C = 2e^(-2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_877754092177",
+      "question": "What is the standard first-order linear differential-equation form?",
+      "options": [
+        "d^2y/dx^2 + P(x)y = Q(x)",
+        "dy/dx + P(x)y = Q(x)",
+        "dy/dx + P(x)Q(x) = y",
+        "y + P(x) = Q(x)"
+      ],
+      "answer_index": 1,
+      "explanation": "A first-order linear equation is written with y and its first derivative to the first power: y' + P(x)y = Q(x).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_7850c8e25587",
+      "question": "What is an integrating factor for dy/dx + P(x)y = Q(x)?",
+      "options": [
+        "e^(integral of P(x) dx)",
+        "e^(integral of Q(x) dx)",
+        "P(x)Q(x)",
+        "integral of P(x)Q(x) dx"
+      ],
+      "answer_index": 0,
+      "explanation": "The integrating factor is exp(integral P(x) dx); multiplying by it turns the left side into a product derivative.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_1fec578fa0d0",
+      "question": "For a differential equation of order n, what is the maximum number of independent arbitrary constants in its general solution?",
+      "options": [
+        "one constant",
+        "n arbitrary constants",
+        "n plus one constants",
+        "two n constants"
+      ],
+      "answer_index": 1,
+      "explanation": "The general solution of an nth-order differential equation typically contains n independent arbitrary constants.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "rollout_differential-equations_ncq_eeb54164278b",
+      "question": "Solve dy/dx = y/x with y(1) = 2.",
+      "options": [
+        "y = 2/x",
+        "y = 2e^x",
+        "y = 2x",
+        "y = x/2"
+      ],
+      "answer_index": 2,
+      "explanation": "The general solution is y = Cx; substituting (x,y)=(1,2) gives C=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
     }
   ]
 }

@@ -55,6 +55,9 @@ export const CANARIES = {
 // Which canary group a set path belongs to.
 export function canaryGroup(set) {
   const s = set.toLowerCase();
+  // Chapter-specific NCERT practice must stay within its textbook chapter. The shared Maths
+  // canary bank includes other topics (for example, time-and-work) and would pollute chapter rounds.
+  if (/^ncertv2\/[^/]+\/class\d+\/(?!all-practice$)[a-z0-9-]+$/.test(s)) return null;
   // `social-science` contains the substring `science`; mixed-topic banks must not
   // receive unrelated Science canary questions in their practice rounds.
   if (/social[- ]?science/.test(s)) return null;

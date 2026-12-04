@@ -147,6 +147,8 @@ const cases = [
   ['grade 10 maths', { top: ['/ncert/maths/class10/', '/samacheer/maths/class10/'] }],
   ['std10 science', { top: ['/samacheer/science/class10/', '/ncert/science/class10/'] }],
   ['class 12 biology', { top: ['/ncert/biology/class12/', '/samacheer/biology/class12/'] }],
+  ['class 12 maths integrals', { top: ['/ncert/maths/class12/integrals/'] }],
+  ['differential equations class 12', { top: ['/ncert/maths/class12/differential-equations/'] }],
   ['gr4', { only: (e) => e.g === '4' }],
   ['g4', { only: (e) => e.g === '4' }],
   ['group iv', { only: (e) => e.g === '4' }],

@@ -1,0 +1,432 @@
+{
+  "title": "Class 12 Maths: Differential Equations",
+  "exam": "NCERT",
+  "subject": "maths",
+  "topic": "Differential Equations",
+  "chapter": 9,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:maths:class12:ch09-differential-equations",
+  "source": "Original MindGains practice based on NCERT Mathematics Part II, Class XII, Reprint 2026-27, Chapter 9 (Differential Equations; official chapter PDF https://ncert.nic.in/textbook/pdf/lemh203.pdf). Not previous-year questions.",
+  "questions": [
+    {
+      "id": "ncq_5957dfb25fa8",
+      "question": "What is the order of y'' + (y')^2 + 2y = 0?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer_index": 3,
+      "explanation": "The highest derivative present is the second derivative y''.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_bcc84d6019bc",
+      "question": "What is the degree of (y'')^3 + (y')^2 + y = 0?",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "The equation is polynomial in derivatives; the highest-order derivative y'' has power 3.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_0530f3a45f4b",
+      "question": "What is the order of y''' + y = 0?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "answer_index": 3,
+      "explanation": "The highest derivative present is the third derivative.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_83d0c10ed4c0",
+      "question": "What is the degree of (y')^2 + y = 0?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer_index": 1,
+      "explanation": "The highest-order derivative is y' and its power is 2.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_0997e4622133",
+      "question": "For sin(dy/dx) + y = 0, can the degree be defined in the usual polynomial form?",
+      "options": [
+        "Yes; the degree is 1.",
+        "Yes; the degree is 2.",
+        "Yes; the degree is 1/2.",
+        "No; the equation is not polynomial in the derivative."
+      ],
+      "answer_index": 3,
+      "explanation": "Degree is defined for an equation polynomial in its derivatives; the sine of the derivative is not polynomial in it.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_894f551fc8a3",
+      "question": "A differential equation is an equation involving which quantities?",
+      "options": [
+        "Only constants and independent variables.",
+        "Only algebraic powers of the independent variable.",
+        "A function value but never its derivatives.",
+        "A dependent variable and one or more of its derivatives."
+      ],
+      "answer_index": 3,
+      "explanation": "A differential equation relates a dependent variable to one or more derivatives with respect to an independent variable.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_54edb0af0d7b",
+      "question": "What does a general solution of a differential equation usually contain?",
+      "options": [
+        "Arbitrary constants.",
+        "Only fixed numerical values.",
+        "No functions or constants.",
+        "Only the independent variable."
+      ],
+      "answer_index": 0,
+      "explanation": "A general solution represents a family of solutions and contains arbitrary constants.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_08c0e7eed563",
+      "question": "What makes a solution particular rather than general?",
+      "options": [
+        "Conditions fix the arbitrary constants.",
+        "It has a higher derivative order.",
+        "It contains no dependent variable.",
+        "It must be a polynomial."
+      ],
+      "answer_index": 0,
+      "explanation": "Initial or boundary conditions determine the constants in the general solution.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_bf14250141f6",
+      "question": "Solve dy/dx = 3x^2.",
+      "options": [
+        "y = x^3/3 + C",
+        "y = x^3 + C",
+        "y = 3x^3 + C",
+        "y = x^2 + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Integrate both sides with respect to x: integral of 3x^2 is x^3 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1763bed62cba",
+      "question": "Solve dy/dx = 2x.",
+      "options": [
+        "y = x^2/2 + C",
+        "y = x^2 + C",
+        "y = 2x^2 + C",
+        "y = x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Integrating 2x with respect to x gives x^2 + C.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_af60cb07f8b2",
+      "question": "Solve dy/dx = 2y.",
+      "options": [
+        "y = C + 2e^x",
+        "y = Ce^(2x)",
+        "y = Ce^(-2x)",
+        "y = 2x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Separate variables: dy/y = 2 dx; integrating gives ln|y| = 2x + constant, so y = Ce^(2x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_bca39c5db670",
+      "question": "Solve dy/dx = -3y.",
+      "options": [
+        "y = Ce^(-3x)",
+        "y = Ce^(3x)",
+        "y = -3x + C",
+        "y = C - 3e^x"
+      ],
+      "answer_index": 0,
+      "explanation": "Separate variables: dy/y = -3 dx; exponentiating gives y = Ce^(-3x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_74069b3f992c",
+      "question": "Solve dy/dx = y/x, for x not equal to zero.",
+      "options": [
+        "y = Cx",
+        "y = C/x",
+        "y = x + C",
+        "y = Ce^x"
+      ],
+      "answer_index": 0,
+      "explanation": "Separate variables: dy/y = dx/x; hence ln|y| = ln|x| + constant and y = Cx.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3d46d2d4a629",
+      "question": "Solve dy/dx = x/y.",
+      "options": [
+        "y = x + C",
+        "y^2 = 2x + C",
+        "y = x^2 + C",
+        "y^2 = x^2 + C"
+      ],
+      "answer_index": 3,
+      "explanation": "Separate variables: y dy = x dx; integrating gives y^2/2 = x^2/2 + constant.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_8eb87a433202",
+      "question": "For dy/dx = x(1 + y^2), what relation follows after separating variables?",
+      "options": [
+        "dy/y = x dx",
+        "dy = x(1 + y^2)",
+        "dy/(1 + y^2) = x dx",
+        "(1 + y^2)dy = dx/x"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide both sides by 1 + y^2 and multiply by dx to separate y and x.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_f4400ba336dd",
+      "question": "Solve dy/dx = x(1 + y^2).",
+      "options": [
+        "tan^-1(y) = x^2/2 + C",
+        "tan^-1(y) = x + C",
+        "y = x^2/2 + C",
+        "ln(1 + y^2) = x^2 + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Separate variables and integrate: integral dy/(1+y^2) = integral x dx.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_6e4f137dbd14",
+      "question": "Solve y' + 2y = 0.",
+      "options": [
+        "y = 2x + C",
+        "y = C - 2x",
+        "y = Ce^(-2x)",
+        "y = Ce^(2x)"
+      ],
+      "answer_index": 2,
+      "explanation": "Separate variables to get dy/y = -2 dx, giving y = Ce^(-2x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_d5ad817de853",
+      "question": "Solve y' + 2y = 4.",
+      "options": [
+        "y = 4 + Ce^(-2x)",
+        "y = 2 + Ce^(2x)",
+        "y = 2x + C",
+        "y = 2 + Ce^(-2x)"
+      ],
+      "answer_index": 3,
+      "explanation": "The constant particular solution is y = 2; the homogeneous solution is Ce^(-2x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_07ac8e2df31a",
+      "question": "Solve y' - y = 0.",
+      "options": [
+        "y = C - x",
+        "y = Ce^x",
+        "y = Ce^(-x)",
+        "y = x + C"
+      ],
+      "answer_index": 1,
+      "explanation": "Rearrange to y' = y; its solutions are y = Ce^x.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_88988896aeeb",
+      "question": "Solve y' + y = e^x.",
+      "options": [
+        "y = e^x/2 + Ce^(-x)",
+        "y = e^x + Ce^(-x)",
+        "y = e^x/2 + Ce^x",
+        "y = xe^x + C"
+      ],
+      "answer_index": 0,
+      "explanation": "The integrating factor is e^x. Then (e^x y)' = e^(2x); integrating and dividing by e^x gives the stated family.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ff497e08cbd",
+      "question": "Solve y' + 3y = x.",
+      "options": [
+        "y = x/3 - 1/9 + C",
+        "y = x/3 - 1/9 + Ce^(-3x)",
+        "y = x/3 + 1/9 + Ce^(3x)",
+        "y = x - 3 + Ce^(-3x)"
+      ],
+      "answer_index": 1,
+      "explanation": "With integrating factor e^(3x), integrate x e^(3x), then divide by e^(3x) to obtain x/3 - 1/9 + Ce^(-3x).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_59fdb44b3f37",
+      "question": "Solve x(dy/dx) + y = 0, for x not equal to zero.",
+      "options": [
+        "y = Cx",
+        "y = Cx^2",
+        "y = Ce^x",
+        "y = C/x"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide by x: y' + y/x = 0. The integrating factor is x, so (xy)' = 0 and y = C/x.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_3fb91f3b907c",
+      "question": "The family y = Cx^2 satisfies which differential equation?",
+      "options": [
+        "d^2y/dx^2 + y = 0",
+        "x(dy/dx) - 2y = 0",
+        "x(dy/dx) + 2y = 0",
+        "dy/dx - 2y = 0"
+      ],
+      "answer_index": 1,
+      "explanation": "Differentiate y = Cx^2 to get y' = 2Cx; substituting gives xy' - 2y = 0.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_8b423eb0b3d9",
+      "question": "The family y = A cos x + B sin x satisfies which differential equation?",
+      "options": [
+        "dy/dx - y = 0",
+        "d^2y/dx^2 + y = 0",
+        "dy/dx + y = 0",
+        "d^2y/dx^2 - y = 0"
+      ],
+      "answer_index": 1,
+      "explanation": "The second derivative of both sin x and cos x is the negative of the original function.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_2f719b15037d",
+      "question": "Solve dy/dx = 2x with y(0) = 3.",
+      "options": [
+        "y = x^2 + 1",
+        "y = x^2 + 3",
+        "y = x^2 - 3",
+        "y = 2x + 3"
+      ],
+      "answer_index": 1,
+      "explanation": "The general solution is y = x^2 + C; substituting x = 0 and y = 3 gives C = 3.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_98707249db6f",
+      "question": "Solve dy/dx = 2y with y(1) = 2.",
+      "options": [
+        "y = 2e^(2x - 2)",
+        "y = 2e^(2x)",
+        "y = 2e^(-2x + 2)",
+        "y = 2x"
+      ],
+      "answer_index": 0,
+      "explanation": "The general solution is y = Ce^(2x). The condition at x = 1 gives C = 2e^(-2).",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_877754092177",
+      "question": "What is the standard first-order linear differential-equation form?",
+      "options": [
+        "d^2y/dx^2 + P(x)y = Q(x)",
+        "dy/dx + P(x)y = Q(x)",
+        "dy/dx + P(x)Q(x) = y",
+        "y + P(x) = Q(x)"
+      ],
+      "answer_index": 1,
+      "explanation": "A first-order linear equation is written with y and its first derivative to the first power: y' + P(x)y = Q(x).",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_7850c8e25587",
+      "question": "What is an integrating factor for dy/dx + P(x)y = Q(x)?",
+      "options": [
+        "e^(integral of P(x) dx)",
+        "e^(integral of Q(x) dx)",
+        "P(x)Q(x)",
+        "integral of P(x)Q(x) dx"
+      ],
+      "answer_index": 0,
+      "explanation": "The integrating factor is exp(integral P(x) dx); multiplying by it turns the left side into a product derivative.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_1fec578fa0d0",
+      "question": "For a differential equation of order n, what is the maximum number of independent arbitrary constants in its general solution?",
+      "options": [
+        "one constant",
+        "n arbitrary constants",
+        "n plus one constants",
+        "two n constants"
+      ],
+      "answer_index": 1,
+      "explanation": "The general solution of an nth-order differential equation typically contains n independent arbitrary constants.",
+      "difficulty": "easy",
+      "qa": "new_maths_ncert_pdf"
+    },
+    {
+      "id": "ncq_eeb54164278b",
+      "question": "Solve dy/dx = y/x with y(1) = 2.",
+      "options": [
+        "y = 2/x",
+        "y = 2e^x",
+        "y = 2x",
+        "y = x/2"
+      ],
+      "answer_index": 2,
+      "explanation": "The general solution is y = Cx; substituting (x,y)=(1,2) gives C=2.",
+      "difficulty": "medium",
+      "qa": "new_maths_ncert_pdf"
+    }
+  ]
+}
