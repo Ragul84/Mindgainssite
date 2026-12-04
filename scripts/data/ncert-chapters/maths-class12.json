@@ -161,6 +161,19 @@
         "For a feasible region with corner points, test the objective value at each relevant corner to identify an optimum.",
         "An unbounded feasible region does not by itself imply that every objective is unbounded."
       ]
+    },
+    {
+      "n": 13,
+      "slug": "probability",
+      "title": "Probability",
+      "summary": "Use conditional probability, the multiplication rule, independence and Bayes theorem, then work with discrete random variables and binomial distributions.",
+      "facts": [
+        "For P(B)>0, P(A|B)=P(A intersection B)/P(B).",
+        "The multiplication rule gives P(A intersection B)=P(A)P(B|A).",
+        "For independent events, P(A intersection B)=P(A)P(B).",
+        "For a discrete random variable, its mean is sum xP(X=x) and its variance is E(X^2)-[E(X)]^2.",
+        "For X~Binomial(n,p), P(X=r)=C(n,r)p^r(1-p)^(n-r), with mean np and variance np(1-p)."
+      ]
     }
   ]
 }
