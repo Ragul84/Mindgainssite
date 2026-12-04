@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Alternating Current",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Alternating Current",
+  "chapter": 7,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch07-alternating-current",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 7 (Alternating Current; official chapter PDF https://ncert.nic.in/textbook/pdf/leph107.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 7: Alternating Current",
+  "questions": [
+    {
+      "id": "ncq_bd96365e5351",
+      "question": "For a sinusoidal voltage with peak value V₀, what is its root-mean-square value?",
+      "options": [
+        "√2V₀",
+        "V₀/2",
+        "2V₀",
+        "V₀/√2"
+      ],
+      "answer_index": 3,
+      "explanation": "The rms value of a sinusoid follows from averaging its square over one cycle: Vrms=V₀/√2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cd3e754b50d4",
+      "question": "A 220 V AC supply is specified by its rms value. What is the peak voltage for a sinusoidal supply?",
+      "options": [
+        "About 156 V",
+        "220 V",
+        "440 V",
+        "About 311 V"
+      ],
+      "answer_index": 3,
+      "explanation": "V₀=√2Vrms≈1.414×220≈311 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5b7690fa8033",
+      "question": "In a pure resistor connected to an AC source, what is the phase relation between current and voltage?",
+      "options": [
+        "They are always 180° out of phase",
+        "They are in phase",
+        "Current leads voltage by 90°",
+        "Current lags voltage by 90°"
+      ],
+      "answer_index": 1,
+      "explanation": "For a pure resistor, Ohm’s law relates instantaneous voltage and current at every moment, so their phases match.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1ad83ee51704",
+      "question": "In an ideal pure inductor on AC, how does current phase compare with voltage?",
+      "options": [
+        "They are in phase",
+        "Current lags by 180°",
+        "Current lags voltage by 90°",
+        "Current leads voltage by 90°"
+      ],
+      "answer_index": 2,
+      "explanation": "For a pure inductor, voltage leads current by a quarter cycle.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c822cb316b03",
+      "question": "In an ideal pure capacitor on AC, how does current phase compare with voltage?",
+      "options": [
+        "Current leads voltage by 90°",
+        "Current lags voltage by 90°",
+        "They are in phase",
+        "Current leads by 180°"
+      ],
+      "answer_index": 0,
+      "explanation": "For a capacitor, current leads voltage by one-quarter of a cycle.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3c8c5972daa4",
+      "question": "What is the inductive reactance of an ideal inductor L driven at angular frequency ω?",
+      "options": [
+        "ω times L",
+        "1/(ωL)",
+        "ω/L",
+        "L/ω"
+      ],
+      "answer_index": 0,
+      "explanation": "Inductive reactance is XL=ωL.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_86dda6fdf650",
+      "question": "What is the capacitive reactance of an ideal capacitor C driven at angular frequency ω?",
+      "options": [
+        "C/ω",
+        "ω/C",
+        "1/(ωC)",
+        "ω times C"
+      ],
+      "answer_index": 2,
+      "explanation": "Capacitive reactance is XC=1/(ωC).",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_30c908ae8498",
+      "question": "A 0.20 H inductor is connected to 50 Hz AC. Approximately what is its inductive reactance?",
+      "options": [
+        "62.8 Ω",
+        "31.4 Ω",
+        "15.7 Ω",
+        "125.6 Ω"
+      ],
+      "answer_index": 0,
+      "explanation": "ω=2πf≈314 rad/s, so XL=ωL≈314×0.20=62.8 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7f6d5b438a6e",
+      "question": "A 100 μF capacitor is connected to 50 Hz AC. Approximately what is its capacitive reactance?",
+      "options": [
+        "318 Ω",
+        "31.8 Ω",
+        "15.9 Ω",
+        "63.7 Ω"
+      ],
+      "answer_index": 1,
+      "explanation": "XC=1/(2πfC)=1/(2π×50×100×10⁻⁶)≈31.8 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5d8f90c0f67e",
+      "question": "What is the impedance magnitude of a series RLC circuit?",
+      "options": [
+        "R+XL+XC",
+        "√(R²+(XL+XC)²)",
+        "(XL−XC)/R",
+        "√(R²+(XL−XC)²)"
+      ],
+      "answer_index": 3,
+      "explanation": "The net reactance in series is XL−XC, so Z=√(R²+(XL−XC)²).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_8d3da28741dd",
+      "question": "In a series RLC circuit, what condition defines resonance?",
+      "options": [
+        "R = XL",
+        "R = XC",
+        "XL + XC = 0",
+        "XL = XC"
+      ],
+      "answer_index": 3,
+      "explanation": "At resonance the inductive and capacitive reactances cancel.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_02fe74284fc2",
+      "question": "What is the resonant frequency of an ideal LC circuit?",
+      "options": [
+        "1/(LC)",
+        "√(L/C)",
+        "1/(2π√(LC))",
+        "2π√(LC)"
+      ],
+      "answer_index": 2,
+      "explanation": "Setting ωL=1/(ωC) gives ω₀=1/√(LC), hence f₀=1/(2π√LC).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3cbc44ec962b",
+      "question": "At series resonance, what is the impedance of a circuit with resistance R?",
+      "options": [
+        "equal to R",
+        "zero",
+        "XL+XC",
+        "Infinite"
+      ],
+      "answer_index": 0,
+      "explanation": "At resonance net reactance is zero, leaving the resistance R.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_68ea70b247fd",
+      "question": "At series resonance, how does the current magnitude compare with the non-resonant current for the same source voltage?",
+      "options": [
+        "It is greatest because impedance is minimum",
+        "It is zero",
+        "It is always half as large",
+        "It is independent of impedance"
+      ],
+      "answer_index": 0,
+      "explanation": "At resonance Z=R, the minimum impedance of the series circuit, so I=V/Z is greatest.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_60a64f52cd1d",
+      "question": "What is the average power consumed by a series AC circuit with rms voltage V, rms current I and phase angle φ?",
+      "options": [
+        "VI cos φ",
+        "VI sin φ",
+        "V/I cos φ",
+        "V²I cos φ"
+      ],
+      "answer_index": 0,
+      "explanation": "The real average power is VrmsIrms cosφ; cosφ is the power factor.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a862f0b29dc2",
+      "question": "What is the power factor of an AC circuit with impedance Z and resistance R?",
+      "options": [
+        "R/Z",
+        "Z/R",
+        "R times Z",
+        "1/(RZ)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a series circuit cosφ=R/Z.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4330dc27134a",
+      "question": "What is the average power consumed by an ideal pure inductor over a complete AC cycle?",
+      "options": [
+        "It is always negative",
+        "zero",
+        "VrmsIrms",
+        "Half the peak power"
+      ],
+      "answer_index": 1,
+      "explanation": "Current and voltage differ in phase by 90°, making the cycle-average power zero.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_bc8fd03f95c8",
+      "question": "What is the average power consumed by an ideal pure capacitor over a complete AC cycle?",
+      "options": [
+        "zero",
+        "VrmsIrms",
+        "Half the peak power",
+        "It depends on capacitance only"
+      ],
+      "answer_index": 0,
+      "explanation": "The current leads voltage by 90°, so energy stored in one part of a cycle is returned in another.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a19c3bf498dc",
+      "question": "A 110 Ω resistor is connected to 220 V rms AC. What rms current flows?",
+      "options": [
+        "0.5 A",
+        "110 A",
+        "24200 A",
+        "2 A"
+      ],
+      "answer_index": 3,
+      "explanation": "For a pure resistor Irms=Vrms/R=220/110=2 A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e574c8ff3063",
+      "question": "A series circuit has R=40 Ω, XL=50 Ω and XC=20 Ω. What is the impedance magnitude?",
+      "options": [
+        "30 Ω",
+        "70 Ω",
+        "110 Ω",
+        "50 Ω"
+      ],
+      "answer_index": 3,
+      "explanation": "Net reactance is 30 Ω; Z=√(40²+30²)=50 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0064f40b6ab9",
+      "question": "In a series RLC circuit below resonance, which reactance is larger?",
+      "options": [
+        "XC is larger than XL",
+        "XL is larger than XC",
+        "They are equal at every frequency",
+        "Both reactances are zero"
+      ],
+      "answer_index": 0,
+      "explanation": "Below resonance frequency, XC=1/(ωC) is larger while XL=ωL is smaller.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e27761d75fc4",
+      "question": "In a series RLC circuit above resonance, which reactance is larger?",
+      "options": [
+        "They are equal at every frequency",
+        "Both reactances are zero",
+        "XL is larger than XC",
+        "XC is larger than XL"
+      ],
+      "answer_index": 2,
+      "explanation": "Above resonance frequency, XL increases and XC decreases, so XL exceeds XC.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3f2da3b70cf6",
+      "question": "What is the angular frequency ω in terms of AC frequency f?",
+      "options": [
+        "1/f",
+        "2πf",
+        "f/(2π)",
+        "pi times f"
+      ],
+      "answer_index": 1,
+      "explanation": "One cycle is 2π radians, so ω=2πf.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_d4c2a44b49bc",
+      "question": "What is the period T of a 50 Hz AC supply?",
+      "options": [
+        "0.020 s",
+        "0.002 s",
+        "0.050 s",
+        "2.0 s"
+      ],
+      "answer_index": 0,
+      "explanation": "Period is the reciprocal of frequency: T=1/f=1/50 s=0.020 s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2b53a88ebe54",
+      "question": "For an ideal transformer, how are primary and secondary rms voltages related to their turn counts?",
+      "options": [
+        "Vs/Vp = Ns²/Np²",
+        "Vs/Vp = Ns/Np",
+        "Vs/Vp = Np/Ns",
+        "VsVp = Ns/Np"
+      ],
+      "answer_index": 1,
+      "explanation": "The induced emf per turn is the same in each winding, giving the voltage ratio equal to the turn ratio.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_657ab36f0675",
+      "question": "An ideal transformer has 100 primary turns and 500 secondary turns. What type of transformer is it?",
+      "options": [
+        "Step-down",
+        "Isolation with equal turns",
+        "It cannot transform voltage",
+        "Step-up"
+      ],
+      "answer_index": 3,
+      "explanation": "The secondary has more turns, so its voltage is higher than the primary voltage.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_23b0cbf50306",
+      "question": "An ideal transformer has 1000 primary turns and 100 secondary turns. If the primary is 200 V rms, what is the secondary voltage?",
+      "options": [
+        "2000 V",
+        "20 V",
+        "2 V",
+        "100 V"
+      ],
+      "answer_index": 1,
+      "explanation": "Vs/Vp=Ns/Np=100/1000=0.1, so Vs=20 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_15876f2f1c2c",
+      "question": "Why can a transformer not operate with a steady DC input in its usual induction mode?",
+      "options": [
+        "DC current cannot create a magnetic field",
+        "The secondary winding has no resistance",
+        "A transformer works only without a magnetic core",
+        "A steady current produces no changing magnetic flux after the switching transient"
+      ],
+      "answer_index": 3,
+      "explanation": "Transformer emf requires changing flux linkage; steady DC produces no continuing induced emf.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_2699d792da18",
+      "question": "What is the function of a transformer core in an ideal model?",
+      "options": [
+        "It removes the need for changing current",
+        "It stores electric charge between windings",
+        "It provides a path linking the magnetic flux of both windings",
+        "It converts AC directly into DC"
+      ],
+      "answer_index": 2,
+      "explanation": "The high-permeability core guides changing flux so it links the primary and secondary windings.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1fd28601c4ab",
+      "question": "An ideal transformer has input power 100 W and secondary voltage 20 V. What secondary current is supplied?",
+      "options": [
+        "20 A",
+        "5 A",
+        "0.2 A",
+        "2 A"
+      ],
+      "answer_index": 1,
+      "explanation": "For an ideal transformer output power equals input power; Is=Ps/Vs=100/20=5 A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

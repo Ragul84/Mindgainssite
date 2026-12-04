@@ -14121,6 +14121,1266 @@
       "explanation": "|ε| = N|ΔΦ|/Δt = 100 × 0.020/0.20 = 10 V.",
       "difficulty": "medium",
       "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_bd96365e5351",
+      "question": "For a sinusoidal voltage with peak value V₀, what is its root-mean-square value?",
+      "options": [
+        "√2V₀",
+        "V₀/2",
+        "2V₀",
+        "V₀/√2"
+      ],
+      "answer_index": 3,
+      "explanation": "The rms value of a sinusoid follows from averaging its square over one cycle: Vrms=V₀/√2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_cd3e754b50d4",
+      "question": "A 220 V AC supply is specified by its rms value. What is the peak voltage for a sinusoidal supply?",
+      "options": [
+        "About 156 V",
+        "220 V",
+        "440 V",
+        "About 311 V"
+      ],
+      "answer_index": 3,
+      "explanation": "V₀=√2Vrms≈1.414×220≈311 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_5b7690fa8033",
+      "question": "In a pure resistor connected to an AC source, what is the phase relation between current and voltage?",
+      "options": [
+        "They are always 180° out of phase",
+        "They are in phase",
+        "Current leads voltage by 90°",
+        "Current lags voltage by 90°"
+      ],
+      "answer_index": 1,
+      "explanation": "For a pure resistor, Ohm’s law relates instantaneous voltage and current at every moment, so their phases match.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_1ad83ee51704",
+      "question": "In an ideal pure inductor on AC, how does current phase compare with voltage?",
+      "options": [
+        "They are in phase",
+        "Current lags by 180°",
+        "Current lags voltage by 90°",
+        "Current leads voltage by 90°"
+      ],
+      "answer_index": 2,
+      "explanation": "For a pure inductor, voltage leads current by a quarter cycle.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_c822cb316b03",
+      "question": "In an ideal pure capacitor on AC, how does current phase compare with voltage?",
+      "options": [
+        "Current leads voltage by 90°",
+        "Current lags voltage by 90°",
+        "They are in phase",
+        "Current leads by 180°"
+      ],
+      "answer_index": 0,
+      "explanation": "For a capacitor, current leads voltage by one-quarter of a cycle.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_3c8c5972daa4",
+      "question": "What is the inductive reactance of an ideal inductor L driven at angular frequency ω?",
+      "options": [
+        "ω times L",
+        "1/(ωL)",
+        "ω/L",
+        "L/ω"
+      ],
+      "answer_index": 0,
+      "explanation": "Inductive reactance is XL=ωL.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_86dda6fdf650",
+      "question": "What is the capacitive reactance of an ideal capacitor C driven at angular frequency ω?",
+      "options": [
+        "C/ω",
+        "ω/C",
+        "1/(ωC)",
+        "ω times C"
+      ],
+      "answer_index": 2,
+      "explanation": "Capacitive reactance is XC=1/(ωC).",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_30c908ae8498",
+      "question": "A 0.20 H inductor is connected to 50 Hz AC. Approximately what is its inductive reactance?",
+      "options": [
+        "62.8 Ω",
+        "31.4 Ω",
+        "15.7 Ω",
+        "125.6 Ω"
+      ],
+      "answer_index": 0,
+      "explanation": "ω=2πf≈314 rad/s, so XL=ωL≈314×0.20=62.8 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_7f6d5b438a6e",
+      "question": "A 100 μF capacitor is connected to 50 Hz AC. Approximately what is its capacitive reactance?",
+      "options": [
+        "318 Ω",
+        "31.8 Ω",
+        "15.9 Ω",
+        "63.7 Ω"
+      ],
+      "answer_index": 1,
+      "explanation": "XC=1/(2πfC)=1/(2π×50×100×10⁻⁶)≈31.8 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_5d8f90c0f67e",
+      "question": "What is the impedance magnitude of a series RLC circuit?",
+      "options": [
+        "R+XL+XC",
+        "√(R²+(XL+XC)²)",
+        "(XL−XC)/R",
+        "√(R²+(XL−XC)²)"
+      ],
+      "answer_index": 3,
+      "explanation": "The net reactance in series is XL−XC, so Z=√(R²+(XL−XC)²).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_8d3da28741dd",
+      "question": "In a series RLC circuit, what condition defines resonance?",
+      "options": [
+        "R = XL",
+        "R = XC",
+        "XL + XC = 0",
+        "XL = XC"
+      ],
+      "answer_index": 3,
+      "explanation": "At resonance the inductive and capacitive reactances cancel.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_02fe74284fc2",
+      "question": "What is the resonant frequency of an ideal LC circuit?",
+      "options": [
+        "1/(LC)",
+        "√(L/C)",
+        "1/(2π√(LC))",
+        "2π√(LC)"
+      ],
+      "answer_index": 2,
+      "explanation": "Setting ωL=1/(ωC) gives ω₀=1/√(LC), hence f₀=1/(2π√LC).",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_3cbc44ec962b",
+      "question": "At series resonance, what is the impedance of a circuit with resistance R?",
+      "options": [
+        "equal to R",
+        "zero",
+        "XL+XC",
+        "Infinite"
+      ],
+      "answer_index": 0,
+      "explanation": "At resonance net reactance is zero, leaving the resistance R.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_68ea70b247fd",
+      "question": "At series resonance, how does the current magnitude compare with the non-resonant current for the same source voltage?",
+      "options": [
+        "It is greatest because impedance is minimum",
+        "It is zero",
+        "It is always half as large",
+        "It is independent of impedance"
+      ],
+      "answer_index": 0,
+      "explanation": "At resonance Z=R, the minimum impedance of the series circuit, so I=V/Z is greatest.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_60a64f52cd1d",
+      "question": "What is the average power consumed by a series AC circuit with rms voltage V, rms current I and phase angle φ?",
+      "options": [
+        "VI cos φ",
+        "VI sin φ",
+        "V/I cos φ",
+        "V²I cos φ"
+      ],
+      "answer_index": 0,
+      "explanation": "The real average power is VrmsIrms cosφ; cosφ is the power factor.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_a862f0b29dc2",
+      "question": "What is the power factor of an AC circuit with impedance Z and resistance R?",
+      "options": [
+        "R/Z",
+        "Z/R",
+        "R times Z",
+        "1/(RZ)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a series circuit cosφ=R/Z.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_4330dc27134a",
+      "question": "What is the average power consumed by an ideal pure inductor over a complete AC cycle?",
+      "options": [
+        "It is always negative",
+        "zero",
+        "VrmsIrms",
+        "Half the peak power"
+      ],
+      "answer_index": 1,
+      "explanation": "Current and voltage differ in phase by 90°, making the cycle-average power zero.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_bc8fd03f95c8",
+      "question": "What is the average power consumed by an ideal pure capacitor over a complete AC cycle?",
+      "options": [
+        "zero",
+        "VrmsIrms",
+        "Half the peak power",
+        "It depends on capacitance only"
+      ],
+      "answer_index": 0,
+      "explanation": "The current leads voltage by 90°, so energy stored in one part of a cycle is returned in another.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_a19c3bf498dc",
+      "question": "A 110 Ω resistor is connected to 220 V rms AC. What rms current flows?",
+      "options": [
+        "0.5 A",
+        "110 A",
+        "24200 A",
+        "2 A"
+      ],
+      "answer_index": 3,
+      "explanation": "For a pure resistor Irms=Vrms/R=220/110=2 A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_e574c8ff3063",
+      "question": "A series circuit has R=40 Ω, XL=50 Ω and XC=20 Ω. What is the impedance magnitude?",
+      "options": [
+        "30 Ω",
+        "70 Ω",
+        "110 Ω",
+        "50 Ω"
+      ],
+      "answer_index": 3,
+      "explanation": "Net reactance is 30 Ω; Z=√(40²+30²)=50 Ω.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_0064f40b6ab9",
+      "question": "In a series RLC circuit below resonance, which reactance is larger?",
+      "options": [
+        "XC is larger than XL",
+        "XL is larger than XC",
+        "They are equal at every frequency",
+        "Both reactances are zero"
+      ],
+      "answer_index": 0,
+      "explanation": "Below resonance frequency, XC=1/(ωC) is larger while XL=ωL is smaller.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_e27761d75fc4",
+      "question": "In a series RLC circuit above resonance, which reactance is larger?",
+      "options": [
+        "They are equal at every frequency",
+        "Both reactances are zero",
+        "XL is larger than XC",
+        "XC is larger than XL"
+      ],
+      "answer_index": 2,
+      "explanation": "Above resonance frequency, XL increases and XC decreases, so XL exceeds XC.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_3f2da3b70cf6",
+      "question": "What is the angular frequency ω in terms of AC frequency f?",
+      "options": [
+        "1/f",
+        "2πf",
+        "f/(2π)",
+        "pi times f"
+      ],
+      "answer_index": 1,
+      "explanation": "One cycle is 2π radians, so ω=2πf.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_d4c2a44b49bc",
+      "question": "What is the period T of a 50 Hz AC supply?",
+      "options": [
+        "0.020 s",
+        "0.002 s",
+        "0.050 s",
+        "2.0 s"
+      ],
+      "answer_index": 0,
+      "explanation": "Period is the reciprocal of frequency: T=1/f=1/50 s=0.020 s.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_2b53a88ebe54",
+      "question": "For an ideal transformer, how are primary and secondary rms voltages related to their turn counts?",
+      "options": [
+        "Vs/Vp = Ns²/Np²",
+        "Vs/Vp = Ns/Np",
+        "Vs/Vp = Np/Ns",
+        "VsVp = Ns/Np"
+      ],
+      "answer_index": 1,
+      "explanation": "The induced emf per turn is the same in each winding, giving the voltage ratio equal to the turn ratio.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_657ab36f0675",
+      "question": "An ideal transformer has 100 primary turns and 500 secondary turns. What type of transformer is it?",
+      "options": [
+        "Step-down",
+        "Isolation with equal turns",
+        "It cannot transform voltage",
+        "Step-up"
+      ],
+      "answer_index": 3,
+      "explanation": "The secondary has more turns, so its voltage is higher than the primary voltage.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_23b0cbf50306",
+      "question": "An ideal transformer has 1000 primary turns and 100 secondary turns. If the primary is 200 V rms, what is the secondary voltage?",
+      "options": [
+        "2000 V",
+        "20 V",
+        "2 V",
+        "100 V"
+      ],
+      "answer_index": 1,
+      "explanation": "Vs/Vp=Ns/Np=100/1000=0.1, so Vs=20 V.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_15876f2f1c2c",
+      "question": "Why can a transformer not operate with a steady DC input in its usual induction mode?",
+      "options": [
+        "DC current cannot create a magnetic field",
+        "The secondary winding has no resistance",
+        "A transformer works only without a magnetic core",
+        "A steady current produces no changing magnetic flux after the switching transient"
+      ],
+      "answer_index": 3,
+      "explanation": "Transformer emf requires changing flux linkage; steady DC produces no continuing induced emf.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_2699d792da18",
+      "question": "What is the function of a transformer core in an ideal model?",
+      "options": [
+        "It removes the need for changing current",
+        "It stores electric charge between windings",
+        "It provides a path linking the magnetic flux of both windings",
+        "It converts AC directly into DC"
+      ],
+      "answer_index": 2,
+      "explanation": "The high-permeability core guides changing flux so it links the primary and secondary windings.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_alternating-current_ncq_1fd28601c4ab",
+      "question": "An ideal transformer has input power 100 W and secondary voltage 20 V. What secondary current is supplied?",
+      "options": [
+        "20 A",
+        "5 A",
+        "0.2 A",
+        "2 A"
+      ],
+      "answer_index": 1,
+      "explanation": "For an ideal transformer output power equals input power; Is=Ps/Vs=100/20=5 A.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_2fd772b738a2",
+      "question": "What did Maxwell introduce to extend Ampère’s law for a changing electric field?",
+      "options": [
+        "Polarisation resistance",
+        "Displacement current",
+        "Magnetic monopole current",
+        "Thermal current"
+      ],
+      "answer_index": 1,
+      "explanation": "Maxwell’s displacement-current term accounts for changing electric flux and completes the field equations.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_f1f2adf6decb",
+      "question": "How are the electric and magnetic fields oriented in a plane electromagnetic wave?",
+      "options": [
+        "They are parallel to each other along propagation",
+        "Both are parallel to propagation",
+        "They are antiparallel and longitudinal",
+        "They are perpendicular to each other and to the direction of propagation"
+      ],
+      "answer_index": 3,
+      "explanation": "An electromagnetic wave is transverse: E, B and the propagation direction are mutually perpendicular.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_760c54d804f1",
+      "question": "What is the speed of an electromagnetic wave in vacuum?",
+      "options": [
+        "μ₀/ε₀",
+        "ε₀/μ₀",
+        "1/√(μ₀ε₀)",
+        "√(μ₀ε₀)"
+      ],
+      "answer_index": 2,
+      "explanation": "The vacuum field constants give c=1/√(μ₀ε₀).",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_a87c4706e236",
+      "question": "What is the ratio of electric-field amplitude E₀ to magnetic-field amplitude B₀ in a vacuum electromagnetic wave?",
+      "options": [
+        "speed of light c",
+        "inverse c",
+        "c squared",
+        "unit value one"
+      ],
+      "answer_index": 0,
+      "explanation": "For a wave in vacuum, E₀/B₀=c.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_521c8dbcffda",
+      "question": "Do electromagnetic waves require a material medium to travel through vacuum?",
+      "options": [
+        "Yes, they require a conductor",
+        "Only visible light can travel without a medium",
+        "No, they propagate in vacuum",
+        "Yes, they require air"
+      ],
+      "answer_index": 2,
+      "explanation": "Electromagnetic fields propagate through vacuum without a material medium.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_e7fd0e726fe2",
+      "question": "Which quantity oscillates in an electromagnetic wave?",
+      "options": [
+        "The frequency of each photon as it travels",
+        "Electric and magnetic fields",
+        "The wave’s speed in vacuum",
+        "The vacuum permeability at each point"
+      ],
+      "answer_index": 1,
+      "explanation": "The E and B fields vary in space and time while the wave propagates.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_7838673de9bf",
+      "question": "Which ordering runs from lower to higher frequency in the electromagnetic spectrum?",
+      "options": [
+        "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+        "Gamma, X-ray, ultraviolet, visible, infrared, microwave, radio",
+        "Radio, infrared, microwave, visible, X-ray, ultraviolet, gamma",
+        "Visible, radio, microwave, infrared, ultraviolet, gamma, X-ray"
+      ],
+      "answer_index": 0,
+      "explanation": "Across the spectrum in increasing frequency the sequence is radio, microwave, infrared, visible, ultraviolet, X-ray and gamma.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_c8446bff0f2d",
+      "question": "Which part of the electromagnetic spectrum has the longest wavelength?",
+      "options": [
+        "Radio waves",
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet"
+      ],
+      "answer_index": 0,
+      "explanation": "At fixed wave speed, lower frequency corresponds to longer wavelength; radio waves occupy the low-frequency end.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_f9feff6081ad",
+      "question": "Which part of the electromagnetic spectrum has the highest frequency?",
+      "options": [
+        "Radio waves",
+        "Microwaves",
+        "Infrared",
+        "Gamma rays"
+      ],
+      "answer_index": 3,
+      "explanation": "Gamma rays are at the high-frequency, short-wavelength end of the spectrum.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_fa613e6834ff",
+      "question": "How does the vacuum speed of radio waves compare with that of X-rays?",
+      "options": [
+        "X-rays are faster",
+        "Their speeds depend on amplitude",
+        "They have the same speed",
+        "Radio waves are faster"
+      ],
+      "answer_index": 2,
+      "explanation": "All electromagnetic waves travel at c in vacuum.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_9a996b983665",
+      "question": "What happens to wavelength when frequency increases for an electromagnetic wave in vacuum?",
+      "options": [
+        "Wavelength remains the same",
+        "Wavelength becomes zero for every frequency",
+        "Wavelength decreases",
+        "Wavelength increases"
+      ],
+      "answer_index": 2,
+      "explanation": "Since c=fλ is fixed in vacuum, λ=c/f.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_177fce732f2e",
+      "question": "Which relation connects wavelength λ, frequency f and wave speed c?",
+      "options": [
+        "c=f+λ",
+        "c=fλ",
+        "c=f/λ",
+        "c=λ/f"
+      ],
+      "answer_index": 1,
+      "explanation": "For a travelling wave, speed equals frequency times wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_6eb00edcc4c2",
+      "question": "Which radiation is commonly used in microwave ovens because it couples to molecular rotational motion in food?",
+      "options": [
+        "X-rays",
+        "Gamma rays",
+        "Microwaves",
+        "Ultraviolet"
+      ],
+      "answer_index": 2,
+      "explanation": "Microwave-frequency fields transfer energy to polar molecules, including water, in food.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_e4c70942b96a",
+      "question": "Which type of electromagnetic radiation is commonly used in thermal imaging?",
+      "options": [
+        "Infrared",
+        "Radio waves",
+        "Ultraviolet",
+        "Gamma rays"
+      ],
+      "answer_index": 0,
+      "explanation": "Warm objects emit strongly in the infrared region, which thermal cameras detect.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_b8dc6c3484b5",
+      "question": "Which electromagnetic radiation can cause fluorescence in some materials and can contribute to sunburn?",
+      "options": [
+        "Ultraviolet",
+        "Infrared",
+        "Microwaves",
+        "Radio waves"
+      ],
+      "answer_index": 0,
+      "explanation": "Ultraviolet photons have more energy than visible photons and can trigger fluorescence and skin damage.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_92f996512b61",
+      "question": "Which electromagnetic radiation is commonly used to image bones?",
+      "options": [
+        "Infrared",
+        "Microwaves",
+        "X-rays",
+        "Radio waves"
+      ],
+      "answer_index": 2,
+      "explanation": "X-rays pass through soft tissue more readily than bone, producing diagnostic contrast.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_c2ecf509b950",
+      "question": "Which electromagnetic radiation is used in many radio and television broadcasts?",
+      "options": [
+        "X-rays",
+        "Ultraviolet",
+        "Radio waves",
+        "Gamma rays"
+      ],
+      "answer_index": 2,
+      "explanation": "Radio-frequency electromagnetic waves carry broadcast signals.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_363656db69b5",
+      "question": "Which radiation is commonly emitted in nuclear transitions and lies at the high-frequency end of the spectrum?",
+      "options": [
+        "Visible light",
+        "Microwaves",
+        "Gamma rays",
+        "Infrared"
+      ],
+      "answer_index": 2,
+      "explanation": "Gamma radiation is high-frequency electromagnetic radiation often associated with nuclear transitions.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_5842a1c9e280",
+      "question": "What is the approximate speed of light in vacuum?",
+      "options": [
+        "3 × 10⁸ m/s",
+        "3 × 10⁶ m/s",
+        "3 × 10¹⁰ m/s",
+        "3 × 10⁴ m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "The vacuum electromagnetic-wave speed is approximately 3×10⁸ m/s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_623b2c5daa81",
+      "question": "An electromagnetic wave in vacuum has frequency 100 MHz. What is its wavelength?",
+      "options": [
+        "30 m",
+        "300 m",
+        "3 m",
+        "0.3 m"
+      ],
+      "answer_index": 2,
+      "explanation": "λ=c/f=(3×10⁸)/(100×10⁶)=3 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_3ef4cc9b87f5",
+      "question": "If the electric-field amplitude of a vacuum electromagnetic wave is 600 V/m, what is its magnetic-field amplitude?",
+      "options": [
+        "2 × 10⁻⁸ T",
+        "1.8 × 10¹¹ T",
+        "2 × 10⁻⁶ T",
+        "2 × 10⁻⁴ T"
+      ],
+      "answer_index": 2,
+      "explanation": "B₀=E₀/c=600/(3×10⁸)=2×10⁻⁶ T.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_cdc5b6afbbcc",
+      "question": "What is the direction of energy transport in a plane electromagnetic wave?",
+      "options": [
+        "Along E + B",
+        "Along the electric field only",
+        "Opposite to E × B",
+        "Along E × B"
+      ],
+      "answer_index": 3,
+      "explanation": "The Poynting vector points along E×B, the direction of wave propagation and energy flow.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_b979d38d5fd3",
+      "question": "What does the Poynting vector represent?",
+      "options": [
+        "Electric charge per unit volume",
+        "Magnetic flux enclosed by a surface",
+        "The frequency of the wave",
+        "Electromagnetic energy flow per unit area per unit time"
+      ],
+      "answer_index": 3,
+      "explanation": "The Poynting vector gives the directional energy flux density of an electromagnetic field.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_c9ad70be0c68",
+      "question": "Which statement about electromagnetic-wave polarisation is correct?",
+      "options": [
+        "It proves that waves are longitudinal",
+        "It occurs only for sound waves",
+        "It changes the vacuum speed",
+        "It demonstrates that electromagnetic waves are transverse"
+      ],
+      "answer_index": 3,
+      "explanation": "Only transverse waves can be polarised, so polarisation supports the transverse nature of electromagnetic waves.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_5dafe6aab8f7",
+      "question": "What does the electromagnetic spectrum classify?",
+      "options": [
+        "Sound waves by loudness",
+        "Particles by mass only",
+        "Materials by electrical resistance",
+        "Electromagnetic radiation by frequency or wavelength"
+      ],
+      "answer_index": 3,
+      "explanation": "The spectrum orders electromagnetic radiation according to frequency or wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_fc0f9d6f905b",
+      "question": "Which band lies between infrared and ultraviolet in the electromagnetic spectrum?",
+      "options": [
+        "Visible light",
+        "Microwaves",
+        "X-rays",
+        "Gamma rays"
+      ],
+      "answer_index": 0,
+      "explanation": "Visible wavelengths lie between infrared at longer wavelengths and ultraviolet at shorter wavelengths.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_f153d9660946",
+      "question": "Which has the shorter wavelength: ultraviolet or infrared?",
+      "options": [
+        "Infrared",
+        "They always have equal wavelength",
+        "Neither is an electromagnetic wave",
+        "Ultraviolet"
+      ],
+      "answer_index": 3,
+      "explanation": "Ultraviolet has higher frequency than infrared; with c=fλ, its wavelength is shorter.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_1f28aba5dbb0",
+      "question": "In an electromagnetic wave moving in vacuum, how does the field energy divide between electric and magnetic fields on average?",
+      "options": [
+        "The electric energy is always twice the magnetic energy",
+        "The electric and magnetic energy densities are equal",
+        "Only the electric field carries energy",
+        "Only the magnetic field carries energy"
+      ],
+      "answer_index": 1,
+      "explanation": "For a vacuum wave E=cB and ε₀E²/2 = B²/(2μ₀), so the two energy densities are equal.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_64c2345f8bd8",
+      "question": "What is the approximate wavelength of a 3 GHz electromagnetic signal in vacuum?",
+      "options": [
+        "0.10 m",
+        "1.0 m",
+        "10 m",
+        "0.010 m"
+      ],
+      "answer_index": 0,
+      "explanation": "λ=c/f=(3×10⁸)/(3×10⁹)=0.10 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_electromagnetic-waves_ncq_85b13831cd79",
+      "question": "Which change increases the photon energy of electromagnetic radiation?",
+      "options": [
+        "Increasing its wavelength while frequency is fixed",
+        "Reducing its frequency",
+        "Changing only the wave’s direction",
+        "Increasing its frequency"
+      ],
+      "answer_index": 3,
+      "explanation": "Photon energy is E=hf, so it increases with frequency.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_5379fc4897ef",
+      "question": "For reflection from a plane mirror, how does the angle of reflection compare with the angle of incidence?",
+      "options": [
+        "Their sum is always 90°",
+        "They are equal",
+        "It is twice as large",
+        "It is half as large"
+      ],
+      "answer_index": 1,
+      "explanation": "The law of reflection states that the two angles, measured from the normal, are equal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_311a3f096d64",
+      "question": "Snell’s law for a ray going from medium 1 to medium 2 is which relation?",
+      "options": [
+        "n₁ cos i = n₂ cos r",
+        "n₁ sin r = n₂ sin i",
+        "n₁i = n₂r for every angle",
+        "n₁ sin i = n₂ sin r"
+      ],
+      "answer_index": 3,
+      "explanation": "Snell’s law relates refractive indices and the sines of the angles from the normal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_956bade3467d",
+      "question": "When can total internal reflection occur at an interface?",
+      "options": [
+        "Light travels from lower to higher index at any angle",
+        "The two media have equal refractive index",
+        "The incident ray is normal to the interface",
+        "Light travels from higher to lower refractive index and incidence exceeds the critical angle"
+      ],
+      "answer_index": 3,
+      "explanation": "Both conditions are required: travel toward the optically rarer medium and incidence above the critical angle.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_e6287d8c05db",
+      "question": "What is the critical-angle relation for light travelling from refractive index n₁ to lower index n₂?",
+      "options": [
+        "cos C = n₂/n₁",
+        "tan C = n₁+n₂",
+        "sin C = n₂/n₁",
+        "sin C = n₁/n₂"
+      ],
+      "answer_index": 2,
+      "explanation": "At the critical angle the refracted ray is at 90°, so Snell’s law gives sin C=n₂/n₁.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_20c317697887",
+      "question": "Light travels from glass of refractive index 1.5 into air. Approximately what is its critical angle?",
+      "options": [
+        "42°",
+        "30°",
+        "60°",
+        "75°"
+      ],
+      "answer_index": 0,
+      "explanation": "sin C=1/1.5=0.667, so C≈41.8°.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_7cef4df5ebed",
+      "question": "What is the mirror equation for a spherical mirror using signed object distance u, image distance v and focal length f?",
+      "options": [
+        "1/f = 1/v + 1/u",
+        "1/f = 1/v − 1/u",
+        "1/f = u+v",
+        "f = uv"
+      ],
+      "answer_index": 0,
+      "explanation": "With the Cartesian sign convention, a spherical mirror satisfies 1/f=1/v+1/u.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_0c084a03a7fc",
+      "question": "What is the focal length of a spherical mirror of radius of curvature R?",
+      "options": [
+        "R/2",
+        "twice R",
+        "R squared",
+        "1/(2R)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a spherical mirror in the paraxial approximation, f=R/2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_ea1e5dc3b7db",
+      "question": "A concave mirror has focal length −15 cm and an object is at u=−30 cm. Where is its image?",
+      "options": [
+        "At v=−10 cm",
+        "At v=+15 cm",
+        "At v=−30 cm",
+        "At v=+30 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "Using 1/v=1/f−1/u=−1/15+1/30=−1/30 cm⁻¹ gives v=−30 cm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_9f8b89231c37",
+      "question": "For a spherical mirror, what is lateral magnification in terms of signed image distance v and object distance u?",
+      "options": [
+        "−u/v",
+        "−v/u",
+        "v/u",
+        "u/v"
+      ],
+      "answer_index": 1,
+      "explanation": "The mirror magnification is m=−v/u with Cartesian signs.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_738403ecb456",
+      "question": "A convex mirror forms what kind of image for a real object?",
+      "options": [
+        "Virtual, inverted and enlarged",
+        "Virtual, upright and diminished",
+        "Real, inverted and enlarged",
+        "Real, upright and same size"
+      ],
+      "answer_index": 1,
+      "explanation": "A convex mirror’s reflected rays diverge; their extensions meet behind the mirror, forming an upright diminished virtual image.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_80353f6f5201",
+      "question": "What is the thin-lens equation using signed object distance u, image distance v and focal length f?",
+      "options": [
+        "1/v − 1/u = 1/f",
+        "1/v + 1/u = 1/f",
+        "1/u − 1/v = 1/f for all sign conventions",
+        "f = u+v"
+      ],
+      "answer_index": 0,
+      "explanation": "The Cartesian convention for a thin lens gives 1/v−1/u=1/f.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_ef8cb48be5c0",
+      "question": "A converging lens has f=+20 cm and an object is at u=−30 cm. What is the image distance?",
+      "options": [
+        "−12 cm",
+        "+60 cm",
+        "−60 cm",
+        "+12 cm"
+      ],
+      "answer_index": 1,
+      "explanation": "1/v=1/f+1/u=1/20−1/30=1/60 cm⁻¹, so v=+60 cm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_e64605829616",
+      "question": "What is the power in dioptres of a lens with focal length +0.50 m?",
+      "options": [
+        "−2 D",
+        "+5 D",
+        "+2 D",
+        "+0.5 D"
+      ],
+      "answer_index": 2,
+      "explanation": "Lens power P=1/f when f is in metres; P=1/0.50=+2 D.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_218e9ea6f878",
+      "question": "What is the power of a diverging lens with focal length −0.25 m?",
+      "options": [
+        "+4 D",
+        "−0.25 D",
+        "+0.25 D",
+        "−4 D"
+      ],
+      "answer_index": 3,
+      "explanation": "P=1/f=1/(−0.25)=−4 dioptres.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_5ca1435da8e5",
+      "question": "Two thin lenses of powers +2 D and −1 D are in contact. What is their combined power?",
+      "options": [
+        "+1 D",
+        "+3 D",
+        "−2 D",
+        "−1 D"
+      ],
+      "answer_index": 0,
+      "explanation": "For thin lenses in contact, powers add: P=+2+(−1)=+1 D.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_5428e31e13e6",
+      "question": "A real object is placed beyond the focal length of a convex lens. What kind of image does the lens form?",
+      "options": [
+        "A real image on the opposite side",
+        "A virtual image on the object side in every case",
+        "No image",
+        "An upright image at infinity"
+      ],
+      "answer_index": 0,
+      "explanation": "For an object outside the focal point of a converging lens, refracted rays meet on the opposite side to form a real image.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_39dc7743e2a9",
+      "question": "A concave lens has negative focal length. What does this sign indicate?",
+      "options": [
+        "It is a converging lens",
+        "Its focal length is zero",
+        "It forms only real images",
+        "It is a diverging lens under the Cartesian convention"
+      ],
+      "answer_index": 3,
+      "explanation": "A concave lens is diverging and has negative focal length with the standard Cartesian sign convention.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_1a980c175206",
+      "question": "What is the apparent-depth relation for an object in a medium viewed nearly normally from air?",
+      "options": [
+        "Refractive index = real depth × apparent depth",
+        "Refractive index = real depth − apparent depth",
+        "Refractive index = real depth/apparent depth",
+        "Refractive index = apparent depth/real depth"
+      ],
+      "answer_index": 2,
+      "explanation": "For near-normal viewing from air into a medium, n≈real depth/apparent depth.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_0500e7d51179",
+      "question": "A coin is 12 cm below water of refractive index 4/3. Approximately how deep does it appear from above?",
+      "options": [
+        "6 cm",
+        "12 cm",
+        "16 cm",
+        "9 cm"
+      ],
+      "answer_index": 3,
+      "explanation": "Apparent depth=real depth/n=12/(4/3)=9 cm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_e2184d295f9a",
+      "question": "What happens to a light ray entering glass from air at oblique incidence?",
+      "options": [
+        "It continues undeviated for every incidence angle",
+        "It reflects totally at the boundary",
+        "It bends toward the normal",
+        "It bends away from the normal"
+      ],
+      "answer_index": 2,
+      "explanation": "Light slows on entering the higher-index medium, and Snell’s law gives a refracted angle closer to the normal.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_b391fa36a9b4",
+      "question": "What is the refractive index n of a medium in terms of light speed c in vacuum and speed v in the medium?",
+      "options": [
+        "c−v",
+        "c/v",
+        "v/c",
+        "c+v"
+      ],
+      "answer_index": 1,
+      "explanation": "The absolute refractive index is n=c/v.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_db2532cc95e3",
+      "question": "A ray enters a glass block normally from air. What happens to its direction at the first surface?",
+      "options": [
+        "It bends by the critical angle",
+        "It continues without angular deviation",
+        "It bends to 90°",
+        "It reflects completely"
+      ],
+      "answer_index": 1,
+      "explanation": "At normal incidence i=0, Snell’s law gives r=0, so the ray does not change direction.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_a606b78dd33b",
+      "question": "What is the power of a lens measured in?",
+      "options": [
+        "Webers",
+        "Candela per metre",
+        "Dioptres",
+        "Teslas"
+      ],
+      "answer_index": 2,
+      "explanation": "The SI practical unit of lens power is the dioptre, equal to m⁻¹.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_7312302b7b4e",
+      "question": "Which image can be projected onto a screen?",
+      "options": [
+        "An erect image only",
+        "A real image",
+        "A virtual image only",
+        "Every virtual image"
+      ],
+      "answer_index": 1,
+      "explanation": "A real image is formed by actual convergence of rays and can be received on a screen.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_4223e50632c4",
+      "question": "What is the least distance of distinct vision for a normal adult eye used in standard textbook problems?",
+      "options": [
+        "About 2.5 m",
+        "About 25 m",
+        "About 25 cm",
+        "About 2.5 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "The conventional near-point distance for a normal adult eye is approximately 25 cm.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_60bc453bf1fc",
+      "question": "Which lens corrects myopia (short-sightedness)?",
+      "options": [
+        "A diverging concave lens",
+        "A converging convex lens",
+        "A plane mirror",
+        "A cylindrical convex mirror"
+      ],
+      "answer_index": 0,
+      "explanation": "A diverging lens shifts the image of a distant object back onto the retina.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_096b964a8fd0",
+      "question": "Which lens corrects hypermetropia (long-sightedness)?",
+      "options": [
+        "A diverging concave lens",
+        "A plane glass plate",
+        "A concave mirror",
+        "A converging convex lens"
+      ],
+      "answer_index": 3,
+      "explanation": "A converging lens brings rays from a near object to focus on the retina.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_ec6f8fa1b344",
+      "question": "An astronomical telescope in normal adjustment has objective and eyepiece focal lengths fo and fe. What is the magnitude of its angular magnification?",
+      "options": [
+        "fo/fe",
+        "fe/fo",
+        "fo+fe",
+        "fo−fe"
+      ],
+      "answer_index": 0,
+      "explanation": "In normal adjustment, the telescope’s angular magnification magnitude is the objective focal length divided by the eyepiece focal length.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_cd545a32d838",
+      "question": "Why does a prism disperse white light into colours?",
+      "options": [
+        "All wavelengths have identical refractive index in glass",
+        "The prism creates new wavelengths from nothing",
+        "Different colours have different charges",
+        "Its refractive index varies with wavelength"
+      ],
+      "answer_index": 3,
+      "explanation": "Wavelength-dependent refraction makes different colours deviate by different amounts.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "rollout_ray-optics-and-optical-instruments_ncq_0669643c40d6",
+      "question": "For a prism at minimum deviation δm and prism angle A, what is the incidence angle i at the first face?",
+      "options": [
+        "i = 2A+δm",
+        "i = δm/(2A)",
+        "i = (A + δm)/2",
+        "i = A−δm"
+      ],
+      "answer_index": 2,
+      "explanation": "At minimum deviation the path is symmetric, so δm=2i−A and i=(A+δm)/2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
     }
   ]
 }

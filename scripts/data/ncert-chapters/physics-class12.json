@@ -95,6 +95,53 @@
         "Inductors store magnetic energy and resist changes in current."
       ],
       "source": "https://ncert.nic.in/textbook/pdf/leph106.pdf"
+    },
+    {
+      "n": 7,
+      "slug": "alternating-current",
+      "title": "Alternating Current",
+      "summary": "Read sinusoidal current and voltage with rms values, phase, impedance and power, then connect resonance to practical AC supply.",
+      "facts": [
+        "An alternating current changes magnitude and reverses direction periodically.",
+        "For a sinusoid, rms value equals peak value divided by √2.",
+        "In a pure resistor, voltage and current are in phase.",
+        "An inductor opposes changing current with reactance XL = ωL; a capacitor has XC = 1/(ωC).",
+        "In a series RLC circuit, resonance occurs when XL = XC.",
+        "An ideal transformer changes AC voltage according to its turns ratio while conserving power approximately."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+      "n": 8,
+      "slug": "electromagnetic-waves",
+      "title": "Electromagnetic Waves",
+      "summary": "Understand how changing electric and magnetic fields sustain electromagnetic waves, then compare their properties and positions in the spectrum.",
+      "facts": [
+        "Maxwell’s displacement current completes the changing-field description needed for electromagnetic waves.",
+        "Electromagnetic waves are transverse, with electric and magnetic fields perpendicular to each other and to propagation.",
+        "In vacuum, all electromagnetic waves travel at c = 1/√(μ₀ε₀).",
+        "The electric-field and magnetic-field amplitudes obey E₀/B₀ = c in vacuum.",
+        "The spectrum orders radio, microwave, infrared, visible, ultraviolet, X-ray and gamma radiation by increasing frequency.",
+        "Different parts of the spectrum differ in wavelength and frequency, not their vacuum speed."
+      ],
+      "source": "https://ncert.nic.in/textbook/pdf/leph108.pdf"
+    },
+    {
+      "n": 9,
+      "slug": "ray-optics-and-optical-instruments",
+      "title": "Ray Optics and Optical Instruments",
+      "summary": "Trace reflected and refracted rays with sign conventions, then use mirrors, lenses and optical instruments to predict images.",
+      "facts": [
+        "The law of reflection makes the angle of reflection equal to the angle of incidence.",
+        "Snell’s law relates refractive indices and ray angles: n₁ sin i = n₂ sin r.",
+        "Total internal reflection requires travel from higher to lower refractive index and incidence above the critical angle.",
+        "Spherical mirrors obey 1/f = 1/v + 1/u with Cartesian signs; f=R/2.",
+        "Thin lenses obey 1/v − 1/u = 1/f; their power in dioptres is the reciprocal focal length in metres.",
+        "Convex lenses converge parallel rays; concave lenses diverge them."
+      ],
+      "part": 2,
+      "pn": 1,
+      "source": "https://ncert.nic.in/textbook/pdf/leph201.pdf"
     }
   ]
 }

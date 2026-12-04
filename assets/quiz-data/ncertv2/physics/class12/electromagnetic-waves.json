@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Electromagnetic Waves",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Electromagnetic Waves",
+  "chapter": 8,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch08-electromagnetic-waves",
+  "source": "MindGains original practice questions based on NCERT Physics Part I, Class XII, Reprint 2026-27, Chapter 8 (Electromagnetic Waves; official chapter PDF https://ncert.nic.in/textbook/pdf/leph108.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part I, Class XII Reprint 2026-27, Chapter 8: Electromagnetic Waves",
+  "questions": [
+    {
+      "id": "ncq_2fd772b738a2",
+      "question": "What did Maxwell introduce to extend Ampère’s law for a changing electric field?",
+      "options": [
+        "Polarisation resistance",
+        "Displacement current",
+        "Magnetic monopole current",
+        "Thermal current"
+      ],
+      "answer_index": 1,
+      "explanation": "Maxwell’s displacement-current term accounts for changing electric flux and completes the field equations.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f1f2adf6decb",
+      "question": "How are the electric and magnetic fields oriented in a plane electromagnetic wave?",
+      "options": [
+        "They are parallel to each other along propagation",
+        "Both are parallel to propagation",
+        "They are antiparallel and longitudinal",
+        "They are perpendicular to each other and to the direction of propagation"
+      ],
+      "answer_index": 3,
+      "explanation": "An electromagnetic wave is transverse: E, B and the propagation direction are mutually perpendicular.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_760c54d804f1",
+      "question": "What is the speed of an electromagnetic wave in vacuum?",
+      "options": [
+        "μ₀/ε₀",
+        "ε₀/μ₀",
+        "1/√(μ₀ε₀)",
+        "√(μ₀ε₀)"
+      ],
+      "answer_index": 2,
+      "explanation": "The vacuum field constants give c=1/√(μ₀ε₀).",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a87c4706e236",
+      "question": "What is the ratio of electric-field amplitude E₀ to magnetic-field amplitude B₀ in a vacuum electromagnetic wave?",
+      "options": [
+        "speed of light c",
+        "inverse c",
+        "c squared",
+        "unit value one"
+      ],
+      "answer_index": 0,
+      "explanation": "For a wave in vacuum, E₀/B₀=c.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_521c8dbcffda",
+      "question": "Do electromagnetic waves require a material medium to travel through vacuum?",
+      "options": [
+        "Yes, they require a conductor",
+        "Only visible light can travel without a medium",
+        "No, they propagate in vacuum",
+        "Yes, they require air"
+      ],
+      "answer_index": 2,
+      "explanation": "Electromagnetic fields propagate through vacuum without a material medium.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e7fd0e726fe2",
+      "question": "Which quantity oscillates in an electromagnetic wave?",
+      "options": [
+        "The frequency of each photon as it travels",
+        "Electric and magnetic fields",
+        "The wave’s speed in vacuum",
+        "The vacuum permeability at each point"
+      ],
+      "answer_index": 1,
+      "explanation": "The E and B fields vary in space and time while the wave propagates.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7838673de9bf",
+      "question": "Which ordering runs from lower to higher frequency in the electromagnetic spectrum?",
+      "options": [
+        "Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma",
+        "Gamma, X-ray, ultraviolet, visible, infrared, microwave, radio",
+        "Radio, infrared, microwave, visible, X-ray, ultraviolet, gamma",
+        "Visible, radio, microwave, infrared, ultraviolet, gamma, X-ray"
+      ],
+      "answer_index": 0,
+      "explanation": "Across the spectrum in increasing frequency the sequence is radio, microwave, infrared, visible, ultraviolet, X-ray and gamma.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c8446bff0f2d",
+      "question": "Which part of the electromagnetic spectrum has the longest wavelength?",
+      "options": [
+        "Radio waves",
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet"
+      ],
+      "answer_index": 0,
+      "explanation": "At fixed wave speed, lower frequency corresponds to longer wavelength; radio waves occupy the low-frequency end.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f9feff6081ad",
+      "question": "Which part of the electromagnetic spectrum has the highest frequency?",
+      "options": [
+        "Radio waves",
+        "Microwaves",
+        "Infrared",
+        "Gamma rays"
+      ],
+      "answer_index": 3,
+      "explanation": "Gamma rays are at the high-frequency, short-wavelength end of the spectrum.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fa613e6834ff",
+      "question": "How does the vacuum speed of radio waves compare with that of X-rays?",
+      "options": [
+        "X-rays are faster",
+        "Their speeds depend on amplitude",
+        "They have the same speed",
+        "Radio waves are faster"
+      ],
+      "answer_index": 2,
+      "explanation": "All electromagnetic waves travel at c in vacuum.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9a996b983665",
+      "question": "What happens to wavelength when frequency increases for an electromagnetic wave in vacuum?",
+      "options": [
+        "Wavelength remains the same",
+        "Wavelength becomes zero for every frequency",
+        "Wavelength decreases",
+        "Wavelength increases"
+      ],
+      "answer_index": 2,
+      "explanation": "Since c=fλ is fixed in vacuum, λ=c/f.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_177fce732f2e",
+      "question": "Which relation connects wavelength λ, frequency f and wave speed c?",
+      "options": [
+        "c=f+λ",
+        "c=fλ",
+        "c=f/λ",
+        "c=λ/f"
+      ],
+      "answer_index": 1,
+      "explanation": "For a travelling wave, speed equals frequency times wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_6eb00edcc4c2",
+      "question": "Which radiation is commonly used in microwave ovens because it couples to molecular rotational motion in food?",
+      "options": [
+        "X-rays",
+        "Gamma rays",
+        "Microwaves",
+        "Ultraviolet"
+      ],
+      "answer_index": 2,
+      "explanation": "Microwave-frequency fields transfer energy to polar molecules, including water, in food.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e4c70942b96a",
+      "question": "Which type of electromagnetic radiation is commonly used in thermal imaging?",
+      "options": [
+        "Infrared",
+        "Radio waves",
+        "Ultraviolet",
+        "Gamma rays"
+      ],
+      "answer_index": 0,
+      "explanation": "Warm objects emit strongly in the infrared region, which thermal cameras detect.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b8dc6c3484b5",
+      "question": "Which electromagnetic radiation can cause fluorescence in some materials and can contribute to sunburn?",
+      "options": [
+        "Ultraviolet",
+        "Infrared",
+        "Microwaves",
+        "Radio waves"
+      ],
+      "answer_index": 0,
+      "explanation": "Ultraviolet photons have more energy than visible photons and can trigger fluorescence and skin damage.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_92f996512b61",
+      "question": "Which electromagnetic radiation is commonly used to image bones?",
+      "options": [
+        "Infrared",
+        "Microwaves",
+        "X-rays",
+        "Radio waves"
+      ],
+      "answer_index": 2,
+      "explanation": "X-rays pass through soft tissue more readily than bone, producing diagnostic contrast.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c2ecf509b950",
+      "question": "Which electromagnetic radiation is used in many radio and television broadcasts?",
+      "options": [
+        "X-rays",
+        "Ultraviolet",
+        "Radio waves",
+        "Gamma rays"
+      ],
+      "answer_index": 2,
+      "explanation": "Radio-frequency electromagnetic waves carry broadcast signals.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_363656db69b5",
+      "question": "Which radiation is commonly emitted in nuclear transitions and lies at the high-frequency end of the spectrum?",
+      "options": [
+        "Visible light",
+        "Microwaves",
+        "Gamma rays",
+        "Infrared"
+      ],
+      "answer_index": 2,
+      "explanation": "Gamma radiation is high-frequency electromagnetic radiation often associated with nuclear transitions.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5842a1c9e280",
+      "question": "What is the approximate speed of light in vacuum?",
+      "options": [
+        "3 × 10⁸ m/s",
+        "3 × 10⁶ m/s",
+        "3 × 10¹⁰ m/s",
+        "3 × 10⁴ m/s"
+      ],
+      "answer_index": 0,
+      "explanation": "The vacuum electromagnetic-wave speed is approximately 3×10⁸ m/s.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_623b2c5daa81",
+      "question": "An electromagnetic wave in vacuum has frequency 100 MHz. What is its wavelength?",
+      "options": [
+        "30 m",
+        "300 m",
+        "3 m",
+        "0.3 m"
+      ],
+      "answer_index": 2,
+      "explanation": "λ=c/f=(3×10⁸)/(100×10⁶)=3 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_3ef4cc9b87f5",
+      "question": "If the electric-field amplitude of a vacuum electromagnetic wave is 600 V/m, what is its magnetic-field amplitude?",
+      "options": [
+        "2 × 10⁻⁸ T",
+        "1.8 × 10¹¹ T",
+        "2 × 10⁻⁶ T",
+        "2 × 10⁻⁴ T"
+      ],
+      "answer_index": 2,
+      "explanation": "B₀=E₀/c=600/(3×10⁸)=2×10⁻⁶ T.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cdc5b6afbbcc",
+      "question": "What is the direction of energy transport in a plane electromagnetic wave?",
+      "options": [
+        "Along E + B",
+        "Along the electric field only",
+        "Opposite to E × B",
+        "Along E × B"
+      ],
+      "answer_index": 3,
+      "explanation": "The Poynting vector points along E×B, the direction of wave propagation and energy flow.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b979d38d5fd3",
+      "question": "What does the Poynting vector represent?",
+      "options": [
+        "Electric charge per unit volume",
+        "Magnetic flux enclosed by a surface",
+        "The frequency of the wave",
+        "Electromagnetic energy flow per unit area per unit time"
+      ],
+      "answer_index": 3,
+      "explanation": "The Poynting vector gives the directional energy flux density of an electromagnetic field.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_c9ad70be0c68",
+      "question": "Which statement about electromagnetic-wave polarisation is correct?",
+      "options": [
+        "It proves that waves are longitudinal",
+        "It occurs only for sound waves",
+        "It changes the vacuum speed",
+        "It demonstrates that electromagnetic waves are transverse"
+      ],
+      "answer_index": 3,
+      "explanation": "Only transverse waves can be polarised, so polarisation supports the transverse nature of electromagnetic waves.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5dafe6aab8f7",
+      "question": "What does the electromagnetic spectrum classify?",
+      "options": [
+        "Sound waves by loudness",
+        "Particles by mass only",
+        "Materials by electrical resistance",
+        "Electromagnetic radiation by frequency or wavelength"
+      ],
+      "answer_index": 3,
+      "explanation": "The spectrum orders electromagnetic radiation according to frequency or wavelength.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_fc0f9d6f905b",
+      "question": "Which band lies between infrared and ultraviolet in the electromagnetic spectrum?",
+      "options": [
+        "Visible light",
+        "Microwaves",
+        "X-rays",
+        "Gamma rays"
+      ],
+      "answer_index": 0,
+      "explanation": "Visible wavelengths lie between infrared at longer wavelengths and ultraviolet at shorter wavelengths.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_f153d9660946",
+      "question": "Which has the shorter wavelength: ultraviolet or infrared?",
+      "options": [
+        "Infrared",
+        "They always have equal wavelength",
+        "Neither is an electromagnetic wave",
+        "Ultraviolet"
+      ],
+      "answer_index": 3,
+      "explanation": "Ultraviolet has higher frequency than infrared; with c=fλ, its wavelength is shorter.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1f28aba5dbb0",
+      "question": "In an electromagnetic wave moving in vacuum, how does the field energy divide between electric and magnetic fields on average?",
+      "options": [
+        "The electric energy is always twice the magnetic energy",
+        "The electric and magnetic energy densities are equal",
+        "Only the electric field carries energy",
+        "Only the magnetic field carries energy"
+      ],
+      "answer_index": 1,
+      "explanation": "For a vacuum wave E=cB and ε₀E²/2 = B²/(2μ₀), so the two energy densities are equal.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_64c2345f8bd8",
+      "question": "What is the approximate wavelength of a 3 GHz electromagnetic signal in vacuum?",
+      "options": [
+        "0.10 m",
+        "1.0 m",
+        "10 m",
+        "0.010 m"
+      ],
+      "answer_index": 0,
+      "explanation": "λ=c/f=(3×10⁸)/(3×10⁹)=0.10 m.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_85b13831cd79",
+      "question": "Which change increases the photon energy of electromagnetic radiation?",
+      "options": [
+        "Increasing its wavelength while frequency is fixed",
+        "Reducing its frequency",
+        "Changing only the wave’s direction",
+        "Increasing its frequency"
+      ],
+      "answer_index": 3,
+      "explanation": "Photon energy is E=hf, so it increases with frequency.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}

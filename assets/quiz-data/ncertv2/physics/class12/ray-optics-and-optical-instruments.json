@@ -1,0 +1,433 @@
+{
+  "title": "Class 12 Physics: Ray Optics and Optical Instruments",
+  "exam": "NCERT",
+  "subject": "physics",
+  "topic": "Ray Optics and Optical Instruments",
+  "chapter": 9,
+  "cls": 12,
+  "redis_key": "quiz:ncertv2:physics:class12:ch09-ray-optics-and-optical-instruments",
+  "source": "MindGains original practice questions based on NCERT Physics Part II, Class XII, Reprint 2026-27, Chapter 9 (Ray Optics and Optical Instruments; official chapter PDF https://ncert.nic.in/textbook/pdf/leph201.pdf). Not previous-year questions.",
+  "source_title": "NCERT Physics Part II, Class XII Reprint 2026-27, Chapter 9: Ray Optics and Optical Instruments",
+  "questions": [
+    {
+      "id": "ncq_5379fc4897ef",
+      "question": "For reflection from a plane mirror, how does the angle of reflection compare with the angle of incidence?",
+      "options": [
+        "Their sum is always 90°",
+        "They are equal",
+        "It is twice as large",
+        "It is half as large"
+      ],
+      "answer_index": 1,
+      "explanation": "The law of reflection states that the two angles, measured from the normal, are equal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_311a3f096d64",
+      "question": "Snell’s law for a ray going from medium 1 to medium 2 is which relation?",
+      "options": [
+        "n₁ cos i = n₂ cos r",
+        "n₁ sin r = n₂ sin i",
+        "n₁i = n₂r for every angle",
+        "n₁ sin i = n₂ sin r"
+      ],
+      "answer_index": 3,
+      "explanation": "Snell’s law relates refractive indices and the sines of the angles from the normal.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_956bade3467d",
+      "question": "When can total internal reflection occur at an interface?",
+      "options": [
+        "Light travels from lower to higher index at any angle",
+        "The two media have equal refractive index",
+        "The incident ray is normal to the interface",
+        "Light travels from higher to lower refractive index and incidence exceeds the critical angle"
+      ],
+      "answer_index": 3,
+      "explanation": "Both conditions are required: travel toward the optically rarer medium and incidence above the critical angle.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e6287d8c05db",
+      "question": "What is the critical-angle relation for light travelling from refractive index n₁ to lower index n₂?",
+      "options": [
+        "cos C = n₂/n₁",
+        "tan C = n₁+n₂",
+        "sin C = n₂/n₁",
+        "sin C = n₁/n₂"
+      ],
+      "answer_index": 2,
+      "explanation": "At the critical angle the refracted ray is at 90°, so Snell’s law gives sin C=n₂/n₁.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_20c317697887",
+      "question": "Light travels from glass of refractive index 1.5 into air. Approximately what is its critical angle?",
+      "options": [
+        "42°",
+        "30°",
+        "60°",
+        "75°"
+      ],
+      "answer_index": 0,
+      "explanation": "sin C=1/1.5=0.667, so C≈41.8°.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7cef4df5ebed",
+      "question": "What is the mirror equation for a spherical mirror using signed object distance u, image distance v and focal length f?",
+      "options": [
+        "1/f = 1/v + 1/u",
+        "1/f = 1/v − 1/u",
+        "1/f = u+v",
+        "f = uv"
+      ],
+      "answer_index": 0,
+      "explanation": "With the Cartesian sign convention, a spherical mirror satisfies 1/f=1/v+1/u.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0c084a03a7fc",
+      "question": "What is the focal length of a spherical mirror of radius of curvature R?",
+      "options": [
+        "R/2",
+        "twice R",
+        "R squared",
+        "1/(2R)"
+      ],
+      "answer_index": 0,
+      "explanation": "For a spherical mirror in the paraxial approximation, f=R/2.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ea1e5dc3b7db",
+      "question": "A concave mirror has focal length −15 cm and an object is at u=−30 cm. Where is its image?",
+      "options": [
+        "At v=−10 cm",
+        "At v=+15 cm",
+        "At v=−30 cm",
+        "At v=+30 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "Using 1/v=1/f−1/u=−1/15+1/30=−1/30 cm⁻¹ gives v=−30 cm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_9f8b89231c37",
+      "question": "For a spherical mirror, what is lateral magnification in terms of signed image distance v and object distance u?",
+      "options": [
+        "−u/v",
+        "−v/u",
+        "v/u",
+        "u/v"
+      ],
+      "answer_index": 1,
+      "explanation": "The mirror magnification is m=−v/u with Cartesian signs.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_738403ecb456",
+      "question": "A convex mirror forms what kind of image for a real object?",
+      "options": [
+        "Virtual, inverted and enlarged",
+        "Virtual, upright and diminished",
+        "Real, inverted and enlarged",
+        "Real, upright and same size"
+      ],
+      "answer_index": 1,
+      "explanation": "A convex mirror’s reflected rays diverge; their extensions meet behind the mirror, forming an upright diminished virtual image.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_80353f6f5201",
+      "question": "What is the thin-lens equation using signed object distance u, image distance v and focal length f?",
+      "options": [
+        "1/v − 1/u = 1/f",
+        "1/v + 1/u = 1/f",
+        "1/u − 1/v = 1/f for all sign conventions",
+        "f = u+v"
+      ],
+      "answer_index": 0,
+      "explanation": "The Cartesian convention for a thin lens gives 1/v−1/u=1/f.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ef8cb48be5c0",
+      "question": "A converging lens has f=+20 cm and an object is at u=−30 cm. What is the image distance?",
+      "options": [
+        "−12 cm",
+        "+60 cm",
+        "−60 cm",
+        "+12 cm"
+      ],
+      "answer_index": 1,
+      "explanation": "1/v=1/f+1/u=1/20−1/30=1/60 cm⁻¹, so v=+60 cm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e64605829616",
+      "question": "What is the power in dioptres of a lens with focal length +0.50 m?",
+      "options": [
+        "−2 D",
+        "+5 D",
+        "+2 D",
+        "+0.5 D"
+      ],
+      "answer_index": 2,
+      "explanation": "Lens power P=1/f when f is in metres; P=1/0.50=+2 D.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_218e9ea6f878",
+      "question": "What is the power of a diverging lens with focal length −0.25 m?",
+      "options": [
+        "+4 D",
+        "−0.25 D",
+        "+0.25 D",
+        "−4 D"
+      ],
+      "answer_index": 3,
+      "explanation": "P=1/f=1/(−0.25)=−4 dioptres.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5ca1435da8e5",
+      "question": "Two thin lenses of powers +2 D and −1 D are in contact. What is their combined power?",
+      "options": [
+        "+1 D",
+        "+3 D",
+        "−2 D",
+        "−1 D"
+      ],
+      "answer_index": 0,
+      "explanation": "For thin lenses in contact, powers add: P=+2+(−1)=+1 D.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_5428e31e13e6",
+      "question": "A real object is placed beyond the focal length of a convex lens. What kind of image does the lens form?",
+      "options": [
+        "A real image on the opposite side",
+        "A virtual image on the object side in every case",
+        "No image",
+        "An upright image at infinity"
+      ],
+      "answer_index": 0,
+      "explanation": "For an object outside the focal point of a converging lens, refracted rays meet on the opposite side to form a real image.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_39dc7743e2a9",
+      "question": "A concave lens has negative focal length. What does this sign indicate?",
+      "options": [
+        "It is a converging lens",
+        "Its focal length is zero",
+        "It forms only real images",
+        "It is a diverging lens under the Cartesian convention"
+      ],
+      "answer_index": 3,
+      "explanation": "A concave lens is diverging and has negative focal length with the standard Cartesian sign convention.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_1a980c175206",
+      "question": "What is the apparent-depth relation for an object in a medium viewed nearly normally from air?",
+      "options": [
+        "Refractive index = real depth × apparent depth",
+        "Refractive index = real depth − apparent depth",
+        "Refractive index = real depth/apparent depth",
+        "Refractive index = apparent depth/real depth"
+      ],
+      "answer_index": 2,
+      "explanation": "For near-normal viewing from air into a medium, n≈real depth/apparent depth.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0500e7d51179",
+      "question": "A coin is 12 cm below water of refractive index 4/3. Approximately how deep does it appear from above?",
+      "options": [
+        "6 cm",
+        "12 cm",
+        "16 cm",
+        "9 cm"
+      ],
+      "answer_index": 3,
+      "explanation": "Apparent depth=real depth/n=12/(4/3)=9 cm.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_e2184d295f9a",
+      "question": "What happens to a light ray entering glass from air at oblique incidence?",
+      "options": [
+        "It continues undeviated for every incidence angle",
+        "It reflects totally at the boundary",
+        "It bends toward the normal",
+        "It bends away from the normal"
+      ],
+      "answer_index": 2,
+      "explanation": "Light slows on entering the higher-index medium, and Snell’s law gives a refracted angle closer to the normal.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_b391fa36a9b4",
+      "question": "What is the refractive index n of a medium in terms of light speed c in vacuum and speed v in the medium?",
+      "options": [
+        "c−v",
+        "c/v",
+        "v/c",
+        "c+v"
+      ],
+      "answer_index": 1,
+      "explanation": "The absolute refractive index is n=c/v.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_db2532cc95e3",
+      "question": "A ray enters a glass block normally from air. What happens to its direction at the first surface?",
+      "options": [
+        "It bends by the critical angle",
+        "It continues without angular deviation",
+        "It bends to 90°",
+        "It reflects completely"
+      ],
+      "answer_index": 1,
+      "explanation": "At normal incidence i=0, Snell’s law gives r=0, so the ray does not change direction.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_a606b78dd33b",
+      "question": "What is the power of a lens measured in?",
+      "options": [
+        "Webers",
+        "Candela per metre",
+        "Dioptres",
+        "Teslas"
+      ],
+      "answer_index": 2,
+      "explanation": "The SI practical unit of lens power is the dioptre, equal to m⁻¹.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_7312302b7b4e",
+      "question": "Which image can be projected onto a screen?",
+      "options": [
+        "An erect image only",
+        "A real image",
+        "A virtual image only",
+        "Every virtual image"
+      ],
+      "answer_index": 1,
+      "explanation": "A real image is formed by actual convergence of rays and can be received on a screen.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_4223e50632c4",
+      "question": "What is the least distance of distinct vision for a normal adult eye used in standard textbook problems?",
+      "options": [
+        "About 2.5 m",
+        "About 25 m",
+        "About 25 cm",
+        "About 2.5 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "The conventional near-point distance for a normal adult eye is approximately 25 cm.",
+      "difficulty": "easy",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_60bc453bf1fc",
+      "question": "Which lens corrects myopia (short-sightedness)?",
+      "options": [
+        "A diverging concave lens",
+        "A converging convex lens",
+        "A plane mirror",
+        "A cylindrical convex mirror"
+      ],
+      "answer_index": 0,
+      "explanation": "A diverging lens shifts the image of a distant object back onto the retina.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_096b964a8fd0",
+      "question": "Which lens corrects hypermetropia (long-sightedness)?",
+      "options": [
+        "A diverging concave lens",
+        "A plane glass plate",
+        "A concave mirror",
+        "A converging convex lens"
+      ],
+      "answer_index": 3,
+      "explanation": "A converging lens brings rays from a near object to focus on the retina.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_ec6f8fa1b344",
+      "question": "An astronomical telescope in normal adjustment has objective and eyepiece focal lengths fo and fe. What is the magnitude of its angular magnification?",
+      "options": [
+        "fo/fe",
+        "fe/fo",
+        "fo+fe",
+        "fo−fe"
+      ],
+      "answer_index": 0,
+      "explanation": "In normal adjustment, the telescope’s angular magnification magnitude is the objective focal length divided by the eyepiece focal length.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_cd545a32d838",
+      "question": "Why does a prism disperse white light into colours?",
+      "options": [
+        "All wavelengths have identical refractive index in glass",
+        "The prism creates new wavelengths from nothing",
+        "Different colours have different charges",
+        "Its refractive index varies with wavelength"
+      ],
+      "answer_index": 3,
+      "explanation": "Wavelength-dependent refraction makes different colours deviate by different amounts.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    },
+    {
+      "id": "ncq_0669643c40d6",
+      "question": "For a prism at minimum deviation δm and prism angle A, what is the incidence angle i at the first face?",
+      "options": [
+        "i = 2A+δm",
+        "i = δm/(2A)",
+        "i = (A + δm)/2",
+        "i = A−δm"
+      ],
+      "answer_index": 2,
+      "explanation": "At minimum deviation the path is symmetric, so δm=2i−A and i=(A+δm)/2.",
+      "difficulty": "medium",
+      "qa": "new_physics_ncert_pdf"
+    }
+  ]
+}
