@@ -457,3 +457,8 @@ search) and cached by content hash.
 - Added 60 original practice questions covering the 1991 reforms and human capital formation, with official NCERT sources keec103 and keec104.
 - Restored the previously published Economics hub descriptions and preserved them in the chapter builder. The first parity rerun passed after restoring descriptions. The final chapter inventory and sitemap check passed for 409 routes.
 - Continue at Rural Development (keec105), followed by Chapters 6-8. The PDFs for all four are present in the local temp cache.
+
+## Batch 61 - Complete Class 11 Indian Economic Development
+
+- Added Chapters 5-8, 120 original questions across Rural Development, Employment, Environment and Sustainable Development, and Comparative Development Experiences. The book now has 8 chapter pages and 240 original questions.
+- The batch builder checks structure and eligibility. An independent check verified 12 arithmetic keys and unique IDs across all 240 records. Continue with Statistics for Economics, followed by the remaining Class 11-12 humanities and English books.
