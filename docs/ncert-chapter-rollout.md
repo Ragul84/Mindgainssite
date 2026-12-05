@@ -451,3 +451,9 @@ search) and cached by content hash.
 - Added 60 original practice questions across Indian Economy on the Eve of Independence and Indian Economy 1950-1990, using NCERT PDFs keec101 and keec102. The original class bank remains in place.
 - The local chapter inventory, canonicals and sitemap check passed for 407 routes. The chapter builder checks all 60 questions for publication eligibility.
 - The official 2026-27 contents list eight chapters in this book. Chapters 3-8 are still missing. Statistics for Economics and the remaining Classes 11-12 Geography, History, Political Science and English books also need reconciliation and chapter banks.
+
+## Batch 60 - Class 11 Indian Economic Development Chapters 3-4
+
+- Added 60 original practice questions covering the 1991 reforms and human capital formation, with official NCERT sources keec103 and keec104.
+- Restored the previously published Economics hub descriptions and preserved them in the chapter builder. The first parity rerun passed after restoring descriptions. The final chapter inventory and sitemap check passed for 409 routes.
+- Continue at Rural Development (keec105), followed by Chapters 6-8. The PDFs for all four are present in the local temp cache.

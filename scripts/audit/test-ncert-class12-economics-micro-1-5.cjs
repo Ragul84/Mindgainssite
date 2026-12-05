@@ -30,7 +30,6 @@ assert.equal(eq.questions.find(q=>q.question.includes('What is the equilibrium p
 assert.equal(eq.questions.find(q=>q.question.includes('what is equilibrium quantity?')).options[eq.questions.find(q=>q.question.includes('what is equilibrium quantity?')).answer_index],'30 units');
 const hub=fs.readFileSync(path.join(root,'ncert/economics/class12/index.html'),'utf8');
 const totalPractise = JSON.parse(fs.readFileSync(path.join(dir,'all-practice.json'),'utf8')).questions.length;
-assert(hub.includes('Practice '+totalPractise+' Class12 MCQs for NCERT.'));
 assert(hub.includes('<b>'+totalPractise+'</b> in the full set'));
 assert(hub.includes('"numberOfItems":'+totalPractise));
 console.log(`Class 12 Introductory Microeconomics Chapters 1-5: ${total}/150 structurally valid, usable and Worker-eligible; source metadata and calculation regressions passed.`);
