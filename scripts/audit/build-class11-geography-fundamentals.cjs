@@ -14,7 +14,11 @@ const guides = {
 };
 const ids = new Set();
 const chapters = [];
-for (const pair of ['1-2', '3-4']) {
+guides[5] = ['Distinguish weathering, erosion and mass movement, and connect them to soil formation.', ['Weathering breaks down or alters rock in place.', 'Gravity drives mass movement.', 'Soil development reflects several interacting conditions.']];
+guides[6] = ['Identify how rivers, ice, waves, wind and groundwater shape landscapes.', ['Fluvial erosion and deposition build different kinds of landforms.', 'Glacial action can create a U-shaped valley.', 'Limestone dissolution can produce a karst landscape.']];
+guides[7] = ['Identify atmospheric gases, distinguish the main layers and interpret their temperature patterns.', ['Nitrogen and oxygen dominate dry air.', 'Most weather occurs in the troposphere.', 'Stratospheric ozone absorbs ultraviolet radiation.']];
+guides[8] = ['Trace incoming and outgoing energy and explain local and global temperature patterns.', ['Solar angle affects insolation per unit area.', 'Albedo is the fraction of incoming radiation reflected.', 'A temperature inversion can limit vertical mixing.']];
+for (const pair of ['1-2', '3-4', '5-6', '7-8']) {
   const lines = fs.readFileSync(path.join(__dirname, 'ncert-geography-fundamentals-' + pair + '.txt'), 'utf8').trim().split(/\r?\n/);
   let current;
   for (const line of lines) {
@@ -45,7 +49,7 @@ for (const pair of ['1-2', '3-4']) {
     current.questions.push(row);
   }
 }
-assert.deepEqual(chapters.map(item => item.chapter.bookChapter), [1, 2, 3, 4]);
+assert.deepEqual(chapters.map(item => item.chapter.bookChapter), [1, 2, 3, 4, 5, 6, 7, 8]);
 for (const { chapter, questions } of chapters) assert.equal(questions.length, 30, chapter.title);
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 fs.mkdirSync(bankDir,{recursive:true});
@@ -57,4 +61,4 @@ for (const { chapter, questions } of chapters) {
   fs.writeFileSync(path.join(bankDir, slug + '.json'), JSON.stringify(bank, null, 2) + '\n');
 }
 fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
-console.log('Built 120 eligible Fundamentals of Physical Geography questions.');
+console.log('Built ' + ids.size + ' eligible Fundamentals of Physical Geography questions.');

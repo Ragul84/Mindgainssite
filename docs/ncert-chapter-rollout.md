@@ -521,3 +521,8 @@ search) and cached by content hash.
 
 - Batch 70 is live from bf825229a. Full CI, 124-page parity and Wrangler dry run passed. The first live smoke did not pass immediately after deployment, but the retry passed all four routes, the sitemap and three quiz rounds and answer checks. Active Worker after sync: 8f43ffda-b60f-4961-85f4-d308166ba0ee. Previous Worker: 4e484b4b-7a73-494c-9823-dcc922c49e94.
 - Chapters 5 and 6 drafts are in scripts/audit/ncert-geography-fundamentals-5-6.txt. Review against kegy205 and kegy206. Continue authoring Chapters 7-14.
+
+## Batch 71 - Class 11 Fundamentals of Physical Geography Chapters 5-8
+
+- Added 120 eligible questions covering Geomorphic Processes, Landforms and their Evolution, Composition and Structure of Atmosphere, and Solar Radiation, Heat Balance and Temperature (kegy205-kegy208). Canonical and sitemap checks covered 460 local chapter routes.
+- Next chapters in the same book: 9 Atmospheric Circulation and Weather Systems, 10 Water in the Atmosphere, 11 World Climate and Climate Change, 12 Water (Oceans), 13 Movements of Ocean Water and 14 Biodiversity and Conservation.
