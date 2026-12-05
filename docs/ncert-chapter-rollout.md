@@ -518,3 +518,6 @@ search) and cached by content hash.
 
 - Added 120 original practice questions across Geography as a Discipline, Origin and Evolution of the Earth, Interior of the Earth and Distribution of Oceans and Continents. Sources: NCERT kegy201-kegy204. The local canonical and sitemap inventory passed for 456 routes.
 - Remaining chapters in this book: 5 Geomorphic Processes through 14 Biodiversity and Conservation. Source PDFs are cached locally.
+
+- Batch 70 is live from bf825229a. Full CI, 124-page parity and Wrangler dry run passed. The first live smoke did not pass immediately after deployment, but the retry passed all four routes, the sitemap and three quiz rounds and answer checks. Active Worker after sync: 8f43ffda-b60f-4961-85f4-d308166ba0ee. Previous Worker: 4e484b4b-7a73-494c-9823-dcc922c49e94.
+- Chapters 5 and 6 drafts are in scripts/audit/ncert-geography-fundamentals-5-6.txt. Review against kegy205 and kegy206. Continue authoring Chapters 7-14.
