@@ -483,3 +483,10 @@ search) and cached by content hash.
 - Added Chapters 2-7 with 180 original questions tied to official NCERT PDFs kehs102-kehs107. Together with Writing and City Life, the book now has seven chapter pages and 210 practice questions.
 - All 180 new records passed structural and Worker eligibility checks. The canonical and sitemap inventory passed for 428 local NCERT chapter routes.
 - Scope still open: Class 12 Themes in Indian History, Classes 11-12 Geography, Political Science and English.
+
+## Batch 66 - Class 12 History Chapters 1-2
+
+- Added 60 original questions for Bricks, Beads and Bones and Kings, Farmers and Towns (NCERT lehs101 and lehs102). The original class bank was preserved and both chapters were added to the existing hub.
+- Class 12 History source inventory in hand: Part I lehs101-104, Part II lehs201-204, Part III lehs301-304. Continue with Kinship, Caste and Class and Thinkers, Beliefs and Buildings.
+
+- Finished Part I with Kinship, Caste and Class and Thinkers, Beliefs and Buildings, 30 questions each. Next: Part II, starting with Through the Eyes of Travellers (lehs201).
