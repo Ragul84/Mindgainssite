@@ -6856,6 +6856,1176 @@
       "answer_index": 2,
       "explanation": "Economic output and education measure different dimensions and may rank countries differently.",
       "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_a873ac616d9e",
+      "question": "Daily orders were 32, 25, 29, 34, 30. What is the arithmetic mean?",
+      "options": [
+        "30",
+        "31",
+        "29",
+        "32"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum is 150. Divide by the 5 observations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_4e1af2db5aa0",
+      "question": "Bus arrivals were 16, 14, 10, 18, 17. What is the arithmetic mean?",
+      "options": [
+        "16",
+        "14",
+        "15",
+        "17"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum is 75. Divide by the 5 observations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_7b75d85474f0",
+      "question": "Weekly savings were 45, 65, 25, 80, 35. What is the arithmetic mean?",
+      "options": [
+        "51",
+        "49",
+        "52",
+        "50"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum is 250. Divide by the 5 observations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_55123b63cb97",
+      "question": "Baskets sold were 14, 18, 9, 24, 15. What is the arithmetic mean?",
+      "options": [
+        "17",
+        "16",
+        "15",
+        "18"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum is 80. Divide by the 5 observations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_bdd3b7d79a38",
+      "question": "Books borrowed were 6, 12, 9, 14, 4. What is the arithmetic mean?",
+      "options": [
+        "10",
+        "9",
+        "8",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum is 45. Divide by the 5 observations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_f7ae3006d94e",
+      "question": "Items repaired were 8, 19, 17, 7, 14. What is the arithmetic mean?",
+      "options": [
+        "14",
+        "12",
+        "15",
+        "13"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum is 65. Divide by the 5 observations.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_895c2546e11b",
+      "question": "Wages are 65, 42, 58, 45, 50, 72. What is the median?",
+      "options": [
+        "55",
+        "54",
+        "53",
+        "56"
+      ],
+      "answer_index": 1,
+      "explanation": "Order the values as 42, 45, 50, 58, 65, 72. Take the middle value or average the two middle values for an even count.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_cbfb5247d7c4",
+      "question": "Journey times are 19, 12, 10, 15, 25. What is the median?",
+      "options": [
+        "16",
+        "14",
+        "17",
+        "15"
+      ],
+      "answer_index": 3,
+      "explanation": "Order the values as 10, 12, 15, 19, 25. Take the middle value or average the two middle values for an even count.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_25517b1395d4",
+      "question": "Scores are 22, 14, 18, 9, 17, 28. What is the median?",
+      "options": [
+        "18.5",
+        "17.5",
+        "16.5",
+        "19.5"
+      ],
+      "answer_index": 1,
+      "explanation": "Order the values as 9, 14, 17, 18, 22, 28. Take the middle value or average the two middle values for an even count.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_d9b0570b33c9",
+      "question": "Delivery times are 25, 7, 10, 14, 20, 30. What is the median?",
+      "options": [
+        "18",
+        "17",
+        "16",
+        "19"
+      ],
+      "answer_index": 1,
+      "explanation": "Order the values as 7, 10, 14, 20, 25, 30. Take the middle value or average the two middle values for an even count.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_d565c6b57f2b",
+      "question": "Sales are 43, 51, 39, 46, 48. What is the median?",
+      "options": [
+        "47",
+        "46",
+        "45",
+        "48"
+      ],
+      "answer_index": 1,
+      "explanation": "Order the values as 39, 43, 46, 48, 51. Take the middle value or average the two middle values for an even count.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_fedbba429eb0",
+      "question": "Plant heights are 33, 26, 41, 27, 29, 36. What is the median?",
+      "options": [
+        "32",
+        "30",
+        "31",
+        "33"
+      ],
+      "answer_index": 2,
+      "explanation": "Order the values as 26, 27, 29, 33, 36, 41. Take the middle value or average the two middle values for an even count.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_7dc3f7759c7b",
+      "question": "Orders are 13, 15, 11, 13, 17, 13, 15. Which value is the mode?",
+      "options": [
+        "15",
+        "13",
+        "11",
+        "17"
+      ],
+      "answer_index": 1,
+      "explanation": "13 occurs 3 times, more often than any other value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_281fea58fbd3",
+      "question": "Scores are 14, 11, 15, 14, 14, 18, 20. Which value is the mode?",
+      "options": [
+        "14",
+        "11",
+        "15",
+        "18"
+      ],
+      "answer_index": 0,
+      "explanation": "14 occurs 3 times, more often than any other value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_193f4fce4f08",
+      "question": "Delivery times are 22, 17, 19, 22, 18, 17, 22. Which value is the mode?",
+      "options": [
+        "17",
+        "22",
+        "19",
+        "18"
+      ],
+      "answer_index": 1,
+      "explanation": "22 occurs 3 times, more often than any other value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_a5e6b67e775c",
+      "question": "Packages are 8, 11, 8, 9, 11, 8, 10. Which value is the mode?",
+      "options": [
+        "11",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer_index": 1,
+      "explanation": "8 occurs 3 times, more often than any other value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_fa45569c203c",
+      "question": "Sales are 34, 33, 30, 33, 32, 33, 30. Which value is the mode?",
+      "options": [
+        "34",
+        "30",
+        "33",
+        "32"
+      ],
+      "answer_index": 2,
+      "explanation": "33 occurs 3 times, more often than any other value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_d0164b1e505f",
+      "question": "Work hours are 11, 7, 9, 11, 12, 11, 10. Which value is the mode?",
+      "options": [
+        "11",
+        "7",
+        "9",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "11 occurs 3 times, more often than any other value.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_a19942805dc5",
+      "question": "Values 10, 20, 30 occur with respective frequencies 2, 3, 5. What is their mean, to two decimals if needed?",
+      "options": [
+        "24",
+        "23",
+        "22",
+        "25"
+      ],
+      "answer_index": 1,
+      "explanation": "Multiplying each value by its frequency gives a weighted total of 230. Divide by 10.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_64b66bbbcd12",
+      "question": "Values 20, 40, 60 occur with respective frequencies 3, 2, 5. What is their mean, to two decimals if needed?",
+      "options": [
+        "44",
+        "45",
+        "43",
+        "46"
+      ],
+      "answer_index": 0,
+      "explanation": "Multiplying each value by its frequency gives a weighted total of 440. Divide by 10.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_9fe8b75f8580",
+      "question": "Values 6, 12, 18 occur with respective frequencies 4, 2, 4. What is their mean, to two decimals if needed?",
+      "options": [
+        "13",
+        "11",
+        "14",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiplying each value by its frequency gives a weighted total of 120. Divide by 10.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_9f9861367e3b",
+      "question": "Values 8, 16, 24 occur with respective frequencies 1, 3, 4. What is their mean, to two decimals if needed?",
+      "options": [
+        "20",
+        "18",
+        "21",
+        "19"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiplying each value by its frequency gives a weighted total of 152. Divide by 8.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_5657a0b4d98a",
+      "question": "Values 15, 25, 35 occur with respective frequencies 2, 4, 4. What is their mean, to two decimals if needed?",
+      "options": [
+        "28",
+        "26",
+        "27",
+        "29"
+      ],
+      "answer_index": 2,
+      "explanation": "Multiplying each value by its frequency gives a weighted total of 270. Divide by 10.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_c7205f20c92a",
+      "question": "Values 12, 24, 36 occur with respective frequencies 3, 4, 5. What is their mean, to two decimals if needed?",
+      "options": [
+        "27",
+        "25",
+        "28",
+        "26"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiplying each value by its frequency gives a weighted total of 312. Divide by 12.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_05b339b7171f",
+      "question": "There are 5 values with a mean of 24. If a value of 20 is omitted, what is the new mean, to two decimals if needed?",
+      "options": [
+        "26",
+        "25",
+        "24",
+        "27"
+      ],
+      "answer_index": 1,
+      "explanation": "Start with the original sum, 120. Subtract the omitted value and divide by 4.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_b993dac6f4d4",
+      "question": "There are 6 values with a mean of 32. If a value of 40 is omitted, what is the new mean, to two decimals if needed?",
+      "options": [
+        "31.4",
+        "30.4",
+        "29.4",
+        "32.4"
+      ],
+      "answer_index": 1,
+      "explanation": "Start with the original sum, 192. Subtract the omitted value and divide by 5.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_6529f7a1db64",
+      "question": "There are 9 values with a mean of 18. If a value of 26 is omitted, what is the new mean, to two decimals if needed?",
+      "options": [
+        "18",
+        "17",
+        "16",
+        "19"
+      ],
+      "answer_index": 1,
+      "explanation": "Start with the original sum, 162. Subtract the omitted value and divide by 8.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_4fbbfc287658",
+      "question": "There are 4 values with a mean of 30. If a value of 21 is omitted, what is the new mean, to two decimals if needed?",
+      "options": [
+        "34",
+        "32",
+        "35",
+        "33"
+      ],
+      "answer_index": 3,
+      "explanation": "Start with the original sum, 120. Subtract the omitted value and divide by 3.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_c191fd83f4b2",
+      "question": "There are 8 values with a mean of 20. If a value of 34 is omitted, what is the new mean, to two decimals if needed?",
+      "options": [
+        "19",
+        "18",
+        "17",
+        "20"
+      ],
+      "answer_index": 1,
+      "explanation": "Start with the original sum, 160. Subtract the omitted value and divide by 7.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_measures-of-central-tendency_ncq_e17c3dd9b8e3",
+      "question": "There are 7 values with a mean of 27. If a value of 33 is omitted, what is the new mean, to two decimals if needed?",
+      "options": [
+        "27",
+        "26",
+        "25",
+        "28"
+      ],
+      "answer_index": 1,
+      "explanation": "Start with the original sum, 189. Subtract the omitted value and divide by 6.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_a741176d65b3",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 2, 3, 5, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "0.90"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum of squared rank differences is 2. Apply 1 − 6 × 2 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_8bb4058e98e8",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 3, 2, 5, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "0.80"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum of squared rank differences is 4. Apply 1 − 6 × 4 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_444457e933e6",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 2, 1, 4, 3, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.80",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 4. Apply 1 − 6 × 4 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_382e6ac9e152",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 2, 3, 1, 5, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.60",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 8. Apply 1 − 6 × 8 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_b085ab8b3bd7",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 3, 2, 1, 4, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.60",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 8. Apply 1 − 6 × 8 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_a08137401fd6",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 4, 2, 5, 3. What is Spearman’s rank correlation?",
+      "options": [
+        "0.50",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 10. Apply 1 − 6 × 10 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_5d9224e84df2",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 2, 5, 1, 4, 3. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.10",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum of squared rank differences is 18. Apply 1 − 6 × 18 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_e4f3d7ce62f3",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 5, 4, 3, 2, 1. What is Spearman’s rank correlation?",
+      "options": [
+        "-1.00",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 40. Apply 1 − 6 × 40 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_b15bbea959ac",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 5, 1, 3, 2, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "-0.10",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum of squared rank differences is 22. Apply 1 − 6 × 22 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_425f6d5ff9ba",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 4, 2, 5, 3, 1. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.50",
+        "-0.20"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum of squared rank differences is 30. Apply 1 − 6 × 30 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_3ed03efc6113",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 3, 1, 5, 2, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "0.30",
+        "-0.20"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum of squared rank differences is 14. Apply 1 − 6 × 14 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_d4028a4ce036",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 4, 3, 2, 1, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "0.60"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 20. Apply 1 − 6 × 20 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_ba507137e901",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 3, 5, 4, 2, 1. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.70",
+        "-0.20"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum of squared rank differences is 34. Apply 1 − 6 × 34 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_03a8b8503f37",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 5, 2, 4, 1, 3. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "-0.50"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum of squared rank differences is 30. Apply 1 − 6 × 30 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_05cbb33c0144",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 2, 3, 4, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "1.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum of squared rank differences is 0. Apply 1 − 6 × 0 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_b1394d39a2d1",
+      "question": "There are 4 untied pairs of ranks and the squared differences sum to 2. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "0.80",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 1,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_a435c1b9801d",
+      "question": "There are 4 untied pairs of ranks and the squared differences sum to 6. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.40",
+        "0.00",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 0,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_074239028fe9",
+      "question": "There are 5 untied pairs of ranks and the squared differences sum to 12. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "0.25",
+        "0.40"
+      ],
+      "answer_index": 3,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_fd3e2c2ab9c5",
+      "question": "There are 6 untied pairs of ranks and the squared differences sum to 14. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "0.60",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 1,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_60e7cc0b25e7",
+      "question": "There are 6 untied pairs of ranks and the squared differences sum to 28. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.20",
+        "0.00",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 0,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_307e858c0606",
+      "question": "There are 5 untied pairs of ranks and the squared differences sum to 20. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "0.25",
+        "-0.75"
+      ],
+      "answer_index": 0,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_06a312a41ded",
+      "question": "There are 6 untied pairs of ranks and the squared differences sum to 42. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "-0.20",
+        "0.25"
+      ],
+      "answer_index": 2,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_d34a1a7fc15e",
+      "question": "There are 5 untied pairs of ranks and the squared differences sum to 36. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "0.25",
+        "-0.80"
+      ],
+      "answer_index": 3,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_7a4e5be348f0",
+      "question": "Paired values read in listed order are X = [2, 4, 6] and Y = [8, 12, 16]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "1.00",
+        "-1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_ca84065d1adb",
+      "question": "Paired values read in listed order are X = [3, 5, 7] and Y = [18, 14, 10]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "-1.00",
+        "1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_de654770a0a5",
+      "question": "Paired values read in listed order are X = [4, 5, 6] and Y = [1, 3, 5]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "1.00",
+        "-1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_e22684d4d9c0",
+      "question": "Paired values read in listed order are X = [2, 5, 8] and Y = [18, 12, 6]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "-1.00",
+        "1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_9073ba6b7370",
+      "question": "Paired values read in listed order are X = [1, 3, 5] and Y = [16, 20, 24]. What is Pearson’s coefficient?",
+      "options": [
+        "1.00",
+        "0.00",
+        "0.50",
+        "-1.00"
+      ],
+      "answer_index": 0,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_723da5b895f8",
+      "question": "Paired values read in listed order are X = [2, 4, 8] and Y = [24, 20, 12]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "-1.00",
+        "1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-correlation_ncq_bdbeed9050fe",
+      "question": "Paired values read in listed order are X = [4, 6, 8] and Y = [20, 19, 18]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "-1.00",
+        "0.50",
+        "1.00"
+      ],
+      "answer_index": 1,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_08b20f79b557",
+      "question": "An item’s base-year price is ₹80 and its current price is ₹100. What is its price relative on a base of 100?",
+      "options": [
+        "125",
+        "126",
+        "124",
+        "127"
+      ],
+      "answer_index": 0,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_e3e46e070ae0",
+      "question": "An item’s base-year price is ₹120 and its current price is ₹90. What is its price relative on a base of 100?",
+      "options": [
+        "76",
+        "74",
+        "77",
+        "75"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_8988c9f4b9ba",
+      "question": "An item’s base-year price is ₹40 and its current price is ₹50. What is its price relative on a base of 100?",
+      "options": [
+        "126",
+        "125",
+        "124",
+        "127"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_2f22e3b8e3f0",
+      "question": "An item’s base-year price is ₹75 and its current price is ₹90. What is its price relative on a base of 100?",
+      "options": [
+        "121",
+        "119",
+        "122",
+        "120"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_4d5f098396d5",
+      "question": "An item’s base-year price is ₹150 and its current price is ₹180. What is its price relative on a base of 100?",
+      "options": [
+        "121",
+        "120",
+        "119",
+        "122"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_c9af245fce51",
+      "question": "An item’s base-year price is ₹50 and its current price is ₹45. What is its price relative on a base of 100?",
+      "options": [
+        "91",
+        "90",
+        "89",
+        "92"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_8e1564bb4ecf",
+      "question": "An item’s base-year price is ₹60 and its current price is ₹78. What is its price relative on a base of 100?",
+      "options": [
+        "131",
+        "129",
+        "130",
+        "132"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_55232fe2a6a7",
+      "question": "An item’s base-year price is ₹100 and its current price is ₹115. What is its price relative on a base of 100?",
+      "options": [
+        "116",
+        "115",
+        "114",
+        "117"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_3667019534ae",
+      "question": "An item’s base-year price is ₹90 and its current price is ₹72. What is its price relative on a base of 100?",
+      "options": [
+        "81",
+        "79",
+        "80",
+        "82"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_ac31a401b721",
+      "question": "An item’s base-year price is ₹140 and its current price is ₹175. What is its price relative on a base of 100?",
+      "options": [
+        "125",
+        "126",
+        "124",
+        "127"
+      ],
+      "answer_index": 0,
+      "explanation": "Divide the current price by the base-year price and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_d649e55b85d5",
+      "question": "Base prices are [20, 30, 50] and current prices are [24, 41, 55]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "121",
+        "119",
+        "120",
+        "122"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide the current price sum of 120 by the base-price sum of 100 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_262a0fb5cc2b",
+      "question": "Base prices are [15, 20, 25] and current prices are [18, 24, 30]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "121",
+        "119",
+        "120",
+        "122"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide the current price sum of 72 by the base-price sum of 60 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_755aca25a9dd",
+      "question": "Base prices are [16, 24, 40] and current prices are [18, 27, 47]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "116",
+        "115",
+        "114",
+        "117"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price sum of 92 by the base-price sum of 80 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_e9e6f7b339b1",
+      "question": "Base prices are [40, 40, 20] and current prices are [35, 34, 21]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "91",
+        "90",
+        "89",
+        "92"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price sum of 90 by the base-price sum of 100 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_d309b1475c6c",
+      "question": "Base prices are [30, 50, 40] and current prices are [33, 45, 48]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "106",
+        "104",
+        "107",
+        "105"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide the current price sum of 126 by the base-price sum of 120 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_a024f50bc5e5",
+      "question": "Base prices are [35, 40, 25] and current prices are [42, 47, 31]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "120",
+        "121",
+        "119",
+        "122"
+      ],
+      "answer_index": 0,
+      "explanation": "Divide the current price sum of 120 by the base-price sum of 100 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_264c4225d76a",
+      "question": "Base prices are [45, 45, 30] and current prices are [42, 38, 28]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "91",
+        "89",
+        "90",
+        "92"
+      ],
+      "answer_index": 2,
+      "explanation": "Divide the current price sum of 108 by the base-price sum of 120 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_e1fc1454ea7b",
+      "question": "Base prices are [50, 30, 20] and current prices are [62, 36, 22]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "121",
+        "120",
+        "119",
+        "122"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price sum of 120 by the base-price sum of 100 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_4902c96ada28",
+      "question": "Base prices are [30, 30, 40] and current prices are [36, 36, 36]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "109",
+        "108",
+        "107",
+        "110"
+      ],
+      "answer_index": 1,
+      "explanation": "Divide the current price sum of 108 by the base-price sum of 100 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_2b92cb4b4efb",
+      "question": "Base prices are [20, 20, 40] and current prices are [18, 22, 48]. Find the simple aggregative price index, rounded to two decimals.",
+      "options": [
+        "111",
+        "109",
+        "112",
+        "110"
+      ],
+      "answer_index": 3,
+      "explanation": "Divide the current price sum of 88 by the base-price sum of 80 and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_3aacce7b9b9d",
+      "question": "A basket has base quantities [6, 2], base prices [10, 20] and current prices [12, 24]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "121",
+        "119",
+        "120",
+        "122"
+      ],
+      "answer_index": 2,
+      "explanation": "At the base quantities, the basket costs ₹100 at base prices and ₹120 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_5c406077bbed",
+      "question": "A basket has base quantities [3, 2], base prices [20, 30] and current prices [25, 27]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "107.5",
+        "108.5",
+        "106.5",
+        "109.5"
+      ],
+      "answer_index": 0,
+      "explanation": "At the base quantities, the basket costs ₹120 at base prices and ₹129 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_400d0270b465",
+      "question": "A basket has base quantities [4, 4], base prices [10, 40] and current prices [15, 35]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "100",
+        "101",
+        "99",
+        "102"
+      ],
+      "answer_index": 0,
+      "explanation": "At the base quantities, the basket costs ₹200 at base prices and ₹200 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_4685e189f8fd",
+      "question": "A basket has base quantities [5, 1], base prices [15, 25] and current prices [18, 27]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "118",
+        "116",
+        "117",
+        "119"
+      ],
+      "answer_index": 2,
+      "explanation": "At the base quantities, the basket costs ₹100 at base prices and ₹117 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_07f216c21d8a",
+      "question": "A basket has base quantities [2, 3], base prices [15, 30] and current prices [14, 35]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "111.83",
+        "109.83",
+        "112.83",
+        "110.83"
+      ],
+      "answer_index": 3,
+      "explanation": "At the base quantities, the basket costs ₹120 at base prices and ₹133 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_def453029bf9",
+      "question": "A basket has base quantities [5, 2], base prices [20, 40] and current prices [18, 38]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "93.22",
+        "91.22",
+        "92.22",
+        "94.22"
+      ],
+      "answer_index": 2,
+      "explanation": "At the base quantities, the basket costs ₹180 at base prices and ₹166 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_c908620baf0c",
+      "question": "A basket has base quantities [4, 1], base prices [30, 50] and current prices [36, 55]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "118.06",
+        "117.06",
+        "116.06",
+        "119.06"
+      ],
+      "answer_index": 1,
+      "explanation": "At the base quantities, the basket costs ₹170 at base prices and ₹199 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_928f0ab61b2f",
+      "question": "A basket has base quantities [3, 2], base prices [12, 18] and current prices [15, 21]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "121.83",
+        "119.83",
+        "120.83",
+        "122.83"
+      ],
+      "answer_index": 2,
+      "explanation": "At the base quantities, the basket costs ₹72 at base prices and ₹87 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_b83aa01113eb",
+      "question": "A basket has base quantities [4, 2], base prices [25, 35] and current prices [24, 40]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "103.53",
+        "104.53",
+        "102.53",
+        "105.53"
+      ],
+      "answer_index": 0,
+      "explanation": "At the base quantities, the basket costs ₹170 at base prices and ₹176 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "rollout_statistics-index-numbers_ncq_adf2b5f9cecd",
+      "question": "A basket has base quantities [6, 2], base prices [16, 24] and current prices [18, 30]. What is the Laspeyres index, rounded to two decimals?",
+      "options": [
+        "117.67",
+        "116.67",
+        "115.67",
+        "118.67"
+      ],
+      "answer_index": 1,
+      "explanation": "At the base quantities, the basket costs ₹144 at base prices and ₹168 at current prices. Divide and multiply by 100.",
+      "difficulty": "medium"
     }
   ]
 }

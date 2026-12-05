@@ -1,0 +1,402 @@
+{
+  "title": "Correlation",
+  "book": "Statistics for Economics",
+  "chapter": 6,
+  "exam": "NCERT",
+  "subject": "economics",
+  "cls": 11,
+  "topic": "Correlation",
+  "source": "https://ncert.nic.in/textbook/pdf/kest106.pdf",
+  "questions": [
+    {
+      "id": "ncq_a741176d65b3",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 2, 3, 5, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "0.90"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum of squared rank differences is 2. Apply 1 − 6 × 2 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8bb4058e98e8",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 3, 2, 5, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "0.80"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum of squared rank differences is 4. Apply 1 − 6 × 4 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_444457e933e6",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 2, 1, 4, 3, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.80",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 4. Apply 1 − 6 × 4 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_382e6ac9e152",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 2, 3, 1, 5, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.60",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 8. Apply 1 − 6 × 8 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b085ab8b3bd7",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 3, 2, 1, 4, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.60",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 8. Apply 1 − 6 × 8 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a08137401fd6",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 4, 2, 5, 3. What is Spearman’s rank correlation?",
+      "options": [
+        "0.50",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 10. Apply 1 − 6 × 10 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_5d9224e84df2",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 2, 5, 1, 4, 3. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.10",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum of squared rank differences is 18. Apply 1 − 6 × 18 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e4f3d7ce62f3",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 5, 4, 3, 2, 1. What is Spearman’s rank correlation?",
+      "options": [
+        "-1.00",
+        "0.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 40. Apply 1 − 6 × 40 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b15bbea959ac",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 5, 1, 3, 2, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "-0.10",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum of squared rank differences is 22. Apply 1 − 6 × 22 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_425f6d5ff9ba",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 4, 2, 5, 3, 1. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.50",
+        "-0.20"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum of squared rank differences is 30. Apply 1 − 6 × 30 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_3ed03efc6113",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 3, 1, 5, 2, 4. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "0.30",
+        "-0.20"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum of squared rank differences is 14. Apply 1 − 6 × 14 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_d4028a4ce036",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 4, 3, 2, 1, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "0.60"
+      ],
+      "answer_index": 0,
+      "explanation": "The sum of squared rank differences is 20. Apply 1 − 6 × 20 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_ba507137e901",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 3, 5, 4, 2, 1. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.70",
+        "-0.20"
+      ],
+      "answer_index": 2,
+      "explanation": "The sum of squared rank differences is 34. Apply 1 − 6 × 34 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_03a8b8503f37",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 5, 2, 4, 1, 3. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "0.20",
+        "-0.20",
+        "-0.50"
+      ],
+      "answer_index": 3,
+      "explanation": "The sum of squared rank differences is 30. Apply 1 − 6 × 30 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_05cbb33c0144",
+      "question": "The first assessor ranks five cases as 1, 2, 3, 4, 5. The second ranks the same cases as 1, 2, 3, 4, 5. What is Spearman’s rank correlation?",
+      "options": [
+        "0.00",
+        "1.00",
+        "0.20",
+        "-0.20"
+      ],
+      "answer_index": 1,
+      "explanation": "The sum of squared rank differences is 0. Apply 1 − 6 × 0 ÷ (5 × 24).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b1394d39a2d1",
+      "question": "There are 4 untied pairs of ranks and the squared differences sum to 2. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "0.80",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 1,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a435c1b9801d",
+      "question": "There are 4 untied pairs of ranks and the squared differences sum to 6. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.40",
+        "0.00",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 0,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_074239028fe9",
+      "question": "There are 5 untied pairs of ranks and the squared differences sum to 12. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "0.25",
+        "0.40"
+      ],
+      "answer_index": 3,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_fd3e2c2ab9c5",
+      "question": "There are 6 untied pairs of ranks and the squared differences sum to 14. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "0.60",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 1,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_60e7cc0b25e7",
+      "question": "There are 6 untied pairs of ranks and the squared differences sum to 28. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.20",
+        "0.00",
+        "-0.25",
+        "0.25"
+      ],
+      "answer_index": 0,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_307e858c0606",
+      "question": "There are 5 untied pairs of ranks and the squared differences sum to 20. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "0.25",
+        "-0.75"
+      ],
+      "answer_index": 0,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_06a312a41ded",
+      "question": "There are 6 untied pairs of ranks and the squared differences sum to 42. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "-0.20",
+        "0.25"
+      ],
+      "answer_index": 2,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_d34a1a7fc15e",
+      "question": "There are 5 untied pairs of ranks and the squared differences sum to 36. What is Spearman’s coefficient, to two decimal places?",
+      "options": [
+        "0.00",
+        "-0.25",
+        "0.25",
+        "-0.80"
+      ],
+      "answer_index": 3,
+      "explanation": "Use one minus six times the squared-difference sum divided by n times (n squared minus one).",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_7a4e5be348f0",
+      "question": "Paired values read in listed order are X = [2, 4, 6] and Y = [8, 12, 16]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "1.00",
+        "-1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_ca84065d1adb",
+      "question": "Paired values read in listed order are X = [3, 5, 7] and Y = [18, 14, 10]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "-1.00",
+        "1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_de654770a0a5",
+      "question": "Paired values read in listed order are X = [4, 5, 6] and Y = [1, 3, 5]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "1.00",
+        "-1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e22684d4d9c0",
+      "question": "Paired values read in listed order are X = [2, 5, 8] and Y = [18, 12, 6]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "-1.00",
+        "1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9073ba6b7370",
+      "question": "Paired values read in listed order are X = [1, 3, 5] and Y = [16, 20, 24]. What is Pearson’s coefficient?",
+      "options": [
+        "1.00",
+        "0.00",
+        "0.50",
+        "-1.00"
+      ],
+      "answer_index": 0,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_723da5b895f8",
+      "question": "Paired values read in listed order are X = [2, 4, 8] and Y = [24, 20, 12]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "0.50",
+        "-1.00",
+        "1.00"
+      ],
+      "answer_index": 2,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_bdbeed9050fe",
+      "question": "Paired values read in listed order are X = [4, 6, 8] and Y = [20, 19, 18]. What is Pearson’s coefficient?",
+      "options": [
+        "0.00",
+        "-1.00",
+        "0.50",
+        "1.00"
+      ],
+      "answer_index": 1,
+      "explanation": "The points lie exactly on a straight line. The sign of the slope determines whether the coefficient is positive or negative.",
+      "difficulty": "medium"
+    }
+  ]
+}

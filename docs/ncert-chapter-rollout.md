@@ -462,3 +462,8 @@ search) and cached by content hash.
 
 - Added Chapters 5-8, 120 original questions across Rural Development, Employment, Environment and Sustainable Development, and Comparative Development Experiences. The book now has 8 chapter pages and 240 original questions.
 - The batch builder checks structure and eligibility. An independent check verified 12 arithmetic keys and unique IDs across all 240 records. Continue with Statistics for Economics, followed by the remaining Class 11-12 humanities and English books.
+
+## Batch 62 - Class 11 Statistics for Economics Chapters 5-7
+
+- Added 90 formula-generated exercises across Measures of Central Tendency, Correlation and Index Numbers. All rows pass the practice eligibility gate. The local sitemap and canonical inventory pass for 416 chapter pages.
+- Official Statistics for Economics contents list eight chapters. Remaining numbers are 1 Introduction, 2 Collection of Data, 3 Organisation of Data, 4 Presentation of Data and 8 Use of Statistical Tools. PDFs kest101 through kest108 were fetched to the temp cache; check completeness if a download was interrupted.
