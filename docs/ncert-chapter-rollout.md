@@ -472,3 +472,8 @@ search) and cached by content hash.
 
 - Added Chapters 1-4 and 8, 150 questions. Both Class 11 books now have eight chapters each and 480 eligible chapter questions in total. Class 12 Economics has 330 chapter questions. Validated unique IDs, bank eligibility, official source links and hub links for all 810 Economics chapter questions.
 - Local sitemap and canonical validation passed for 421 NCERT chapter URLs. The chapter batch remains local. Next coverage gaps are Classes 11-12 History, Geography, Political Science and English.
+
+## Batch 64 - Class 11 Themes in World History
+
+- Added Writing and City Life (30 original practice questions), using the 2026-27 NCERT chapter kehs101. The local chapter inventory and sitemap pass for 422 chapter URLs.
+- Remaining curriculum inventory verified from official prelims where accessible: Class 11 Political Theory has eight chapters (keps1), Indian Constitution at Work has ten (keps2), Class 12 Politics in India Since Independence has eight (leps2), Class 12 Practical Work in Geography Part II has four (legy3), Class 11 Snapshots has five (kesp1), and Class 12 Flamingo has eight prose selections and five poems (lefl1). Other prelims requests returned blank, damaged or non-book documents. Verify those using official chapter pages and reprints before publishing.
