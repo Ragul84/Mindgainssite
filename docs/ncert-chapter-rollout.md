@@ -490,3 +490,8 @@ search) and cached by content hash.
 - Class 12 History source inventory in hand: Part I lehs101-104, Part II lehs201-204, Part III lehs301-304. Continue with Kinship, Caste and Class and Thinkers, Beliefs and Buildings.
 
 - Finished Part I with Kinship, Caste and Class and Thinkers, Beliefs and Buildings, 30 questions each. Next: Part II, starting with Through the Eyes of Travellers (lehs201).
+
+## Batch 67 - Complete Class 12 Themes in Indian History
+
+- Added 240 original questions for all eight chapters in Parts II and III, based on NCERT PDFs lehs201-lehs204 and lehs301-lehs304. Part I routes and banks were preserved. The class hub now links 12 chapters with 30 questions each.
+- The builder enforces 360 eligible and uniquely identified questions across the three textbook parts. The earlier class bank remains separate.
