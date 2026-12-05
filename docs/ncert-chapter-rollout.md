@@ -477,3 +477,9 @@ search) and cached by content hash.
 
 - Added Writing and City Life (30 original practice questions), using the 2026-27 NCERT chapter kehs101. The local chapter inventory and sitemap pass for 422 chapter URLs.
 - Remaining curriculum inventory verified from official prelims where accessible: Class 11 Political Theory has eight chapters (keps1), Indian Constitution at Work has ten (keps2), Class 12 Politics in India Since Independence has eight (leps2), Class 12 Practical Work in Geography Part II has four (legy3), Class 11 Snapshots has five (kesp1), and Class 12 Flamingo has eight prose selections and five poems (lefl1). Other prelims requests returned blank, damaged or non-book documents. Verify those using official chapter pages and reprints before publishing.
+
+## Batch 65 - Complete Class 11 Themes in World History
+
+- Added Chapters 2-7 with 180 original questions tied to official NCERT PDFs kehs102-kehs107. Together with Writing and City Life, the book now has seven chapter pages and 210 practice questions.
+- All 180 new records passed structural and Worker eligibility checks. The canonical and sitemap inventory passed for 428 local NCERT chapter routes.
+- Scope still open: Class 12 Themes in Indian History, Classes 11-12 Geography, Political Science and English.
