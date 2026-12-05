@@ -510,3 +510,6 @@ search) and cached by content hash.
 
 - Added all six chapters and 180 original practice questions from the 2026-27 NCERT book (kegy101-kegy106). The chapter banks are eligible for Worker practice. The sitemap and canonical inventory passed for 452 chapter URLs.
 - Next Class 11 book: Fundamentals of Physical Geography (kegy2, fourteen chapters).
+
+- Batch 69 deployed from b5dd025d0 with Worker 6b8e070a-42c2-42ac-b2ff-e64875f17377. Full integrity commands, parity, dry run and all six live chapters passed. Three quiz rounds each served 20 questions, and sampled answer checks matched the source banks. Rollback: 50f3258e-1521-4a44-bc87-50e148ef9f5e.
+- Drafts for Fundamentals of Physical Geography Chapters 1-2 are saved in scripts/audit/ncert-geography-fundamentals-1-2.txt. Review against official chapters kegy201 and kegy202 before generating pages. All fourteen chapter PDFs (kegy201-kegy214) are in the local temporary directory.
