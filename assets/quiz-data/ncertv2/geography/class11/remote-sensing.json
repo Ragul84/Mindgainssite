@@ -1,0 +1,402 @@
+{
+  "title": "Introduction to Remote Sensing",
+  "book": "Practical Work in Geography, Part I",
+  "chapter": 6,
+  "cls": 11,
+  "exam": "NCERT",
+  "subject": "geography",
+  "topic": "Introduction to Remote Sensing",
+  "source": "https://ncert.nic.in/textbook/pdf/kegy306.pdf",
+  "questions": [
+    {
+      "id": "ncq_64a19f3d7703",
+      "question": "What is remote sensing?",
+      "options": [
+        "Obtaining information about an object without direct physical contact",
+        "Physically collecting every object to weigh it",
+        "Drawing a map without any observations",
+        "Counting distances solely by walking"
+      ],
+      "answer_index": 0,
+      "explanation": "Sensors record energy from a distance to provide information about a target.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0b7bfb4fb7ef",
+      "question": "What is a sensor in remote sensing?",
+      "options": [
+        "The rail route maintaining a satellite",
+        "A map title printed on an image",
+        "An object that cannot reflect anything",
+        "A device that detects and records energy"
+      ],
+      "answer_index": 3,
+      "explanation": "A sensor measures energy that arrives at the instrument.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b6f43c1efa95",
+      "question": "What is a platform?",
+      "options": [
+        "A scale drawn as a short line",
+        "A grid interval in elevation",
+        "The carrier on which a sensor is mounted",
+        "The urban district being measured"
+      ],
+      "answer_index": 2,
+      "explanation": "An aircraft or satellite can act as a platform for instruments.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9c5560b0494d",
+      "question": "Which is an example of airborne remote sensing?",
+      "options": [
+        "An instrument on an aircraft photographs the ground",
+        "A surveyor uses a hand lens on a rock",
+        "A shop counts its own cash directly",
+        "A farmer weighs a harvested crop"
+      ],
+      "answer_index": 0,
+      "explanation": "An aircraft carries a sensor above the target area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e77b510454a9",
+      "question": "Which is an example of spaceborne remote sensing?",
+      "options": [
+        "A camera held against an object in a laboratory",
+        "A surveyor measures an indoor shelf with a tape",
+        "A student reads a paper legend",
+        "A satellite records images of Earth"
+      ],
+      "answer_index": 3,
+      "explanation": "A satellite carries sensors in orbit to observe the Earth.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_48d3f0f4a491",
+      "question": "What can cause differences in brightness across an image?",
+      "options": [
+        "Surfaces may reflect or emit different amounts of energy",
+        "Every surface always gives identical signals",
+        "No light can ever reach a sensor",
+        "An image uses no differences in intensity"
+      ],
+      "answer_index": 0,
+      "explanation": "Surface properties, illumination and wavelength affect the recorded response.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a13d496e41b5",
+      "question": "Why can images in different bands show different features?",
+      "options": [
+        "Wavelength never affects recorded energy",
+        "Materials respond differently at different wavelengths",
+        "Every band records the same value in every place",
+        "Bands contain only map titles"
+      ],
+      "answer_index": 1,
+      "explanation": "The spectral response of a surface can vary across the spectrum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b1c85be6b945",
+      "question": "What is spatial resolution concerned with?",
+      "options": [
+        "Only the number of languages on a map",
+        "The size of spatial detail a sensor can distinguish",
+        "The time zone of the ground station",
+        "The number of orbiting satellites regardless of instruments"
+      ],
+      "answer_index": 1,
+      "explanation": "Finer spatial resolution can distinguish smaller features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_448efc7c3a20",
+      "question": "What is spectral resolution concerned with?",
+      "options": [
+        "How finely a sensor distinguishes bands of wavelengths",
+        "How many roads are traced in a map",
+        "How much land a contour encloses",
+        "Whether a printed image has a scale bar"
+      ],
+      "answer_index": 0,
+      "explanation": "It refers to the wavelength bands a sensor records.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8b85b4d5b8a1",
+      "question": "Why might cloud cover be a problem for visible images?",
+      "options": [
+        "Clouds guarantee a sharper view of the ground",
+        "Clouds remove the need for daylight",
+        "Clouds make every surface emit radio signals",
+        "Clouds can obscure features on the ground"
+      ],
+      "answer_index": 3,
+      "explanation": "Clouds may block the reflected visible signal from the Earth’s surface.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c5afbb9a2d14",
+      "question": "Why can a visible-light satellite image be difficult to obtain at night?",
+      "options": [
+        "The Earth cannot be observed at night in any wavelength",
+        "There is little reflected sunlight from the unlit surface",
+        "All sensors turn off whenever a town is dark",
+        "The satellite must stop moving after sunset"
+      ],
+      "answer_index": 1,
+      "explanation": "Visible imaging commonly relies on sunlight reflected from the ground.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_bc234cd7d4f5",
+      "question": "What does false colour mean in satellite image display?",
+      "options": [
+        "Display colours are assigned to bands differently from ordinary human vision",
+        "The image records no real data",
+        "All pixels are changed randomly",
+        "A false-colour image cannot distinguish any feature"
+      ],
+      "answer_index": 0,
+      "explanation": "Different band assignments can make particular surfaces easier to identify.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_d4c09c96de87",
+      "question": "What commonly appears red in a standard near-infrared false-colour composite?",
+      "options": [
+        "Healthy green vegetation",
+        "All deep water",
+        "Every metal roof uniformly",
+        "All bare rock by definition"
+      ],
+      "answer_index": 0,
+      "explanation": "A common display assigns near-infrared energy to red, and vigorous vegetation reflects strongly in that band.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_db7b8ae00545",
+      "question": "Why should colour be checked alongside shape and location during interpretation?",
+      "options": [
+        "Colour identifies every surface unambiguously",
+        "Shape carries no information",
+        "Location is unavailable on remote images",
+        "Different features can have similar image colours"
+      ],
+      "answer_index": 3,
+      "explanation": "Several cues together can reduce confusion between similar-looking features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e9347eb9172b",
+      "question": "How can repeated satellite images help monitor a flood?",
+      "options": [
+        "A single date always shows the entire flood history",
+        "They can show changes in the area covered by water",
+        "Different dates cannot be compared at all",
+        "A flood can never affect any image"
+      ],
+      "answer_index": 1,
+      "explanation": "Images from different dates show the expansion or retreat of flood water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b0108c3209c6",
+      "question": "What is image ground verification useful for?",
+      "options": [
+        "Checking that an interpreted image class corresponds to actual features",
+        "Replacing all observation with guesswork",
+        "Making every image cover more area",
+        "Removing all need to interpret band information"
+      ],
+      "answer_index": 0,
+      "explanation": "Field observations can test whether the image was interpreted correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_98d2981ae0ea",
+      "question": "Which factor can make a small feature invisible within a coarse image cell?",
+      "options": [
+        "Its signal is mixed with signals from surrounding ground",
+        "The map legend has one extra label",
+        "The observation date was written in a different format",
+        "A printing border is too thick"
+      ],
+      "answer_index": 0,
+      "explanation": "When one cell covers several surfaces their contributions can blend.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8ec3b5c00f17",
+      "question": "Why compare images captured in similar seasons when studying land cover change?",
+      "options": [
+        "Seasons never affect vegetation or water",
+        "Long-term changes occur only in one season",
+        "Seasonal differences can mimic long-term changes",
+        "Acquisition conditions are irrelevant"
+      ],
+      "answer_index": 2,
+      "explanation": "A consistent season reduces changes caused by seasonal vegetation or water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4c78663f9b94",
+      "question": "Which feature can a long, narrow shape connecting intersections suggest?",
+      "options": [
+        "A transport route",
+        "An isolated circular pond by shape alone",
+        "A large forest patch without any path",
+        "A perfectly round sports field"
+      ],
+      "answer_index": 0,
+      "explanation": "Shape and network connections can help identify roads and similar features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e1de5df8d0f2",
+      "question": "Why do shadows help some image interpretations?",
+      "options": [
+        "They prove every dark patch is a lake",
+        "They can give clues about the shape and height of objects",
+        "Their direction is unrelated to illumination",
+        "They always improve information about features inside the shadow"
+      ],
+      "answer_index": 1,
+      "explanation": "Shadows can reveal form but may also hide surface detail.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_2b48d4d84d2a",
+      "question": "Which image property concerns the area observed in a single pass?",
+      "options": [
+        "Colour order of one legend",
+        "Height of a contour interval",
+        "Distance between time zones",
+        "Coverage or swath width"
+      ],
+      "answer_index": 3,
+      "explanation": "A swath is the strip of ground observed along a platform’s path.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_75ed4fb48ec1",
+      "question": "Why may one image miss a short-lived event?",
+      "options": [
+        "Every sensor records each point every instant",
+        "The sensor may not revisit until after it has ended",
+        "Observations are unrelated to time",
+        "Short-lived events always leave identical permanent marks"
+      ],
+      "answer_index": 1,
+      "explanation": "The interval between acquisitions affects the chance of seeing temporary changes.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c232a8e69ad4",
+      "question": "What makes near-infrared observations useful in vegetation mapping?",
+      "options": [
+        "All leaves reflect identical energy in every band",
+        "Soil and water never differ from vegetation",
+        "Leaf reflectance differs between spectral bands",
+        "Vegetation can only be mapped from a written description"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing reflectance across bands helps distinguish vegetation from other surfaces.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f768e63c6b66",
+      "question": "Why might a dark region in a near-infrared image be water?",
+      "options": [
+        "Water always reflects near infrared more than vegetation",
+        "Water has no spectral response",
+        "All water must appear bright in every format",
+        "Water often absorbs much of that radiation"
+      ],
+      "answer_index": 3,
+      "explanation": "Low reflectance can make water dark in a band when other conditions fit.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_fba2a2149e1b",
+      "question": "Which is a useful way to tell a river from an isolated dark shadow?",
+      "options": [
+        "Choose whichever feature has the darkest single pixel",
+        "Assume all dark shapes are rivers",
+        "Ignore neighbouring features",
+        "Check for a continuous channel pattern and relation to surrounding terrain"
+      ],
+      "answer_index": 3,
+      "explanation": "Context and connected shape help distinguish the two.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_78ae4e3d02b3",
+      "question": "Why include the date of image acquisition when reporting land use?",
+      "options": [
+        "The scene records a particular time and conditions may change",
+        "The date states ownership of each parcel",
+        "All feature changes are impossible",
+        "One image supplies the dates of future changes"
+      ],
+      "answer_index": 0,
+      "explanation": "A dated observation can be compared with other records without implying it is current forever.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_1f25c89594f6",
+      "question": "Which image would be preferable for distinguishing individual small buildings?",
+      "options": [
+        "The one with the fewest distinguishable details",
+        "The one that omits the town",
+        "The one whose cells cover the widest area regardless of detail",
+        "The one with finer spatial resolution, if other conditions are suitable"
+      ],
+      "answer_index": 3,
+      "explanation": "Smaller resolvable ground features make separate buildings easier to identify.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e21710436fa6",
+      "question": "Why should a map maker record both the image and classification method?",
+      "options": [
+        "A legend always explains every decision on its own",
+        "The method is unnecessary once colours are assigned",
+        "Readers need to understand how observations became classes",
+        "Classification has no effects on the map"
+      ],
+      "answer_index": 2,
+      "explanation": "Documentation lets others interpret or reproduce the classification.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a99962f6d31e",
+      "question": "What distinguishes remote sensing from direct field measurement in one common workflow?",
+      "options": [
+        "Remote sensing makes field checks impossible",
+        "Remote sensing first observes a signal from a distance, and fieldwork can test interpretations",
+        "Both always require the sensor to touch every target",
+        "Field measurements alone must be taken from orbit"
+      ],
+      "answer_index": 1,
+      "explanation": "Different methods can complement one another.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6e7a748efff3",
+      "question": "Why use several image interpretation cues rather than colour alone?",
+      "options": [
+        "Each feature has an unchanging colour in all images",
+        "Colour records the legal owner directly",
+        "Shape, pattern and context can separate features with similar colours",
+        "Other cues always reduce accuracy"
+      ],
+      "answer_index": 2,
+      "explanation": "Multiple indicators make the interpretation less dependent on any one ambiguous feature.",
+      "difficulty": "medium"
+    }
+  ]
+}

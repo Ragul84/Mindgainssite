@@ -1,0 +1,402 @@
+{
+  "title": "Introduction to Maps",
+  "book": "Practical Work in Geography, Part I",
+  "chapter": 1,
+  "cls": 11,
+  "exam": "NCERT",
+  "subject": "geography",
+  "topic": "Introduction to Maps",
+  "source": "https://ncert.nic.in/textbook/pdf/kegy301.pdf",
+  "questions": [
+    {
+      "id": "ncq_b0104ac01adb",
+      "question": "What is a map?",
+      "options": [
+        "A reduced representation of an area on a flat surface",
+        "A view with no chosen extent",
+        "A list of place names only",
+        "A table without spatial relations"
+      ],
+      "answer_index": 0,
+      "explanation": "A map selects and represents geographic features on a flat surface.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a171dc87e491",
+      "question": "What does a legend explain?",
+      "options": [
+        "Only the date the map was first sold",
+        "The meaning of symbols and colours",
+        "The age of all roads shown",
+        "The ground length of each road individually"
+      ],
+      "answer_index": 1,
+      "explanation": "A legend provides the key for reading how features are encoded.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_58d119fcb9a7",
+      "question": "Which element links distances on paper to ground distances?",
+      "options": [
+        "The scale",
+        "The border colour",
+        "The map’s subtitle alone",
+        "The source date alone"
+      ],
+      "answer_index": 0,
+      "explanation": "Scale expresses the relationship between a map measurement and its real-world counterpart.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_59863c2f3606",
+      "question": "A map uses an arrow marked N. What does it provide?",
+      "options": [
+        "A key for road surface materials",
+        "A reference for north",
+        "The location of every village",
+        "The unit for elevation above sea level"
+      ],
+      "answer_index": 1,
+      "explanation": "The north arrow helps orient the map and infer other directions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_cf8444f1434a",
+      "question": "Why does a map omit many objects that are present on the ground?",
+      "options": [
+        "Maps no longer convey spatial information",
+        "Only features near the Equator can be represented",
+        "A legend means there are no omitted objects",
+        "Selection prevents clutter and fits the map’s purpose and scale"
+      ],
+      "answer_index": 3,
+      "explanation": "Reducing an area requires selecting what to show and generalising some features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_32a3ffc81b87",
+      "question": "Why is a source date useful on a map of settlements?",
+      "options": [
+        "Names and roads never change",
+        "All maps show the date they are read",
+        "Settlements and roads can change over time",
+        "The date can replace all geographic coordinates"
+      ],
+      "answer_index": 2,
+      "explanation": "Source dates help establish which conditions the map represents.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9a103f42b923",
+      "question": "A district school atlas should help readers compare rainfall by district. What should it prioritise?",
+      "options": [
+        "Unrelated photographs with no locations",
+        "Blank category colours without explanation",
+        "rainfall",
+        "Only the publisher’s address"
+      ],
+      "answer_index": 2,
+      "explanation": "Show how rainfall differs between districts. The map should make this information easy to find.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_85b9b5792de3",
+      "question": "A district school atlas represents rainfall with marks that readers do not recognise. What should the designer add?",
+      "options": [
+        "A clock beside the title",
+        "A key explaining the marks",
+        "Unlabelled decorative marks",
+        "The price printed over every feature"
+      ],
+      "answer_index": 1,
+      "explanation": "A legend connects the graphic marks to their meanings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4d8c99e1b59d",
+      "question": "A regional transport guide should help readers find routes from a village to a nearby town. What should it prioritise?",
+      "options": [
+        "Unrelated photographs with no locations",
+        "roads",
+        "Blank category colours without explanation",
+        "Only the publisher’s address"
+      ],
+      "answer_index": 1,
+      "explanation": "Trace connected routes between settlements. The map should make this information easy to find.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_2f33c4459771",
+      "question": "A regional transport guide represents roads with marks that readers do not recognise. What should the designer add?",
+      "options": [
+        "A clock beside the title",
+        "Unlabelled decorative marks",
+        "The price printed over every feature",
+        "A key explaining the marks"
+      ],
+      "answer_index": 3,
+      "explanation": "A legend connects the graphic marks to their meanings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f82322a8e738",
+      "question": "A population report should help readers compare population density across states. What should it prioritise?",
+      "options": [
+        "population density",
+        "Unrelated photographs with no locations",
+        "Blank category colours without explanation",
+        "Only the publisher’s address"
+      ],
+      "answer_index": 0,
+      "explanation": "Distinguish densely and sparsely populated states. The map should make this information easy to find.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_3de7d3e8dcb1",
+      "question": "A population report represents population density with marks that readers do not recognise. What should the designer add?",
+      "options": [
+        "A clock beside the title",
+        "A key explaining the marks",
+        "Unlabelled decorative marks",
+        "The price printed over every feature"
+      ],
+      "answer_index": 1,
+      "explanation": "A legend connects the graphic marks to their meanings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_838c34cf39fe",
+      "question": "A political atlas should help readers locate the national boundary and capitals. What should it prioritise?",
+      "options": [
+        "Unrelated photographs with no locations",
+        "Blank category colours without explanation",
+        "Only the publisher’s address",
+        "boundaries and capitals"
+      ],
+      "answer_index": 3,
+      "explanation": "Identify political units and administrative centres. The map should make this information easy to find.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_edf9a266a0ea",
+      "question": "A political atlas represents boundaries and capitals with marks that readers do not recognise. What should the designer add?",
+      "options": [
+        "A clock beside the title",
+        "A key explaining the marks",
+        "Unlabelled decorative marks",
+        "The price printed over every feature"
+      ],
+      "answer_index": 1,
+      "explanation": "A legend connects the graphic marks to their meanings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_5e33fb10e239",
+      "question": "A physical geography atlas should help readers recognise mountains and plains across a region. What should it prioritise?",
+      "options": [
+        "Unrelated photographs with no locations",
+        "Blank category colours without explanation",
+        "landforms",
+        "Only the publisher’s address"
+      ],
+      "answer_index": 2,
+      "explanation": "Distinguish major relief features. The map should make this information easy to find.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_d4542a28b996",
+      "question": "A physical geography atlas represents landforms with marks that readers do not recognise. What should the designer add?",
+      "options": [
+        "A key explaining the marks",
+        "A clock beside the title",
+        "Unlabelled decorative marks",
+        "The price printed over every feature"
+      ],
+      "answer_index": 0,
+      "explanation": "A legend connects the graphic marks to their meanings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6346404b7091",
+      "question": "A cadastral survey should help readers locate parcels and property boundaries. What should it prioritise?",
+      "options": [
+        "Unrelated photographs with no locations",
+        "Blank category colours without explanation",
+        "Only the publisher’s address",
+        "land parcels"
+      ],
+      "answer_index": 3,
+      "explanation": "Identify individual parcels at a local scale. The map should make this information easy to find.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_7c3d15ae8fc4",
+      "question": "A cadastral survey represents land parcels with marks that readers do not recognise. What should the designer add?",
+      "options": [
+        "A key explaining the marks",
+        "A clock beside the title",
+        "Unlabelled decorative marks",
+        "The price printed over every feature"
+      ],
+      "answer_index": 0,
+      "explanation": "A legend connects the graphic marks to their meanings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_3526516cfb5c",
+      "question": "Which representation usually fits one well on a regional map?",
+      "options": [
+        "A line symbol",
+        "A point symbol",
+        "A shaded area",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 1,
+      "explanation": "The well is treated as a location at this scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9dc75d9a5af5",
+      "question": "Which representation usually fits the course of a small stream?",
+      "options": [
+        "A point symbol",
+        "A line symbol",
+        "A shaded area",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 1,
+      "explanation": "The stream’s route is important, while its width may be too small to draw to scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e4e9c765788d",
+      "question": "Which representation usually fits the boundary of an administrative district?",
+      "options": [
+        "A line symbol",
+        "A point symbol",
+        "A shaded area",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 0,
+      "explanation": "The boundary separates adjacent areas and can be shown by a line.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_132c103fc036",
+      "question": "Which representation usually fits the extent of a reserved forest?",
+      "options": [
+        "A point symbol",
+        "A line symbol",
+        "A paragraph with no geographic marks",
+        "A shaded area"
+      ],
+      "answer_index": 3,
+      "explanation": "The mapped feature covers a surface whose extent can be shown with area shading.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_1a91e8bd1719",
+      "question": "Which representation usually fits an individual lighthouse on a coastal map?",
+      "options": [
+        "A line symbol",
+        "A shaded area",
+        "A point symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 2,
+      "explanation": "The lighthouse is represented as a position at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6d4ca7c975d0",
+      "question": "Which representation usually fits an agricultural zone extending across several villages?",
+      "options": [
+        "A point symbol",
+        "A shaded area",
+        "A line symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 1,
+      "explanation": "A filled area shows the spatial extent of the zone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_66da90da76b8",
+      "question": "Which representation usually fits a railway route between stations?",
+      "options": [
+        "A point symbol",
+        "A shaded area",
+        "A line symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 2,
+      "explanation": "A line records the location and direction of the route.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e64765782e25",
+      "question": "Which representation usually fits a single post office in a town directory?",
+      "options": [
+        "A line symbol",
+        "A shaded area",
+        "A point symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 2,
+      "explanation": "The post office can be mapped as an individual location.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a1e0f346a71e",
+      "question": "Which representation usually fits the surface occupied by a large lake?",
+      "options": [
+        "A point symbol",
+        "A shaded area",
+        "A line symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 1,
+      "explanation": "A lake can be drawn as an area if its shore and extent are visible at the scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_d6c5199c909d",
+      "question": "Which representation usually fits a long canal whose width is too narrow to draw to scale?",
+      "options": [
+        "A point symbol",
+        "A shaded area",
+        "A line symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 2,
+      "explanation": "A line conveys the path where the real width cannot be drawn clearly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c4e13177a162",
+      "question": "Which representation usually fits one named summit in a national atlas?",
+      "options": [
+        "A point symbol",
+        "A line symbol",
+        "A shaded area",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 0,
+      "explanation": "The individual summit is a position rather than a full representation of its footprint.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6c360c15bc5b",
+      "question": "Which representation usually fits a conservation area covering several square kilometres?",
+      "options": [
+        "A shaded area",
+        "A point symbol",
+        "A line symbol",
+        "A paragraph with no geographic marks"
+      ],
+      "answer_index": 0,
+      "explanation": "An area symbol makes the extent visible on an appropriate map.",
+      "difficulty": "medium"
+    }
+  ]
+}

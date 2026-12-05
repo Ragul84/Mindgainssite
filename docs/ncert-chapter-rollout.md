@@ -495,3 +495,10 @@ search) and cached by content hash.
 
 - Added 240 original questions for all eight chapters in Parts II and III, based on NCERT PDFs lehs201-lehs204 and lehs301-lehs304. Part I routes and banks were preserved. The class hub now links 12 chapters with 30 questions each.
 - The builder enforces 360 eligible and uniquely identified questions across the three textbook parts. The earlier class bank remains separate.
+
+- Batch 67 deployed from 13aaa17ac using Worker c317b953-b238-46f1-8f0c-7d7bb1a1eba3. Live checks passed for eight chapter pages, the sitemap and three quiz rounds with matching answer keys.
+
+## Batch 68 - Class 11 Practical Work in Geography, Part I
+
+- Added 180 practice questions across all six chapters of NCERT Practical Work in Geography Part I (kegy301-kegy306). The existing Geography hub links the chapters and retains the separate legacy content bank. The local canonical inventory passed for 446 pages.
+- Class 11 remaining Geography books: India Physical Environment (kegy1, six chapters) and Fundamentals of Physical Geography (kegy2, fourteen chapters), confirmed from current official contents. Class 12 has Fundamentals of Human Geography, India People and Economy, and Practical Work in Geography Part II.

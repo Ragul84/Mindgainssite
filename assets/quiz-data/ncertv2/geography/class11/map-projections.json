@@ -1,0 +1,402 @@
+{
+  "title": "Map Projections",
+  "book": "Practical Work in Geography, Part I",
+  "chapter": 4,
+  "cls": 11,
+  "exam": "NCERT",
+  "subject": "geography",
+  "topic": "Map Projections",
+  "source": "https://ncert.nic.in/textbook/pdf/kegy304.pdf",
+  "questions": [
+    {
+      "id": "ncq_b35304546afd",
+      "question": "Why is a map projection needed?",
+      "options": [
+        "To change the actual shape of Earth",
+        "To measure time without longitude",
+        "To make all map legends unnecessary",
+        "To represent the curved Earth on a flat surface"
+      ],
+      "answer_index": 3,
+      "explanation": "A projection transfers positions from a globe or reference surface to a plane.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_ad9f6e2b74f2",
+      "question": "Why is distortion inevitable in a flat world map?",
+      "options": [
+        "The Earth has no geometrical shape",
+        "A curved surface cannot be flattened while preserving all relationships",
+        "Latitude changes when a map is printed",
+        "Meridians cannot be drawn on paper at all"
+      ],
+      "answer_index": 1,
+      "explanation": "Flattening can change areas, angles, shapes or distances.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0a3a6d21ba31",
+      "question": "What does an equal-area projection preserve?",
+      "options": [
+        "Every local angle",
+        "All distances between any two points",
+        "Relative areas",
+        "Every direction from all places"
+      ],
+      "answer_index": 2,
+      "explanation": "Equal-area projections maintain proportional area even where shapes change.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4d53ff935631",
+      "question": "What does a conformal projection preserve locally?",
+      "options": [
+        "All areas globally",
+        "Angles and small shapes",
+        "All distances in all directions",
+        "The volume of landforms"
+      ],
+      "answer_index": 1,
+      "explanation": "Conformality preserves angles locally, but scale may vary across the map.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_15e9995fd07a",
+      "question": "Which property would matter most when comparing the sizes of countries?",
+      "options": [
+        "Making every longitude line a curve",
+        "Preservation of area",
+        "Preservation of local angles alone",
+        "Using the fewest map symbols"
+      ],
+      "answer_index": 1,
+      "explanation": "An equal-area design reduces misleading differences in displayed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e24131810802",
+      "question": "Which feature is useful for traditional marine navigation on the Mercator projection?",
+      "options": [
+        "Every ocean distance is represented to the same scale",
+        "All countries appear in true proportion",
+        "A line of constant compass bearing appears straight",
+        "The poles are shown without distortion"
+      ],
+      "answer_index": 2,
+      "explanation": "Rhumb lines are straight on a Mercator map and can aid compass navigation.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c5c51077fd01",
+      "question": "Why can Greenland appear disproportionately large on a Mercator map?",
+      "options": [
+        "The projection uses a different planet near the pole",
+        "Area exaggeration increases towards high latitudes",
+        "Greenland has actually moved closer to the Equator",
+        "Scale is identical across all latitudes"
+      ],
+      "answer_index": 1,
+      "explanation": "The lateral and north–south scales increase with latitude in the Mercator projection.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8ce21a0e73ec",
+      "question": "Why are the poles omitted from a complete Mercator graticule?",
+      "options": [
+        "Their ideal projected position is at infinite distance",
+        "The poles have no latitude",
+        "Longitude ends at the Equator",
+        "The projection can show only one hemisphere"
+      ],
+      "answer_index": 0,
+      "explanation": "Parallel spacing grows without bound as latitude approaches a pole.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f60acb3d0c61",
+      "question": "What are standard parallels on a conic projection?",
+      "options": [
+        "Parallels on which longitude is zero everywhere",
+        "Lines used only to divide the date",
+        "Parallels where the projected scale is true",
+        "The extreme meridians of the map"
+      ],
+      "answer_index": 2,
+      "explanation": "Where a cone touches or intersects the globe, scale is true along the standard parallel or parallels.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0476151d916b",
+      "question": "What surface gives a conic projection its name?",
+      "options": [
+        "A cone",
+        "A cylinder",
+        "A plane alone",
+        "A sphere with no projection"
+      ],
+      "answer_index": 0,
+      "explanation": "A conic construction models transfer to a cone that can be opened flat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_595c6873daf7",
+      "question": "What surface gives a cylindrical projection its name?",
+      "options": [
+        "A cone",
+        "A cylinder",
+        "A disk only",
+        "A cube only"
+      ],
+      "answer_index": 1,
+      "explanation": "A cylindrical construction uses a cylinder that can be unrolled.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_90952d285c99",
+      "question": "Which construction uses a plane touching or cutting the globe?",
+      "options": [
+        "A planar or azimuthal projection",
+        "A conic projection by definition",
+        "A cylindrical projection by definition",
+        "A contour interval conversion"
+      ],
+      "answer_index": 0,
+      "explanation": "A planar construction projects points onto a flat plane.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4ca260caaec3",
+      "question": "Why might a map centred on the North Pole use a polar azimuthal design?",
+      "options": [
+        "It arranges positions around the polar centre",
+        "It forces the Equator to become the north pole",
+        "It preserves every global distance automatically",
+        "It hides all directions from the centre"
+      ],
+      "answer_index": 0,
+      "explanation": "A polar aspect uses the pole as the central reference point.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f3c89f9fe21d",
+      "question": "What is the equatorial or normal aspect of a cylindrical construction centred on?",
+      "options": [
+        "The prime meridian at all latitudes",
+        "Only the North Pole",
+        "A random mountain peak",
+        "The Equator"
+      ],
+      "answer_index": 3,
+      "explanation": "The cylinder’s axis aligns with the Earth’s axis and it is arranged symmetrically about the Equator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a8cb7fe5aa52",
+      "question": "Which feature is shown by a map graticule?",
+      "options": [
+        "The pattern of parallels and meridians",
+        "Only the map border and key",
+        "Only the highest mountain",
+        "The printed date and publisher"
+      ],
+      "answer_index": 0,
+      "explanation": "A graticule forms the projected coordinate network.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_93709f8c1a27",
+      "question": "Which line marks latitude zero?",
+      "options": [
+        "The prime meridian",
+        "The International Date Line",
+        "The Tropic of Capricorn",
+        "The Equator"
+      ],
+      "answer_index": 3,
+      "explanation": "Latitude is measured north or south from the Equator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f2533f9ac4f5",
+      "question": "How do meridians appear on the ordinary Mercator graticule?",
+      "options": [
+        "Concentric circles",
+        "Arcs diverging from the Equator",
+        "Straight, parallel lines",
+        "Line segments that stop at every parallel"
+      ],
+      "answer_index": 2,
+      "explanation": "A normal Mercator projection displays meridians as equally spaced vertical lines.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_23d497414c6a",
+      "question": "How does parallel spacing change on a Mercator map as latitude increases?",
+      "options": [
+        "It is constant everywhere",
+        "It decreases to zero at 30 degrees",
+        "It varies only with longitude",
+        "It increases away from the Equator"
+      ],
+      "answer_index": 3,
+      "explanation": "Enlarged high-latitude spacing helps preserve local angles.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4619dd60601f",
+      "question": "How do most meridians appear on a simple conic map?",
+      "options": [
+        "Straight parallel lines",
+        "Concentric rings",
+        "Straight lines radiating from a common point",
+        "Arcs that never converge"
+      ],
+      "answer_index": 2,
+      "explanation": "Meridians follow generators of the cone when it is opened.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_47c4e745e0a7",
+      "question": "How are parallels generally represented on a simple conic map?",
+      "options": [
+        "Straight parallel meridians",
+        "Spokes radiating from the cone’s apex",
+        "Only dots at the poles",
+        "Arcs of concentric circles"
+      ],
+      "answer_index": 3,
+      "explanation": "The parallels are nested arcs centred at the cone apex.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e2506a917de2",
+      "question": "Why may a conic projection suit a region stretching east-west in middle latitudes?",
+      "options": [
+        "It removes every error in every longitude",
+        "It automatically makes area and angles perfect everywhere",
+        "Its standard parallels can run through the area to limit scale distortion",
+        "It can only represent equatorial regions"
+      ],
+      "answer_index": 2,
+      "explanation": "The region can lie near the lines of true scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_bf001d480fb8",
+      "question": "Which decision should come first when choosing a projection?",
+      "options": [
+        "Choose a projection name at random",
+        "Require every distance and shape to be exact",
+        "Measure the size of the legend only",
+        "Identify which map purpose and properties matter"
+      ],
+      "answer_index": 3,
+      "explanation": "Projection choice depends on the geographic extent and intended task.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c2dbf75d9b57",
+      "question": "What can change if a projection preserves local shapes but exaggerates area?",
+      "options": [
+        "Its displayed area is always correct",
+        "The projection necessarily preserves all directions globally",
+        "A landmass can look correctly shaped yet appear too large relative to another",
+        "There is no danger when comparing regional sizes"
+      ],
+      "answer_index": 2,
+      "explanation": "Preserving shape at a point and preserving area are separate properties.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_1a363a546110",
+      "question": "Why can the same map scale statement be approximate across a world map?",
+      "options": [
+        "Paper scale was never a ratio",
+        "Every world map uses an infinite scale",
+        "Projection scale can vary across the surface",
+        "All world map scales change only when stored"
+      ],
+      "answer_index": 2,
+      "explanation": "Actual scale can differ by location and sometimes direction.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_08fdfb48efae",
+      "question": "What is a tangent projection construction?",
+      "options": [
+        "A projection surface touches the globe rather than cutting through it",
+        "The surface crosses the globe along two intersecting edges",
+        "All surfaces remain far from the globe and never touch",
+        "The construction uses no Earth reference surface"
+      ],
+      "answer_index": 0,
+      "explanation": "Tangency marks the line or point at which the surfaces just meet.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_7a332573a3cd",
+      "question": "What is a secant conic construction?",
+      "options": [
+        "A cone can touch at one pole only",
+        "A cylinder is expressly excluded from all mapmaking",
+        "A cone cuts the globe, producing two standard parallels",
+        "A flat map preserves all relationships everywhere"
+      ],
+      "answer_index": 2,
+      "explanation": "The two intersections provide two parallels of true scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_047d920a8773",
+      "question": "For a world map of forest area, which choice best serves the task?",
+      "options": [
+        "An equal-area projection",
+        "A projection chosen only to straighten constant bearings",
+        "A sketch without a scale or boundaries",
+        "A small street map centred on a port"
+      ],
+      "answer_index": 0,
+      "explanation": "A world area comparison calls for preserving proportional areas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_486b3a670840",
+      "question": "For a map focused on distances from a single central point, which property is relevant?",
+      "options": [
+        "Correct distances measured from the centre",
+        "True distances between every pair of points",
+        "Area alone at every site",
+        "Constant width of all countries"
+      ],
+      "answer_index": 0,
+      "explanation": "An equidistant azimuthal design can preserve distances from its centre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_fa1d2691a716",
+      "question": "What should a student infer if one projection lacks correct area while another lacks correct local shape?",
+      "options": [
+        "One must be a fake map",
+        "Neither can show any location",
+        "Each involves a different trade-off suited to different tasks",
+        "All projections have identical properties"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparing design properties helps match the map to the question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_ac8564346d9e",
+      "question": "Why is a globe useful when explaining projections?",
+      "options": [
+        "It offers a curved reference for comparison with the flat map",
+        "It shows every village in full detail at once",
+        "It makes all small-scale maps unnecessary",
+        "It permits every flat map to avoid distortion"
+      ],
+      "answer_index": 0,
+      "explanation": "A model of the Earth helps show what changes when its surface is flattened.",
+      "difficulty": "medium"
+    }
+  ]
+}
