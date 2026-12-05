@@ -513,3 +513,8 @@ search) and cached by content hash.
 
 - Batch 69 deployed from b5dd025d0 with Worker 6b8e070a-42c2-42ac-b2ff-e64875f17377. Full integrity commands, parity, dry run and all six live chapters passed. Three quiz rounds each served 20 questions, and sampled answer checks matched the source banks. Rollback: 50f3258e-1521-4a44-bc87-50e148ef9f5e.
 - Drafts for Fundamentals of Physical Geography Chapters 1-2 are saved in scripts/audit/ncert-geography-fundamentals-1-2.txt. Review against official chapters kegy201 and kegy202 before generating pages. All fourteen chapter PDFs (kegy201-kegy214) are in the local temporary directory.
+
+## Batch 70 - Class 11 Fundamentals of Physical Geography Chapters 1-4
+
+- Added 120 original practice questions across Geography as a Discipline, Origin and Evolution of the Earth, Interior of the Earth and Distribution of Oceans and Continents. Sources: NCERT kegy201-kegy204. The local canonical and sitemap inventory passed for 456 routes.
+- Remaining chapters in this book: 5 Geomorphic Processes through 14 Biodiversity and Conservation. Source PDFs are cached locally.
