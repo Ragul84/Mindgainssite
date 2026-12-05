@@ -467,3 +467,8 @@ search) and cached by content hash.
 
 - Added 90 formula-generated exercises across Measures of Central Tendency, Correlation and Index Numbers. All rows pass the practice eligibility gate. The local sitemap and canonical inventory pass for 416 chapter pages.
 - Official Statistics for Economics contents list eight chapters. Remaining numbers are 1 Introduction, 2 Collection of Data, 3 Organisation of Data, 4 Presentation of Data and 8 Use of Statistical Tools. PDFs kest101 through kest108 were fetched to the temp cache; check completeness if a download was interrupted.
+
+## Batch 63 - Complete Class 11 Statistics for Economics
+
+- Added Chapters 1-4 and 8, 150 questions. Both Class 11 books now have eight chapters each and 480 eligible chapter questions in total. Class 12 Economics has 330 chapter questions. Validated unique IDs, bank eligibility, official source links and hub links for all 810 Economics chapter questions.
+- Local sitemap and canonical validation passed for 421 NCERT chapter URLs. The chapter batch remains local. Next coverage gaps are Classes 11-12 History, Geography, Political Science and English.

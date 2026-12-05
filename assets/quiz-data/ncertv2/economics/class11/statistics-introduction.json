@@ -1,0 +1,402 @@
+{
+  "title": "Introduction",
+  "book": "Statistics for Economics",
+  "chapter": 1,
+  "exam": "NCERT",
+  "subject": "economics",
+  "cls": 11,
+  "topic": "Introduction",
+  "source": "https://ncert.nic.in/textbook/pdf/kest101.pdf",
+  "questions": [
+    {
+      "id": "ncq_1f3a1e9b35e0",
+      "question": "A farm cooperative has a limited budget and considers spending it on seed purchases. Why does this pose an economic choice?",
+      "options": [
+        "Every use can receive the whole budget",
+        "Limited resources remove all alternatives",
+        "Only the name of the expense matters",
+        "Using resources here can mean giving up other uses"
+      ],
+      "answer_index": 3,
+      "explanation": "A scarce budget must be allocated among competing uses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6966b8de456e",
+      "question": "A farm cooperative wants an objective measure of harvest quantities for six recent growing seasons. What should it gather?",
+      "options": [
+        "An isolated comment without observation dates",
+        "A consistently defined numerical record for each relevant period",
+        "A list of unrelated organisations",
+        "A statement of preferences without measurements"
+      ],
+      "answer_index": 1,
+      "explanation": "Records must measure the same quantity consistently before the group can summarise it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9157388ec629",
+      "question": "A farm cooperative records harvest quantities, but one period used a different counting rule. What should the analyst do before comparing periods?",
+      "options": [
+        "Treat all counts as comparable immediately",
+        "Check whether the records can be brought to a common definition",
+        "Discard the date from every record",
+        "Replace the data with a personal opinion"
+      ],
+      "answer_index": 1,
+      "explanation": "Comparisons can be misleading if a change in definition looks like a real change in activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c22cc675d12b",
+      "question": "A farm cooperative suspects local water shortages. What is a sensible first step before choosing a statistical method?",
+      "options": [
+        "Calculate an unspecified average",
+        "Choose a conclusion before collecting data",
+        "State what needs to be measured and for whom",
+        "Remove all observations that seem inconvenient"
+      ],
+      "answer_index": 2,
+      "explanation": "A clear question guides the choice of observations and the eventual statistical method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_5ba27f7ef291",
+      "question": "A farm cooperative reports the average of harvest quantities across six recent growing seasons. What does this figure alone fail to reveal?",
+      "options": [
+        "That a summary was calculated",
+        "Which type of quantity was averaged",
+        "That the report uses a specified period",
+        "How much the individual observations vary"
+      ],
+      "answer_index": 3,
+      "explanation": "The arithmetic average summarises the centre. Different spreads can produce the same average.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_5c9a5c2e3d70",
+      "question": "A school canteen has a limited budget and considers spending it on meal preparation. Why does this pose an economic choice?",
+      "options": [
+        "Using resources here can mean giving up other uses",
+        "Every use can receive the whole budget",
+        "Limited resources remove all alternatives",
+        "Only the name of the expense matters"
+      ],
+      "answer_index": 0,
+      "explanation": "A scarce budget must be allocated among competing uses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_31a9b2042306",
+      "question": "A school canteen wants an objective measure of lunch orders for four school weeks. What should it gather?",
+      "options": [
+        "An isolated comment without observation dates",
+        "A consistently defined numerical record for each relevant period",
+        "A list of unrelated organisations",
+        "A statement of preferences without measurements"
+      ],
+      "answer_index": 1,
+      "explanation": "Records must measure the same quantity consistently before the group can summarise it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_7e3a9f0c9c54",
+      "question": "A school canteen records lunch orders, but one period used a different counting rule. What should the analyst do before comparing periods?",
+      "options": [
+        "Treat all counts as comparable immediately",
+        "Discard the date from every record",
+        "Check whether the records can be brought to a common definition",
+        "Replace the data with a personal opinion"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparisons can be misleading if a change in definition looks like a real change in activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e0d40e97ef22",
+      "question": "A school canteen suspects students skipping lunch. What is a sensible first step before choosing a statistical method?",
+      "options": [
+        "State what needs to be measured and for whom",
+        "Calculate an unspecified average",
+        "Choose a conclusion before collecting data",
+        "Remove all observations that seem inconvenient"
+      ],
+      "answer_index": 0,
+      "explanation": "A clear question guides the choice of observations and the eventual statistical method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_55168ca40c67",
+      "question": "A school canteen reports the average of lunch orders across four school weeks. What does this figure alone fail to reveal?",
+      "options": [
+        "That a summary was calculated",
+        "How much the individual observations vary",
+        "Which type of quantity was averaged",
+        "That the report uses a specified period"
+      ],
+      "answer_index": 1,
+      "explanation": "The arithmetic average summarises the centre. Different spreads can produce the same average.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_5281f1f5ffa2",
+      "question": "A bus operator has a limited budget and considers spending it on extra bus journeys. Why does this pose an economic choice?",
+      "options": [
+        "Every use can receive the whole budget",
+        "Limited resources remove all alternatives",
+        "Using resources here can mean giving up other uses",
+        "Only the name of the expense matters"
+      ],
+      "answer_index": 2,
+      "explanation": "A scarce budget must be allocated among competing uses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0d6417b1abde",
+      "question": "A bus operator wants an objective measure of passenger counts for five consecutive weekdays. What should it gather?",
+      "options": [
+        "An isolated comment without observation dates",
+        "A consistently defined numerical record for each relevant period",
+        "A list of unrelated organisations",
+        "A statement of preferences without measurements"
+      ],
+      "answer_index": 1,
+      "explanation": "Records must measure the same quantity consistently before the group can summarise it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4bc3062dc606",
+      "question": "A bus operator records passenger counts, but one period used a different counting rule. What should the analyst do before comparing periods?",
+      "options": [
+        "Treat all counts as comparable immediately",
+        "Discard the date from every record",
+        "Replace the data with a personal opinion",
+        "Check whether the records can be brought to a common definition"
+      ],
+      "answer_index": 3,
+      "explanation": "Comparisons can be misleading if a change in definition looks like a real change in activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b6f8cb030ff6",
+      "question": "A bus operator suspects crowding at busy stops. What is a sensible first step before choosing a statistical method?",
+      "options": [
+        "Calculate an unspecified average",
+        "Choose a conclusion before collecting data",
+        "State what needs to be measured and for whom",
+        "Remove all observations that seem inconvenient"
+      ],
+      "answer_index": 2,
+      "explanation": "A clear question guides the choice of observations and the eventual statistical method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_1e7340787d24",
+      "question": "A bus operator reports the average of passenger counts across five consecutive weekdays. What does this figure alone fail to reveal?",
+      "options": [
+        "That a summary was calculated",
+        "Which type of quantity was averaged",
+        "How much the individual observations vary",
+        "That the report uses a specified period"
+      ],
+      "answer_index": 2,
+      "explanation": "The arithmetic average summarises the centre. Different spreads can produce the same average.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_162475259450",
+      "question": "A repair shop has a limited budget and considers spending it on technician training. Why does this pose an economic choice?",
+      "options": [
+        "Every use can receive the whole budget",
+        "Limited resources remove all alternatives",
+        "Using resources here can mean giving up other uses",
+        "Only the name of the expense matters"
+      ],
+      "answer_index": 2,
+      "explanation": "A scarce budget must be allocated among competing uses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a7eb3cff7237",
+      "question": "A repair shop wants an objective measure of repairs completed for the previous calendar month. What should it gather?",
+      "options": [
+        "An isolated comment without observation dates",
+        "A list of unrelated organisations",
+        "A statement of preferences without measurements",
+        "A consistently defined numerical record for each relevant period"
+      ],
+      "answer_index": 3,
+      "explanation": "Records must measure the same quantity consistently before the group can summarise it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6c06555fae3c",
+      "question": "A repair shop records repairs completed, but one period used a different counting rule. What should the analyst do before comparing periods?",
+      "options": [
+        "Check whether the records can be brought to a common definition",
+        "Treat all counts as comparable immediately",
+        "Discard the date from every record",
+        "Replace the data with a personal opinion"
+      ],
+      "answer_index": 0,
+      "explanation": "Comparisons can be misleading if a change in definition looks like a real change in activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8640e748def2",
+      "question": "A repair shop suspects long customer waits. What is a sensible first step before choosing a statistical method?",
+      "options": [
+        "Calculate an unspecified average",
+        "Choose a conclusion before collecting data",
+        "State what needs to be measured and for whom",
+        "Remove all observations that seem inconvenient"
+      ],
+      "answer_index": 2,
+      "explanation": "A clear question guides the choice of observations and the eventual statistical method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8a9b1e1ef647",
+      "question": "A repair shop reports the average of repairs completed across the previous calendar month. What does this figure alone fail to reveal?",
+      "options": [
+        "That a summary was calculated",
+        "Which type of quantity was averaged",
+        "How much the individual observations vary",
+        "That the report uses a specified period"
+      ],
+      "answer_index": 2,
+      "explanation": "The arithmetic average summarises the centre. Different spreads can produce the same average.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4db129308550",
+      "question": "A public library has a limited budget and considers spending it on new study spaces. Why does this pose an economic choice?",
+      "options": [
+        "Every use can receive the whole budget",
+        "Using resources here can mean giving up other uses",
+        "Limited resources remove all alternatives",
+        "Only the name of the expense matters"
+      ],
+      "answer_index": 1,
+      "explanation": "A scarce budget must be allocated among competing uses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_43568795090f",
+      "question": "A public library wants an objective measure of seat occupancy counts for the past six weekends. What should it gather?",
+      "options": [
+        "An isolated comment without observation dates",
+        "A list of unrelated organisations",
+        "A statement of preferences without measurements",
+        "A consistently defined numerical record for each relevant period"
+      ],
+      "answer_index": 3,
+      "explanation": "Records must measure the same quantity consistently before the group can summarise it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_2ba5c7422be5",
+      "question": "A public library records seat occupancy counts, but one period used a different counting rule. What should the analyst do before comparing periods?",
+      "options": [
+        "Treat all counts as comparable immediately",
+        "Discard the date from every record",
+        "Replace the data with a personal opinion",
+        "Check whether the records can be brought to a common definition"
+      ],
+      "answer_index": 3,
+      "explanation": "Comparisons can be misleading if a change in definition looks like a real change in activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0a9ffee6f06d",
+      "question": "A public library suspects shortages at exam time. What is a sensible first step before choosing a statistical method?",
+      "options": [
+        "Calculate an unspecified average",
+        "Choose a conclusion before collecting data",
+        "State what needs to be measured and for whom",
+        "Remove all observations that seem inconvenient"
+      ],
+      "answer_index": 2,
+      "explanation": "A clear question guides the choice of observations and the eventual statistical method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9f7cbc30b1d9",
+      "question": "A public library reports the average of seat occupancy counts across the past six weekends. What does this figure alone fail to reveal?",
+      "options": [
+        "That a summary was calculated",
+        "Which type of quantity was averaged",
+        "That the report uses a specified period",
+        "How much the individual observations vary"
+      ],
+      "answer_index": 3,
+      "explanation": "The arithmetic average summarises the centre. Different spreads can produce the same average.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_aad2bdb28ada",
+      "question": "A market committee has a limited budget and considers spending it on cold-storage capacity. Why does this pose an economic choice?",
+      "options": [
+        "Every use can receive the whole budget",
+        "Limited resources remove all alternatives",
+        "Using resources here can mean giving up other uses",
+        "Only the name of the expense matters"
+      ],
+      "answer_index": 2,
+      "explanation": "A scarce budget must be allocated among competing uses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b0810a53895f",
+      "question": "A market committee wants an objective measure of weekly produce losses for the last eight market weeks. What should it gather?",
+      "options": [
+        "A consistently defined numerical record for each relevant period",
+        "An isolated comment without observation dates",
+        "A list of unrelated organisations",
+        "A statement of preferences without measurements"
+      ],
+      "answer_index": 0,
+      "explanation": "Records must measure the same quantity consistently before the group can summarise it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c64f90965c04",
+      "question": "A market committee records weekly produce losses, but one period used a different counting rule. What should the analyst do before comparing periods?",
+      "options": [
+        "Treat all counts as comparable immediately",
+        "Discard the date from every record",
+        "Check whether the records can be brought to a common definition",
+        "Replace the data with a personal opinion"
+      ],
+      "answer_index": 2,
+      "explanation": "Comparisons can be misleading if a change in definition looks like a real change in activity.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_3ff7ec2d35c6",
+      "question": "A market committee suspects spoilage before sale. What is a sensible first step before choosing a statistical method?",
+      "options": [
+        "Calculate an unspecified average",
+        "Choose a conclusion before collecting data",
+        "Remove all observations that seem inconvenient",
+        "State what needs to be measured and for whom"
+      ],
+      "answer_index": 3,
+      "explanation": "A clear question guides the choice of observations and the eventual statistical method.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a464f0aaca08",
+      "question": "A market committee reports the average of weekly produce losses across the last eight market weeks. What does this figure alone fail to reveal?",
+      "options": [
+        "How much the individual observations vary",
+        "That a summary was calculated",
+        "Which type of quantity was averaged",
+        "That the report uses a specified period"
+      ],
+      "answer_index": 0,
+      "explanation": "The arithmetic average summarises the centre. Different spreads can produce the same average.",
+      "difficulty": "medium"
+    }
+  ]
+}
