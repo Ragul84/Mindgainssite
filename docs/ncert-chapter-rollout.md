@@ -439,3 +439,15 @@ search) and cached by content hash.
 - Chapter-qualified slugs and the `Introductory Microeconomics` book label keep these chapter numbers distinct from the separate Macroeconomics book. The merged all-practice bank now contains 416 usable questions; the original 330-question legacy bank remains unchanged and no legacy records were removed.
 - Added idempotent builder `scripts/audit/build-class12-economics-micro-1-5.cjs`, validator `scripts/audit/test-ncert-class12-economics-micro-1-5.cjs`, and CI coverage. Checks include all 150 items being unique, structurally valid, explained and Worker-eligible, source provenance, and numeric regressions for consumer budgets, total revenue, equilibrium price and quantity.
 - Build validation passed: all five chapter routes generated; URL inventory reports 399 canonical NCERT chapter pages and sitemap parity; count freshness and the new 150-question validator pass. Local-only. No production database writes, push or deployment. Continue Class 12 Macroeconomics and then reconcile remaining Class 11-12 humanities/economics gaps; do not call NCERT complete.
+
+## Batch 58 - Class 12 Introductory Macroeconomics
+
+- Added six chapter pages and 180 original practice questions based on official NCERT PDFs leec101-leec106. The existing Economics hub links both books. The combined practice bank contains 596 eligible questions, including entries from the preserved legacy bank.
+- Generated pages, search index and sitemap. Chapter URL inventory (405 pages), Microeconomics regression checks, and Git whitespace checks passed. Full CI, parity and deployment remain pending for this batch.
+- Continue with Class 11 Statistics for Economics and Indian Economic Development, then reconcile the current Class 11-12 Geography, History, Political Science and English books against the chapter manifests.
+
+## Batch 59 - Class 11 Indian Economic Development Chapters 1-2
+
+- Added 60 original practice questions across Indian Economy on the Eve of Independence and Indian Economy 1950-1990, using NCERT PDFs keec101 and keec102. The original class bank remains in place.
+- The local chapter inventory, canonicals and sitemap check passed for 407 routes. The chapter builder checks all 60 questions for publication eligibility.
+- The official 2026-27 contents list eight chapters in this book. Chapters 3-8 are still missing. Statistics for Economics and the remaining Classes 11-12 Geography, History, Political Science and English books also need reconciliation and chapter banks.

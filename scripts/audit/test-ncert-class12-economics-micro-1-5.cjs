@@ -29,5 +29,8 @@ const eq=JSON.parse(fs.readFileSync(path.join(dir,'micro-market-equilibrium.json
 assert.equal(eq.questions.find(q=>q.question.includes('What is the equilibrium price?')).options[eq.questions.find(q=>q.question.includes('What is the equilibrium price?')).answer_index],'10 monetary units');
 assert.equal(eq.questions.find(q=>q.question.includes('what is equilibrium quantity?')).options[eq.questions.find(q=>q.question.includes('what is equilibrium quantity?')).answer_index],'30 units');
 const hub=fs.readFileSync(path.join(root,'ncert/economics/class12/index.html'),'utf8');
-assert.match(hub,/content="Practice 416 Class12 MCQs for NCERT\./);assert.match(hub,/<b>416<\/b> in the full set/);assert.match(hub,/"numberOfItems":416/);
+const totalPractise = JSON.parse(fs.readFileSync(path.join(dir,'all-practice.json'),'utf8')).questions.length;
+assert(hub.includes('Practice '+totalPractise+' Class12 MCQs for NCERT.'));
+assert(hub.includes('<b>'+totalPractise+'</b> in the full set'));
+assert(hub.includes('"numberOfItems":'+totalPractise));
 console.log(`Class 12 Introductory Microeconomics Chapters 1-5: ${total}/150 structurally valid, usable and Worker-eligible; source metadata and calculation regressions passed.`);
