@@ -1,0 +1,402 @@
+{
+  "title": "Data Processing",
+  "book": "Practical Work in Geography, Part II",
+  "chapter": 2,
+  "cls": 12,
+  "exam": "NCERT",
+  "subject": "geography",
+  "topic": "Data Processing",
+  "source": "https://ncert.nic.in/textbook/pdf/legy302.pdf",
+  "questions": [
+    {
+      "id": "ncq_6eac4f898eaa",
+      "question": "The station counts are 14, 10, 12, 14, 20. What is the arithmetic mean, rounded to two decimals if needed?",
+      "options": [
+        "15 units",
+        "19 units",
+        "14 units",
+        "24 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Add the five observations to get 70, then divide by five.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_60abd50497b1",
+      "question": "The station counts are 14, 10, 12, 14, 20. What is the median?",
+      "options": [
+        "14 units",
+        "15 units",
+        "19 units",
+        "24 units"
+      ],
+      "answer_index": 0,
+      "explanation": "After ordering the observations as 10, 12, 14, 14, 20, take the third.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0832702433e2",
+      "question": "The station counts are 14, 10, 12, 14, 20. What is the mode?",
+      "options": [
+        "14 units",
+        "15 units",
+        "19 units",
+        "24 units"
+      ],
+      "answer_index": 0,
+      "explanation": "The value 14 is the only one that occurs twice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_42d93de4b4bb",
+      "question": "The station counts are 14, 10, 12, 14, 20. If a recorder adds 5 to every observation by mistake, what median would the altered list show?",
+      "options": [
+        "20 units",
+        "24 units",
+        "19 units",
+        "29 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Adding a constant preserves the order and increases the original middle value by that constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_91e28582d9ff",
+      "question": "The station counts are 14, 10, 12, 14, 20. Which measure directly identifies the most frequently recorded value?",
+      "options": [
+        "The arithmetic mean",
+        "The mode",
+        "The median",
+        "The sample size"
+      ],
+      "answer_index": 1,
+      "explanation": "The mode depends on frequency rather than position or sum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_3ad9dc157685",
+      "question": "The rainfall readings are 22, 26, 24, 22, 31. What is the arithmetic mean, rounded to two decimals if needed?",
+      "options": [
+        "26 units",
+        "30 units",
+        "25 units",
+        "35 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Add the five observations to get 125, then divide by five.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_6f2e634aaf07",
+      "question": "The rainfall readings are 22, 26, 24, 22, 31. What is the median?",
+      "options": [
+        "25 units",
+        "29 units",
+        "34 units",
+        "24 units"
+      ],
+      "answer_index": 3,
+      "explanation": "After ordering the observations as 22, 22, 24, 26, 31, take the third.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e9b5a8ffc4a2",
+      "question": "The rainfall readings are 22, 26, 24, 22, 31. What is the mode?",
+      "options": [
+        "23 units",
+        "22 units",
+        "27 units",
+        "32 units"
+      ],
+      "answer_index": 1,
+      "explanation": "The value 22 is the only one that occurs twice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_489f5196804a",
+      "question": "The rainfall readings are 22, 26, 24, 22, 31. If a recorder adds 5 to every observation by mistake, what median would the altered list show?",
+      "options": [
+        "29 units",
+        "30 units",
+        "34 units",
+        "39 units"
+      ],
+      "answer_index": 0,
+      "explanation": "Adding a constant preserves the order and increases the original middle value by that constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_92d01384d263",
+      "question": "The rainfall readings are 22, 26, 24, 22, 31. Which measure directly identifies the most frequently recorded value?",
+      "options": [
+        "The arithmetic mean",
+        "The median",
+        "The mode",
+        "The sample size"
+      ],
+      "answer_index": 2,
+      "explanation": "The mode depends on frequency rather than position or sum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_79ed659dbdc8",
+      "question": "The household counts are 15, 10, 19, 22, 15. What is the arithmetic mean, rounded to two decimals if needed?",
+      "options": [
+        "17.2 units",
+        "16.2 units",
+        "21.2 units",
+        "26.2 units"
+      ],
+      "answer_index": 1,
+      "explanation": "Add the five observations to get 81, then divide by five.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8bd30c5fd531",
+      "question": "The household counts are 15, 10, 19, 22, 15. What is the median?",
+      "options": [
+        "16 units",
+        "20 units",
+        "25 units",
+        "15 units"
+      ],
+      "answer_index": 3,
+      "explanation": "After ordering the observations as 10, 15, 15, 19, 22, take the third.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8d603501958b",
+      "question": "The household counts are 15, 10, 19, 22, 15. What is the mode?",
+      "options": [
+        "16 units",
+        "15 units",
+        "20 units",
+        "25 units"
+      ],
+      "answer_index": 1,
+      "explanation": "The value 15 is the only one that occurs twice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a85424d83d6a",
+      "question": "The household counts are 15, 10, 19, 22, 15. If a recorder adds 5 to every observation by mistake, what median would the altered list show?",
+      "options": [
+        "20 units",
+        "21 units",
+        "25 units",
+        "30 units"
+      ],
+      "answer_index": 0,
+      "explanation": "Adding a constant preserves the order and increases the original middle value by that constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f268e3c17d11",
+      "question": "The household counts are 15, 10, 19, 22, 15. Which measure directly identifies the most frequently recorded value?",
+      "options": [
+        "The arithmetic mean",
+        "The median",
+        "The mode",
+        "The sample size"
+      ],
+      "answer_index": 2,
+      "explanation": "The mode depends on frequency rather than position or sum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_f4e42eafa538",
+      "question": "The daily shipments are 12, 16, 21, 28, 16. What is the arithmetic mean, rounded to two decimals if needed?",
+      "options": [
+        "18.6 units",
+        "19.6 units",
+        "23.6 units",
+        "28.6 units"
+      ],
+      "answer_index": 0,
+      "explanation": "Add the five observations to get 93, then divide by five.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_2d1dc7619d9d",
+      "question": "The daily shipments are 12, 16, 21, 28, 16. What is the median?",
+      "options": [
+        "17 units",
+        "16 units",
+        "21 units",
+        "26 units"
+      ],
+      "answer_index": 1,
+      "explanation": "After ordering the observations as 12, 16, 16, 21, 28, take the third.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0c8119206bb0",
+      "question": "The daily shipments are 12, 16, 21, 28, 16. What is the mode?",
+      "options": [
+        "16 units",
+        "17 units",
+        "21 units",
+        "26 units"
+      ],
+      "answer_index": 0,
+      "explanation": "The value 16 is the only one that occurs twice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8d8fdfe30a20",
+      "question": "The daily shipments are 12, 16, 21, 28, 16. If a recorder adds 5 to every observation by mistake, what median would the altered list show?",
+      "options": [
+        "22 units",
+        "21 units",
+        "26 units",
+        "31 units"
+      ],
+      "answer_index": 1,
+      "explanation": "Adding a constant preserves the order and increases the original middle value by that constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e8b7b2b22366",
+      "question": "The daily shipments are 12, 16, 21, 28, 16. Which measure directly identifies the most frequently recorded value?",
+      "options": [
+        "The mode",
+        "The arithmetic mean",
+        "The median",
+        "The sample size"
+      ],
+      "answer_index": 0,
+      "explanation": "The mode depends on frequency rather than position or sum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0b5bb2e3cf2a",
+      "question": "The visitor counts are 27, 18, 31, 27, 22. What is the arithmetic mean, rounded to two decimals if needed?",
+      "options": [
+        "26 units",
+        "30 units",
+        "35 units",
+        "25 units"
+      ],
+      "answer_index": 3,
+      "explanation": "Add the five observations to get 125, then divide by five.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_af0470b2ca94",
+      "question": "The visitor counts are 27, 18, 31, 27, 22. What is the median?",
+      "options": [
+        "28 units",
+        "32 units",
+        "37 units",
+        "27 units"
+      ],
+      "answer_index": 3,
+      "explanation": "After ordering the observations as 18, 22, 27, 27, 31, take the third.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_d2b7ab890ee3",
+      "question": "The visitor counts are 27, 18, 31, 27, 22. What is the mode?",
+      "options": [
+        "28 units",
+        "32 units",
+        "27 units",
+        "37 units"
+      ],
+      "answer_index": 2,
+      "explanation": "The value 27 is the only one that occurs twice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_2ece772febff",
+      "question": "The visitor counts are 27, 18, 31, 27, 22. If a recorder adds 5 to every observation by mistake, what median would the altered list show?",
+      "options": [
+        "33 units",
+        "37 units",
+        "32 units",
+        "42 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Adding a constant preserves the order and increases the original middle value by that constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_859a55ea0cc2",
+      "question": "The visitor counts are 27, 18, 31, 27, 22. Which measure directly identifies the most frequently recorded value?",
+      "options": [
+        "The arithmetic mean",
+        "The mode",
+        "The median",
+        "The sample size"
+      ],
+      "answer_index": 1,
+      "explanation": "The mode depends on frequency rather than position or sum.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_fe0168071c40",
+      "question": "The field observations are 41, 35, 50, 41, 44. What is the arithmetic mean, rounded to two decimals if needed?",
+      "options": [
+        "43.2 units",
+        "47.2 units",
+        "42.2 units",
+        "52.2 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Add the five observations to get 211, then divide by five.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_fcbd36099d92",
+      "question": "The field observations are 41, 35, 50, 41, 44. What is the median?",
+      "options": [
+        "41 units",
+        "42 units",
+        "46 units",
+        "51 units"
+      ],
+      "answer_index": 0,
+      "explanation": "After ordering the observations as 35, 41, 41, 44, 50, take the third.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8f5e11b83208",
+      "question": "The field observations are 41, 35, 50, 41, 44. What is the mode?",
+      "options": [
+        "42 units",
+        "46 units",
+        "51 units",
+        "41 units"
+      ],
+      "answer_index": 3,
+      "explanation": "The value 41 is the only one that occurs twice.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_321e2b62081f",
+      "question": "The field observations are 41, 35, 50, 41, 44. If a recorder adds 5 to every observation by mistake, what median would the altered list show?",
+      "options": [
+        "47 units",
+        "51 units",
+        "46 units",
+        "56 units"
+      ],
+      "answer_index": 2,
+      "explanation": "Adding a constant preserves the order and increases the original middle value by that constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9f9d547fb5e4",
+      "question": "The field observations are 41, 35, 50, 41, 44. Which measure directly identifies the most frequently recorded value?",
+      "options": [
+        "The arithmetic mean",
+        "The median",
+        "The sample size",
+        "The mode"
+      ],
+      "answer_index": 3,
+      "explanation": "The mode depends on frequency rather than position or sum.",
+      "difficulty": "medium"
+    }
+  ]
+}

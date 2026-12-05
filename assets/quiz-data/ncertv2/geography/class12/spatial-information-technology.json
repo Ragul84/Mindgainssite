@@ -1,0 +1,402 @@
+{
+  "title": "Spatial Information Technology",
+  "book": "Practical Work in Geography, Part II",
+  "chapter": 4,
+  "cls": 12,
+  "exam": "NCERT",
+  "subject": "geography",
+  "topic": "Spatial Information Technology",
+  "source": "https://ncert.nic.in/textbook/pdf/legy304.pdf",
+  "questions": [
+    {
+      "id": "ncq_85ef7b3c5d30",
+      "question": "In a digital map project for clinics, roads and flood zones, which geometry can represent each individual site as one location?",
+      "options": [
+        "Line geometry only",
+        "Point geometry",
+        "Polygon geometry only",
+        "A non-spatial spreadsheet row without coordinates"
+      ],
+      "answer_index": 1,
+      "explanation": "A point records the position of a discrete location when its size is not needed at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_9a2ea678338b",
+      "question": "In a digital map project for clinics, roads and flood zones, which geometry would normally represent the path network?",
+      "options": [
+        "A single point for each entire network",
+        "Polygon geometry for every segment regardless of purpose",
+        "Line geometry",
+        "An entry without any position"
+      ],
+      "answer_index": 2,
+      "explanation": "Connected line segments represent routes and other linear features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_7feb17c6253a",
+      "question": "In a digital map project for clinics, roads and flood zones, which geometry normally represents areas with boundaries?",
+      "options": [
+        "A single point for every complete area",
+        "An unconnected point set with no extent",
+        "Only a textual name without geometry",
+        "Polygon geometry"
+      ],
+      "answer_index": 3,
+      "explanation": "A polygon can store a closed boundary and the enclosed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_404126cd2127",
+      "question": "In a digital map project for clinics, roads and flood zones, which operation identifies the locations falling within 500 metres of the network?",
+      "options": [
+        "Create a buffer and select locations intersecting it",
+        "Select only sites touching the exact centreline",
+        "Clip all sites to the project boundary only",
+        "Select sites in the same administrative district as any segment"
+      ],
+      "answer_index": 0,
+      "explanation": "A buffer represents the zone within a chosen distance and can be intersected with other layers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a803037acdf8",
+      "question": "In a digital map project for clinics, roads and flood zones, what must be checked before overlaying mapped layers from different sources?",
+      "options": [
+        "That their coordinate reference systems are known and correctly aligned",
+        "That their attribute fields have the same names",
+        "That they contain the same number of features",
+        "That their map symbols use the same colours"
+      ],
+      "answer_index": 0,
+      "explanation": "Reprojection or a common coordinate system is needed for features to line up correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_1e7a52da1b07",
+      "question": "In a digital map project for schools, routes and catchment boundaries, which geometry can represent each individual site as one location?",
+      "options": [
+        "Line geometry only",
+        "Polygon geometry only",
+        "Point geometry",
+        "A non-spatial spreadsheet row without coordinates"
+      ],
+      "answer_index": 2,
+      "explanation": "A point records the position of a discrete location when its size is not needed at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_99cc68d4c93d",
+      "question": "In a digital map project for schools, routes and catchment boundaries, which geometry would normally represent the path network?",
+      "options": [
+        "A single point for each entire network",
+        "Line geometry",
+        "Polygon geometry for every segment regardless of purpose",
+        "An entry without any position"
+      ],
+      "answer_index": 1,
+      "explanation": "Connected line segments represent routes and other linear features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0dd671422e13",
+      "question": "In a digital map project for schools, routes and catchment boundaries, which geometry normally represents areas with boundaries?",
+      "options": [
+        "A single point for every complete area",
+        "Polygon geometry",
+        "An unconnected point set with no extent",
+        "Only a textual name without geometry"
+      ],
+      "answer_index": 1,
+      "explanation": "A polygon can store a closed boundary and the enclosed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_587c220ed492",
+      "question": "In a digital map project for schools, routes and catchment boundaries, which operation identifies the locations falling within 500 metres of the network?",
+      "options": [
+        "Create a buffer and select locations intersecting it",
+        "Select only sites touching the exact centreline",
+        "Clip all sites to the project boundary only",
+        "Select sites in the same administrative district as any segment"
+      ],
+      "answer_index": 0,
+      "explanation": "A buffer represents the zone within a chosen distance and can be intersected with other layers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_bb67d05fcf2b",
+      "question": "In a digital map project for schools, routes and catchment boundaries, what must be checked before overlaying mapped layers from different sources?",
+      "options": [
+        "That their attribute fields have the same names",
+        "That they contain the same number of features",
+        "That their map symbols use the same colours",
+        "That their coordinate reference systems are known and correctly aligned"
+      ],
+      "answer_index": 3,
+      "explanation": "Reprojection or a common coordinate system is needed for features to line up correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a31768b83496",
+      "question": "In a digital map project for wells, streams and soil areas, which geometry can represent each individual site as one location?",
+      "options": [
+        "Line geometry only",
+        "Polygon geometry only",
+        "A non-spatial spreadsheet row without coordinates",
+        "Point geometry"
+      ],
+      "answer_index": 3,
+      "explanation": "A point records the position of a discrete location when its size is not needed at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_3aa0788705a3",
+      "question": "In a digital map project for wells, streams and soil areas, which geometry would normally represent the path network?",
+      "options": [
+        "A single point for each entire network",
+        "Polygon geometry for every segment regardless of purpose",
+        "Line geometry",
+        "An entry without any position"
+      ],
+      "answer_index": 2,
+      "explanation": "Connected line segments represent routes and other linear features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_7bd19fd0fdf9",
+      "question": "In a digital map project for wells, streams and soil areas, which geometry normally represents areas with boundaries?",
+      "options": [
+        "A single point for every complete area",
+        "An unconnected point set with no extent",
+        "Only a textual name without geometry",
+        "Polygon geometry"
+      ],
+      "answer_index": 3,
+      "explanation": "A polygon can store a closed boundary and the enclosed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4def81c7939f",
+      "question": "In a digital map project for wells, streams and soil areas, which operation identifies the locations falling within 500 metres of the network?",
+      "options": [
+        "Select only sites touching the exact centreline",
+        "Create a buffer and select locations intersecting it",
+        "Clip all sites to the project boundary only",
+        "Select sites in the same administrative district as any segment"
+      ],
+      "answer_index": 1,
+      "explanation": "A buffer represents the zone within a chosen distance and can be intersected with other layers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_873db36358e1",
+      "question": "In a digital map project for wells, streams and soil areas, what must be checked before overlaying mapped layers from different sources?",
+      "options": [
+        "That their attribute fields have the same names",
+        "That they contain the same number of features",
+        "That their map symbols use the same colours",
+        "That their coordinate reference systems are known and correctly aligned"
+      ],
+      "answer_index": 3,
+      "explanation": "Reprojection or a common coordinate system is needed for features to line up correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_74e1525edb33",
+      "question": "In a digital map project for fire stations, rail lines and districts, which geometry can represent each individual site as one location?",
+      "options": [
+        "Point geometry",
+        "Line geometry only",
+        "Polygon geometry only",
+        "A non-spatial spreadsheet row without coordinates"
+      ],
+      "answer_index": 0,
+      "explanation": "A point records the position of a discrete location when its size is not needed at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_0fae56495257",
+      "question": "In a digital map project for fire stations, rail lines and districts, which geometry would normally represent the path network?",
+      "options": [
+        "A single point for each entire network",
+        "Polygon geometry for every segment regardless of purpose",
+        "An entry without any position",
+        "Line geometry"
+      ],
+      "answer_index": 3,
+      "explanation": "Connected line segments represent routes and other linear features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_a18d1e892303",
+      "question": "In a digital map project for fire stations, rail lines and districts, which geometry normally represents areas with boundaries?",
+      "options": [
+        "A single point for every complete area",
+        "Polygon geometry",
+        "An unconnected point set with no extent",
+        "Only a textual name without geometry"
+      ],
+      "answer_index": 1,
+      "explanation": "A polygon can store a closed boundary and the enclosed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_e89d5d49fe8c",
+      "question": "In a digital map project for fire stations, rail lines and districts, which operation identifies the locations falling within 500 metres of the network?",
+      "options": [
+        "Create a buffer and select locations intersecting it",
+        "Select only sites touching the exact centreline",
+        "Clip all sites to the project boundary only",
+        "Select sites in the same administrative district as any segment"
+      ],
+      "answer_index": 0,
+      "explanation": "A buffer represents the zone within a chosen distance and can be intersected with other layers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_2f298462c345",
+      "question": "In a digital map project for fire stations, rail lines and districts, what must be checked before overlaying mapped layers from different sources?",
+      "options": [
+        "That their attribute fields have the same names",
+        "That they contain the same number of features",
+        "That their map symbols use the same colours",
+        "That their coordinate reference systems are known and correctly aligned"
+      ],
+      "answer_index": 3,
+      "explanation": "Reprojection or a common coordinate system is needed for features to line up correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_b2acf47231a9",
+      "question": "In a digital map project for bus stops, bus routes and wards, which geometry can represent each individual site as one location?",
+      "options": [
+        "Line geometry only",
+        "Polygon geometry only",
+        "Point geometry",
+        "A non-spatial spreadsheet row without coordinates"
+      ],
+      "answer_index": 2,
+      "explanation": "A point records the position of a discrete location when its size is not needed at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8a393a926811",
+      "question": "In a digital map project for bus stops, bus routes and wards, which geometry would normally represent the path network?",
+      "options": [
+        "A single point for each entire network",
+        "Polygon geometry for every segment regardless of purpose",
+        "Line geometry",
+        "An entry without any position"
+      ],
+      "answer_index": 2,
+      "explanation": "Connected line segments represent routes and other linear features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_aadac7965bd3",
+      "question": "In a digital map project for bus stops, bus routes and wards, which geometry normally represents areas with boundaries?",
+      "options": [
+        "A single point for every complete area",
+        "An unconnected point set with no extent",
+        "Polygon geometry",
+        "Only a textual name without geometry"
+      ],
+      "answer_index": 2,
+      "explanation": "A polygon can store a closed boundary and the enclosed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_c381b176ea97",
+      "question": "In a digital map project for bus stops, bus routes and wards, which operation identifies the locations falling within 500 metres of the network?",
+      "options": [
+        "Select only sites touching the exact centreline",
+        "Clip all sites to the project boundary only",
+        "Select sites in the same administrative district as any segment",
+        "Create a buffer and select locations intersecting it"
+      ],
+      "answer_index": 3,
+      "explanation": "A buffer represents the zone within a chosen distance and can be intersected with other layers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_549392419c0c",
+      "question": "In a digital map project for bus stops, bus routes and wards, what must be checked before overlaying mapped layers from different sources?",
+      "options": [
+        "That their coordinate reference systems are known and correctly aligned",
+        "That their attribute fields have the same names",
+        "That they contain the same number of features",
+        "That their map symbols use the same colours"
+      ],
+      "answer_index": 0,
+      "explanation": "Reprojection or a common coordinate system is needed for features to line up correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_4a866821f3f6",
+      "question": "In a digital map project for rain gauges, drainage channels and land cover zones, which geometry can represent each individual site as one location?",
+      "options": [
+        "Line geometry only",
+        "Polygon geometry only",
+        "Point geometry",
+        "A non-spatial spreadsheet row without coordinates"
+      ],
+      "answer_index": 2,
+      "explanation": "A point records the position of a discrete location when its size is not needed at the map scale.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_8cdea5418139",
+      "question": "In a digital map project for rain gauges, drainage channels and land cover zones, which geometry would normally represent the path network?",
+      "options": [
+        "Line geometry",
+        "A single point for each entire network",
+        "Polygon geometry for every segment regardless of purpose",
+        "An entry without any position"
+      ],
+      "answer_index": 0,
+      "explanation": "Connected line segments represent routes and other linear features.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_fd01559bc31f",
+      "question": "In a digital map project for rain gauges, drainage channels and land cover zones, which geometry normally represents areas with boundaries?",
+      "options": [
+        "A single point for every complete area",
+        "Polygon geometry",
+        "An unconnected point set with no extent",
+        "Only a textual name without geometry"
+      ],
+      "answer_index": 1,
+      "explanation": "A polygon can store a closed boundary and the enclosed area.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_13b4eed959d4",
+      "question": "In a digital map project for rain gauges, drainage channels and land cover zones, which operation identifies the locations falling within 500 metres of the network?",
+      "options": [
+        "Select only sites touching the exact centreline",
+        "Clip all sites to the project boundary only",
+        "Select sites in the same administrative district as any segment",
+        "Create a buffer and select locations intersecting it"
+      ],
+      "answer_index": 3,
+      "explanation": "A buffer represents the zone within a chosen distance and can be intersected with other layers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ncq_76d5d8becb18",
+      "question": "In a digital map project for rain gauges, drainage channels and land cover zones, what must be checked before overlaying mapped layers from different sources?",
+      "options": [
+        "That their attribute fields have the same names",
+        "That they contain the same number of features",
+        "That their coordinate reference systems are known and correctly aligned",
+        "That their map symbols use the same colours"
+      ],
+      "answer_index": 2,
+      "explanation": "Reprojection or a common coordinate system is needed for features to line up correctly.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "subject": "geography",
+  "name": "Geography",
+  "cls": 12,
+  "hub": "/ncert/geography/class12/",
+  "up": "/ncert/geography/",
+  "icon": "globe",
+  "alsoHubs": [],
+  "chapters": [
+    {
+      "n": 1,
+      "bookChapter": 1,
+      "book": "Practical Work in Geography, Part II",
+      "title": "Data: Its Source and Compilation",
+      "slug": "geography-data-source-and-compilation",
+      "source": "https://ncert.nic.in/textbook/pdf/legy301.pdf",
+      "summary": "Choose suitable data sources and organise observations for comparison.",
+      "facts": [
+        "Primary data are collected for an investigation.",
+        "Existing datasets provide secondary data.",
+        "Units and definitions must be recorded when compiling data."
+      ]
+    },
+    {
+      "n": 2,
+      "bookChapter": 2,
+      "book": "Practical Work in Geography, Part II",
+      "title": "Data Processing",
+      "slug": "geography-data-processing",
+      "source": "https://ncert.nic.in/textbook/pdf/legy302.pdf",
+      "summary": "Summarise geographic observations using the mean, median and mode.",
+      "facts": [
+        "The mean uses all observations.",
+        "The median depends on position after ordering.",
+        "The mode is the most frequently observed value."
+      ]
+    },
+    {
+      "n": 3,
+      "bookChapter": 3,
+      "book": "Practical Work in Geography, Part II",
+      "title": "Graphical Representation of Data",
+      "slug": "geography-graphical-representation",
+      "source": "https://ncert.nic.in/textbook/pdf/legy303.pdf",
+      "summary": "Select and interpret diagrams and thematic maps.",
+      "facts": [
+        "Bars can compare categories and line graphs can display trends.",
+        "Pie sectors represent shares of a whole.",
+        "Choropleth maps show a measure within defined areas."
+      ]
+    },
+    {
+      "n": 4,
+      "bookChapter": 4,
+      "book": "Practical Work in Geography, Part II",
+      "title": "Spatial Information Technology",
+      "slug": "spatial-information-technology",
+      "source": "https://ncert.nic.in/textbook/pdf/legy304.pdf",
+      "summary": "Use points, lines, areas and grids to store and analyse geographic data.",
+      "facts": [
+        "Spatial information describes the locations of features.",
+        "Attribute information describes their properties.",
+        "Overlay and buffer operations answer spatial questions."
+      ]
+    }
+  ]
+}

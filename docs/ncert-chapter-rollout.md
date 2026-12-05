@@ -531,3 +531,10 @@ search) and cached by content hash.
 
 - Added Chapters 9-14 with 180 questions. The book now has 14 chapters and 420 chapter questions; Class 11 Geography across all three books has 26 chapters and 780. Official references are kegy201-kegy214.
 - Next: Class 12 Geography, Classes 11-12 Political Science, and Classes 11-12 English.
+
+- Batches 71 and 72 went live together from 81e11f54e. Full CI, 128-page parity, Wrangler dry run and live checks passed. Ten new canonical routes and three full quiz rounds were tested. Worker 15a1df3f-5a5c-40e8-9937-000d18e8b539. Previous Worker 8f43ffda-b60f-4961-85f4-d308166ba0ee.
+
+## Batch 73 - Class 12 Practical Work in Geography, Part II
+
+- Added four chapter routes with 30 original questions each, grounded in NCERT's 2026-27 reprints legy301-legy304. Independently recomputed 30 numerical answer keys. Existing SEO content passed 112-page parity and 470 canonical chapter routes matched the sitemap.
+- The 2026-27 contents list eight Fundamentals of Human Geography chapters and nine India People and Economy chapters. Those 17 theory chapters, Classes 11-12 Political Science and Classes 11-12 English remain open.
