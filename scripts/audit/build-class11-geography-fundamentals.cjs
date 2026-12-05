@@ -18,7 +18,13 @@ guides[5] = ['Distinguish weathering, erosion and mass movement, and connect the
 guides[6] = ['Identify how rivers, ice, waves, wind and groundwater shape landscapes.', ['Fluvial erosion and deposition build different kinds of landforms.', 'Glacial action can create a U-shaped valley.', 'Limestone dissolution can produce a karst landscape.']];
 guides[7] = ['Identify atmospheric gases, distinguish the main layers and interpret their temperature patterns.', ['Nitrogen and oxygen dominate dry air.', 'Most weather occurs in the troposphere.', 'Stratospheric ozone absorbs ultraviolet radiation.']];
 guides[8] = ['Trace incoming and outgoing energy and explain local and global temperature patterns.', ['Solar angle affects insolation per unit area.', 'Albedo is the fraction of incoming radiation reflected.', 'A temperature inversion can limit vertical mixing.']];
-for (const pair of ['1-2', '3-4', '5-6', '7-8']) {
+guides[9] = ['Explain how pressure, rotation and friction shape winds, fronts and weather systems.', ['Pressure differences drive air movement.', 'The Coriolis effect changes direction across the Equator.', 'Cyclones and local breezes operate on different scales.']];
+guides[10] = ['Follow water vapour through condensation, cloud formation and precipitation.', ['Relative humidity depends on temperature and moisture content.', 'Air can reach saturation as it cools.', 'Convection, relief and fronts can lift moist air.']];
+guides[11] = ['Interpret climate classifications and evaluate evidence of long-term change.', ['Climate describes long-term conditions and variability.', 'Temperature and precipitation help define climate zones.', 'Regional impacts depend on climate changes and exposure.']];
+guides[12] = ['Describe the water cycle, features of the ocean floor and patterns of temperature and salinity.', ['Water moves between oceans, air and land.', 'The shelf, slope and deep ocean have different relief features.', 'Freshwater inputs and evaporation affect salinity.']];
+guides[13] = ['Distinguish waves, tides and currents and explain how they form.', ['Wind generates most ordinary surface waves.', 'Lunar and solar gravity drive tides.', 'Winds and density differences drive different parts of ocean circulation.']];
+guides[14] = ['Compare forms of biodiversity, identify pressures on them and evaluate conservation options.', ['Diversity occurs within species and across species and ecosystems.', 'Habitat loss and fragmentation can threaten populations.', 'In situ and ex situ conservation can complement one another.']];
+for (const pair of ['1-2', '3-4', '5-6', '7-8', '9-10', '11-12', '13-14']) {
   const lines = fs.readFileSync(path.join(__dirname, 'ncert-geography-fundamentals-' + pair + '.txt'), 'utf8').trim().split(/\r?\n/);
   let current;
   for (const line of lines) {
@@ -49,7 +55,7 @@ for (const pair of ['1-2', '3-4', '5-6', '7-8']) {
     current.questions.push(row);
   }
 }
-assert.deepEqual(chapters.map(item => item.chapter.bookChapter), [1, 2, 3, 4, 5, 6, 7, 8]);
+assert.deepEqual(chapters.map(item => item.chapter.bookChapter), Array.from({ length: 14 }, (_, i) => i + 1));
 for (const { chapter, questions } of chapters) assert.equal(questions.length, 30, chapter.title);
 const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 fs.mkdirSync(bankDir,{recursive:true});

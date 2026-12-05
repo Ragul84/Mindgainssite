@@ -526,3 +526,8 @@ search) and cached by content hash.
 
 - Added 120 eligible questions covering Geomorphic Processes, Landforms and their Evolution, Composition and Structure of Atmosphere, and Solar Radiation, Heat Balance and Temperature (kegy205-kegy208). Canonical and sitemap checks covered 460 local chapter routes.
 - Next chapters in the same book: 9 Atmospheric Circulation and Weather Systems, 10 Water in the Atmosphere, 11 World Climate and Climate Change, 12 Water (Oceans), 13 Movements of Ocean Water and 14 Biodiversity and Conservation.
+
+## Batch 72 - Complete Class 11 Fundamentals of Physical Geography
+
+- Added Chapters 9-14 with 180 questions. The book now has 14 chapters and 420 chapter questions; Class 11 Geography across all three books has 26 chapters and 780. Official references are kegy201-kegy214.
+- Next: Class 12 Geography, Classes 11-12 Political Science, and Classes 11-12 English.
