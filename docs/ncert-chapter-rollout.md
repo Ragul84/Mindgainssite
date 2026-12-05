@@ -505,3 +505,8 @@ search) and cached by content hash.
 
 - Batch 68 deployed from bf9e4ddaf using Worker 928d16b3-dd74-4061-a884-7a9793b7ad36. Repository integrity suite, 112-page parity, Wrangler dry run, all six live chapter URLs, sitemap and three live question and answer checks passed. Previous Worker version for rollback: 4b0fe1fd-c13e-4d91-a936-5afad5c2e9ac.
 - Next content batch begins with India Physical Environment (kegy101-kegy106). All six chapter PDFs were confirmed and downloaded to the temporary cache.
+
+## Batch 69 - Class 11 India Physical Environment
+
+- Added all six chapters and 180 original practice questions from the 2026-27 NCERT book (kegy101-kegy106). The chapter banks are eligible for Worker practice. The sitemap and canonical inventory passed for 452 chapter URLs.
+- Next Class 11 book: Fundamentals of Physical Geography (kegy2, fourteen chapters).
