@@ -538,3 +538,10 @@ search) and cached by content hash.
 
 - Added four chapter routes with 30 original questions each, grounded in NCERT's 2026-27 reprints legy301-legy304. Independently recomputed 30 numerical answer keys. Existing SEO content passed 112-page parity and 470 canonical chapter routes matched the sitemap.
 - The 2026-27 contents list eight Fundamentals of Human Geography chapters and nine India People and Economy chapters. Those 17 theory chapters, Classes 11-12 Political Science and Classes 11-12 English remain open.
+
+- Batch 73 is live from 13cc0262f. Full CI and Wrangler dry run passed. Live checks passed for four canonical chapter pages, sitemap entries and three 20-question rounds with matching answer checks. The Wrangler release was 46d31e14-f836-4bf2-b97e-7df2c0387100. The subsequent automatic Worker version 4f2f14b9-321b-4046-b281-b3ede2e924d5 served matching HTML on three sampled pages.
+
+## Batch 74 - Class 12 Fundamentals of Human Geography Chapters 1-2
+
+- Added Human Geography: Nature and Scope and The World Population: Distribution, Density and Growth, with 60 original questions from NCERT reprints legy101 and legy102. Independently recomputed 14 quantitative answer keys.
+- Local parity passed on 116 pages. The canonical inventory and sitemap agree on 472 chapter routes. Next in this book: Human Development, Primary Activities, Secondary Activities, Tertiary and Quaternary Activities, Transport and Communication and International Trade. The nine chapters of India: People and Economy and Classes 11-12 Political Science and English remain open.
