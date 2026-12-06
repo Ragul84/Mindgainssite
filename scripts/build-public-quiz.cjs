@@ -544,6 +544,7 @@ async function main() {
   // canonical pages/data are written. This helper preserves manually curated
   // title/H1/description overrides; it only owns marked SEO content blocks.
   require('./build-static-seo-content.cjs');
+  require('./seo/topic-pyq-block.cjs');
   require('./audit/sync-counts.cjs');
   require('./hide-app-links.cjs');
   console.log(`Generated ${urls.length} practice pages from ${topicEntries.length} Redis topics with ${totalQuestions} questions.`);
