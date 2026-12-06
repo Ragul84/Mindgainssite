@@ -552,3 +552,10 @@ search) and cached by content hash.
 
 - Added Human Development, Primary Activities, Secondary Activities, Tertiary and Quaternary Activities, Transport and Communication, and International Trade from NCERT legy103-legy108. The book now has all eight chapters with 240 questions. Four trade-balance answer keys were independently recomputed. Class 12 Geography has 12 chapter routes so far, including the four Practical Work chapters.
 - Passed 118-page parity, 196 search tests and canonical and sitemap inventory for 478 NCERT chapter routes. Next: nine chapters of India: People and Economy (legy201-legy209), then Classes 11-12 Political Science and English.
+
+- Batch 75 is live from 979d56e71. Full CI and Wrangler dry run passed. Live validation checked all six new chapter routes, sitemap entries and three full quiz rounds. Wrangler release f461eea6-43cc-4d36-9a81-84b3edf1ef32. Subsequent automatic version 0221b5ef-8249-4891-8cf7-5369149ec4f8.
+
+## Batch 76 - Complete Class 12 Geography
+
+- Added all nine chapters of India: People and Economy, 270 questions, using the official 2026-27 reprints legy201-legy209. Independently recomputed 18 quantitative keys. Combined Class 12 Geography has all 21 chapters and 630 chapter questions across its three books.
+- Passed search (196 cases), inventory (487 canonical chapter URLs), and parity (124 existing pages and 170 worked question cards). Classes 11-12 Political Science and English remain open.
