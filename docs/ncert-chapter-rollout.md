@@ -559,3 +559,10 @@ search) and cached by content hash.
 
 - Added all nine chapters of India: People and Economy, 270 questions, using the official 2026-27 reprints legy201-legy209. Independently recomputed 18 quantitative keys. Combined Class 12 Geography has all 21 chapters and 630 chapter questions across its three books.
 - Passed search (196 cases), inventory (487 canonical chapter URLs), and parity (124 existing pages and 170 worked question cards). Classes 11-12 Political Science and English remain open.
+
+- Batch 76 is live from e682d4d6d. Full CI and Wrangler dry run passed. Live checks passed all nine canonical routes, sitemap entries and three full quiz rounds with matching answer checks. Wrangler release 651fc2a7-7850-48d4-8d61-bd2b322dea36. Subsequent automatic version a49d8b1d-7755-425e-b21e-7a284f5de947.
+
+## Batch 77 - Complete Class 11 Political Theory
+
+- Added all eight chapters and 240 original questions grounded in the 2026-27 reprints keps101-keps108. The existing Class 11 Political Science hub now links the eight chapter quizzes and uses the existing merged practice flow.
+- Passed 112-page parity, 196 search tests and canonical and sitemap inventory for 495 NCERT chapter routes. The remaining Class 11 Political Science book is Indian Constitution at Work (keps201-keps210). Class 12 has 15 Political Science chapters across leps1 and leps2. Classes 11-12 English also remain open.
