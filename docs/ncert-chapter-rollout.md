@@ -566,3 +566,10 @@ search) and cached by content hash.
 
 - Added all eight chapters and 240 original questions grounded in the 2026-27 reprints keps101-keps108. The existing Class 11 Political Science hub now links the eight chapter quizzes and uses the existing merged practice flow.
 - Passed 112-page parity, 196 search tests and canonical and sitemap inventory for 495 NCERT chapter routes. The remaining Class 11 Political Science book is Indian Constitution at Work (keps201-keps210). Class 12 has 15 Political Science chapters across leps1 and leps2. Classes 11-12 English also remain open.
+
+- Batch 77 is live from 4c0ade762. Full CI and Wrangler dry run passed. Live verification passed all eight canonical routes, sitemap entries and three full quiz rounds with matching answer checks. Wrangler release 1276c82e-b869-43cd-820e-f81301506d3a. Subsequent automatic version 96c664f6-d14e-4b0f-a649-3d10d649f3a7.
+
+## Batch 78 - Complete Class 11 Political Science
+
+- Added all ten Indian Constitution at Work chapters, with 300 original practice questions from the official 2026-27 reprints keps201-keps210. Independently recomputed seven election or amendment examples. Class 11 now has all 18 Political Science chapters and 540 chapter questions across both books.
+- Passed 120-page parity, 196 search tests and canonical and sitemap parity for 505 NCERT chapter routes. Remaining upper-class rollout: Class 12 Political Science (Contemporary World Politics, seven chapters and Politics in India Since Independence, eight), and Classes 11–12 English.
