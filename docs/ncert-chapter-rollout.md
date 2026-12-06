@@ -545,3 +545,10 @@ search) and cached by content hash.
 
 - Added Human Geography: Nature and Scope and The World Population: Distribution, Density and Growth, with 60 original questions from NCERT reprints legy101 and legy102. Independently recomputed 14 quantitative answer keys.
 - Local parity passed on 116 pages. The canonical inventory and sitemap agree on 472 chapter routes. Next in this book: Human Development, Primary Activities, Secondary Activities, Tertiary and Quaternary Activities, Transport and Communication and International Trade. The nine chapters of India: People and Economy and Classes 11-12 Political Science and English remain open.
+
+- Batch 74 went live from eb21fa824. Full CI, Wrangler dry run and live checks for both pages and both quiz rounds passed. Wrangler release e9134e84-e9a8-43b4-a07e-96745157b5b9. The subsequent automatic version was db7ce4fe-1539-4fda-aac5-e6eaf64190fc.
+
+## Batch 75 - Complete Class 12 Fundamentals of Human Geography
+
+- Added Human Development, Primary Activities, Secondary Activities, Tertiary and Quaternary Activities, Transport and Communication, and International Trade from NCERT legy103-legy108. The book now has all eight chapters with 240 questions. Four trade-balance answer keys were independently recomputed. Class 12 Geography has 12 chapter routes so far, including the four Practical Work chapters.
+- Passed 118-page parity, 196 search tests and canonical and sitemap inventory for 478 NCERT chapter routes. Next: nine chapters of India: People and Economy (legy201-legy209), then Classes 11-12 Political Science and English.
