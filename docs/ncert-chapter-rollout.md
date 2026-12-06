@@ -595,3 +595,10 @@ search) and cached by content hash.
 - Added all five Snapshots chapters and 150 original questions from NCERT kesp101-kesp105. Added the previously absent English Core Class 11 hub, with chapter-only and mixed practice. It is reachable through both class-first navigation and the English subject index. Reused the chapter-page quiz player and grouped English chapters by book.
 - Passed parity on 111 existing pages, 196 search tests and inventory and sitemap checks for 525 chapter URLs. A local Playwright smoke test with fixture API responses passed the class → English → chapter flow, mixed and chapter quiz feedback and no horizontal overflow at 320, 390 and 1366 pixels.
 - Remaining English Core: Class 11 Hornbill (17 sections) and Class 12 Flamingo and Vistas (19 chapters or selections). Verified official Hornbill book code is kehb1. Poetry is bundled with prose in kehb101, kehb103, kehb104 and kehb106. Writing-skills PDFs are kehb111-kehb116.
+
+- Batch 81 is live from 2d2e3da4b. Full CI, Wrangler dry run and live smoke passed for the English hub, five chapters, sitemap and three 20-question rounds, including mixed practice. Wrangler release 84354601-5268-4d31-a01e-2df6c5b88341. Subsequent automatic version 3cf734a2-4edd-493c-b590-432b40836ffd.
+
+## Batch 82 - Class 11 Hornbill Reading Skills
+
+- Added all six prose selections and five poems, with 310 original practice questions based on the current NCERT text. Poetry sets contain 25–30 questions. Questions assess reading and interpretation without reproducing passages or poems.
+- Passed 116-page parity, 196 search tests and canonical and sitemap parity for 536 chapter routes. Remaining Class 11 English Core: the six Hornbill Writing Skills sections. Class 12 Flamingo and Vistas remain open.
