@@ -75,6 +75,8 @@ function sample(qs) {
 }
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
+const quizPlayer = (asset) => `<section class="quiz-player" id="quiz-player" data-quiz-src="${asset}" hidden><div class="quiz-shell"><div class="quiz-status"><span data-progress>Question 1 / 20</span><span data-score>Score 0</span></div><div class="quiz-meter"><span data-meter></span></div><h2 data-question></h2><div class="quiz-options" data-options></div><div class="quiz-feedback" data-feedback hidden></div><div class="quiz-actions"><button type="button" data-next disabled>Next</button></div></div></section>`;
+
 function chapterPage(S, c, i, list) {
   const K = `Class ${S.cls}`, url = `${S.hub}${c.slug}/`, b = bank(S, c.slug), all = b.questions.filter(exampleReady), shown = sample(all);
   const n = all.length;
@@ -103,7 +105,7 @@ function chapterPage(S, c, i, list) {
       `Try a selection below, then use the shuffled round for fresh chapter practice.`) +
     `<section class="sec round" id="round"><h2>Shuffled practice round</h2><p class="sec-n">20 questions at a time, in a new order each attempt. Explanations appear after you answer.</p>` +
     `<div class="cta">${`<button class="btn btn-p" type="button" data-start-quiz>${I('play')}<span>Start a 20-question round</span></button>`}</div>` +
-    `<section class="quiz-player" id="quiz-player" data-quiz-src="${bankPath(S, c.slug)}" hidden><div class="quiz-shell"><div class="quiz-status"><span data-progress>Question 1 / 20</span><span data-score>Score 0</span></div><div class="quiz-meter"><span data-meter></span></div><h2 data-question></h2><div class="quiz-options" data-options></div><div class="quiz-feedback" data-feedback hidden></div><div class="quiz-actions"><button type="button" data-next disabled>Next</button></div></div></section></section>` +
+    quizPlayer(bankPath(S, c.slug)) + `</section>` +
     sec('chapters', 'layers', `${K} ${S.name} chapters`,
       `<nav class="pn" aria-label="Previous and next chapter">${prev ? `<a href="${S.hub}${prev.slug}/"><small>Previous · ${CL(prev)}</small><b>${esc(prev.title)}</b></a>` : ''}${next ? `<a class="nx" href="${S.hub}${next.slug}/"><small>Next · ${CL(next)}</small><b>${esc(next.title)}</b></a>` : ''}</nav>` +
       `<div class="yr big" style="margin-top:24px">${list.map((x) => `<a href="${S.hub}${x.slug}/"${x.slug === c.slug ? ' aria-current="page"' : ''}><span class="pi">${I('book')}</span><span class="tx"><b>${x.part ? `Part ${x.part}.${x.pn}` : x.bookChapter || x.n}. ${esc(x.title)}</b></span>${I('arrow', 'go')}</a>`).join('')}</div>` +
@@ -119,12 +121,25 @@ function chapterPage(S, c, i, list) {
 // --- hub teaser: chapter list inserted right after the hub hero; nothing else on the hub changes ---
 const HUB_START = '<!-- MG_NCERT_CHAPTERS_START -->', HUB_END = '<!-- MG_NCERT_CHAPTERS_END -->';
 function hubBlock(S, rows, H) {
+  const chapterLink = (r) => `<li><a href="${S.hub}${r.c.slug}/"><span class="n">${r.c.part ? r.c.pn : r.c.bookChapter || r.c.n}</span><span class="t"><b>${esc(r.c.title)}</b></span></a></li>`;
+  let lists = `<ol>${rows.map(chapterLink).join('')}</ol>`;
+  if (!H && S.subject === 'english' && S.cls >= 11) {
+    const groups = new Map();
+    for (const row of rows) {
+      const label = [row.c.book, row.c.section].filter(Boolean).join(' ? ');
+      const chapters = groups.get(label) || [];
+      chapters.push(row);
+      groups.set(label, chapters);
+    }
+    lists = [...groups].map(([label, chapters]) =>
+      `<h3>${esc(label)}</h3><ol>${chapters.map(chapterLink).join('')}</ol>`).join('');
+  }
   // H: optional related hub ({ hub, name }) that lists only some chapters of this book
   const K = `Class ${S.cls}`;
   return `${HUB_START}<section class="mg-ch" aria-labelledby="mg-ch-title"><style>.mg-ch{margin:28px 0 8px}.mg-ch h2{margin:0 0 6px!important;font:600 clamp(22px,5vw,28px)/1.25 "Inter Tight",Inter,sans-serif!important;letter-spacing:-.018em}.mg-ch>p{margin:0 0 18px;color:#5b6b7c;font:400 15px/1.6 Inter,sans-serif}.mg-ch ol{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:0;padding:0;list-style:none}.mg-ch li{display:flex}.mg-ch li a{flex:1;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border:1px solid rgba(15,23,42,.06);border-radius:14px;background:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.05),0 6px 14px -6px rgba(15,23,42,.12);color:#0d1b2a;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}.mg-ch li a:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06),0 10px 20px -8px rgba(15,23,42,.16),0 18px 32px -20px rgba(0,128,120,.2)}.mg-ch .n{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:10px;background:#e8f8f6;color:#0a6f68;font:700 14px/1 Inter,sans-serif}.mg-ch .t{flex:1;min-width:0}.mg-ch .t b{display:block;font:600 15.5px/1.35 Inter,sans-serif}</style>` +
     (H ? `<h2 id="mg-ch-title">Chapter-wise ${K} ${H.name} MCQs</h2><p>${esc(H.note || `${H.name} chapters from the NCERT ${K} ${S.name} textbook. Practise one chapter at a time, with an explanation for every answer.`)}</p>`
       : `<h2 id="mg-ch-title">Chapter-wise ${K} ${S.name} MCQs</h2><p>Practise one NCERT chapter at a time, with an explanation for every answer.</p>`) +
-      `<ol>${rows.map((r) => `<li><a href="${S.hub}${r.c.slug}/"><span class="n">${r.c.part ? r.c.pn : r.c.bookChapter || r.c.n}</span><span class="t"><b>${esc(r.c.title)}</b></span></a></li>`).join('')}</ol></section>${HUB_END}`;
+      `${lists}</section>${HUB_END}`;
 }
 function normalizedText(value) {
   return String(value ?? '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -168,13 +183,13 @@ function buildAllPractice(S, rows, H) {
   return { asset: `/${asset}`, total: questions.length, legacy: legacy.length, chapter: chapterQuestions.length, conflicts: conflicts.size };
 }
 function ensureClassCard(S) {
-  if (![11, 12].includes(S.cls) || S.subject !== 'maths') return;
+  if (![11, 12].includes(S.cls) || !['maths', 'english'].includes(S.subject)) return;
   const f = path.join(ROOT, S.up, 'index.html');
   let html = fs.readFileSync(f, 'utf8');
   if (html.includes(`href="${S.hub}"`)) return;
   const previousClass = S.cls - 1;
-  const previousCard = new RegExp(`<a class="card" href="/ncert/maths/class${previousClass}/">[\\s\\S]*?<\\/a>`);
-  const card = `<a class="card" href="${S.hub}"><span class="pill">Mathematics</span><h2>Class ${S.cls}</h2><p>Class ${S.cls} chapter-wise NCERT Maths practice.</p><div class="meta">Start practice</div></a>`;
+  const previousCard = new RegExp(`<a class="card" href="${S.up}class${previousClass}/">[\\s\\S]*?<\\/a>`);
+  const card = `<a class="card" href="${S.hub}"><span class="pill">${S.subject === 'maths' ? 'Mathematics' : esc(S.name)}</span><h2>Class ${S.cls}</h2><p>Class ${S.cls} chapter-wise NCERT ${esc(S.name)} practice.</p><div class="meta">Start practice</div></a>`;
   if (!previousCard.test(html)) throw new Error(`Class ${previousClass} card anchor missing in ${f}`);
   html = html.replace(previousCard, (match) => `${match}${card}`);
   fs.writeFileSync(f, html);
@@ -182,6 +197,24 @@ function ensureClassCard(S) {
 function ensureClassHub(S) {
   const target = path.join(ROOT, S.hub, 'index.html');
   if (fs.existsSync(target)) return;
+  if (S.subject === 'english' && [11, 12].includes(S.cls)) {
+    const level = `Class ${S.cls}`;
+    const title = `NCERT ${level} English Chapter-wise Quizzes | MindGains`;
+    const desc = `Practise NCERT ${level} English Core chapter by chapter. Check your answers and read short explanations, or play a mixed practice round.`;
+    const cta = btn('#mg-ch-title', 'Chapter-wise practice') +
+      `<button class="btn btn-s" type="button" data-start-quiz>${I('play')}<span>Practise all chapters</span></button>`;
+    const body = hero(`NCERT ${level}`, `${level} English Quizzes`, desc, [], cta, 'book') +
+      '<!-- MG_STATIC_PREVIEW_START -->' + quizPlayer(bankPath(S, 'all-practice'));
+    const crumbs = [['Home', '/'], ['NCERT', '/ncert/'], ['English', S.up], [level, S.hub]];
+    let html = D.page({ url: S.hub, title, desc, crumbs, body });
+    html = html.replace('property="og:type" content="article"', 'property="og:type" content="website"')
+      .replace('</head>', `${EXTRA_CSS}
+</head>`).replace('</body>', `${QS_TAG}
+</body>`);
+    fs.mkdirSync(path.dirname(target), { recursive: true });
+    fs.writeFileSync(target, html.replace(/[ \t]+$/gm, ''));
+    return;
+  }
   if (S.subject !== 'maths' || S.cls !== 12) throw new Error(`Missing class hub ${target}`);
   const template = fs.readFileSync(path.join(ROOT, 'ncert/maths/class11/index.html'), 'utf8');
   let html = template.replaceAll('/ncert/maths/class11/', '/ncert/maths/class12/')

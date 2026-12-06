@@ -587,3 +587,11 @@ search) and cached by content hash.
 
 - Added eight chapters and 240 original questions from Politics in India Since Independence (NCERT 2026-27, leps201-leps208). The Class 12 subject now has 15 chapter pages and 450 chapter questions across both books. Historical examples and policies are dated when applicable.
 - Passed 119-page parity, 196 search tests and 520-route chapter inventory and sitemap parity. Remaining upper-class scope: English Core. Official preliminary contents confirmed Class 11 Hornbill (six prose selections, five poems, six writing-skills sections) and Snapshots (five stories/plays), and Class 12 Flamingo (eight prose selections and five poems) and Vistas (six chapters).
+
+- Batch 80 is live from 88206d678. Full CI and Wrangler dry run passed. Live verification passed all eight new canonical URLs, sitemap entries and three quiz rounds with answer matching. Wrangler release 1c40f50c-51b1-4499-b0d0-fb70a6225cf2. Subsequent automatic version 2c94a4b8-f260-420a-bbe5-858eeca2698e.
+
+## Batch 81 - Class 11 English Core hub and complete Snapshots
+
+- Added all five Snapshots chapters and 150 original questions from NCERT kesp101-kesp105. Added the previously absent English Core Class 11 hub, with chapter-only and mixed practice. It is reachable through both class-first navigation and the English subject index. Reused the chapter-page quiz player and grouped English chapters by book.
+- Passed parity on 111 existing pages, 196 search tests and inventory and sitemap checks for 525 chapter URLs. A local Playwright smoke test with fixture API responses passed the class → English → chapter flow, mixed and chapter quiz feedback and no horizontal overflow at 320, 390 and 1366 pixels.
+- Remaining English Core: Class 11 Hornbill (17 sections) and Class 12 Flamingo and Vistas (19 chapters or selections). Verified official Hornbill book code is kehb1. Poetry is bundled with prose in kehb101, kehb103, kehb104 and kehb106. Writing-skills PDFs are kehb111-kehb116.
