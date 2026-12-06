@@ -580,3 +580,10 @@ search) and cached by content hash.
 
 - Added all seven chapters and 210 original practice questions grounded in NCERT reprints leps101-leps107. Passed 112-page parity, 196 search tests and canonical and sitemap inventory for 512 chapter URLs.
 - Remaining: Class 12 Politics in India Since Independence (eight chapters from leps201-leps208), Class 11 English Core (Hornbill and Snapshots) and Class 12 English Core (Flamingo and Vistas). English hub pages for Classes 11 and 12 need the same chapter practice layout and index integration.
+
+- Batch 79 is live from d6df48d. Full CI and Wrangler dry run passed. Live smoke verified seven canonical chapter URLs, sitemap entries and three full quiz rounds with answer matching. Wrangler release 2cbe1b37-1dbb-4a76-b639-f13f120a1876. Subsequent automatic version 227fdbf2-b88e-44bd-bf1f-2571603fe72d.
+
+## Batch 80 - Complete Class 12 Political Science
+
+- Added eight chapters and 240 original questions from Politics in India Since Independence (NCERT 2026-27, leps201-leps208). The Class 12 subject now has 15 chapter pages and 450 chapter questions across both books. Historical examples and policies are dated when applicable.
+- Passed 119-page parity, 196 search tests and 520-route chapter inventory and sitemap parity. Remaining upper-class scope: English Core. Official preliminary contents confirmed Class 11 Hornbill (six prose selections, five poems, six writing-skills sections) and Snapshots (five stories/plays), and Class 12 Flamingo (eight prose selections and five poems) and Vistas (six chapters).
