@@ -602,3 +602,8 @@ search) and cached by content hash.
 
 - Added all six prose selections and five poems, with 310 original practice questions based on the current NCERT text. Poetry sets contain 25–30 questions. Questions assess reading and interpretation without reproducing passages or poems.
 - Passed 116-page parity, 196 search tests and canonical and sitemap parity for 536 chapter routes. Remaining Class 11 English Core: the six Hornbill Writing Skills sections. Class 12 Flamingo and Vistas remain open.
+
+## Batch 83 - Complete Class 11 English Core
+
+- Added the six Hornbill Writing Skills sections from NCERT kehb111-kehb116 with 180 original questions and explanations. The Class 11 English Core hub has 22 sections and 640 chapter questions across Hornbill and Snapshots. Class 12 Flamingo and Vistas remain open.
+- Fast-forwarded through 05c66d7cc before generating. Confirmed the live TNPSC Percentage and UPSC Biology pages matched that baseline. Canonical inventory and sitemap parity passed for 542 chapter pages locally. Release checks are tracked separately from this content count.

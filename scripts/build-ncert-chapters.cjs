@@ -77,13 +77,17 @@ const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const quizPlayer = (asset) => `<section class="quiz-player" id="quiz-player" data-quiz-src="${asset}" hidden><div class="quiz-shell"><div class="quiz-status"><span data-progress>Question 1 / 20</span><span data-score>Score 0</span></div><div class="quiz-meter"><span data-meter></span></div><h2 data-question></h2><div class="quiz-options" data-options></div><div class="quiz-feedback" data-feedback hidden></div><div class="quiz-actions"><button type="button" data-next disabled>Next</button></div></div></section>`;
 
-function chapterPage(S, c, i, list) {
+function chapterPage(S, c, list) {
   const K = `Class ${S.cls}`, url = `${S.hub}${c.slug}/`, b = bank(S, c.slug), all = b.questions.filter(exampleReady), shown = sample(all);
   const n = all.length;
   const title = `${c.title} ${K} MCQs with Answers (${CL(c)}) | NCERT ${S.name} | MindGains`;
   const desc = `Practise ${K} ${S.name} ${CL(c)} ${c.title} MCQs with answers and short explanations, based on the latest NCERT syllabus. Free, one question at a time.`;
   const crumbs = [['Home', '/'], ['NCERT', '/ncert/'], [S.name, S.up], [K, S.hub], [`${CS(c)}: ${c.title}`, url]];
-  const prev = list[i - 1], next = list[i + 1];
+  const sequence = S.subject === 'english' && S.cls >= 11
+    ? list.filter((chapter) => (chapter.section === 'Writing Skills') === (c.section === 'Writing Skills'))
+    : list;
+  const position = sequence.indexOf(c);
+  const prev = sequence[position - 1], next = sequence[position + 1];
   const ld = [{
     '@context': 'https://schema.org', '@type': ['LearningResource', 'Quiz'], name: `${c.title}: ${K} ${S.name} MCQs`, url: SITE + url,
     description: desc, inLanguage: 'en-IN', educationalLevel: K, learningResourceType: 'Practice questions', isAccessibleForFree: true,
@@ -271,7 +275,7 @@ function addHub(S, rows, H) {
 const urls = [], urls10 = [];
 for (const S of SELECTED_GROUPS) {
   const list = S.chapters;
-  const rows = list.map((c, i) => ({ c, ...chapterPage(S, c, i, list) }));
+  const rows = list.map((c) => ({ c, ...chapterPage(S, c, list) }));
   addHub(S, rows);
   for (const H of S.alsoHubs || []) addHub(S, rows.filter((r) => H.ns.includes(r.c.n)), H);
   urls.push(...rows.map((r) => r.url));

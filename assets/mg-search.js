@@ -159,6 +159,7 @@
             s = tokenScore(w, e.kt, isLast, true, ex) * W.k; if (s * m > best) best = s * m;
           }
           if (best > 0) { sum += best; hit++; }
+          else if (!partial) break;
         }
         if (nT) {
           if (hit < (partial ? Math.ceil(nT / 2) : nT)) continue;
