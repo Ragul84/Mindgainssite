@@ -35,6 +35,40 @@
 /quiz/rrb          /rrb/              301
 /quiz/ncert        /ncert/            301
 /quiz/samacheer    /samacheer/        301
+# Section roots without the trailing slash: one permanent hop (was a 307 from the asset layer; GSC "Redirect error", 8 Dec 2026)
+/pyq  /pyq/  301
+/pyq/tnpsc  /pyq/tnpsc/  301
+/pyq/upsc  /pyq/upsc/  301
+/thirukkural  /thirukkural/  301
+/quiz  /quiz/  301
+/tnpsc  /tnpsc/  301
+/upsc  /upsc/  301
+/ssc  /ssc/  301
+/rrb  /rrb/  301
+/ncert  /ncert/  301
+/samacheer  /samacheer/  301
+/current-affairs  /current-affairs/  301
+/blog  /blog/  301
+/editorial  /editorial/  301
+/daily-dose  /daily-dose/  301
+/know-your-india  /know-your-india/  301
+/study-lab  /study-lab/  301
+/get  /get/  301
+
+# Legacy /quiz/<exam>/<subject>[/<topic>] without a trailing slash: straight to the final URL (was two hops)
+/quiz/upsc/:a  /upsc/:a/  301
+/quiz/upsc/:a/:b  /upsc/:a/:b/  301
+/quiz/tnpsc/:a  /tnpsc/:a/  301
+/quiz/tnpsc/:a/:b  /tnpsc/:a/:b/  301
+/quiz/ssc/:a  /ssc/:a/  301
+/quiz/ssc/:a/:b  /ssc/:a/:b/  301
+/quiz/rrb/:a  /rrb/:a/  301
+/quiz/rrb/:a/:b  /rrb/:a/:b/  301
+/quiz/ncert/:a  /ncert/:a/  301
+/quiz/ncert/:a/:b  /ncert/:a/:b/  301
+/quiz/samacheer/:a  /samacheer/:a/  301
+/quiz/samacheer/:a/:b  /samacheer/:a/:b/  301
+
 /quiz/upsc/*       /upsc/:splat       301
 /quiz/tnpsc/*      /tnpsc/:splat      301
 /quiz/ssc/*        /ssc/:splat        301
