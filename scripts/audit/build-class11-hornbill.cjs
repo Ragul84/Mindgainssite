@@ -46,6 +46,20 @@ const sections = [
     ['father-to-son','Father to Son',106,25,
       'Explore how proximity and emotional distance coexist, and why the closing gestures remain tentative.',
       ['Living together does not ensure understanding.', 'Images of growth and return express the father’s hopes.', 'The ending allows for connection without confirming reconciliation.']]
+  ]},
+  { label: 'Writing Skills', file: 'writing', offset: 11, definitions: [
+    ['note-making','Note-making',111,30,'Select main ideas and organise brief notes with clear headings and abbreviations.',
+      ['A note outline distinguishes main ideas and supporting details.', 'An abbreviation key explains shortened forms.', 'Brevity should preserve meaning.']],
+    ['summarising','Summarising',112,30,'Condense a source into connected prose while preserving its meaning and qualifications.',
+      ['Identify the main ideas before drafting.', 'Restate them in your own words.', 'Preserve important qualifications and relationships.']],
+    ['sub-titling','Sub-titling',113,30,'Write concise headings that reflect the focus of each section.',
+      ['A sub-title signals a section?s main idea.', 'Headings can clarify changes in topic.', 'Related headings should have consistent scope.']],
+    ['essay-writing','Essay-writing',114,30,'Plan, draft and revise an essay with a clear focus and coherent paragraphs.',
+      ['Brainstorm before choosing relevant ideas.', 'Develop each main point with suitable support.', 'Revise structure as well as wording.']],
+    ['letter-writing','Letter-writing',115,30,'Choose the format, tone and details that suit a letter?s audience and purpose.',
+      ['A formal letter identifies the recipient and purpose.', 'Relevant facts and a clear request help the recipient respond.', 'Personal correspondence can use a more familiar tone.']],
+    ['creative-writing','Creative Writing',116,30,'Practise using imagery, analogy and precise language to develop an original scene.',
+      ['A comparison works through a meaningful similarity.', 'Specific details help readers imagine a scene.', 'Revision strengthens clarity and effect.']]
   ]}
 ];
 const ids = new Set();
