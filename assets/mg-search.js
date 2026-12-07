@@ -43,7 +43,7 @@
   function typoLimit(t) { var n = t.length; if (TAMIL.test(t)) return n >= 10 ? 2 : n >= 6 ? 1 : 0; return n >= 8 ? 2 : n >= 4 ? 1 : 0; }
 
   // how well does query token `q` match any word in `arr`?  1 exact, .8 prefix, .5 typo / inside a word.  `pos` = decay by position (keywords)
-  function tokenScore(q, arr, isLast, pos, exact) {
+  function tokenScore(q, arr, isLast, pos, exact, fuzzy) {
     var best = 0, lim = exact || (pos && q.length < 5) ? 0 : typoLimit(q), n = arr.length;
     for (var i = 0; i < n; i++) {
       var w = arr[i], s = 0;
@@ -51,9 +51,13 @@
       else if (!exact && q.length >= (isLast ? 2 : 3) && w.length > q.length && w.lastIndexOf(q, 0) === 0) s = 0.5 + 0.35 * (q.length / w.length);
       else if (!exact && q.length >= 6 && w.length > q.length && w.indexOf(q) > 0) s = 0.4;
       else if (lim && Math.abs(w.length - q.length) <= lim && (w.charAt(0) === q.charAt(0) || (q.length >= 6 && lim === 1))) {
-        var d = dist(q, w, lim);
-        if (d <= lim) s = d === 1 ? 0.6 : 0.5;
-        else if (isLast && q.length >= 5 && w.length > q.length && dist(q, w.slice(0, q.length), 1) <= 1) s = 0.45;
+        s = fuzzy.get(w);
+        if (s === undefined) {
+          var d = dist(q, w, lim);
+          s = d <= lim ? (d === 1 ? 0.6 : 0.5) : 0;
+          if (!s && isLast && q.length >= 5 && w.length > q.length && dist(q, w.slice(0, q.length), 1) <= 1) s = 0.45;
+          fuzzy.set(w, s);
+        }
       }
       if (s && pos) s *= 1 - 0.3 * (i / Math.max(1, n));
       if (s > best) { best = s; if (best === 1 && !pos) break; }
@@ -126,7 +130,7 @@
 
     function scoreAll(p, partial) {
       var f = p.facets, T = p.tokens, nT = T.length, hasF = f.cls != null || f.exam || f.grp || f.yr != null || f.num != null;
-      var cands = T.map(function (t, i) { return expand(t, i === nT - 1); });
+      var cands = T.map(function (t, i) { return expand(t, i === nT - 1).map(function (candidate) { candidate.fuzzy = new Map(); return candidate; }); });
       var out = [];
       for (var i = 0; i < entries.length; i++) {
         var e = entries[i], k = e.k, pen = 0, bonus = 0, pos = 0;
@@ -153,10 +157,10 @@
             var w = cands[j][c].w, m = cands[j][c].m, s;
             if (k === 't' && c) break;                      // adhikarams match only what was typed (no glossary expansion)
             var ex = c > 0 && w.length < 4;                 // short glossary words (gs, tn, ca) only match whole words
-            s = tokenScore(w, e.tt, isLast, false, ex) * W.t; if (s * m > best) best = s * m;
-            s = tokenScore(w, e.at, isLast, false, ex) * W.a; if (s * m > best) best = s * m;
-            s = tokenScore(w, e.st, isLast, false, ex) * W.s; if (s * m > best) best = s * m;
-            s = tokenScore(w, e.kt, isLast, true, ex) * W.k; if (s * m > best) best = s * m;
+            s = tokenScore(w, e.tt, isLast, false, ex, cands[j][c].fuzzy) * W.t; if (s * m > best) best = s * m;
+            s = tokenScore(w, e.at, isLast, false, ex, cands[j][c].fuzzy) * W.a; if (s * m > best) best = s * m;
+            s = tokenScore(w, e.st, isLast, false, ex, cands[j][c].fuzzy) * W.s; if (s * m > best) best = s * m;
+            s = tokenScore(w, e.kt, isLast, true, ex, cands[j][c].fuzzy) * W.k; if (s * m > best) best = s * m;
           }
           if (best > 0) { sum += best; hit++; }
           else if (!partial) break;

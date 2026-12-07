@@ -64,6 +64,9 @@ Same template and rules as `docs/ncert-class10-chapter-pilot.md`; the builder is
 Batches 16-24 are complete. Class 9 Social Science has all 15 chapters live (450 questions). Class 10 English First Flight and Footprints without Feet have 18 units/chapters live (540 questions); Class 10 Social Science has 22 chapters live (660 questions). Class 11 Biology has Chapters 1-9 live (270 questions); the current Reprint 2026-27 contents lists 19 chapters in this book.
 
 
+| 83 | Class 11 English Core Hornbill Writing Skills (kehb111-kehb116) | 6 | 180 |
+| 84 | Class 12 English Core Flamingo and Vistas (lefl101-lefl108, lefl111-lefl115, levt101-levt106) | 19 | 475 |
+
 ### Continuation checkpoint (3 Dec 2026, after Class 11 Biology Chapters 1-3)
 
 - Completed and live: Classes 6-8 Social Science, Science, Maths and English; Class 9 Science, Maths, English and all 15 Social Science chapters; Class 10 Science, Maths, English and all 22 Social Science chapters; Class 11 Biology Chapters 1-3.
@@ -607,3 +610,11 @@ search) and cached by content hash.
 
 - Added the six Hornbill Writing Skills sections from NCERT kehb111-kehb116 with 180 original questions and explanations. The Class 11 English Core hub has 22 sections and 640 chapter questions across Hornbill and Snapshots. Class 12 Flamingo and Vistas remain open.
 - Fast-forwarded through 05c66d7cc before generating. Confirmed the live TNPSC Percentage and UPSC Biology pages matched that baseline. Canonical inventory and sitemap parity passed for 542 chapter pages locally. Release checks are tracked separately from this content count.
+
+- Batch 83 is live from 605d2629d. Full CI, Wrangler dry run and live smoke passed for six canonical chapter URLs, sitemap entries and three 20-question rounds with matching answer checks. Wrangler release c1942db2-e081-4b43-a618-2f9fb4352ad8. Subsequent automatic version 6d4e1c80-a81e-4fdb-8642-b12b658fb01c.
+
+## Batch 84 - Complete Class 12 English Core
+
+- Added the Class 12 English Core hub, all eight Flamingo prose chapters and five poems, and all six Vistas chapters. Each selection has 25 original practice questions with four options, an answer explanation and an official NCERT source link. The mixed English Core set covers all 475 questions and the hub lists them by book.
+- Class 12 English is accessible from the Class 12 section of the NCERT chooser and from the English subject hub. The rollout inventory contains 561 canonical chapter pages from Classes 6 through 12 across the subject scope in the handoff, including the Class 10 pilot.
+- Rebuilt on 4a07aa57a to retain the five new TNPSC topic-wise PYQ pages. Search caches fuzzy word comparisons within each scoring pass so repeated words across the larger index do not require recalculation. All 196 search checks passed, including all 171 ranking cases.
