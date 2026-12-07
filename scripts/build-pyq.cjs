@@ -375,7 +375,7 @@ for (const y of uy) {
     sec('csat', 'target', 'CSAT (GS Paper II)', `<div class="yr yc">${uy.filter((y) => up.some((q) => q.year === y && q.slug === 'csat')).map((y) => card(`/pyq/upsc/${y}/csat/`, y, `${up.filter((q) => q.year === y && q.slug === 'csat').length} questions`)).join('')}</div>`) +
     pyqTopicIntelligence.render(topicAnalysis) +
     sec('tnpsc', 'cal', 'TNPSC by year', `<div class="yr chips yc">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `TNPSC · ${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
-  out('pyq/upsc', page({ url, title: `UPSC Prelims Question Papers ${uy[uy.length - 1]}–${uy[0]} with Answers | MindGains`,
+  out('pyq/upsc', page({ url, title: `UPSC Prelims PYQ: Question Papers ${uy[uy.length - 1]}–${uy[0]} with Answers | MindGains`,
     desc: `UPSC prelims GS Paper I and CSAT previous year papers ${uy[uy.length - 1]}–${uy[0]} with official answer keys, year by year. Free.`,
     crumbs: [HOME, HUB, ['UPSC', url]], body }));
 }
@@ -397,12 +397,12 @@ for (const y of uy) {
     `<nav class="inav" aria-label="On this page">${groups.map((g) => `<a href="#g-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}">${esc(g)}</a>`).join('')}<a href="#years">${I('cal')}By year</a></nav>` +
     gcards +
     sec('years', 'cal', 'TNPSC papers by year', `<div class="yr yc">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
-  out('pyq/tnpsc', page({ url, title: `TNPSC Previous Year Question Papers ${years[years.length - 1]}–${years[0]} with Answers | MindGains`,
+  out('pyq/tnpsc', page({ url, title: `TNPSC PYQ: Previous Year Question Papers ${years[years.length - 1]}–${years[0]} with Answers | MindGains`,
     desc: `TNPSC Group 1, Group 2, Group 2A and Group 4 previous year question papers ${years[years.length - 1]}–${years[0]} with answers, in English and Tamil. ${n(tn.length)} questions, free.`,
     crumbs: [HOME, HUB, ['TNPSC', url]], body }));
 }
 // hub
-out('pyq', page({ url: '/pyq/', title: 'TNPSC & UPSC Previous Year Question Papers with Answers | MindGains',
+out('pyq', page({ url: '/pyq/', title: 'TNPSC & UPSC PYQ: Previous Year Question Papers with Answers | MindGains',
   desc: `Choose a TNPSC or UPSC exam year and practise available previous year questions online, with answer sources shown. ${Q.length} questions, free.`,
   crumbs: [HOME, HUB],
   body: hero('Previous year questions', 'Attempt TNPSC & UPSC Previous Year Questions Online', `Choose an exam and year, then practise available questions in paper order. Tap each option to check the answer and review its source. ${Q.length.toLocaleString('en-IN')} questions across TNPSC and UPSC.`, [`${Q.length.toLocaleString('en-IN')} available questions`, 'TNPSC', 'UPSC'], '', 'book') +
@@ -416,3 +416,6 @@ sm = sm.replace('</urlset>', `  <!-- PYQ_START -->\n${urls.map((u) => `  <url><l
 fs.writeFileSync(smP, sm);
 require('./seo/intelligence/apply-guidance.cjs').applyAll(ROOT);
 console.log('pages', urls.length);
+
+// Topic-wise TNPSC PYQ pages and their hub/quiz links (see scripts/build-pyq-topics.cjs).
+require('./build-pyq-topics.cjs');
