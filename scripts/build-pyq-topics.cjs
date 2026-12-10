@@ -9,6 +9,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const ORIGIN = 'https://mindgains.ai';
 const PYQ = require('./data/pyq.json');
+const FOCUS = require('./pyq-focus.cjs');
 const M = require('./data/tnpsc-pyq-topics.cjs');
 const { EXCLUDE, NOT_MATH } = M;
 const GK = require('./data/tnpsc-pyq-topics.gk.cjs').map((t) => ({ ...t, gk: true }));
@@ -37,9 +38,9 @@ function classify() {
 
 function card(q, i) {
   const L = 'ABCDEFGH';
-  const opts = q.opts.map((o, j) => `<button type="button"${j === q.a ? ' data-c="1"' : ''}><b>${L[j]}</b><span>${esc(o)}</span></button>`).join('');
+  const opts = q.opts.map((o, j) => `<button type="button"${j === q.a ? ' data-c="1"' : ''}><b>${L[j]}</b><span>${FOCUS.optionHtml(o)}</span></button>`).join('');
   const src = q.src === 'key' ? 'TNPSC final answer key' : 'TNPSC answer-marked booklet';
-  return `<article class="pq mg-seo-question" id="q-${i + 1}"><div class="qt" aria-hidden="true"><span class="yt">TNPSC ${q.year} · ${esc(paperName(q))} · Q${q.n}</span></div><h3><span class="qb"><span class="qn">${i + 1}.</span> ${esc(q.q)}</span></h3><div class="o">${opts}</div><div class="ex mg-x" role="status"><div class="mg-x-head"><span class="mg-x-label">Answer key</span></div><p class="mg-x-key"><b>Answer: ${L[q.a]}. ${esc(q.opts[q.a])}</b></p><p>Source: ${src} · <a href="/pyq/tnpsc/${q.year}/${q.slug}/#q-${q.n}">full TNPSC ${q.year} ${esc(paperName(q))} paper</a></p></div></article>`;
+  return `<article class="pq mg-seo-question${/[\u0b80-\u0bff]/u.test(q.q) ? ' ta' : ''}" id="q-${i + 1}"><div class="qt" aria-hidden="true"><span class="yt">TNPSC ${q.year} · ${esc(paperName(q))} · Q${q.n}</span></div><h3>${FOCUS.stemHtml(q, `<span class="qn">${i + 1}.</span> `).html}</h3><div class="o">${opts}</div><div class="ex mg-x" role="status"><div class="mg-x-head"><span class="mg-x-label">Answer key</span></div><p class="mg-x-key"><b>Answer: ${L[q.a]}. ${FOCUS.optionHtml(q.opts[q.a])}</b></p><p>Source: ${src} · <a href="/pyq/tnpsc/${q.year}/${q.slug}/#q-${q.n}">full TNPSC ${q.year} ${esc(paperName(q))} paper</a></p></div></article>`;
 }
 
 function build(t, qs, all) {

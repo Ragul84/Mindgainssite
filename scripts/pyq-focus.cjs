@@ -12,23 +12,23 @@ const GS = new Set(['gs1', 'group-1', 'group-2', 'group-2a', 'group-4', 'acf']);
 
 const ASK_START = /^(Which|What|Who|Whom|Whose|Where|When|How|Why|Select|Choose|Identify|Find|Arrange|Pick|State|Name|Give|In which|With which|By which|From which|Of the|Among|Using|Based on|Statement|Assertion|Examine|Evaluate)\b/;
 const ASK_HAS = /\?\s*$|\b(correct|incorrect|true|false|code|codes|answer|option|options|sequence|order)\b[^.?!]*[:.?]?\s*$/i;
-const OPENERS = /\s(?=(?:How many of the|Which of the (?:above|following|statements|pairs)|Which one of the|Which among|Select the (?:correct )?(?:answer|code)|Choose the (?:correct )?(?:answer|option|code)|Using the codes?|What is the|What are the)\b)/g;
+const OPENERS = /\s(?=(?:In how many of the|How many of the|Which of the (?:above|following|statements|pairs)|Which one of the|Which among|Select the (?:correct )?(?:answer|code)|Choose the (?:correct )?(?:answer|option|code)|Using the codes?|What is the|What are the|From these, which|In the recent past, which)\b)/gi;
 const isAsk = (x) => { const y = x.trim(); return y.length >= 12 && y.length <= 260 && (ASK_START.test(y) || /\?\s*$/.test(y)) && ASK_HAS.test(y); };
 function splitAsk(text) {
   const t = String(text);
-  if (TA.test(t)) return null;
   // cut points: sentence ends (not abbreviations), line breaks, and the usual ask openers
   const cuts = new Set();
   const re = /([.?!:])(\s+)(?=[A-Z("\u2018\u201c\d])/g; let m;
   while ((m = re.exec(t))) { if (!ABBR.test(t.slice(Math.max(0, m.index - 8), m.index + 1))) cuts.add(m.index + 1); }
   for (const x of t.matchAll(/\n/g)) cuts.add(x.index);
   for (const x of t.matchAll(OPENERS)) cuts.add(x.index);
+  for (const x of t.matchAll(/\s(?=(?:Question\s*:|வினா\s*:))/giu)) cuts.add(x.index);
   const sorted = [...cuts].filter((c) => c > 0 && c < t.length).sort((x, y) => x - y);
   if (!sorted.length) return null;
   // the ask is the last piece; "Select the correct answer using the code below:" alone is half an ask, so absorb the piece before it when that is an ask too
   let start = sorted[sorted.length - 1];
   let ask = t.slice(start).trim();
-  if (!isAsk(ask)) return null;
+  if ((!isAsk(ask) && !/^(?:Question|வினா)\s*:/iu.test(ask)) || findMarkers(ask)) return null;
   if (/^(Select|Choose|Using|Based on)\b/.test(ask) && sorted.length > 1) { const prev = sorted[sorted.length - 2]; const pa = t.slice(prev, start).trim(); if (isAsk(pa)) { start = prev; ask = t.slice(start).trim(); } }
   const body = t.slice(0, start).replace(/\s+$/, ''), rest = t.slice(body.length);
   const mm = rest.match(/^\s+/);
@@ -106,15 +106,24 @@ function markup(chunk, off, terms) {
 // ---- statement blocks: "Statement I: ...", "Assertion [A]: ... Reason [R]: ...", "1. ... 2. ...", "(a) ... (b) ...", "(i) ... (ii) ..." ----
 // Each marker + its text becomes its own block. The marker text stays in the DOM exactly as written ("Statement I:", "1.", "(a)").
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI'], roman = ['i', 'ii', 'iii', 'iv', 'v', 'vi'];
+const reasoningLabel = /^(?:Assertion|Reasons?|Reasoning|கூற்று|காரணம்)(?:\s|:)/iu;
 const FAMILIES = [
   { re: /(?<=^|\s)Statement[\s-]*(I{1,3}|IV|V|VI|[1-9])\s*[:.\-\u2013)]/g, keys: [ROMAN, ['1', '2', '3', '4', '5', '6']], norm: (k) => k.toUpperCase() },
-  { re: /(?<=^|\s)(Assertion|Reason)\s*(?:[\[(][A-Za-z][\])])?\s*:/g, keys: [['ASSERTION', 'REASON']], norm: (k) => k.toUpperCase() },
+  { re: /(?<=^|\s)(Assertion|Statement|Reasoning|Reasons?)\s*(?:[\[(][A-Za-z][\])])?\s*:/gi, keys: [['ASSERTION', 'REASON']], norm: (k) => /^reason/i.test(k) ? 'REASON' : 'ASSERTION' },
+  { re: /(?<=^|\s)(கூற்று|காரணம்)\s*(?:[\[(][^\])]+[\])])?\s*:/gu, keys: [['கூற்று', 'காரணம்']], norm: (k) => k },
+  { re: /(?<=^|\s)கூற்று\s+(\d)\s*:/gu, keys: [['1','2','3','4','5','6']], norm: (k) => k },
+  { re: /(?<=^|\s)(S1|[P-S]|S6)\s*:/g, keys: [['S1','P','Q','R','S','S6'], ['P','Q','R','S']], norm: (k) => k, complete: true },
   { re: /(?<=^|\s)(\d{1,2})[.)]\s+(?=\S)/g, keys: [['1', '2', '3', '4', '5', '6', '7', '8', '9']], norm: (k) => k },
+  { re: /(?<=^|\s)\(([1-9])\)\s+(?=\S)/g, keys: [['1', '2', '3', '4', '5', '6', '7', '8', '9']], norm: (k) => k },
   { re: /(?<=^|\s)\((i{1,3}|iv|v|vi)\)\s/g, keys: [roman], norm: (k) => k },
+  { re: /(?<=^|\s)\((I{1,3}|IV|V|VI)\)\s/g, keys: [ROMAN], norm: (k) => k },
+  { re: /(?<=^|\s)(I{1,3}|IV|V|VI)[.)]\s/g, keys: [ROMAN], norm: (k) => k },
+  { re: /(?<=^|\s)(i{1,3}|iv|v|vi)[.)]\s/g, keys: [roman], norm: (k) => k },
   { re: /(?<=^|\s)([a-e])\)\s+(?=\S)/g, keys: [['a', 'b', 'c', 'd', 'e']], norm: (k) => k },
   { re: /(?<=^|\s)\(([a-e])\)\s/g, keys: [['a', 'b', 'c', 'd', 'e']], norm: (k) => k },
   { re: /(?<=^|\s)\(([A-E])\)\s/g, keys: [['A', 'B', 'C', 'D', 'E']], norm: (k) => k },
   { re: /(?<=^|\s)\(([P-S])\)\s/g, keys: [['P', 'Q', 'R', 'S']], norm: (k) => k },
+  { re: /(?<=^|\s)\(([அஆஇஈஉ])\)\s/gu, keys: [['அ', 'ஆ', 'இ', 'ஈ', 'உ']], norm: (k) => k },
 ];
 function findFamily(t, f) {
   for (const order of f.keys) {
@@ -122,15 +131,15 @@ function findFamily(t, f) {
     for (const m of t.matchAll(f.re)) {
       if (f.norm(m[1]) === order[k]) { found.push({ i: m.index, mk: m[0].replace(/\s+$/, ''), end: m.index + m[0].length }); k++; if (k >= order.length) break; }
     }
-    if (found.length >= 2) return found;
+    if (found.length >= 2 && (!f.complete || found.length === order.length)) return found;
   }
   return null;
 }
 function findMarkers(t) {
   // statement / assertion lists win; otherwise take the list that starts first, so "(a) pair 1. value" lines split on (a), (b)...
-  for (const f of FAMILIES.slice(0, 2)) { const r = findFamily(t, f); if (r) return r; }
+  for (const f of FAMILIES.slice(0, 5)) { const r = findFamily(t, f); if (r) return r; }
   let best = null;
-  for (const f of FAMILIES.slice(2)) { const r = findFamily(t, f); if (r && (!best || r[0].i < best[0].i)) best = r; }
+  for (const f of FAMILIES.slice(5)) { const r = findFamily(t, f); if (r && (!best || r[0].i < best[0].i)) best = r; }
   return best;
 }
 // one group: { lead:{s,off}|null, items:[{label,text,textOff}] } or null when there is no list
@@ -147,7 +156,6 @@ function parseGroup(t, off) {
   return { lead: lead ? { s: lead, off } : null, items };
 }
 function structure(body) {
-  if (TA.test(body)) return null;
   // list columns can be joined by " — ", "--" or " | " (match-the-following); each side is parsed on its own
   const parts = []; let last = 0;
   for (const m of body.matchAll(/(?:\s(\u2014|--|\|)\s|(?<=\n)(?=List[\s-]*II\b))/g)) { parts.push({ s: body.slice(last, m.index), off: last, sep: m[1] || null }); last = m.index + m[0].length; }
@@ -156,17 +164,34 @@ function structure(body) {
     const g = parts.map((p) => parseGroup(p.s, p.off));
     if (g.slice(1).some(Boolean) && g[0]) return parts.map((p, k) => ({ g: g[k], p }));
   }
+  // Some matching papers put the second list on a new line without a separator.
+  const matching = /\bmatch\b|பொருத்துக|பொருத்து/iu.test(body);
+  const boundaries = matching ? /\s(?=\s*(?:1[.)]|\(1\)|\(P\))\s)/g : /\n(?=\s*(?:1[.)]|\(1\)|\(P\))\s)/g;
+  for (const m of body.matchAll(boundaries)) {
+    const left = parseGroup(body.slice(0, m.index), 0);
+    const right = parseGroup(body.slice(m.index + 1), m.index + 1);
+    if (left && right && /^\(?[aAஅ]\)?[.)]?$/.test(left.items[0].label)) {
+      return [{ g: left, p: {} }, { g: right, p: {} }];
+    }
+  }
   const g = parseGroup(body, 0);
   return g ? [{ g, p: { s: body, off: 0, sep: null } }] : null;
 }
 function structHtml(groups, terms, pre = '') {
+  if (groups.length === 2 && groups.every(({ g }) => g)) {
+    const [left, right] = groups;
+    const lead = left.g.lead ? `<span class="ql">${markup(left.g.lead.s, left.g.lead.off, terms)}</span> ` : '';
+    const a = structHtml([{ ...left, g: { ...left.g, lead: null }, p: {} }], terms, pre);
+    const b = structHtml([{ ...right, p: {} }], terms);
+    return `${lead}<span class="match-lists"><span>${a}</span> <span class="gs">${esc(left.p.sep || '')}</span> <span>${b}</span></span>`;
+  }
   let out = '', first = true;
   groups.forEach(({ g, p }, gi) => {
     if (!g) { out += `<span class="ql2">${markup(p.s, p.off, terms)}</span>`; }
     else {
       if (g.lead) out += `<span class="${gi ? 'ql2' : 'ql'}">${markup(g.lead.s, g.lead.off, terms)}</span> `;
       for (const it of g.items) {
-        out += `<span class="it">${first ? pre : ''}<span class="sl">${esc(it.label)}</span> <span class="sx">${markup(it.text, it.textOff, terms)}</span></span> `;
+        out += `<span class="it${reasoningLabel.test(it.label) ? ' ar' : ''}">${first ? pre : ''}<span class="sl">${esc(it.label)}</span> <span class="sx">${markup(it.text, it.textOff, terms)}</span></span> `;
         first = false;
         if (it.tail) out += `<span class="tr">${markup(it.tail.s, it.tail.off, terms)}</span> `;
       }
@@ -175,16 +200,28 @@ function structHtml(groups, terms, pre = '') {
   });
   return out.trim();
 }
+function optionHtml(value) {
+  const text = String(value);
+  const code = /^\s*(?:\([a-eஅஆஇஈஉ]\)\s*[-–:]?\s*\d+\s*){2,}\s*$/iu;
+  if (!code.test(text)) return esc(text);
+  const cells = text.split(/(\([a-eஅஆஇஈஉ]\)\s*[-–:]?\s*\d+)/giu).map((part, i) =>
+    i % 2 ? `<span class="pc">${esc(part)}</span>` : esc(part),
+  ).join('');
+  return `<span class="option-code">${cells}</span>`;
+}
 function stemHtml(q, pre = '', post = '') {
   const t = String(q.q), terms = keyTerms(q, 4), sp = splitAsk(t);
   const body = sp ? sp.body : t, bl = body.length;
   const st = structure(body), cls = st ? 'qb bl' : 'qb';
   // a question that opens straight with a list (no lead line): the number goes inside the first item so it stays on that line
   const lead0 = st && st[0].g && st[0].g.lead, numIn = st && !lead0 && st[0].g;
-  const inner = st ? structHtml(st, terms, numIn ? pre : '') : markup(body, 0, terms);
+  const instruction = !st && body.match(/^([^:\n]{3,190}:)[ \t]*(?=\n|["“‘])/u);
+  const inner = st ? structHtml(st, terms, numIn ? pre : '') : instruction
+    ? `<span class="ql">${markup(instruction[1], 0, terms)}</span><span class="px">${markup(body.slice(instruction[0].length), instruction[0].length, terms)}</span>`
+    : markup(body, 0, terms);
   if (numIn) pre = '';
   if (!sp) return { html: `<span class="${cls}">${pre}${inner}${post}</span>`, fold: false, split: false, struct: !!st };
-  const long = bl > 210, ask = markup(sp.ask, bl + sp.sep.length, terms);
+  const long = !st && bl > 210, ask = markup(sp.ask, bl + sp.sep.length, terms);
   return { html: `<span class="${cls}"${long ? ' data-f="1"' : ''}>${pre}${inner}</span>${sp.sep.includes('\n') ? '\n' : ' '}<span class="qa">${ask}${post}</span>`, fold: long, split: true, struct: !!st };
 }
-module.exports = { splitAsk, keyTerms, topicChip, stemHtml, markup };
+module.exports = { splitAsk, keyTerms, topicChip, stemHtml, optionHtml, markup };

@@ -112,10 +112,18 @@ body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq .qb.f{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .py .pq .qb.bl{white-space:normal}.py .pq .qb.bl.f{display:block;-webkit-line-clamp:unset;max-height:158px;-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent)}
 .py .pq .ql,.py .pq .ql2,.py .pq .sx,.py .pq .tr{white-space:pre-line}.py .pq .ql{display:inline}.py .pq .it .qn{margin-right:6px;font-size:18.5px;line-height:1}
+.py .pq .ql{font-weight:700}
+.py .pq .px{display:block;margin-top:.55em;white-space:pre-line;font-weight:400}
+.py .pq .match-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px;margin-top:.35em}
+.py .pq .match-lists>span:last-child{border-inline-start:1px solid #e2e8f0;padding-inline-start:12px}
+.py .pq .match-lists .it{border:0;padding-inline-start:0}
+@media(max-width:540px){.py .pq .match-lists{column-gap:8px}.py .pq .match-lists>span:last-child{padding-inline-start:8px}.py .pq .match-lists .it{overflow-wrap:break-word}}
 .py .pq .ql2{display:block;margin-top:16px;font-weight:600;font-size:15px;color:var(--ink)}
 .py .pq .it{display:block;margin-top:10px;padding:1px 0 1px 12px;border-left:2px solid #cdeeea;font:400 15.5px/1.55 Inter,"Noto Sans Tamil",sans-serif;letter-spacing:0;color:#475569}
 .py .pq .ql+.it{margin-top:12px}
 .py .pq .it .sl{display:inline;margin-right:3px;color:var(--td);font:600 13.5px/1 Inter,sans-serif;letter-spacing:.01em}
+.py .pq .it.ar{padding-inline-start:0;border:0;color:var(--ink)}
+.py .pq .it.ar .sl{font:700 1em/1.5 Inter,"Noto Sans Tamil","Nirmala UI",Latha,sans-serif;color:var(--ink)}
 .py .pq .gs{display:none}.py .pq .tr{display:block;margin-top:12px;white-space:pre-line;font:400 15px/1.55 Inter,sans-serif;color:#64748b}
 .py .pq .fb{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:36px;margin-top:6px;padding:0;border:0;background:none;color:var(--td);font:600 14.5px Inter,sans-serif;cursor:pointer;white-space:normal}
 .py .pq .fb:hover span{text-decoration:underline;text-underline-offset:4px}
@@ -127,6 +135,20 @@ body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq.ta .o button{line-height:1.8}
 .py .pq .o button b{flex:none;width:1.4em;font:600 14px/1.9 Inter,sans-serif;color:#8494a5}
 .py .pq .o button span{min-width:0;overflow-wrap:anywhere}
+.py .pq .o button>span,.py .pq .mg-x-key{white-space:pre-line}
+.py .pq .pc{display:inline-block;min-width:3em;font-variant-numeric:tabular-nums;margin-inline-end:.3em}
+.py .pq .option-code{display:inline-grid;grid-template-columns:repeat(4,minmax(2.5em,auto));gap:2px 10px;white-space:normal}
+.py .pq .option-code .pc{min-width:0;margin:0;white-space:nowrap}
+@media(max-width:540px){
+  body.inner-v2 .py .pq h3,body.inner-v2 .py .pq.ta h3{font-size:16px!important;line-height:1.55!important}
+  body.inner-v2 .py .pq .it{margin-top:6px;font-size:14px;line-height:1.55}
+  .py .pq .it .qn{font-size:16px}
+  .py .pq .o{gap:6px;margin-top:14px}
+  body.inner-v2 .py .pq .o button,body.inner-v2 .py .pq.ta .o button{font-size:14px;line-height:1.45;min-height:44px;padding:9px 11px;gap:9px;border-radius:10px}
+  .py .pq .o button b{font-size:13px;line-height:1.55}
+  .py .pq .option-code{grid-template-columns:repeat(2,minmax(2.5em,auto))}
+  html body .py .pq .ex.mg-x p.mg-x-key{font-size:14px!important}
+}
 .py .pq:not(.d) .o button:hover{transform:translateY(-1px);border-color:#8fe3dc;background:#fbfffe;box-shadow:var(--raise-up)}
 .py .pq:not(.d) .o button:active{transform:translateY(1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 1px 2px rgba(15,23,42,.06)}
 .py .pq.d .o button{cursor:default;box-shadow:0 1px 2px rgba(15,23,42,.04)}
@@ -270,11 +292,11 @@ const FOCUS = require('./pyq-focus.cjs');
 const qcard = (q, i, tag) => {
   const ok = okSet(q), grace = q.acc && q.acc.length === 4;
   const ans = grace ? `${q.exam.toUpperCase()} dropped this question and gave every candidate a grace mark, so all options count.`
-    : q.acc && q.src === 'mg' ? `More than one option is correct: ${ok.map((k) => L[k] + '. ' + esc(q.opts[k])).join(' / ')}` : q.acc ? `${q.exam.toUpperCase()} accepted more than one answer: ${ok.map((k) => L[k] + '. ' + esc(q.opts[k])).join(' / ')}`
-    : `Answer: ${L[q.a]}. ${esc(q.opts[q.a])}`;
+    : q.acc && q.src === 'mg' ? `More than one option is correct: ${ok.map((k) => L[k] + '. ' + FOCUS.optionHtml(q.opts[k])).join(' / ')}` : q.acc ? `${q.exam.toUpperCase()} accepted more than one answer: ${ok.map((k) => L[k] + '. ' + FOCUS.optionHtml(q.opts[k])).join(' / ')}`
+    : `Answer: ${L[q.a]}. ${FOCUS.optionHtml(q.opts[q.a])}`;
   const ta = TA.test(q.q + q.opts.join(''));
   const chip = FOCUS.topicChip(q);
-  return `<article class="pq mg-seo-question${ta ? ' ta' : ''}" id="q-${q.n || i}"${ta ? ' lang="ta"' : ''}><div class="qt" aria-hidden="true">${chip ? `<span class="tp">${esc(chip.label)}</span>` : ''}<span class="yt">${esc(tag)}</span>${q.src === 'mg' ? '<span>Unofficial answer</span>' : ''}</div><h3>${FOCUS.stemHtml(q, `<span class="qn">${q.n || i}.</span> `, q.src === "mg" && q.part ? ` <small class="uo" title="Unofficial answer">${warn('⚠')}</small>` : "").html}</h3>${q.img ? `<img class="fig" src="/pyq/img/${q.img}" alt="Figure for question ${q.n || i}" loading="lazy">` : ""}<div class="o">${q.opts.map((o, k) => `<button type="button"${ok.includes(k) ? ' data-c="1"' : ''}><b>${L[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div class="ex mg-x" role="status"><div class="mg-x-head">${I('key', 'mg-x-ico')}<span class="mg-x-label">Answer key</span></div><p class="mg-x-key"><b>${ans}</b></p></div></article>`;
+  return `<article class="pq mg-seo-question${ta ? ' ta' : ''}" id="q-${q.n || i}"${ta ? ' lang="ta"' : ''}><div class="qt" aria-hidden="true">${chip ? `<span class="tp">${esc(chip.label)}</span>` : ''}<span class="yt">${esc(tag)}</span>${q.src === 'mg' ? '<span>Unofficial answer</span>' : ''}</div><h3>${FOCUS.stemHtml(q, `<span class="qn">${q.n || i}.</span> `, q.src === "mg" && q.part ? ` <small class="uo" title="Unofficial answer">${warn('⚠')}</small>` : "").html}</h3>${q.img ? `<img class="fig" src="/pyq/img/${q.img}" alt="Figure for question ${q.n || i}" loading="lazy">` : ""}<div class="o">${q.opts.map((o, k) => `<button type="button"${ok.includes(k) ? ' data-c="1"' : ''}><b>${L[k]}</b><span>${FOCUS.optionHtml(o)}</span></button>`).join('')}</div><div class="ex mg-x" role="status"><div class="mg-x-head">${I('key', 'mg-x-ico')}<span class="mg-x-label">Answer key</span></div><p class="mg-x-key"><b>${ans}</b></p></div></article>`;
 };
 const out = (rel, html) => { const f = path.join(ROOT, rel, 'index.html'); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 const runCta = (exam) => `<aside class="runcta"><span class="ri">${I('trophy')}</span><div><b>Turn this paper into a 3-minute race</b><span>Practise verified ${exam.toUpperCase()} questions, review mistakes, and climb the all-India board.</span></div></aside>`;
@@ -386,19 +408,35 @@ for (const y of uy) {
   const groups = [...new Set(tn.map(grp))];
   const order = ['Group 1', 'Group 2', 'Group 2A', 'Group 4'];
   groups.sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
-  const gcards = groups.map((g) => {
-    const qs = tn.filter((q) => grp(q) === g), ys = yrs(qs);
-    const links = ys.map((y) => { const ps = papersOf(qs.filter((q) => q.year === y)); return ps.map((p) => card(`/pyq/tnpsc/${y}/${p[0].slug}/`, y, `${p[0].paper.includes(' · ') ? p[0].paper.split(' · ')[1] : 'All questions'} · ${p.length} Qs`)).join(''); }).join('');
-    return sec(`g-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, paperIcon(g === 'Assistant Conservator of Forests' ? 'acf' : 'gs'), `TNPSC ${esc(g)} previous year papers`, `<div class="yr chips">${links}</div>`, `${n(qs.length)} available questions · ${ys[ys.length - 1]}–${ys[0]}`);
+  const groupId = (g) => `g-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+  const papers = years.flatMap((year) => papersOf(tn.filter((q) => q.year === year)));
+  const paperHref = (paper) => `/pyq/tnpsc/${paper[0].year}/${paper[0].slug}/`;
+  const answerLabel = (paper) => paper.every((q) => q.src === 'key') ? 'Official final key'
+    : paper.every((q) => q.src === 'mg') ? 'MindGains answers'
+    : paper.some((q) => q.src === 'mg') ? 'Mixed answer sources' : 'Checked answer source';
+  const gcards = groups.map((group) => {
+    const available = papers.filter((paper) => grp(paper[0]) === group);
+    const links = available.map((paper) => {
+      const { year, paper: name } = paper[0];
+      const variant = name.split(' · ')[1] || 'Prelims paper';
+      return card(paperHref(paper), `${year} · ${variant}`, answerLabel(paper));
+    }).join('');
+    return sec(groupId(group), 'layers', `TNPSC ${esc(group)} previous year papers`, `<div class="yr chips">${links}</div>`);
   }).join('');
-  const body = hero('TNPSC', 'TNPSC Previous Year Question Papers with Answers', `Group 1, Group 2, Group 2A and Group 4 papers from ${years[years.length - 1]} to ${years[0]}, in English and Tamil. Pick a paper and check every answer as you go. ${n(tn.length)} available questions.`,
-    [`${n(tn.length)} available questions`, `${years[years.length - 1]}–${years[0]}`, `${new Set(tn.map((q) => q.year + q.slug)).size} papers`],
-    btn(`/pyq/tnpsc/${years[0]}/`, `Start with TNPSC ${years[0]}`, 'play') + btn('#years', 'Browse by year', 'cal', 's'), 'layers') +
-    `<nav class="inav" aria-label="On this page">${groups.map((g) => `<a href="#g-${g.toLowerCase().replace(/[^a-z0-9]+/g, '-')}">${esc(g)}</a>`).join('')}<a href="#years">${I('cal')}By year</a></nav>` +
+  const latestGroup4 = papers.find((paper) => paper[0].slug === 'group-4-tamil' && paper.every((q) => q.src === 'key'));
+  const latestCta = latestGroup4
+    ? btn(paperHref(latestGroup4), `Practise Group 4 ${latestGroup4[0].year}`, 'play')
+    : btn('#years', 'Browse by year', 'cal');
+  const range = `${years[years.length - 1]}–${years[0]}`;
+  const body = hero('TNPSC', 'TNPSC Previous Year Question Papers with Answers',
+    `Practise available Group 1, Group 2, Group 2A and Group 4 papers online. Choose your exam and language section below, then check each answer as you go.`,
+    [range], latestCta + btn('#g-group-1', 'Browse exam groups', 'layers', 's'), 'layers') +
+    `<nav class="inav" aria-label="Find a TNPSC paper">${groups.map((g) => `<a href="#${groupId(g)}">${esc(g)}</a>`).join('')}<a href="#years">${I('cal')}By year</a></nav>` +
     gcards +
-    sec('years', 'cal', 'TNPSC papers by year', `<div class="yr yc">${years.map((x) => card(`/pyq/tnpsc/${x}/`, x, `${tn.filter((q) => q.year === x).length} questions`)).join('')}</div>`);
-  out('pyq/tnpsc', page({ url, title: `TNPSC PYQ: Previous Year Question Papers ${years[years.length - 1]}–${years[0]} with Answers | MindGains`,
-    desc: `TNPSC Group 1, Group 2, Group 2A and Group 4 previous year question papers ${years[years.length - 1]}–${years[0]} with answers, in English and Tamil. ${n(tn.length)} questions, free.`,
+    sec('years', 'cal', 'TNPSC papers by year', `<div class="yr yc">${years.map((year) => card(`/pyq/tnpsc/${year}/`, year, 'Browse papers')).join('')}</div>`) +
+    sec('answer-sources', 'key', 'Answer sources', '<p>Papers labelled Official final key use TNPSC’s published answers. Other papers show their answer source and any missing questions on the practice page.</p><p><a href="https://www.tnpsc.gov.in/English/previous-questions.html">Find original papers in the TNPSC archive</a></p>');
+  out('pyq/tnpsc', page({ url, title: `TNPSC Previous Year Question Papers with Answers | MindGains`,
+    desc: `Practise TNPSC Group 1, 2, 2A and 4 previous year question papers (${range}) online. Find General Tamil, General English and General Studies papers with answers.`,
     crumbs: [HOME, HUB, ['TNPSC', url]], body }));
 }
 // hub
