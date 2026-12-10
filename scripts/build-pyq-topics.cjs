@@ -9,7 +9,10 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..');
 const ORIGIN = 'https://mindgains.ai';
 const PYQ = require('./data/pyq.json');
-const { TOPICS, EXCLUDE, NOT_MATH } = require('./data/tnpsc-pyq-topics.cjs');
+const M = require('./data/tnpsc-pyq-topics.cjs');
+const { EXCLUDE, NOT_MATH } = M;
+const GK = require('./data/tnpsc-pyq-topics.gk.cjs').map((t) => ({ ...t, gk: true }));
+const TOPICS = [...M.TOPICS, ...GK];
 const TEMPLATE = 'pyq/tnpsc/2024/group-1/index.html';
 const MIN = 12;
 
@@ -23,8 +26,9 @@ function classify() {
   for (const q of PYQ) {
     if (q.exam !== 'tnpsc' || !['key', 'ticked'].includes(q.src) || q.acc || q.img) continue;
     if (!Array.isArray(q.opts) || !Number.isInteger(q.a) || !q.opts[q.a]) continue;
-    if (EXCLUDE.has(id(q)) || NOT_MATH.test(q.q) || !/\d/.test(q.q)) continue;
-    const t = TOPICS.find((t) => t.re.test(q.q) && !(t.not && t.not.test(q.q)));
+    if (EXCLUDE.has(id(q))) continue;
+    const math = !NOT_MATH.test(q.q) && /\d/.test(q.q);
+    const t = TOPICS.find((t) => (t.gk || math) && (!t.papers || t.papers.test(q.slug)) && !(t.skip && t.skip.has(id(q))) && t.re.test(q.q) && !(t.not && t.not.test(q.q)));
     if (t) by[t.slug].push(q);
   }
   for (const k in by) by[k].sort((a, b) => b.year - a.year || a.slug.localeCompare(b.slug) || a.n - b.n);
@@ -86,7 +90,7 @@ function patch(file, S, E, block, anchor) {
   let html = fs.readFileSync(f, 'utf8');
   if (html.includes(S)) html = html.replace(new RegExp(`${S}[\\s\\S]*?${E}`), () => S + block + E);
   else {
-    const at = html.indexOf(anchor);
+    const at = [].concat(anchor).map((x) => html.indexOf(x)).find((i) => i >= 0) ?? -1;
     if (at < 0) { console.warn('no anchor in', file); return; }
     html = html.slice(0, at) + S + block + E + html.slice(at);
   }
@@ -102,11 +106,11 @@ if (listArg > 0) {
 const built = TOPICS.filter((t) => all[t.slug].length >= MIN).map((t) => ({ t, url: build(t, all[t.slug], all), n: all[t.slug].length }));
 const chips = built.map(({ t, url, n }) => `<a href="${url}"><b>${esc(t.name)}</b><small>${n} PYQs</small></a>`).join('');
 patch('pyq/tnpsc/index.html', '<!-- MG_PYQ_TOPICS_START -->', '<!-- MG_PYQ_TOPICS_END -->',
-  `<section class="sec" id="topics"><h2>TNPSC previous year questions topic-wise</h2><p class="sec-n">Aptitude questions from every TNPSC paper, grouped by topic, with official answers</p><div class="yr chips">${chips}</div></section>`,
+  `<section class="sec" id="topics"><h2>TNPSC previous year questions topic-wise</h2><p class="sec-n">Questions from every TNPSC paper, grouped by topic, with official answers</p><div class="yr chips">${chips}</div></section>`,
   '<section class="sec" id="g-group-1">');
 for (const { t, url, n } of built) {
   patch(t.quiz.slice(1) + 'index.html', '<!-- MG_PYQ_TOPIC_LINK_START -->', '<!-- MG_PYQ_TOPIC_LINK_END -->',
     `<p class="gl-row"><a href="${url}">${n} ${esc(t.name.toLowerCase())} questions asked in TNPSC exams (PYQ) →</a></p>`,
-    '<section class="mg-seo-study"');
+    ['<section class="mg-seo-study"', '<section class="ibento"']);
 }
 console.log(built.map(({ t, n }) => `${t.slug}: ${n}`).join(', '));

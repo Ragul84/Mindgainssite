@@ -419,3 +419,5 @@ console.log('pages', urls.length);
 
 // Topic-wise TNPSC PYQ pages and their hub/quiz links (see scripts/build-pyq-topics.cjs).
 require('./build-pyq-topics.cjs');
+// Subject-wise analysis block on each UPSC year page (see scripts/seo/upsc-year-guide.cjs).
+require('./seo/upsc-year-guide.cjs');
