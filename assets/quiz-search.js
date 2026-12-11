@@ -189,6 +189,67 @@
   // The bank is no longer public: the Worker deals a round of questions without answers and
   // reveals each answer only after a pick, against a token tied to this round.
   const set = (src || '').replace(/^.*\/assets\/quiz-data\//, '').replace(/\.json$/, '');
+  const passageBank = /(?:^|\/)comprehension(?:\/|$)/i.test(set);
+  const layoutStyles = document.createElement('link');
+  layoutStyles.rel = 'stylesheet';
+  layoutStyles.href = '/assets/mg-question-layout.css?v=1';
+  document.head.appendChild(layoutStyles);
+  const layoutReady = new Promise((resolve) => {
+    const script = document.createElement('script');
+    script.src = '/assets/mg-question-layout.js?v=1';
+    script.onload = resolve;
+    script.onerror = resolve;
+    document.head.appendChild(script);
+  });
+
+  function bindPassageToggle(container) {
+    const body = container.querySelector('.qb[data-f]');
+    if (!body) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'layout-toggle';
+    function toggle(expanded) {
+      body.classList.toggle('is-folded', !expanded);
+      button.setAttribute('aria-expanded', String(expanded));
+      button.textContent = expanded ? 'Hide passage' : 'Read full passage';
+    }
+    button.addEventListener('click', () => toggle(button.getAttribute('aria-expanded') !== 'true'));
+    toggle(false);
+    container.appendChild(button);
+  }
+
+  function applyQuestionLayout(container, text, pre) {
+    if (!window.MGQuestionLayout) return false;
+    const layout = window.MGQuestionLayout.stemHtml({ q: text, passage: passageBank }, pre);
+    if (!layout.struct && !layout.split && !layout.fold) return false;
+    container.classList.add('mg-exam-layout');
+    container.innerHTML = layout.html;
+    bindPassageToggle(container);
+    return true;
+  }
+
+  function formatOption(option) {
+    return window.MGQuestionLayout ? window.MGQuestionLayout.optionHtml(option) : esc(option);
+  }
+
+  layoutReady.then(() => {
+    for (const card of document.querySelectorAll('article.mg-seo-question:not(.pq)')) {
+      const heading = card.querySelector('h3');
+      if (!heading || heading.querySelector('button, img, a')) continue;
+      const number = heading.textContent.match(/^\s*\d+\.\s+/);
+      const text = number ? heading.textContent.slice(number[0].length) : heading.textContent;
+      applyQuestionLayout(heading, text, number ? esc(number[0]) : '');
+      for (const element of card.querySelectorAll('ol[type="A"] > li, .o button > span')) {
+        if (element.children.length) continue;
+        const original = element.textContent;
+        const html = formatOption(original);
+        if (html !== esc(original) && html.includes('option-code')) {
+          element.classList.add('mg-option-code');
+          element.innerHTML = html;
+        }
+      }
+    }
+  });
   let round = null;
   // Network helpers: every quiz API call gets a timeout, so a dropped connection can never leave the player stuck.
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -373,7 +434,8 @@
     // ── Render question text with structured statement formatting ─────────
     const effectiveOptions = q.options;
 
-    qEl.innerHTML = formatExamQuestionText(q.question);
+    qEl.classList.remove('mg-exam-layout');
+    if (!applyQuestionLayout(qEl, q.question)) qEl.innerHTML = formatExamQuestionText(q.question);
 
     // ── Render options with badge labels ──────────────────────────────────
     optsEl.innerHTML = effectiveOptions
@@ -381,7 +443,7 @@
         (o, i) =>
           `<button type="button" data-option="${i}">
             <span class="opt-badge">${String.fromCharCode(65 + i)}</span>
-            <span class="opt-text">${esc(o)}</span>
+            <span class="opt-text mg-option-code">${formatOption(o)}</span>
           </button>`
       )
       .join('');
@@ -550,7 +612,7 @@
   async function begin() {
     startBtn.disabled = true;
     setStartLabel('Loading…');
-    try { await load(); } catch (e) {
+    try { await Promise.all([load(), Promise.race([layoutReady, sleep(1000)])]); } catch (e) {
       startBtn.disabled = false;
       setStartLabel(e.message === 'busy' ? 'Busy, try again in a minute' : 'Could not load, tap to retry');
       return;

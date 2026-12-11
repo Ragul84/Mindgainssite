@@ -1,0 +1,20 @@
+.mg-exam-layout{display:flex;flex-direction:column;min-width:0;font:400 1rem/1.55 Inter,"Noto Sans Tamil","Nirmala UI",sans-serif;overflow-wrap:anywhere}
+.mg-exam-layout .qb{order:0;white-space:pre-line}
+.mg-exam-layout .qb[data-f]{font-size:.92em;font-weight:400}
+.mg-exam-layout .qb.is-folded{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.mg-exam-layout .ql,.mg-exam-layout .ql2,.mg-exam-layout .sl,.mg-exam-layout .qa{font-weight:700}
+.mg-exam-layout .ql2,.mg-exam-layout .px,.mg-exam-layout .tr,.mg-exam-layout .passage-source{display:block;margin-top:.35em}
+.mg-exam-layout .passage-source{font-size:.86em;font-weight:600}
+.mg-exam-layout .it{display:block;padding-block:.18em;font-weight:400}
+.mg-exam-layout .sl{margin-inline-end:.25em}
+.mg-exam-layout .match-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.55rem;margin-top:.35rem}
+.mg-exam-layout .match-lists>span:last-child{border-inline-start:1px solid #94a3b8;padding-inline-start:.55rem}
+.mg-exam-layout .gs{display:none}
+.mg-exam-layout .layout-toggle{order:1;align-self:flex-start;min-height:44px;padding:0;border:0;background:none;color:inherit;font:600 .875rem Inter,sans-serif;text-decoration:underline;cursor:pointer}
+.mg-exam-layout .qa{order:2;margin-top:.5rem}
+.mg-option-code .option-code{display:inline-grid;grid-template-columns:repeat(4,minmax(2.5em,auto));gap:.15rem .55rem}
+.mg-option-code .pc{white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:540px){
+  .mg-exam-layout .it{font-size:.875rem}
+  .mg-option-code .option-code{grid-template-columns:repeat(2,minmax(2.5em,auto))}
+}

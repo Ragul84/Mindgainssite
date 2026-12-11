@@ -10,6 +10,11 @@ const fixtures = [
   [2025, 'group-4-english', 75, 6, 'qb bl'],
   [2024, 'gs1', 11, 3, 'qa'],
 ];
+const englishPassage = questions.find(q => q.year === 2025 && q.slug === 'group-4-english' && q.n === 90);
+assert(stemHtml(englishPassage).fold);
+assert(stemHtml(englishPassage).html.includes('class="qa">Question:'));
+const practicePassage = require('../../assets/quiz-data/ssc/english/comprehension.json').questions[0];
+assert(stemHtml({ q: practicePassage.question, passage: true }).fold);
 for (const number of [84, 85]) {
   const q = questions.find(q => q.year === 2025 && q.slug === 'group-4-tamil' && q.n === number);
   const result = stemHtml(q);
