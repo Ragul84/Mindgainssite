@@ -110,6 +110,8 @@ body.inner-v2 .py .pq h3{display:flex;flex-direction:column;max-width:32em;margi
 body.inner-v2 .py .pq.ta h3{line-height:1.9!important}
 .py .pq .qb{order:1;display:block}.py .pq .qa{order:3;display:block;margin-top:12px;font-weight:600}.py .pq .fb{order:2}
 .py .pq .qb.f{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.py .pq .qb[data-f]{font-size:.9em;font-weight:400;line-height:1.55}
+.py .pq .passage-source{display:block;margin-bottom:.35em;font-size:.88em;font-weight:600;color:#475569}
 .py .pq .qb.bl{white-space:normal}.py .pq .qb.bl.f{display:block;-webkit-line-clamp:unset;max-height:158px;-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent)}
 .py .pq .ql,.py .pq .ql2,.py .pq .sx,.py .pq .tr{white-space:pre-line}.py .pq .ql{display:inline}.py .pq .it .qn{margin-right:6px;font-size:18.5px;line-height:1}
 .py .pq .ql{font-weight:700}

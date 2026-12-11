@@ -14,8 +14,18 @@ const ASK_START = /^(Which|What|Who|Whom|Whose|Where|When|How|Why|Select|Choose|
 const ASK_HAS = /\?\s*$|\b(correct|incorrect|true|false|code|codes|answer|option|options|sequence|order)\b[^.?!]*[:.?]?\s*$/i;
 const OPENERS = /\s(?=(?:In how many of the|How many of the|Which of the (?:above|following|statements|pairs)|Which one of the|Which among|Select the (?:correct )?(?:answer|code)|Choose the (?:correct )?(?:answer|option|code)|Using the codes?|What is the|What are the|From these, which|In the recent past, which)\b)/gi;
 const isAsk = (x) => { const y = x.trim(); return y.length >= 12 && y.length <= 260 && (ASK_START.test(y) || /\?\s*$/.test(y)) && ASK_HAS.test(y); };
+const TAMIL_ASK_END = /(?:\?|(?:கண்டறிக|தேர்ந்தெடு(?:க்கவும்|க்க|ங்கள்)?|குறிப்பிடுக|விடையளிக்க|எழுதுக)[.?!]?)\s*$/u;
 function splitAsk(text) {
   const t = String(text);
+  // Tamil comprehension papers often put the actual prompt on the final line.
+  const line = t.lastIndexOf('\n');
+  if (line > 210 && TA.test(t.slice(line + 1))) {
+    const body = t.slice(0, line).trimEnd();
+    const rest = t.slice(body.length);
+    const sep = rest.match(/^\s+/)[0];
+    const ask = rest.slice(sep.length);
+    if (ask.length >= 12 && ask.length <= 260 && TAMIL_ASK_END.test(ask) && !findMarkers(ask)) return { body, sep, ask };
+  }
   // cut points: sentence ends (not abbreviations), line breaks, and the usual ask openers
   const cuts = new Set();
   const re = /([.?!:])(\s+)(?=[A-Z("\u2018\u201c\d])/g; let m;
@@ -216,10 +226,13 @@ function stemHtml(q, pre = '', post = '') {
   // a question that opens straight with a list (no lead line): the number goes inside the first item so it stays on that line
   const lead0 = st && st[0].g && st[0].g.lead, numIn = st && !lead0 && st[0].g;
   const instruction = !st && body.match(/^([^:\n]{3,190}:)[ \t]*(?=\n|["“‘])/u);
-  const inner = st ? structHtml(st, terms, numIn ? pre : '') : instruction
+  const sourceHeading = !st && sp && body.match(/^[^\n]+\b\d{4}\s*[-–]\s*\d{4}[ \t]*\n\d+(?:\.\d+)+[^\n]+:\s*(?=\n|\S)/u);
+  const inner = st ? structHtml(st, terms, numIn ? pre : '') : sourceHeading
+    ? `<span class="passage-source">${pre}${markup(sourceHeading[0].trimEnd(), 0, terms)}</span> ${markup(body.slice(sourceHeading[0].length), sourceHeading[0].length, terms)}`
+    : instruction
     ? `<span class="ql">${markup(instruction[1], 0, terms)}</span><span class="px">${markup(body.slice(instruction[0].length), instruction[0].length, terms)}</span>`
     : markup(body, 0, terms);
-  if (numIn) pre = '';
+  if (numIn || sourceHeading) pre = '';
   if (!sp) return { html: `<span class="${cls}">${pre}${inner}${post}</span>`, fold: false, split: false, struct: !!st };
   const long = !st && bl > 210, ask = markup(sp.ask, bl + sp.sep.length, terms);
   return { html: `<span class="${cls}"${long ? ' data-f="1"' : ''}>${pre}${inner}</span>${sp.sep.includes('\n') ? '\n' : ' '}<span class="qa">${ask}${post}</span>`, fold: long, split: true, struct: !!st };

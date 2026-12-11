@@ -10,6 +10,13 @@ const fixtures = [
   [2025, 'group-4-english', 75, 6, 'qb bl'],
   [2024, 'gs1', 11, 3, 'qa'],
 ];
+for (const number of [84, 85]) {
+  const q = questions.find(q => q.year === 2025 && q.slug === 'group-4-tamil' && q.n === number);
+  const result = stemHtml(q);
+  assert(result.fold && result.split, `Tamil comprehension Q${number}`);
+  assert(result.html.includes('class="qa"'));
+  if (number === 85) assert(result.html.includes('class="passage-source"'));
+}
 for (const [year, slug, number, rows, format] of fixtures) {
   const question = questions.find(q => q.year === year && q.slug === slug && q.n === number);
   assert(question, `${year}/${slug}/${number}`);
