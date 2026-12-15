@@ -16,96 +16,140 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#00d4c7">
   <style>
-    :root{
-      --teal:#00d4c7;--teal-deep:#0b7a72;--teal-ink:#065f5b;
-      --ink:#0f172a;--muted:#5b6b7f;--faint:#55667a;
-      --paper:#f6faf9;--white:#fff;--line:rgba(15,23,42,.09);--line-soft:rgba(15,23,42,.06);
-      --shadow:0 1px 2px rgba(15,23,42,.05),0 14px 40px rgba(15,23,42,.07);
-    }
+    :root{--ink:#102927;--muted:#536964;--surface:#f1f6f3;--line:#d8e4df;--teal:#08766a;--deep:#102d29;--mint:#bdf3ce}
     *{box-sizing:border-box}
-    html{-webkit-text-size-adjust:100%}
-    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+    body{margin:0;background:var(--surface);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
     a{color:inherit;text-decoration:none}
-    .nav{border-bottom:1px solid var(--line-soft);background:var(--white)}
-    .navin{width:min(1120px,calc(100% - 40px));margin:0 auto;height:66px;display:flex;align-items:center;justify-content:space-between}
-    .brand{font:800 19px/1 Poppins,sans-serif;letter-spacing:-.5px;display:flex;align-items:center;gap:9px}
-    .brand i{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--teal),#4aded9);position:relative}
-    .brand i:after{content:'✦';position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-style:normal;font-size:14px}
-    .back{color:#42536a;font-weight:600;font-size:14px}
-    .back:hover{color:var(--teal-ink)}
-    main{min-height:calc(100vh - 66px);display:grid;place-items:center;padding:46px 20px}
-    .card{width:min(500px,100%);background:var(--white);border:1px solid var(--line);border-radius:28px;padding:34px;box-shadow:var(--shadow)}
-    .badge{width:58px;height:58px;border-radius:18px;background:#e6faf8;display:grid;place-items:center;margin:0 auto}
-    .badge img{width:42px;height:42px;border-radius:13px}
-    .eyebrow{display:block;text-align:center;margin:16px 0 6px;color:var(--teal-ink);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-    h1{text-align:center;font:800 32px/1.12 Poppins,sans-serif;letter-spacing:-.02em;margin:0}
-    .sub{text-align:center;color:var(--muted);margin:10px auto 0;max-width:36ch;font-size:15px}
-    .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:20px 0 4px}
-    .chips span{padding:7px 11px;border-radius:999px;background:#f1fbfa;color:var(--teal-ink);font-size:12px;font-weight:700}
-    .fg{margin-top:16px}
-    .fg label{display:block;margin-bottom:6px;color:var(--teal-ink);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-    .fg input,.fg select{width:100%;height:52px;border:1px solid #d7e3e1;border-radius:14px;background:#fff;padding:0 15px;font:600 15px Inter;color:var(--ink)}
-    .fg input:focus,.fg select:focus{outline:none;border-color:var(--teal-deep);box-shadow:0 0 0 3px rgba(0,212,199,.15)}
-    .submit{width:100%;height:54px;margin-top:22px;border:0;border-radius:999px;background:var(--teal-deep);color:#fff;font:800 15px Inter;box-shadow:0 5px 0 var(--teal-ink);cursor:pointer}
-    .submit:active{transform:translateY(3px);box-shadow:0 2px 0 var(--teal-ink)}
-    .submit:disabled{opacity:.7;cursor:default}
-    .success{display:none;margin-top:18px;padding:22px;border-radius:18px;background:#e5faf7;text-align:center}
-    .success .em{font-size:34px;margin-bottom:8px}
-    .success strong{display:block;font:800 17px Poppins,sans-serif;margin-bottom:6px}
-    .success p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
-    .fine{text-align:center;font-size:12px;color:var(--faint);margin:16px 0 0}
-    :focus-visible{outline:2px solid var(--teal-deep);outline-offset:2px;border-radius:4px}
+    .navin{width:min(1160px,calc(100% - 48px));margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font:700 20px/1 Poppins,Inter,sans-serif;letter-spacing:-.04em}
+    .brand img{width:32px;height:32px;border-radius:9px}
+    .back{font-size:13px;font-weight:700;color:var(--muted);padding:8px 0}
+    .back:hover{color:var(--teal)}
+    main{width:min(1080px,calc(100% - 48px));margin:26px auto 64px;display:grid;grid-template-columns:1fr 1.04fr;background:white;border:1px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:0 20px 55px #183d2e10}
+    .hero{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:46px;padding:52px 48px;color:#fff;background:radial-gradient(ellipse at 100% 100%,#1b5a43 0,transparent 66%),var(--deep)}
+    .hero::before,.hero::after{content:'';position:absolute;z-index:-1;pointer-events:none;border:1px solid #bdf3ce21;border-radius:50%;width:440px;aspect-ratio:1;right:-220px;bottom:-190px}
+    .hero::after{width:580px;right:-290px;bottom:-260px}
+    .platform{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--mint)}
+    .platform::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor}
+    h1{margin:18px 0 14px;font:700 clamp(40px,5vw,66px)/1.05 Poppins,Inter,sans-serif;letter-spacing:-.065em;max-width:10ch}
+    h1 span{color:var(--mint)}
+    .sub{margin:0;max-width:29ch;color:#e0ebe4;font-size:16px}
+    .features{width:100%;margin:0;padding:0;list-style:none;display:grid;gap:13px}
+    .features li{display:flex;align-items:center;gap:11px;color:#e6f1e8;font-size:14px;font-weight:600}
+    .features li::before{content:'✓';display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#bdf3ce20;color:var(--mint);font-size:13px}
+    .card{padding:40px 46px}
+    h2{font:700 clamp(25px,3vw,32px)/1.15 Poppins,Inter,sans-serif;letter-spacing:-.055em;margin:0 0 24px}
+    form{display:grid;gap:16px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fg{min-width:0}
+    .fg label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}
+    .optional{color:var(--muted);font-weight:400;margin-inline-start:3px}
+    .fg input,.fg select{width:100%;min-height:47px;border:1px solid var(--line);border-radius:10px;background:#f9fbfa;color:var(--ink);padding:0 12px;font:500 16px Inter,system-ui,sans-serif}
+    .fg input::placeholder{color:#647773}
+    .fg input:focus,.fg select:focus{border-color:var(--teal)}
+    .instagram{display:grid;gap:12px;border:1px solid #eed0df;background:#fff6fa;border-radius:14px;padding:14px}
+    .instagram-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .instagram-title{display:flex;align-items:center;gap:9px;min-width:0}
+    .instagram-title strong,.instagram-title small{display:block}
+    .instagram-title strong{font-size:14px}
+    .instagram-title small{color:#733b5d;font-size:12px}
+    .camera{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:9px;background:#f6dce9;color:#9b2b65}
+    .camera i{position:relative;border:1.7px solid currentColor;border-radius:4px;width:15px;height:15px}
+    .camera i::before,.camera i::after{content:'';position:absolute;border-radius:50%}
+    .camera i::before{inset:3px;border:1.5px solid currentColor}
+    .camera i::after{width:2px;height:2px;right:1px;top:1px;background:currentColor}
+    .follow{display:inline-flex;align-items:center;justify-content:center;padding:8px 11px;min-height:44px;border-radius:10px;background:#9b235e;color:#fff;font-size:13px;font-weight:700;white-space:nowrap}
+    .follow-arrow{margin-inline-start:6px}
+    .follow:hover{background:#7c1849}
+    .instagram input{background:white;border-color:#ead5df}
+    .submit{width:100%;min-height:49px;border:0;border-radius:11px;background:var(--teal);color:white;font:700 15px Inter,sans-serif;cursor:pointer}
+    .submit:hover{background:#0a645b}
+    .submit:disabled{opacity:.65;cursor:wait}
+    .fine{margin:12px 0 0;text-align:center;color:var(--muted);font-size:12px}
+    .success{display:none;padding:20px 22px;border:1px solid #cde7d8;border-radius:14px;background:#edf8f1}
+    .success .em{font-size:25px;margin-bottom:6px}
+    .success strong{display:block;font-size:18px}
+    .success p{margin:8px 0 0;color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+    :focus-visible{outline:2px solid #08766a;outline-offset:3px}
+    @media(max-width:750px){
+      .navin{width:calc(100% - 32px);min-height:64px}
+      main{width:min(490px,calc(100% - 24px));grid-template-columns:minmax(0,1fr);margin:4px auto 32px;border-radius:22px}
+      .hero{padding:27px 22px;gap:18px}
+      h1{font-size:39px;max-width:none;margin:10px 0 6px}
+      .sub{font-size:14px;max-width:none}
+      .features{display:flex;flex-wrap:wrap;gap:8px 15px}
+      .features li{font-size:12px;gap:5px}
+      .features li::before{width:auto;height:auto;background:none;color:var(--mint)}
+      .card{padding:24px 20px}
+      h2{margin-bottom:16px}
+      form{gap:13px}
+      .follow-desktop{display:none}
+    }
+    @media(max-width:370px){.card{padding-inline:14px}.instagram{padding:10px}.instagram-top{gap:6px}.instagram-title{gap:5px}.follow{padding-inline:8px}.form-row{gap:8px}}
   </style>
 </head>
 <body>
 <header class="nav">
   <div class="navin">
-    <a class="brand" href="/"><i aria-hidden="true"></i>MindGains</a>
+    <a class="brand" href="/"><img src="/assets/icons/mindgains-logo-192.png" width="32" height="32" alt="">MindGains</a>
     <a class="back" href="/">← Back to site</a>
   </div>
 </header>
 <main>
-  <section class="card">
-    <div class="badge"><img src="/assets/icons/mindgains-logo-192.png" alt="MindGains"></div>
-    
-    <h1>Get early access.</h1>
-    <p class="sub">Tell us your exam and we'll let you in as spots open — with your Daily Dose already set up.</p>
-    <div class="chips"><span>Daily Dose</span><span>Verified PYQs</span><span>Call Miga</span><span>State League</span></div>
-
+  <section class="hero" aria-labelledby="page-title">
+    <div>
+      <span class="platform">Android beta</span>
+      <h1 id="page-title">Get <span>early access.</span></h1>
+      <p class="sub">Pick your exam. We’ll email you when your spot opens.</p>
+    </div>
+    <ul class="features" aria-label="What you can practise">
+      <li>Previous-year papers</li>
+      <li>Daily Dose</li>
+      <li>Exam practice</li>
+    </ul>
+  </section>
+  <section class="card" aria-labelledby="form-title">
+    <h2 id="form-title">Join the waitlist</h2>
     <form id="get-form" onsubmit="submitEarlyAccess(event)">
       <div class="fg">
         <label for="email">Email address</label>
         <input type="email" id="email" autocomplete="email" placeholder="you@example.com" required>
       </div>
-      <div class="fg">
-        <label for="exam">Which exam are you preparing for?</label>
-        <select id="exam">
-          <option value="upsc">UPSC — Civil Services</option>
-          <option value="tnpsc" selected>TNPSC — Group 1, 2, 4</option>
-          <option value="ssc">SSC — CGL, CHSL, MTS, GD</option>
-          <option value="rrb">RRB / Railway — NTPC, Group D</option>
-          <option value="ncert">NCERT Foundation — Class 6–12</option>
-          <option value="samacheer">Samacheer Kalvi — TN Board</option>
-          <option value="other">Other competitive exam</option>
-        </select>
+      <div class="form-row">
+        <div class="fg">
+          <label for="exam">Your exam</label>
+          <select id="exam">
+            <option value="upsc">UPSC</option>
+            <option value="tnpsc" selected>TNPSC</option>
+            <option value="ssc">SSC</option>
+            <option value="rrb">RRB / Railway</option>
+            <option value="ncert">NCERT</option>
+            <option value="samacheer">Samacheer Kalvi</option>
+            <option value="other">Other exam</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="state">State <span class="optional">Optional</span></label>
+          <input type="text" id="state" autocomplete="address-level1" placeholder="Tamil Nadu">
+        </div>
       </div>
-      <div class="fg">
-        <label for="state">Your state <span style="text-transform:none;font-weight:600;color:var(--faint)">(optional — for the State League)</span></label>
-        <input type="text" id="state" autocomplete="address-level1" placeholder="e.g. Tamil Nadu">
-      </div>
-      <div class="fg">
-        <label for="insta">Instagram username <span style="text-transform:none;font-weight:600;color:var(--faint)">(optional: get 10 free @mindgains_ai answers a day instead of 5)</span></label>
-        <p id="insta-help" style="margin:0 0 8px;font-size:.875rem;line-height:1.5">
-          <a href="https://www.instagram.com/mindgains_ai/" target="_blank" rel="noopener noreferrer">Follow @mindgains_ai on Instagram</a>
-          first, then come back and enter your username below.
-        </p>
-        <input type="text" id="insta" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@yourusername" aria-describedby="insta-help">
+      <div class="instagram">
+        <div class="instagram-top">
+          <div class="instagram-title">
+            <span class="camera" aria-hidden="true"><i></i></span>
+            <div><strong>Instagram</strong><small id="insta-help">10 free answers a day</small></div>
+          </div>
+          <a class="follow" href="https://www.instagram.com/mindgains_ai/" target="_blank" rel="noopener noreferrer" aria-label="Follow MindGains on Instagram (opens in a new tab)"><span>Follow<span class="follow-desktop"> on Instagram</span></span><span class="follow-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="fg">
+          <label for="insta">Your username <span class="optional">Optional</span></label>
+          <input type="text" id="insta" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@yourusername" aria-describedby="insta-help">
+        </div>
       </div>
       <button type="submit" class="submit" id="sub-btn">Join early access</button>
     </form>
-
-    <div class="success" id="success-box"></div>
-    <p class="fine">Free while in beta. We'll only email you about access.</p>
+    <div class="success" id="success-box" role="status"></div>
+    <p class="fine">Free during beta. Email for access only.</p>
   </section>
 </main>
 
