@@ -95,7 +95,11 @@
       </div>
       <div class="fg">
         <label for="insta">Instagram username <span style="text-transform:none;font-weight:600;color:var(--faint)">(optional: get 10 free @mindgains_ai answers a day instead of 5)</span></label>
-        <input type="text" id="insta" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@yourusername">
+        <p id="insta-help" style="margin:0 0 8px;font-size:.875rem;line-height:1.5">
+          <a href="https://www.instagram.com/mindgains_ai/" target="_blank" rel="noopener noreferrer">Follow @mindgains_ai on Instagram</a>
+          first, then come back and enter your username below.
+        </p>
+        <input type="text" id="insta" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="@yourusername" aria-describedby="insta-help">
       </div>
       <button type="submit" class="submit" id="sub-btn">Join early access</button>
     </form>
