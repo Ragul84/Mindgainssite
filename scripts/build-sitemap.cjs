@@ -34,7 +34,6 @@ function weightFor(url) {
   if (url === '/current-affairs') return { p: '0.9', f: 'daily' };
   if (url === '/nationlap' || url === '/quiz') return { p: '0.8', f: 'weekly' };
   if (/^\/(upsc|tnpsc|ssc|rrb|ncert|samacheer)$/.test(url)) return { p: '0.8', f: 'weekly' };
-  if (/\/mcq-questions$/.test(url)) return { p: '0.6', f: 'monthly' };
   if (/^\/(blog|editorial)/.test(url)) return { p: '0.6', f: 'monthly' };
   const depth = url.split('/').filter(Boolean).length;
   return { p: depth <= 2 ? '0.7' : '0.6', f: 'monthly' };
@@ -61,7 +60,7 @@ for (const file of walk(ROOT)) {
   let url = '/' + path.relative(ROOT, file).split(path.sep).join('/');
   url = url.replace(/\/index\.html$/, '');
   if (url === '') url = '/';
-  if (EXCLUDE.has(url) || /^\/(?:nationlap|pro|play\/(?:theatre|cutoff-run))(?:\/|$)/.test(url)) continue;
+  if (EXCLUDE.has(url) || /\/mcq-questions$/.test(url) || /^\/(?:nationlap|pro|play\/(?:theatre|cutoff-run))(?:\/|$)/.test(url)) continue;
 
   // A canonical pointing elsewhere means this URL is not the one to index.
   const canon = (html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i) || [])[1];
