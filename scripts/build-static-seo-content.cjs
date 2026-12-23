@@ -48,7 +48,9 @@ function replaceBlock(html, start, end, content, anchor) {
 const PREVIEW_N = 25;
 const { classTopic, studyMeta, META_CSS } = require('./lib/study-header.cjs');
 function previewMarkup(item, from = 0) {
-  const preview = item.examples.slice(from, from + PREVIEW_N);
+  // Topic page: distinct question types only (scripts/lib/diverse-examples.cjs), even if that is fewer than 25.
+  const end = from === 0 && item.examples.distinct ? Math.min(PREVIEW_N, item.examples.distinct) : from + PREVIEW_N;
+  const preview = item.examples.slice(from, end);
   const topic = classTopic(item.topic);
   return `<!-- MG_STATIC_PREVIEW_START -->
 <section class="mg-seo-study" aria-labelledby="mg-study-title">
@@ -80,14 +82,16 @@ function schemaMarkup(item, from = 0, suffix = '') {
 function styleMarkup() {
   return `<!-- MG_SEO_STYLE_START --><link rel="stylesheet" href="/assets/mg-explain.css?v=${MGX_CSS_V}"><style>.mg-seo-study{margin:24px 0;padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.045)}.mg-seo-kicker{margin:0 0 8px;color:#67e8f9;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}.mg-seo-study h2{margin:0 0 12px;font-size:clamp(26px,4vw,38px)}.mg-seo-study>p{max-width:860px;color:#dbeafe;line-height:1.6}.mg-seo-questions{display:grid;gap:12px;margin-top:18px}.mg-seo-question{min-width:0;overflow-wrap:anywhere;padding:18px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(0,0,0,.16)}.mg-seo-question h3{margin:0 0 12px;font-size:18px;line-height:1.4}.mg-seo-question ol{padding-left:26px;color:#dbeafe;line-height:1.6}.mg-seo-question p{color:#cbd5e1;line-height:1.55}.mg-seo-note{font-weight:700}${META_CSS}@media(max-width:700px){.mg-seo-study{padding:17px}.mg-seo-question{padding:14px}}</style><!-- MG_SEO_STYLE_END -->`;
 }
+// /mcq-questions/ starts where the topic page preview stopped, so the two pages never show the same question.
+function mcqStart(item) { return item.examples.length > PREVIEW_N ? Math.min(PREVIEW_N, item.examples.distinct || PREVIEW_N) : 0; }
 function mcqPage(item) {
   const url = `${SITE}/${item.exam}/${item.subject}/${item.topicSlug}/mcq-questions/`;
   const label = /^class\s*(\d+)$/i.test(item.topic)
     ? item.topic.replace(/^class\s*(\d+)$/i, 'Class $1') + ' ' + item.subjectName : item.topic;
   const title = `${label} MCQ Questions for ${item.examName} with Answers | MindGains`;
   const description = `Practice ${item.questions.length.toLocaleString('en-IN')} ${item.topic} MCQ questions for ${item.examName} ${item.subjectName}, with answers and explanations.`;
-  const body = previewMarkup(item, item.examples.length > PREVIEW_N ? PREVIEW_N : 0).replace('<!-- MG_STATIC_PREVIEW_START -->', '').replace('<!-- MG_STATIC_PREVIEW_END -->', '');
-  const schema = schemaMarkup(item, item.examples.length > PREVIEW_N ? PREVIEW_N : 0, 'mcq-questions/').replace('<!-- MG_LEARNING_SCHEMA_START -->', '').replace('<!-- MG_LEARNING_SCHEMA_END -->', '');
+  const body = previewMarkup(item, mcqStart(item)).replace('<!-- MG_STATIC_PREVIEW_START -->', '').replace('<!-- MG_STATIC_PREVIEW_END -->', '');
+  const schema = schemaMarkup(item, mcqStart(item), 'mcq-questions/').replace('<!-- MG_LEARNING_SCHEMA_START -->', '').replace('<!-- MG_LEARNING_SCHEMA_END -->', '');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${url}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/assets/quiz-hub.css">${styleMarkup()}${schema}</head><body><header class="site-nav"><a class="brand" href="/">MindGains</a><nav><a href="/quiz/">Quiz Hub</a><a href="/${item.exam}/${item.subject}/${item.topicSlug}/">Interactive quiz</a></nav></header><main><section class="topic-hero"><p class="eyebrow">${esc(item.examName)} · ${esc(item.subjectName)}</p><h1>${esc(item.topic)} MCQ Questions</h1><p>${esc(description)}</p></section>${body}<section class="app-bridge"><h2>Practise the complete set</h2><p>Take the full ${item.questions.length.toLocaleString('en-IN')}-question ${esc(item.topic)} quiz in a shuffled, interactive format.</p><a class="start" href="/${item.exam}/${item.subject}/${item.topicSlug}/">Start ${esc(item.topic)} quiz</a></section></main></body></html>`;
 }
 function updateSitemap(urls) {
@@ -173,7 +177,7 @@ for (const dataFile of readJsonFiles(DATA_ROOT)) {
   let item;
   try { item = JSON.parse(fs.readFileSync(dataFile, 'utf8')); } catch { skipped++; continue; }
   if (!Array.isArray(item.questions) || !item.questions.length) { skipped++; continue; }
-  const context = { exam, subject, topicSlug, examName: item.exam || EXAM_NAMES[exam] || humanize(exam), subjectName: item.subject || subjectName(subject), topic: item.topic || humanize(topicSlug), questions: item.questions.filter(require("../worker/practice-eligibility.cjs").usable), examples: item.questions.filter(require("../worker/practice-eligibility.cjs").exampleReady), level: /^class\d+$/i.test(topicSlug) ? topicSlug.replace(/class/i, 'Class ') : `${EXAM_NAMES[exam] || humanize(exam)} preparation` };
+  const context = { exam, subject, topicSlug, examName: item.exam || EXAM_NAMES[exam] || humanize(exam), subjectName: item.subject || subjectName(subject), topic: item.topic || humanize(topicSlug), questions: item.questions.filter(require("../worker/practice-eligibility.cjs").usable), examples: require("./lib/diverse-examples.cjs").diverseExamples(item.questions.filter(require("../worker/practice-eligibility.cjs").exampleReady)), level: /^class\d+$/i.test(topicSlug) ? topicSlug.replace(/class/i, 'Class ') : `${EXAM_NAMES[exam] || humanize(exam)} preparation` };
   if (!fs.existsSync(pageFile)) {
     if (!CLUSTER_PATHS.has(`${exam}/${subject}/${topicSlug}`)) { skipped++; continue; }
     fs.mkdirSync(path.dirname(pageFile), { recursive: true });
@@ -182,7 +186,11 @@ for (const dataFile of readJsonFiles(DATA_ROOT)) {
   let html = fs.readFileSync(pageFile, 'utf8');
   html = replaceBlock(html, '<!-- MG_SEO_STYLE_START -->', '<!-- MG_SEO_STYLE_END -->', styleMarkup(), '</head>');
   html = replaceBlock(html, '<!-- MG_LEARNING_SCHEMA_START -->', '<!-- MG_LEARNING_SCHEMA_END -->', schemaMarkup(context), '</head>');
-  html = replaceBlock(html, '<!-- MG_STATIC_PREVIEW_START -->', '<!-- MG_STATIC_PREVIEW_END -->', previewMarkup(context), '<section class="quiz-player"');
+  // Keep what other builders placed inside the block before the study section (how-to guides,
+  // the topic-wise PYQ links from scripts/seo/topic-pyq-block.cjs); only the study section is regenerated.
+  const keepFrom = html.indexOf('<!-- MG_STATIC_PREVIEW_START -->'), keepTo = html.indexOf('<section class="mg-seo-study" aria-labelledby="mg-study-title"', keepFrom);
+  const kept = keepFrom >= 0 && keepTo > keepFrom && keepTo < html.indexOf('<!-- MG_STATIC_PREVIEW_END -->') ? html.slice(keepFrom + '<!-- MG_STATIC_PREVIEW_START -->'.length, keepTo) : '';
+  html = replaceBlock(html, '<!-- MG_STATIC_PREVIEW_START -->', '<!-- MG_STATIC_PREVIEW_END -->', previewMarkup(context).replace('<!-- MG_STATIC_PREVIEW_START -->\n', `<!-- MG_STATIC_PREVIEW_START -->${kept}`), '<section class="quiz-player"');
   fs.writeFileSync(pageFile, html);
   canonicalUpdated++;
   const dir = path.join(ROOT, exam, subject, topicSlug, 'mcq-questions');
