@@ -28,7 +28,7 @@ const FOOTER = `<footer class="mg-foot">
       <li><a href="/nationlap/">NationLap</a></li><li><a href="/play/theatre/">Live Theatre</a></li><li><a href="/pyq/">Previous year questions</a></li><li><a href="/editorial/">Editorial</a></li>
     </ul></nav>
     <nav aria-label="Company"><h4>Company</h4><ul>
-      <li><a href="/about/">About MindGains</a></li><li><a href="/get/">Get the app</a></li><li><a href="/blog/">Blog</a></li>
+      <li><a href="/about/">About MindGains</a></li><li><a href="/how-we-make-questions/">How we make questions</a></li><li><a href="/get/">Get the app</a></li><li><a href="/blog/">Blog</a></li>
       <li><a href="/pro/">Pricing</a></li><li><a href="/contact/">Contact us</a></li>
     </ul></nav>
   </div>
