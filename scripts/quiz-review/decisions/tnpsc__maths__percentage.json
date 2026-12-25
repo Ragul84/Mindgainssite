@@ -1,17 +1,5469 @@
 {
  "retire": [
+  9,
+  11,
+  14,
+  17,
+  30,
+  40,
+  54,
+  55,
+  56,
+  57,
+  64,
+  67,
+  78,
+  79,
+  80,
+  83,
+  87,
+  88,
+  89,
+  94,
+  97,
+  99,
+  100,
+  101,
+  102,
+  109,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  129,
+  133,
+  136,
+  137,
+  141,
+  142,
+  143,
+  153,
+  154,
+  155,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  173,
+  174,
+  175,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  200,
+  205,
+  206,
+  207,
+  208,
+  210,
+  213,
+  214,
+  215,
+  216,
+  218,
+  219,
+  220,
+  227,
+  228,
+  229,
+  231,
+  232,
+  235,
+  239,
+  240,
+  241,
+  242,
+  243,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  254,
+  256,
+  257,
+  258,
+  261,
+  263,
+  264,
+  265,
+  266,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  280,
+  281,
+  285,
+  286,
+  287,
+  290,
+  291,
+  292,
+  293,
+  296,
+  306,
+  310,
+  311,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349,
+  350,
+  352,
+  355,
+  356,
+  357,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365,
+  367,
+  368,
+  370,
+  371,
+  372,
+  373,
+  374,
+  377,
+  381,
+  382,
+  383,
+  384,
+  385,
+  386,
+  387,
+  388,
+  389,
+  393,
+  394,
+  398,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  416,
+  419,
+  420,
+  422,
+  423,
+  424,
+  425,
+  426,
+  430,
+  431,
+  432,
+  438,
+  439,
+  440,
+  441,
+  442,
+  443,
+  444,
+  448,
+  449,
+  450,
+  451,
+  452,
+  453,
+  454,
+  463,
+  464,
+  465,
+  466,
+  467,
+  468,
+  472,
+  473,
+  479,
+  485,
+  487,
+  489,
+  490,
+  491,
+  492,
+  493,
+  494,
+  495,
+  497,
+  498,
+  499,
+  500,
+  501,
+  502,
+  503,
+  504,
+  505,
+  506,
+  507,
+  508,
+  509,
+  510,
+  511,
+  512,
+  513,
+  514,
+  515,
+  516,
+  517,
+  518,
+  519,
+  520,
+  521,
+  522,
+  523,
+  524,
+  525,
+  526,
+  527,
+  528,
+  529,
+  530,
+  536,
+  537,
+  540,
+  541,
+  542,
+  558,
+  559,
+  560,
+  561,
+  562,
+  563,
+  570,
+  573,
+  574,
+  576,
+  578,
+  579,
+  580,
+  581,
+  582,
+  584,
+  586,
+  587,
+  588,
+  589,
+  590,
+  591,
+  592,
+  593,
+  594,
+  595,
+  596,
+  598,
+  599,
+  600,
+  602,
+  603,
+  604,
+  605,
+  606,
+  607,
+  608,
+  609,
+  610,
+  611,
+  613,
+  615,
+  616,
+  617,
+  619,
+  620,
+  621,
+  622,
+  623,
+  624,
+  625,
+  626,
+  627,
+  628,
+  629,
+  630,
+  631,
+  632,
+  633,
+  634,
+  635,
+  636,
+  637,
+  638,
+  639,
+  640,
+  641,
+  642,
+  643,
+  644,
+  645,
+  646,
+  647,
+  648,
+  649,
+  650,
+  655,
+  656,
+  658,
+  659,
+  660,
+  661,
+  662,
+  675,
+  676,
+  677,
+  678,
+  679,
+  680,
+  684,
+  685,
+  686,
+  687,
+  688,
+  689,
+  690,
+  691,
+  693,
+  699,
+  700,
+  701,
+  702,
+  703,
+  704,
+  708,
+  709,
+  710,
+  717,
+  726,
+  729,
+  730,
+  731,
+  732,
+  734,
   735,
+  736,
+  737,
+  738,
+  745,
+  746,
+  747,
+  748,
+  749,
+  750,
+  751,
+  752,
+  753,
+  754,
+  755,
+  756,
+  760,
+  761,
+  762,
+  763,
+  764,
+  765,
+  766,
+  767,
+  770,
+  773,
+  774,
+  775,
+  776,
+  777,
+  778,
+  779,
+  783,
+  784,
+  785,
+  788,
+  795,
+  796,
+  797,
+  799,
+  804,
+  807,
+  808,
+  809,
+  810,
+  811,
+  813,
+  818,
   822,
   826,
   828,
   829,
+  834,
+  838,
+  845,
+  849,
+  851,
+  852,
+  853,
+  860,
+  864,
+  867,
+  870,
+  871,
+  873,
+  875,
+  877,
+  878,
+  879,
+  886,
+  887,
+  888,
+  889,
+  890,
+  891,
+  894,
+  895,
+  896,
+  897,
+  899,
+  900,
+  902,
+  904,
+  905,
+  906,
+  907,
+  911,
+  912,
+  913,
+  914,
+  915,
+  916,
+  917,
+  920,
+  921,
+  922,
+  923,
+  924,
+  926,
+  927,
+  928,
+  929,
+  930,
+  931,
   932,
   933,
   934,
   935,
   936,
   937,
-  1345
+  939,
+  942,
+  949,
+  950,
+  951,
+  958,
+  959,
+  960,
+  970,
+  971,
+  973,
+  975,
+  976,
+  977,
+  979,
+  983,
+  984,
+  985,
+  989,
+  990,
+  991,
+  995,
+  996,
+  997,
+  998,
+  999,
+  1000,
+  1001,
+  1004,
+  1006,
+  1007,
+  1008,
+  1009,
+  1010,
+  1015,
+  1017,
+  1018,
+  1022,
+  1025,
+  1027,
+  1031,
+  1032,
+  1033,
+  1037,
+  1039,
+  1041,
+  1042,
+  1043,
+  1044,
+  1045,
+  1048,
+  1049,
+  1050,
+  1054,
+  1055,
+  1056,
+  1057,
+  1058,
+  1059,
+  1060,
+  1061,
+  1065,
+  1066,
+  1068,
+  1070,
+  1071,
+  1072,
+  1073,
+  1074,
+  1075,
+  1082,
+  1083,
+  1084,
+  1085,
+  1086,
+  1087,
+  1088,
+  1089,
+  1093,
+  1094,
+  1095,
+  1099,
+  1100,
+  1101,
+  1102,
+  1103,
+  1104,
+  1105,
+  1106,
+  1107,
+  1108,
+  1109,
+  1110,
+  1111,
+  1112,
+  1113,
+  1114,
+  1115,
+  1116,
+  1117,
+  1118,
+  1119,
+  1120,
+  1121,
+  1122,
+  1123,
+  1124,
+  1125,
+  1126,
+  1127,
+  1128,
+  1129,
+  1130,
+  1131,
+  1132,
+  1133,
+  1134,
+  1135,
+  1136,
+  1137,
+  1138,
+  1141,
+  1144,
+  1147,
+  1148,
+  1154,
+  1155,
+  1156,
+  1160,
+  1163,
+  1164,
+  1165,
+  1167,
+  1168,
+  1169,
+  1170,
+  1171,
+  1172,
+  1173,
+  1174,
+  1175,
+  1177,
+  1178,
+  1179,
+  1181,
+  1182,
+  1184,
+  1185,
+  1186,
+  1190,
+  1191,
+  1192,
+  1194,
+  1195,
+  1196,
+  1197,
+  1198,
+  1202,
+  1203,
+  1204,
+  1205,
+  1206,
+  1207,
+  1211,
+  1214,
+  1215,
+  1217,
+  1219,
+  1220,
+  1221,
+  1222,
+  1228,
+  1229,
+  1230,
+  1231,
+  1232,
+  1233,
+  1237,
+  1238,
+  1239,
+  1244,
+  1245,
+  1246,
+  1248,
+  1254,
+  1255,
+  1256,
+  1257,
+  1258,
+  1259,
+  1260,
+  1261,
+  1262,
+  1266,
+  1267,
+  1268,
+  1275,
+  1276,
+  1278,
+  1279,
+  1282,
+  1283,
+  1284,
+  1285,
+  1286,
+  1287,
+  1288,
+  1292,
+  1293,
+  1294,
+  1295,
+  1296,
+  1297,
+  1298,
+  1302,
+  1303,
+  1304,
+  1305,
+  1306,
+  1307,
+  1312,
+  1313,
+  1314,
+  1315,
+  1316,
+  1327,
+  1328,
+  1329,
+  1330,
+  1339,
+  1341,
+  1342,
+  1343,
+  1344,
+  1345,
+  1349,
+  1350,
+  1359,
+  1360,
+  1362,
+  1364,
+  1366,
+  1367,
+  1368,
+  1369,
+  1371,
+  1372,
+  1373,
+  1374,
+  1378,
+  1379,
+  1380,
+  1384,
+  1385,
+  1386,
+  1387,
+  1388,
+  1389,
+  1390,
+  1391,
+  1392,
+  1393,
+  1394,
+  1395,
+  1396,
+  1399,
+  1400,
+  1401,
+  1402,
+  1403,
+  1404,
+  1406,
+  1409,
+  1410,
+  1411,
+  1412,
+  1413,
+  1414,
+  1415,
+  1416,
+  1417,
+  1418,
+  1419,
+  1420,
+  1421,
+  1424,
+  1425,
+  1426,
+  1427,
+  1430,
+  1432,
+  1433,
+  1434,
+  1435,
+  1436,
+  1437,
+  1438,
+  1439,
+  1440,
+  1441,
+  1442,
+  1443,
+  1444,
+  1445,
+  1447,
+  1448,
+  1449,
+  1450,
+  1451,
+  1452,
+  1453,
+  1454,
+  1456,
+  1457,
+  1458,
+  1459,
+  1460,
+  1464,
+  1465,
+  1466,
+  1467,
+  1468,
+  1469,
+  1470,
+  1471,
+  1472,
+  1473,
+  1474,
+  1475,
+  1476,
+  1477,
+  1478,
+  1479,
+  1480,
+  1481,
+  1482,
+  1484,
+  1486,
+  1487,
+  1488,
+  1489,
+  1491,
+  1492,
+  1493,
+  1495,
+  1497,
+  1498,
+  1499,
+  1501,
+  1503,
+  1504,
+  1505,
+  1506,
+  1507,
+  1508,
+  1509,
+  1510,
+  1511,
+  1512,
+  1513,
+  1514,
+  1518,
+  1519,
+  1521,
+  1522,
+  1523,
+  1524,
+  1525,
+  1526,
+  1527,
+  1528,
+  1529,
+  1530,
+  1531,
+  1532,
+  1533,
+  1537,
+  1538,
+  1539,
+  1540,
+  1541,
+  1542,
+  1543,
+  1544,
+  1545,
+  1546,
+  1547,
+  1548,
+  1549,
+  1550,
+  1551,
+  1552,
+  1553,
+  1554,
+  1555,
+  1556,
+  1557,
+  1560,
+  1561,
+  1562,
+  1563,
+  1566,
+  1567,
+  1569,
+  1570,
+  1572,
+  1573,
+  1574,
+  1576,
+  1577,
+  1578,
+  1579,
+  1580,
+  1581,
+  1583,
+  1585,
+  1586,
+  1587,
+  1588,
+  1589,
+  1590,
+  1591,
+  1592,
+  1593,
+  1596,
+  1601,
+  1603,
+  1606,
+  1607,
+  1608,
+  1612,
+  1620,
+  1624,
+  1627,
+  1629,
+  1630,
+  1631,
+  1633,
+  1634,
+  1635,
+  1636,
+  1637,
+  1638,
+  1639,
+  1640,
+  1641,
+  1643,
+  1644,
+  1645,
+  1646,
+  1647,
+  1648,
+  1650,
+  1653,
+  1656,
+  1657,
+  1660,
+  1668,
+  1669,
+  1670,
+  1671,
+  1672,
+  1673,
+  1677,
+  1678,
+  1679,
+  1680,
+  1681,
+  1682,
+  1685,
+  1686,
+  1687,
+  1690,
+  1692,
+  1694,
+  1695,
+  1696,
+  1699,
+  1700,
+  1705,
+  1706,
+  1707,
+  1711,
+  1712,
+  1713,
+  1714,
+  1715,
+  1716,
+  1717,
+  1718,
+  1719,
+  1720,
+  1721,
+  1725,
+  1726,
+  1727,
+  1728,
+  1729,
+  1730,
+  1731,
+  1732,
+  1733,
+  1743,
+  1744,
+  1745,
+  1746,
+  1747,
+  1748,
+  1749,
+  1750,
+  1751,
+  1752,
+  1753,
+  1754,
+  1757,
+  1758,
+  1759,
+  1760,
+  1761,
+  1762,
+  1763,
+  1764,
+  1765,
+  1766,
+  1767,
+  1768,
+  1770,
+  1776,
+  1777,
+  1778,
+  1779,
+  1781,
+  1782,
+  1783,
+  1786,
+  1787,
+  1788,
+  1792,
+  1793,
+  1794,
+  1795,
+  1796,
+  1797,
+  1798,
+  1799,
+  1800,
+  1805,
+  1807,
+  1809,
+  1810,
+  1811,
+  1813,
+  1814,
+  1815,
+  1817,
+  1818,
+  1819,
+  1820,
+  1821,
+  1822,
+  1823,
+  1824,
+  1825,
+  1826,
+  1827,
+  1828,
+  1829,
+  1830,
+  1831,
+  1832,
+  1835,
+  1836,
+  1837,
+  1838,
+  1839,
+  1840,
+  1841,
+  1842,
+  1843,
+  1847,
+  1848,
+  1849,
+  1850,
+  1851,
+  1852,
+  1853,
+  1854,
+  1855,
+  1856,
+  1857,
+  1858,
+  1859,
+  1860,
+  1861,
+  1862,
+  1863,
+  1864,
+  1865,
+  1866,
+  1867,
+  1868,
+  1869,
+  1870,
+  1871,
+  1872,
+  1873,
+  1874,
+  1876,
+  1884,
+  1885,
+  1886,
+  1887,
+  1889,
+  1894,
+  1896,
+  1899,
+  1902,
+  1903,
+  1904,
+  1908,
+  1909,
+  1910,
+  1911,
+  1912,
+  1913,
+  1914,
+  1915,
+  1916,
+  1917,
+  1918
  ],
- "fix": {}
+ "fix": {
+  "22": {
+   "explanation": "Discount = 20% of 100 = ₹20. Selling price = 100 − 20 = 80.",
+   "options": [
+    "90",
+    "70",
+    "60",
+    "80"
+   ],
+   "answer_index": 3
+  },
+  "23": {
+   "explanation": "10% of 50 = 50 × 10/100 = 5."
+  },
+  "24": {
+   "explanation": "Increase = 15% of 200 = 30. New price = 200 + 30 = 230.",
+   "options": [
+    "240",
+    "250",
+    "260",
+    "230"
+   ],
+   "answer_index": 3
+  },
+  "25": {
+   "explanation": "(12 ÷ 60) × 100 = 0.2 × 100 = 20%."
+  },
+  "26": {
+   "answer_index": 0,
+   "explanation": "Take the number as 100. After +25% it is 125; after −20% it is 125 × 0.8 = 100. The number is back to 100, so the overall change is 0%."
+  },
+  "27": {
+   "explanation": "Discount = 10% of 500 = ₹50. You pay 500 − 50 = ₹450."
+  },
+  "29": {
+   "answer_index": 1,
+   "explanation": "Reduction = 8% of 250 = 20. Reduced price = 250 − 20 = 230."
+  },
+  "28": {
+   "explanation": "25% of 160 = 160 × 25 ÷ 100 = 40."
+  },
+  "31": {
+   "explanation": "16 ÷ 80 × 100 = 20%."
+  },
+  "32": {
+   "explanation": "Reduction = 15% of 120 = 18. New value = 120 − 18 = 102.",
+   "answer_index": 2
+  },
+  "33": {
+   "explanation": "Reduction = 25% of 80 = 20. New value = 80 − 20 = 60.",
+   "answer_index": 1
+  },
+  "34": {
+   "explanation": "Reduction = 10% of 150 = 15. New value = 150 − 15 = 135.",
+   "answer_index": 1
+  },
+  "35": {
+   "explanation": "8% of 75 = 75 × 8 ÷ 100 = 6."
+  },
+  "36": {
+   "explanation": "12% of 90 = 90 × 12 ÷ 100 = 10.8."
+  },
+  "37": {
+   "explanation": "5% of 200 = 200 × 5 ÷ 100 = 10."
+  },
+  "38": {
+   "explanation": "Increase = 8% of 250 = 20. New value = 250 + 20 = 270."
+  },
+  "39": {
+   "explanation": "Increase = 20% of 300 = 60. New value = 300 + 60 = 360.",
+   "answer_index": 2
+  },
+  "41": {
+   "explanation": "30 ÷ 120 × 100 = 25%."
+  },
+  "42": {
+   "explanation": "12 ÷ 48 × 100 = 25%.",
+   "answer_index": 3,
+   "options": [
+    "20",
+    "22",
+    "30",
+    "25"
+   ]
+  },
+  "43": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −10% it becomes 130 × 0.9 = 117. Overall change = 117 − 100 = 17, i.e. a 17% increase.",
+   "answer_index": 0
+  },
+  "44": {
+   "explanation": "Take the starting value as 100. After +40% it becomes 140; after −15% it becomes 140 × 0.85 = 119. Overall change = 119 − 100 = 19, i.e. a 19% increase."
+  },
+  "45": {
+   "explanation": "Take the starting value as 100. After +50% it becomes 150; after −20% it becomes 150 × 0.8 = 120. Overall change = 120 − 100 = 20, i.e. a 20% increase.",
+   "options": [
+    "25",
+    "30",
+    "35",
+    "20"
+   ],
+   "answer_index": 3
+  },
+  "46": {
+   "explanation": "Reduction = 12% of 600 = 72. New value = 600 − 72 = 528."
+  },
+  "47": {
+   "explanation": "Reduction = 15% of 400 = 60. New value = 400 − 60 = 340."
+  },
+  "48": {
+   "explanation": "Reduction = 20% of 300 = 60. New value = 300 − 60 = 240.",
+   "options": [
+    "242",
+    "244",
+    "246",
+    "240"
+   ],
+   "answer_index": 3
+  },
+  "49": {
+   "explanation": "30% of 200 = 200 × 30 ÷ 100 = 60."
+  },
+  "50": {
+   "explanation": "40% of 150 = 150 × 40 ÷ 100 = 60."
+  },
+  "51": {
+   "explanation": "50% of 100 = 100 × 50 ÷ 100 = 50."
+  },
+  "52": {
+   "explanation": "Reduction = 10% of 200 = 20. New value = 200 − 20 = 180."
+  },
+  "53": {
+   "explanation": "Reduction = 12% of 300 = 36. New value = 300 − 36 = 264.",
+   "answer_index": 2
+  },
+  "58": {
+   "explanation": "24 ÷ 120 × 100 = 20%."
+  },
+  "59": {
+   "explanation": "30 ÷ 150 × 100 = 20%."
+  },
+  "60": {
+   "explanation": "20 ÷ 100 × 100 = 20%."
+  },
+  "61": {
+   "explanation": "25% of 200 = 200 × 25 ÷ 100 = 50."
+  },
+  "62": {
+   "explanation": "Reduction = 15% of 100 = 15. New value = 100 − 15 = 85."
+  },
+  "63": {
+   "explanation": "15 ÷ 50 × 100 = 30%.",
+   "options": [
+    "20%",
+    "25%",
+    "35%",
+    "30%"
+   ],
+   "answer_index": 3
+  },
+  "65": {
+   "explanation": "Increase = 15% of 100 = 15. New value = 100 + 15 = 115."
+  },
+  "66": {
+   "explanation": "12.5% of 160 = 160 × 12.5 ÷ 100 = 20."
+  },
+  "68": {
+   "explanation": "28 ÷ 80 × 100 = 35%."
+  },
+  "69": {
+   "explanation": "Increase = 10% of 500 = 50. New value = 500 + 50 = 550."
+  },
+  "70": {
+   "explanation": "12% of 250 = 250 × 12 ÷ 100 = 30."
+  },
+  "71": {
+   "explanation": "8% of 150 = 150 × 8 ÷ 100 = 12."
+  },
+  "72": {
+   "explanation": "20% of 300 = 300 × 20 ÷ 100 = 60."
+  },
+  "73": {
+   "explanation": "Reduction = 20% of 80 = 16. New value = 80 − 16 = 64."
+  },
+  "74": {
+   "explanation": "Reduction = 10% of 120 = 12. New value = 120 − 12 = 108."
+  },
+  "75": {
+   "explanation": "Reduction = 25% of 160 = 40. New value = 160 − 40 = 120.",
+   "answer_index": 3
+  },
+  "76": {
+   "explanation": "18 ÷ 75 × 100 = 24%.",
+   "options": [
+    "20%",
+    "22%",
+    "26%",
+    "24%"
+   ],
+   "answer_index": 3
+  },
+  "77": {
+   "explanation": "27 ÷ 90 × 100 = 30%."
+  },
+  "81": {
+   "explanation": "Increase = 10% of 150 = 15. New value = 150 + 15 = 165.",
+   "answer_index": 2
+  },
+  "82": {
+   "explanation": "Increase = 20% of 200 = 40. New value = 200 + 40 = 240.",
+   "answer_index": 3
+  },
+  "84": {
+   "explanation": "15% of 200 = 200 × 15 ÷ 100 = 30."
+  },
+  "85": {
+   "explanation": "20% of 120 = 120 × 20 ÷ 100 = 24."
+  },
+  "86": {
+   "explanation": "18% of 250 = 250 × 18 ÷ 100 = 45."
+  },
+  "90": {
+   "explanation": "32 ÷ 100 × 100 = 32%.",
+   "options": [
+    "25%",
+    "30%",
+    "40%",
+    "32%"
+   ],
+   "answer_index": 3
+  },
+  "91": {
+   "explanation": "18 ÷ 50 × 100 = 36%."
+  },
+  "92": {
+   "explanation": "48 ÷ 200 × 100 = 24%."
+  },
+  "93": {
+   "explanation": "Increase = 8% of 600 = 48. New value = 600 + 48 = 648."
+  },
+  "95": {
+   "explanation": "Increase = 15% of 700 = 105. New value = 700 + 105 = 805."
+  },
+  "96": {
+   "explanation": "Reduction = 15% of 100 = 15. New value = 100 − 15 = 85."
+  },
+  "98": {
+   "explanation": "12 ÷ 60 × 100 = 20%."
+  },
+  "103": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 50 × 100 = 20%.",
+   "answer_index": 2
+  },
+  "104": {
+   "explanation": "Reduction = 10% of 200 = 20. New value = 200 − 20 = 180.",
+   "answer_index": 3,
+   "options": [
+    "160",
+    "170",
+    "190",
+    "180"
+   ]
+  },
+  "105": {
+   "explanation": "Reduction = 25% of 80 = 20. New value = 80 − 20 = 60.",
+   "options": [
+    "55",
+    "65",
+    "70",
+    "60"
+   ],
+   "answer_index": 3
+  },
+  "106": {
+   "explanation": "Reduction = 5% of 150 = 7.5. New value = 150 − 7.5 = 142.5."
+  },
+  "107": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after −10% it becomes 115 × 0.9 = 103.5. Overall change = 103.5 − 100 = 3.5, i.e. a 3.5% increase.",
+   "options": [
+    "4%",
+    "5%",
+    "6%",
+    "3.5%"
+   ],
+   "answer_index": 3
+  },
+  "108": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −20% it becomes 130 × 0.8 = 104. Overall change = 104 − 100 = 4, i.e. a 4% increase.",
+   "answer_index": 0
+  },
+  "110": {
+   "explanation": "27 ÷ 90 × 100 = 30%."
+  },
+  "111": {
+   "explanation": "36 ÷ 120 × 100 = 30%.",
+   "options": [
+    "25%",
+    "28%",
+    "35%",
+    "30%"
+   ],
+   "answer_index": 3
+  },
+  "112": {
+   "explanation": "18 ÷ 75 × 100 = 24%."
+  },
+  "125": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 80 × 100 = 25%.",
+   "answer_index": 1
+  },
+  "126": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 40 × 100 = 50%.",
+   "answer_index": 3
+  },
+  "127": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 20 × 100 = 50%.",
+   "answer_index": 3,
+   "options": [
+    "40%",
+    "45%",
+    "55%",
+    "50%"
+   ]
+  },
+  "128": {
+   "explanation": "Profit per dozen = 5. Profit % = 5 ÷ 20 × 100 = 25%."
+  },
+  "130": {
+   "explanation": "Increase = 15% of 10,000 = 1,500. New value = 10,000 + 1,500 = 11,500."
+  },
+  "131": {
+   "explanation": "Reduction = 12% of 2,000 = 240. New value = 2,000 − 240 = 1,760.",
+   "answer_index": 3,
+   "options": [
+    "1800",
+    "1840",
+    "1880",
+    "1760"
+   ]
+  },
+  "132": {
+   "explanation": "Increase = 20% of 500 = 100. New value = 500 + 100 = 600."
+  },
+  "134": {
+   "explanation": "Increase = 8% of 100 = 8. New value = 100 + 8 = 108.",
+   "options": [
+    "110",
+    "112",
+    "115",
+    "108"
+   ],
+   "answer_index": 3
+  },
+  "135": {
+   "explanation": "Reduction = 12% of 100,000 = 12,000. New value = 100,000 − 12,000 = 88,000."
+  },
+  "138": {
+   "explanation": "Profit per dozen = 5. Profit % = 5 ÷ 15 × 100 = 33.33%."
+  },
+  "139": {
+   "explanation": "Profit per dozen = 5. Profit % = 5 ÷ 25 × 100 = 20%."
+  },
+  "140": {
+   "explanation": "Profit per dozen = 2. Profit % = 2 ÷ 10 × 100 = 20%.",
+   "answer_index": 2
+  },
+  "144": {
+   "explanation": "Increase = 20% of 5,000 = 1,000. New value = 5,000 + 1,000 = 6,000."
+  },
+  "145": {
+   "explanation": "Increase = 10% of 2,000 = 200. New value = 2,000 + 200 = 2,200.",
+   "answer_index": 1
+  },
+  "146": {
+   "explanation": "Increase = 25% of 8,000 = 2,000. New value = 8,000 + 2,000 = 10,000."
+  },
+  "147": {
+   "explanation": "Reduction = 15% of 3,000 = 450. New value = 3,000 − 450 = 2,550.",
+   "options": [
+    "2600",
+    "2650",
+    "2700",
+    "2550"
+   ],
+   "answer_index": 3
+  },
+  "148": {
+   "explanation": "Reduction = 20% of 2,500 = 500. New value = 2,500 − 500 = 2,000."
+  },
+  "149": {
+   "explanation": "Reduction = 10% of 4,000 = 400. New value = 4,000 − 400 = 3,600."
+  },
+  "150": {
+   "explanation": "Increase = 15% of 800 = 120. New value = 800 + 120 = 920."
+  },
+  "151": {
+   "explanation": "Increase = 30% of 400 = 120. New value = 400 + 120 = 520.",
+   "answer_index": 2
+  },
+  "152": {
+   "explanation": "Increase = 25% of 600 = 150. New value = 600 + 150 = 750."
+  },
+  "156": {
+   "explanation": "Increase = 10% of 120 = 12. New value = 120 + 12 = 132.",
+   "answer_index": 2
+  },
+  "157": {
+   "explanation": "Increase = 12% of 150 = 18. New value = 150 + 18 = 168."
+  },
+  "158": {
+   "explanation": "Increase = 15% of 180 = 27. New value = 180 + 27 = 207.",
+   "options": [
+    "210",
+    "213",
+    "216",
+    "207"
+   ],
+   "answer_index": 3
+  },
+  "159": {
+   "explanation": "Reduction = 8% of 120,000 = 9,600. New value = 120,000 − 9,600 = 110,400.",
+   "options": [
+    "112000",
+    "114000",
+    "116000",
+    "110400"
+   ],
+   "answer_index": 3
+  },
+  "160": {
+   "explanation": "Reduction = 10% of 150,000 = 15,000. New value = 150,000 − 15,000 = 135,000."
+  },
+  "161": {
+   "explanation": "Reduction = 18% of 200,000 = 36,000. New value = 200,000 − 36,000 = 164,000."
+  },
+  "172": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −10% it becomes 110 × 0.9 = 99. Overall change = 99 − 100 = -1, i.e. a 1% decrease.",
+   "answer_index": 2
+  },
+  "176": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100."
+  },
+  "192": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −20% it becomes 120 × 0.8 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease.",
+   "answer_index": 0
+  },
+  "199": {
+   "explanation": "Take the starting value as 100. After +50% it becomes 150; after +30% it becomes 150 × 1.3 = 195. Overall change = 195 − 100 = 95, i.e. a 95% increase.",
+   "answer_index": 3
+  },
+  "201": {
+   "explanation": "Take the starting value as 100. After +60% it becomes 160; after +20% it becomes 160 × 1.2 = 192. Overall change = 192 − 100 = 92, i.e. a 92% increase.",
+   "answer_index": 3
+  },
+  "202": {
+   "explanation": "Interest for one year = 12% of 500 = 60. Amount = 500 + 60 = 560.",
+   "options": [
+    "550",
+    "580",
+    "600",
+    "560"
+   ],
+   "answer_index": 3
+  },
+  "203": {
+   "explanation": "Interest for one year = 15% of 2,000 = 300. Amount = 2,000 + 300 = 2,300.",
+   "options": [
+    "2200",
+    "2400",
+    "2500",
+    "2300"
+   ],
+   "answer_index": 3
+  },
+  "204": {
+   "explanation": "Interest for one year = 8% of 800 = 64. Amount = 800 + 64 = 864."
+  },
+  "209": {
+   "explanation": "30% of 150 = 150 × 30 ÷ 100 = 45."
+  },
+  "211": {
+   "explanation": "Reduction = 10% of 80 = 8. New value = 80 − 8 = 72."
+  },
+  "212": {
+   "explanation": "16 ÷ 80 × 100 = 20%."
+  },
+  "217": {
+   "explanation": "12% of 120 = 120 × 12 ÷ 100 = 14.4."
+  },
+  "221": {
+   "explanation": "Reduction = 15% of 100 = 15. New value = 100 − 15 = 85."
+  },
+  "222": {
+   "explanation": "Reduction = 20% of 90 = 18. New value = 90 − 18 = 72."
+  },
+  "223": {
+   "explanation": "Reduction = 8% of 120 = 9.6. New value = 120 − 9.6 = 110.4."
+  },
+  "224": {
+   "explanation": "9 ÷ 60 × 100 = 15%."
+  },
+  "225": {
+   "explanation": "24 ÷ 120 × 100 = 20%."
+  },
+  "226": {
+   "explanation": "8 ÷ 50 × 100 = 16%."
+  },
+  "230": {
+   "explanation": "12.5 ÷ 50 × 100 = 25%."
+  },
+  "233": {
+   "explanation": "37.5% of 160 = 160 × 37.5 ÷ 100 = 60."
+  },
+  "234": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220.",
+   "options": [
+    "225",
+    "230",
+    "235",
+    "220"
+   ],
+   "answer_index": 3
+  },
+  "236": {
+   "explanation": "40% of 90 = 90 × 40 ÷ 100 = 36."
+  },
+  "237": {
+   "explanation": "18.75 ÷ 75 × 100 = 25%."
+  },
+  "238": {
+   "explanation": "10 ÷ 40 × 100 = 25%."
+  },
+  "244": {
+   "explanation": "42.5% of 200 = 200 × 42.5 ÷ 100 = 85."
+  },
+  "245": {
+   "explanation": "22.5% of 120 = 120 × 22.5 ÷ 100 = 27."
+  },
+  "252": {
+   "explanation": "30% of 120 = 120 × 30 ÷ 100 = 36."
+  },
+  "253": {
+   "explanation": "50% of 60 = 60 × 50 ÷ 100 = 30."
+  },
+  "255": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125."
+  },
+  "259": {
+   "explanation": "Increase = 15% of 20,000 = 3,000. New value = 20,000 + 3,000 = 23,000."
+  },
+  "260": {
+   "explanation": "Increase = 30% of 100,000 = 30,000. New value = 100,000 + 30,000 = 130,000."
+  },
+  "262": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100."
+  },
+  "267": {
+   "explanation": "Increase = 30% of 150 = 45. New value = 150 + 45 = 195."
+  },
+  "268": {
+   "explanation": "Increase = 20% of 80 = 16. New value = 80 + 16 = 96."
+  },
+  "269": {
+   "explanation": "Increase = 40% of 120 = 48. New value = 120 + 48 = 168."
+  },
+  "279": {
+   "explanation": "Increase = 20% of 25,000 = 5,000. New value = 25,000 + 5,000 = 30,000."
+  },
+  "282": {
+   "explanation": "Increase = 25% of 80,000 = 20,000. New value = 80,000 + 20,000 = 100,000."
+  },
+  "283": {
+   "explanation": "Increase = 40% of 60,000 = 24,000. New value = 60,000 + 24,000 = 84,000."
+  },
+  "284": {
+   "explanation": "Increase = 15% of 120,000 = 18,000. New value = 120,000 + 18,000 = 138,000."
+  },
+  "288": {
+   "explanation": "Interest for one year = 12% of 500 = 60. Amount = 500 + 60 = 560."
+  },
+  "289": {
+   "explanation": "Interest for one year = 15% of 2,000 = 300. Amount = 2,000 + 300 = 2,300."
+  },
+  "294": {
+   "explanation": "Increase = 25% of 160 = 40. New value = 160 + 40 = 200."
+  },
+  "295": {
+   "explanation": "Reduction = 12% of 1,200 = 144. New value = 1,200 − 144 = 1,056."
+  },
+  "297": {
+   "explanation": "18 ÷ 90 × 100 = 20%."
+  },
+  "298": {
+   "explanation": "Increase = 30% of 200 = 60. New value = 200 + 60 = 260."
+  },
+  "299": {
+   "explanation": "Increase = 20% of 120 = 24. New value = 120 + 24 = 144."
+  },
+  "300": {
+   "explanation": "Increase = 40% of 150 = 60. New value = 150 + 60 = 210."
+  },
+  "301": {
+   "explanation": "Reduction = 8% of 1,000 = 80. New value = 1,000 − 80 = 920.",
+   "options": [
+    "940",
+    "960",
+    "980",
+    "920"
+   ],
+   "answer_index": 3
+  },
+  "302": {
+   "explanation": "Reduction = 15% of 800 = 120. New value = 800 − 120 = 680."
+  },
+  "303": {
+   "explanation": "Reduction = 10% of 900 = 90. New value = 900 − 90 = 810."
+  },
+  "304": {
+   "explanation": "Increase = 25% of 80 = 20. New value = 80 + 20 = 100."
+  },
+  "305": {
+   "explanation": "Increase = 12% of 200 = 24. New value = 200 + 24 = 224."
+  },
+  "307": {
+   "explanation": "30 ÷ 120 × 100 = 25%."
+  },
+  "308": {
+   "explanation": "45 ÷ 180 × 100 = 25%."
+  },
+  "309": {
+   "explanation": "60 ÷ 200 × 100 = 30%."
+  },
+  "312": {
+   "explanation": "Change = 20,000. Percentage increase = 20,000 ÷ 100,000 × 100 = 20%."
+  },
+  "313": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 50 × 100 = 20%."
+  },
+  "326": {
+   "explanation": "Change = 30,000. Percentage increase = 30,000 ÷ 150,000 × 100 = 20%."
+  },
+  "327": {
+   "explanation": "Change = 40,000. Percentage increase = 40,000 ÷ 200,000 × 100 = 20%."
+  },
+  "328": {
+   "explanation": "Change = 30,000. Percentage increase = 30,000 ÷ 120,000 × 100 = 25%."
+  },
+  "329": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 60 × 100 = 25%."
+  },
+  "330": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 40 × 100 = 25%.",
+   "answer_index": 1
+  },
+  "331": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 80 × 100 = 25%."
+  },
+  "351": {
+   "explanation": "Reduction = 15% of 200 = 30. New value = 200 − 30 = 170.",
+   "answer_index": 2
+  },
+  "353": {
+   "explanation": "Increase = 20% of 50 = 10. New value = 50 + 10 = 60."
+  },
+  "354": {
+   "explanation": "Reduction = 10% of 80 = 8. New value = 80 − 8 = 72."
+  },
+  "358": {
+   "explanation": "Reduction = 20% of 300 = 60. New value = 300 − 60 = 240."
+  },
+  "359": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220."
+  },
+  "366": {
+   "explanation": "Increase = 30% of 40 = 12. New value = 40 + 12 = 52.",
+   "answer_index": 2
+  },
+  "369": {
+   "explanation": "Reduction = 20% of 150 = 30. New value = 150 − 30 = 120."
+  },
+  "375": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "376": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100."
+  },
+  "378": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "379": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220.",
+   "options": [
+    "225",
+    "230",
+    "235",
+    "220"
+   ],
+   "answer_index": 3
+  },
+  "380": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +15% it becomes 110 × 1.15 = 126.5. Overall change = 126.5 − 100 = 26.5, i.e. a 26.5% increase."
+  },
+  "390": {
+   "explanation": "Interest for one year = 12% of 500 = 60. Amount = 500 + 60 = 560.",
+   "answer_index": 1
+  },
+  "391": {
+   "explanation": "Interest for one year = 10% of 800 = 80. Amount = 800 + 80 = 880."
+  },
+  "392": {
+   "explanation": "Interest for one year = 15% of 1,200 = 180. Amount = 1,200 + 180 = 1,380."
+  },
+  "395": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "answer_index": 3,
+   "options": [
+    "9%",
+    "10%",
+    "11%",
+    "8%"
+   ]
+  },
+  "396": {
+   "explanation": "Take the starting value as 100. After +12% it becomes 112; after −8% it becomes 112 × 0.92 = 103.04. Overall change = 103.04 − 100 = 3.04, i.e. a 3.04% increase.",
+   "answer_index": 0
+  },
+  "397": {
+   "explanation": "Take the starting value as 100. After +18% it becomes 118; after −10% it becomes 118 × 0.9 = 106.2. Overall change = 106.2 − 100 = 6.2, i.e. a 6.2% increase.",
+   "answer_index": 3,
+   "options": [
+    "7.2%",
+    "8.2%",
+    "9.2%",
+    "6.2%"
+   ]
+  },
+  "399": {
+   "explanation": "Reduction = 15% of 300 = 45. New value = 300 − 45 = 255.",
+   "options": [
+    "260",
+    "265",
+    "270",
+    "255"
+   ],
+   "answer_index": 3
+  },
+  "400": {
+   "explanation": "Reduction = 8% of 200 = 16. New value = 200 − 16 = 184."
+  },
+  "401": {
+   "explanation": "Reduction = 20% of 400 = 80. New value = 400 − 80 = 320."
+  },
+  "402": {
+   "explanation": "Take the starting value as 100. After +8% it becomes 108; after +12% it becomes 108 × 1.12 = 120.96. Overall change = 120.96 − 100 = 20.96, i.e. a 20.96% increase.",
+   "answer_index": 1
+  },
+  "403": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after +10% it becomes 115 × 1.1 = 126.5. Overall change = 126.5 − 100 = 26.5, i.e. a 26.5% increase.",
+   "answer_index": 1
+  },
+  "415": {
+   "explanation": "80 ÷ 100 × 100 = 80%.",
+   "options": [
+    "70%",
+    "75%",
+    "85%",
+    "80%"
+   ],
+   "answer_index": 3
+  },
+  "417": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125."
+  },
+  "418": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100."
+  },
+  "421": {
+   "explanation": "Reduction = 15% of 1,000 = 150. New value = 1,000 − 150 = 850.",
+   "answer_index": 1
+  },
+  "427": {
+   "explanation": "75 ÷ 100 × 100 = 75%."
+  },
+  "428": {
+   "explanation": "90 ÷ 100 × 100 = 90%."
+  },
+  "429": {
+   "explanation": "60 ÷ 100 × 100 = 60%."
+  },
+  "433": {
+   "explanation": "Increase = 30% of 100 = 30. New value = 100 + 30 = 130.",
+   "answer_index": 3
+  },
+  "434": {
+   "explanation": "Increase = 40% of 100 = 40. New value = 100 + 40 = 140.",
+   "answer_index": 3
+  },
+  "435": {
+   "explanation": "Increase = 50% of 100 = 50. New value = 100 + 50 = 150."
+  },
+  "436": {
+   "explanation": "Interest for one year = 12% of 500 = 60. Amount = 500 + 60 = 560."
+  },
+  "437": {
+   "explanation": "Interest for one year = 15% of 2,000 = 300. Amount = 2,000 + 300 = 2,300.",
+   "answer_index": 1
+  },
+  "445": {
+   "explanation": "Reduction = 10% of 800 = 80. New value = 800 − 80 = 720.",
+   "answer_index": 1
+  },
+  "446": {
+   "explanation": "Reduction = 20% of 1,500 = 300. New value = 1,500 − 300 = 1,200."
+  },
+  "447": {
+   "explanation": "Reduction = 5% of 2,000 = 100. New value = 2,000 − 100 = 1,900.",
+   "answer_index": 1
+  },
+  "455": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 3,
+   "options": [
+    "11%",
+    "12%",
+    "13%",
+    "10%"
+   ]
+  },
+  "456": {
+   "explanation": "Change = 25. Percentage increase = 25 ÷ 50 × 100 = 50%."
+  },
+  "457": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "options": [
+    "9%",
+    "10%",
+    "12%",
+    "8%"
+   ],
+   "answer_index": 3
+  },
+  "458": {
+   "explanation": "Reduction = 15% of 200 = 30. New value = 200 − 30 = 170."
+  },
+  "459": {
+   "explanation": "Increase = 10% of 15,000 = 1,500. New value = 15,000 + 1,500 = 16,500."
+  },
+  "460": {
+   "explanation": "Increase = 25% of 100,000 = 25,000. New value = 100,000 + 25,000 = 125,000."
+  },
+  "461": {
+   "explanation": "80% of 200 = 200 × 80 ÷ 100 = 160 marks."
+  },
+  "462": {
+   "explanation": "After a 10% discount the price is 90% of the original. Original = 180 ÷ 0.9 = 200."
+  },
+  "469": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 30 × 100 = 50%.",
+   "answer_index": 1
+  },
+  "470": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 40 × 100 = 50%."
+  },
+  "471": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 25 × 100 = 60%.",
+   "answer_index": 3
+  },
+  "474": {
+   "explanation": "Take the starting value as 100. After +12% it becomes 112; after −5% it becomes 112 × 0.95 = 106.4. Overall change = 106.4 − 100 = 6.4, i.e. a 6.4% increase."
+  },
+  "475": {
+   "explanation": "Reduction = 12% of 300 = 36. New value = 300 − 36 = 264.",
+   "answer_index": 3
+  },
+  "476": {
+   "explanation": "Reduction = 18% of 250 = 45. New value = 250 − 45 = 205."
+  },
+  "477": {
+   "explanation": "Reduction = 10% of 150 = 15. New value = 150 − 15 = 135."
+  },
+  "478": {
+   "explanation": "Increase = 8% of 20,000 = 1,600. New value = 20,000 + 1,600 = 21,600.",
+   "answer_index": 3
+  },
+  "480": {
+   "explanation": "Increase = 15% of 25,000 = 3,750. New value = 25,000 + 3,750 = 28,750."
+  },
+  "481": {
+   "explanation": "Increase = 30% of 80,000 = 24,000. New value = 80,000 + 24,000 = 104,000."
+  },
+  "482": {
+   "explanation": "Increase = 20% of 60,000 = 12,000. New value = 60,000 + 12,000 = 72,000."
+  },
+  "483": {
+   "explanation": "Increase = 35% of 90,000 = 31,500. New value = 90,000 + 31,500 = 121,500.",
+   "answer_index": 3
+  },
+  "484": {
+   "explanation": "90% of 300 = 300 × 90 ÷ 100 = 270 marks."
+  },
+  "486": {
+   "explanation": "95% of 400 = 400 × 95 ÷ 100 = 380 marks.",
+   "answer_index": 2
+  },
+  "488": {
+   "explanation": "After a 20% discount the price is 80% of the original. Original = 300 ÷ 0.8 = 375.",
+   "answer_index": 3
+  },
+  "496": {
+   "explanation": "Let the cost price be 100. Marked price = 115. After a 10% discount, selling price = 115 × 0.9 = 103.5. Profit = 3.5 on 100, so the profit is 3.5%."
+  },
+  "531": {
+   "explanation": "Increase = 20% of 1,000 = 200. New value = 1,000 + 200 = 1,200.",
+   "question": "A company's profit increases by 20% in a year. If the initial profit was ₹1000, what is the new profit?",
+   "options": [
+    "₹1100",
+    "₹1300",
+    "₹1000",
+    "₹1200"
+   ],
+   "answer_index": 3
+  },
+  "532": {
+   "explanation": "Reduction = 15% of 80 = 12. New value = 80 − 12 = 68.",
+   "question": "A product is on sale for 15% off. If the original price is ₹80, what is the sale price?",
+   "options": [
+    "₹68",
+    "₹70",
+    "₹65",
+    "₹75"
+   ]
+  },
+  "533": {
+   "explanation": "Reduction = 12% of 5,000 = 600. New value = 5,000 − 600 = 4,400.",
+   "answer_index": 0,
+   "question": "A person's salary is reduced by 12%. If the original salary was ₹5000, what is the new salary?",
+   "options": [
+    "₹4400",
+    "₹4500",
+    "₹4600",
+    "₹4800"
+   ]
+  },
+  "534": {
+   "explanation": "Increase = 25% of 20,000 = 5,000. New value = 20,000 + 5,000 = 25,000.",
+   "question": "A company's revenue increases by 25% in a year. If the initial revenue was ₹20000, what is the new revenue?",
+   "options": [
+    "₹25000",
+    "₹22000",
+    "₹24000",
+    "₹26000"
+   ]
+  },
+  "535": {
+   "explanation": "Reduction = 20% of 120 = 24. New value = 120 − 24 = 96.",
+   "question": "A product is sold at a 20% discount. If the marked price is ₹120, what is the selling price?",
+   "options": [
+    "₹96",
+    "₹100",
+    "₹110",
+    "₹90"
+   ]
+  },
+  "538": {
+   "explanation": "Increase = 12% of 250 = 30. New value = 250 + 30 = 280.",
+   "question": "A product's price increases by 12%. If the original price was ₹250, what is the new price?",
+   "options": [
+    "₹270",
+    "₹260",
+    "₹290",
+    "₹280"
+   ],
+   "answer_index": 3
+  },
+  "539": {
+   "explanation": "Increase = 18% of 4,000 = 720. New value = 4,000 + 720 = 4,720.",
+   "question": "A person's income increases by 18%. If the initial income was ₹4000, what is the new income?",
+   "options": [
+    "₹4720",
+    "₹4500",
+    "₹4800",
+    "₹4200"
+   ]
+  },
+  "543": {
+   "explanation": "Increase = 15% of 800 = 120. New value = 800 + 120 = 920.",
+   "question": "A company's profit increases by 15% in a year. If the initial profit was ₹800, what is the new profit?",
+   "options": [
+    "₹920",
+    "₹900",
+    "₹1000",
+    "₹880"
+   ]
+  },
+  "544": {
+   "explanation": "Increase = 30% of 600 = 180. New value = 600 + 180 = 780.",
+   "question": "A company's profit increases by 30% in a year. If the initial profit was ₹600, what is the new profit?",
+   "options": [
+    "₹700",
+    "₹720",
+    "₹800",
+    "₹780"
+   ],
+   "answer_index": 3
+  },
+  "545": {
+   "explanation": "Increase = 25% of 1,200 = 300. New value = 1,200 + 300 = 1,500.",
+   "question": "A company's profit increases by 25% in a year. If the initial profit was ₹1200, what is the new profit?",
+   "options": [
+    "₹1400",
+    "₹1300",
+    "₹1600",
+    "₹1500"
+   ],
+   "answer_index": 3
+  },
+  "546": {
+   "explanation": "Reduction = 20% of 60 = 12. New value = 60 − 12 = 48.",
+   "question": "A product is on sale for 20% off. If the original price is ₹60, what is the sale price?",
+   "options": [
+    "₹48",
+    "₹50",
+    "₹45",
+    "₹55"
+   ]
+  },
+  "547": {
+   "explanation": "Reduction = 12% of 100 = 12. New value = 100 − 12 = 88.",
+   "question": "A product is on sale for 12% off. If the original price is ₹100, what is the sale price?",
+   "options": [
+    "₹88",
+    "₹90",
+    "₹85",
+    "₹92"
+   ]
+  },
+  "548": {
+   "explanation": "Reduction = 18% of 75 = 13.5. New value = 75 − 13.5 = 61.5.",
+   "question": "A product is on sale for 18% off. If the original price is ₹75, what is the sale price?",
+   "options": [
+    "₹61.50",
+    "₹60",
+    "₹65",
+    "₹70"
+   ]
+  },
+  "549": {
+   "explanation": "Reduction = 15% of 4,000 = 600. New value = 4,000 − 600 = 3,400.",
+   "question": "A person's salary is reduced by 15%. If the original salary was ₹4000, what is the new salary?",
+   "options": [
+    "₹3500",
+    "₹3600",
+    "₹3800",
+    "₹3400"
+   ],
+   "answer_index": 3
+  },
+  "550": {
+   "explanation": "Reduction = 10% of 6,000 = 600. New value = 6,000 − 600 = 5,400.",
+   "question": "A person's salary is reduced by 10%. If the original salary was ₹6000, what is the new salary?",
+   "options": [
+    "₹5400",
+    "₹5500",
+    "₹5600",
+    "₹5800"
+   ]
+  },
+  "551": {
+   "explanation": "Reduction = 8% of 3,000 = 240. New value = 3,000 − 240 = 2,760.",
+   "question": "A person's salary is reduced by 8%. If the original salary was ₹3000, what is the new salary?",
+   "options": [
+    "₹2760",
+    "₹2800",
+    "₹2850",
+    "₹2900"
+   ]
+  },
+  "552": {
+   "explanation": "Increase = 30% of 15,000 = 4,500. New value = 15,000 + 4,500 = 19,500.",
+   "question": "A company's revenue increases by 30% in a year. If the initial revenue was ₹15000, what is the new revenue?",
+   "options": [
+    "₹18000",
+    "₹19000",
+    "₹20000",
+    "₹19500"
+   ],
+   "answer_index": 3
+  },
+  "553": {
+   "explanation": "Increase = 20% of 10,000 = 2,000. New value = 10,000 + 2,000 = 12,000.",
+   "question": "A company's revenue increases by 20% in a year. If the initial revenue was ₹10000, what is the new revenue?",
+   "options": [
+    "₹12000",
+    "₹11000",
+    "₹13000",
+    "₹14000"
+   ]
+  },
+  "554": {
+   "explanation": "Increase = 40% of 8,000 = 3,200. New value = 8,000 + 3,200 = 11,200.",
+   "question": "A company's revenue increases by 40% in a year. If the initial revenue was ₹8000, what is the new revenue?",
+   "options": [
+    "₹11200",
+    "₹10000",
+    "₹11000",
+    "₹12000"
+   ]
+  },
+  "555": {
+   "explanation": "Reduction = 15% of 180 = 27. New value = 180 − 27 = 153.",
+   "question": "A product is sold at a 15% discount. If the marked price is ₹180, what is the selling price?",
+   "options": [
+    "₹153",
+    "₹160",
+    "₹170",
+    "₹150"
+   ]
+  },
+  "556": {
+   "explanation": "Reduction = 25% of 200 = 50. New value = 200 − 50 = 150.",
+   "question": "A product is sold at a 25% discount. If the marked price is ₹200, what is the selling price?",
+   "options": [
+    "₹150",
+    "₹160",
+    "₹170",
+    "₹180"
+   ]
+  },
+  "557": {
+   "explanation": "Reduction = 10% of 150 = 15. New value = 150 − 15 = 135.",
+   "question": "A product is sold at a 10% discount. If the marked price is ₹150, what is the selling price?",
+   "options": [
+    "₹140",
+    "₹145",
+    "₹130",
+    "₹135"
+   ],
+   "answer_index": 3
+  },
+  "564": {
+   "explanation": "Increase = 15% of 300 = 45. New value = 300 + 45 = 345.",
+   "question": "A product's price increases by 15%. If the original price was ₹300, what is the new price?",
+   "options": [
+    "₹330",
+    "₹350",
+    "₹320",
+    "₹345"
+   ],
+   "answer_index": 3
+  },
+  "565": {
+   "explanation": "Increase = 20% of 200 = 40. New value = 200 + 40 = 240.",
+   "question": "A product's price increases by 20%. If the original price was ₹200, what is the new price?",
+   "options": [
+    "₹240",
+    "₹220",
+    "₹250",
+    "₹230"
+   ]
+  },
+  "566": {
+   "explanation": "Increase = 10% of 400 = 40. New value = 400 + 40 = 440.",
+   "question": "A product's price increases by 10%. If the original price was ₹400, what is the new price?",
+   "options": [
+    "₹420",
+    "₹450",
+    "₹410",
+    "₹440"
+   ],
+   "answer_index": 3
+  },
+  "567": {
+   "explanation": "Increase = 12% of 6,000 = 720. New value = 6,000 + 720 = 6,720.",
+   "question": "A person's income increases by 12%. If the initial income was ₹6000, what is the new income?",
+   "options": [
+    "₹6600",
+    "₹6800",
+    "₹6500",
+    "₹6720"
+   ],
+   "answer_index": 3
+  },
+  "568": {
+   "explanation": "Increase = 25% of 3,000 = 750. New value = 3,000 + 750 = 3,750.",
+   "question": "A person's income increases by 25%. If the initial income was ₹3000, what is the new income?",
+   "options": [
+    "₹3750",
+    "₹3500",
+    "₹3800",
+    "₹3200"
+   ]
+  },
+  "569": {
+   "explanation": "Increase = 8% of 5,000 = 400. New value = 5,000 + 400 = 5,400.",
+   "question": "A person's income increases by 8%. If the initial income was ₹5000, what is the new income?",
+   "options": [
+    "₹5400",
+    "₹5200",
+    "₹5500",
+    "₹5100"
+   ]
+  },
+  "571": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "572": {
+   "explanation": "Take the starting value as 100. After −25% it becomes 75; after +30% it becomes 75 × 1.3 = 97.5. Overall change = 97.5 − 100 = -2.5, i.e. a 2.5% decrease."
+  },
+  "575": {
+   "explanation": "After 10% off: 100 × 0.9 = 90. After a further 20% off: × 0.8 = 72.",
+   "answer_index": 1
+  },
+  "577": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +25% it becomes 80 × 1.25 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 0
+  },
+  "583": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −20% it becomes 130 × 0.8 = 104. Overall change = 104 − 100 = 4, i.e. a 4% increase."
+  },
+  "585": {
+   "explanation": "Take the starting value as 100. After +50% it becomes 150; after −25% it becomes 150 × 0.75 = 112.5. Overall change = 112.5 − 100 = 12.5, i.e. a 12.5% increase."
+  },
+  "597": {
+   "explanation": "After 20% off: 150 × 0.8 = 120. After a further 10% off: × 0.9 = 108.",
+   "answer_index": 0
+  },
+  "601": {
+   "explanation": "Take the starting value as 100. After −15% it becomes 85; after +20% it becomes 85 × 1.2 = 102. Overall change = 102 − 100 = 2, i.e. a 2% increase.",
+   "answer_index": 1
+  },
+  "612": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "614": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −10% it becomes 125 × 0.9 = 112.5. Overall change = 112.5 − 100 = 12.5, i.e. a 12.5% increase.",
+   "answer_index": 1
+  },
+  "618": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +12% it becomes 90 × 1.12 = 100.8. Overall change = 100.8 − 100 = 0.8, i.e. a 0.8% increase.",
+   "answer_index": 3
+  },
+  "651": {
+   "explanation": "Increase = 15% of 10,000 = 1,500. New value = 10,000 + 1,500 = 11,500."
+  },
+  "652": {
+   "explanation": "Reduction = 8% of 250 = 20. New value = 250 − 20 = 230.",
+   "answer_index": 0
+  },
+  "653": {
+   "explanation": "80% of 500 = 500 × 80 ÷ 100 = 400 marks."
+  },
+  "654": {
+   "explanation": "Increase = 12% of 150 = 18. New value = 150 + 18 = 168."
+  },
+  "657": {
+   "explanation": "Increase = 20% of 80 = 16. New value = 80 + 16 = 96."
+  },
+  "663": {
+   "explanation": "Increase = 10% of 5,000 = 500. New value = 5,000 + 500 = 5,500."
+  },
+  "664": {
+   "explanation": "Increase = 20% of 8,000 = 1,600. New value = 8,000 + 1,600 = 9,600.",
+   "options": [
+    "9200",
+    "10000",
+    "11000",
+    "9600"
+   ],
+   "answer_index": 3
+  },
+  "665": {
+   "explanation": "Increase = 25% of 12,000 = 3,000. New value = 12,000 + 3,000 = 15,000."
+  },
+  "666": {
+   "explanation": "Reduction = 10% of 200 = 20. New value = 200 − 20 = 180.",
+   "options": [
+    "175",
+    "185",
+    "190",
+    "180"
+   ],
+   "answer_index": 3
+  },
+  "667": {
+   "explanation": "Reduction = 12% of 300 = 36. New value = 300 − 36 = 264."
+  },
+  "668": {
+   "explanation": "Reduction = 15% of 400 = 60. New value = 400 − 60 = 340.",
+   "options": [
+    "330",
+    "350",
+    "360",
+    "340"
+   ],
+   "answer_index": 3
+  },
+  "669": {
+   "explanation": "90% of 600 = 600 × 90 ÷ 100 = 540 marks."
+  },
+  "670": {
+   "explanation": "85% of 700 = 700 × 85 ÷ 100 = 595 marks."
+  },
+  "671": {
+   "explanation": "95% of 800 = 800 × 95 ÷ 100 = 760 marks."
+  },
+  "672": {
+   "explanation": "Increase = 15% of 100 = 15. New value = 100 + 15 = 115."
+  },
+  "673": {
+   "explanation": "Increase = 20% of 200 = 40. New value = 200 + 40 = 240."
+  },
+  "674": {
+   "explanation": "Increase = 18% of 250 = 45. New value = 250 + 45 = 295."
+  },
+  "681": {
+   "explanation": "Increase = 15% of 120 = 18. New value = 120 + 18 = 138.",
+   "options": [
+    "135",
+    "130",
+    "125",
+    "138"
+   ],
+   "answer_index": 3
+  },
+  "682": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125."
+  },
+  "683": {
+   "explanation": "Increase = 10% of 50 = 5. New value = 50 + 5 = 55.",
+   "answer_index": 1
+  },
+  "692": {
+   "explanation": "Reduction = 10% of 500 = 50. New value = 500 − 50 = 450.",
+   "question": "The price of a product is reduced by 10%. If the original price is ₹500, what is the reduced price?",
+   "options": [
+    "₹450",
+    "₹460",
+    "₹470",
+    "₹480"
+   ]
+  },
+  "694": {
+   "explanation": "Increase = 25% of 200 = 50. New value = 200 + 50 = 250.",
+   "answer_index": 1,
+   "question": "The price of a product increases by 25%. If the original price is ₹200, what is the new price?",
+   "options": [
+    "₹240",
+    "₹250",
+    "₹260",
+    "₹280"
+   ]
+  },
+  "695": {
+   "explanation": "Increase = 30% of 1,000 = 300. New value = 1,000 + 300 = 1,300.",
+   "question": "A company's profit increases by 30%. If the original profit is ₹1000, what is the new profit?",
+   "options": [
+    "₹1200",
+    "₹1300",
+    "₹1100",
+    "₹1400"
+   ]
+  },
+  "696": {
+   "explanation": "Increase = 20% of 80 = 16. New value = 80 + 16 = 96."
+  },
+  "697": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220.",
+   "question": "The price of a product decreases by 12%. If the original price is ₹250, what is the reduced price?",
+   "options": [
+    "₹220",
+    "₹225",
+    "₹230",
+    "₹240"
+   ]
+  },
+  "698": {
+   "explanation": "Increase = 18% of 5,000 = 900. New value = 5,000 + 900 = 5,900.",
+   "answer_index": 1,
+   "question": "A company's revenue increases by 18%. If the original revenue is ₹5000, what is the new revenue?",
+   "options": [
+    "₹5800",
+    "₹5900",
+    "₹6000",
+    "₹6100"
+   ]
+  },
+  "705": {
+   "explanation": "Reduction = 15% of 300 = 45. New value = 300 − 45 = 255.",
+   "question": "The price of a product is reduced by 15%. If the original price is ₹300, what is the reduced price?",
+   "options": [
+    "₹255",
+    "₹260",
+    "₹270",
+    "₹250"
+   ]
+  },
+  "706": {
+   "explanation": "Reduction = 20% of 250 = 50. New value = 250 − 50 = 200.",
+   "question": "The price of a product is reduced by 20%. If the original price is ₹250, what is the reduced price?",
+   "options": [
+    "₹200",
+    "₹210",
+    "₹220",
+    "₹190"
+   ]
+  },
+  "707": {
+   "explanation": "Reduction = 5% of 400 = 20. New value = 400 − 20 = 380.",
+   "question": "The price of a product is reduced by 5%. If the original price is ₹400, what is the reduced price?",
+   "options": [
+    "₹380",
+    "₹390",
+    "₹370",
+    "₹385"
+   ]
+  },
+  "711": {
+   "explanation": "Increase = 30% of 150 = 45. New value = 150 + 45 = 195.",
+   "question": "The price of a product increases by 30%. If the original price is ₹150, what is the new price?",
+   "options": [
+    "₹195",
+    "₹190",
+    "₹200",
+    "₹180"
+   ]
+  },
+  "712": {
+   "explanation": "Increase = 10% of 100 = 10. New value = 100 + 10 = 110.",
+   "question": "The price of a product increases by 10%. If the original price is ₹100, what is the new price?",
+   "options": [
+    "₹110",
+    "₹105",
+    "₹115",
+    "₹120"
+   ]
+  },
+  "713": {
+   "explanation": "Increase = 40% of 50 = 20. New value = 50 + 20 = 70.",
+   "question": "The price of a product increases by 40%. If the original price is ₹50, what is the new price?",
+   "options": [
+    "₹70",
+    "₹65",
+    "₹75",
+    "₹60"
+   ]
+  },
+  "714": {
+   "explanation": "Increase = 25% of 800 = 200. New value = 800 + 200 = 1,000.",
+   "answer_index": 3,
+   "question": "A company's profit increases by 25%. If the original profit is ₹800, what is the new profit?",
+   "options": [
+    "₹1050",
+    "₹1100",
+    "₹1005",
+    "₹1000"
+   ]
+  },
+  "715": {
+   "explanation": "Increase = 40% of 1,200 = 480. New value = 1,200 + 480 = 1,680.",
+   "question": "A company's profit increases by 40%. If the original profit is ₹1200, what is the new profit?",
+   "options": [
+    "₹1600",
+    "₹1500",
+    "₹1440",
+    "₹1680"
+   ],
+   "answer_index": 3
+  },
+  "716": {
+   "explanation": "Increase = 12% of 2,500 = 300. New value = 2,500 + 300 = 2,800.",
+   "answer_index": 0,
+   "question": "A company's profit increases by 12%. If the original profit is ₹2500, what is the new profit?",
+   "options": [
+    "₹2800",
+    "₹2750",
+    "₹2820",
+    "₹2600"
+   ]
+  },
+  "718": {
+   "explanation": "Increase = 30% of 60 = 18. New value = 60 + 18 = 78."
+  },
+  "719": {
+   "explanation": "Increase = 22% of 75 = 16.5. New value = 75 + 16.5 = 91.5."
+  },
+  "720": {
+   "explanation": "Reduction = 8% of 180 = 14.4. New value = 180 − 14.4 = 165.6.",
+   "question": "The price of a product decreases by 8%. If the original price is ₹180, what is the reduced price?",
+   "options": [
+    "₹165.60",
+    "₹160",
+    "₹170",
+    "₹168"
+   ]
+  },
+  "721": {
+   "explanation": "Reduction = 20% of 300 = 60. New value = 300 − 60 = 240.",
+   "question": "The price of a product decreases by 20%. If the original price is ₹300, what is the reduced price?",
+   "options": [
+    "₹240",
+    "₹250",
+    "₹260",
+    "₹280"
+   ]
+  },
+  "722": {
+   "explanation": "Reduction = 15% of 400 = 60. New value = 400 − 60 = 340.",
+   "question": "The price of a product decreases by 15%. If the original price is ₹400, what is the reduced price?",
+   "options": [
+    "₹340",
+    "₹350",
+    "₹360",
+    "₹380"
+   ]
+  },
+  "723": {
+   "explanation": "Increase = 22% of 2,000 = 440. New value = 2,000 + 440 = 2,440.",
+   "question": "A company's revenue increases by 22%. If the original revenue is ₹2000, what is the new revenue?",
+   "options": [
+    "₹2400",
+    "₹2500",
+    "₹2420",
+    "₹2440"
+   ],
+   "answer_index": 3
+  },
+  "724": {
+   "explanation": "Increase = 10% of 8,000 = 800. New value = 8,000 + 800 = 8,800.",
+   "question": "A company's revenue increases by 10%. If the original revenue is ₹8000, what is the new revenue?",
+   "options": [
+    "₹8500",
+    "₹8900",
+    "₹9000",
+    "₹8800"
+   ],
+   "answer_index": 3
+  },
+  "725": {
+   "explanation": "Increase = 25% of 6,000 = 1,500. New value = 6,000 + 1,500 = 7,500.",
+   "question": "A company's revenue increases by 25%. If the original revenue is ₹6000, what is the new revenue?",
+   "options": [
+    "₹7500",
+    "₹7200",
+    "₹7800",
+    "₹7600"
+   ]
+  },
+  "727": {
+   "explanation": "Increase = 25% of 10,000 = 2,500. New value = 10,000 + 2,500 = 12,500."
+  },
+  "728": {
+   "explanation": "Reduction = 20% of 500 = 100. New value = 500 − 100 = 400.",
+   "options": [
+    "420",
+    "380",
+    "300",
+    "400"
+   ],
+   "answer_index": 3
+  },
+  "733": {
+   "explanation": "Increase = 25% of 400 = 100. New value = 400 + 100 = 500."
+  },
+  "739": {
+   "explanation": "Increase = 30% of 8,000 = 2,400. New value = 8,000 + 2,400 = 10,400."
+  },
+  "740": {
+   "explanation": "Increase = 20% of 12,000 = 2,400. New value = 12,000 + 2,400 = 14,400."
+  },
+  "741": {
+   "explanation": "Increase = 40% of 6,000 = 2,400. New value = 6,000 + 2,400 = 8,400.",
+   "options": [
+    "8800",
+    "9200",
+    "10000",
+    "8400"
+   ],
+   "answer_index": 3
+  },
+  "742": {
+   "explanation": "Reduction = 25% of 400 = 100. New value = 400 − 100 = 300."
+  },
+  "743": {
+   "explanation": "Reduction = 10% of 300 = 30. New value = 300 − 30 = 270.",
+   "answer_index": 1
+  },
+  "744": {
+   "explanation": "Reduction = 15% of 600 = 90. New value = 600 − 90 = 510.",
+   "answer_index": 1
+  },
+  "757": {
+   "explanation": "Increase = 30% of 300 = 90. New value = 300 + 90 = 390."
+  },
+  "758": {
+   "explanation": "Increase = 10% of 500 = 50. New value = 500 + 50 = 550."
+  },
+  "759": {
+   "explanation": "Increase = 35% of 200 = 70. New value = 200 + 70 = 270."
+  },
+  "768": {
+   "explanation": "Change = 15. Percentage decrease = 15 ÷ 60 × 100 = 25%."
+  },
+  "769": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −10% it becomes 110 × 0.9 = 99. Overall change = 99 − 100 = -1, i.e. a 1% decrease.",
+   "answer_index": 3
+  },
+  "771": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125."
+  },
+  "772": {
+   "explanation": "Increase = 15% of 1,000 = 150. New value = 1,000 + 150 = 1,150."
+  },
+  "780": {
+   "explanation": "Change = 20. Percentage decrease = 20 ÷ 80 × 100 = 25%."
+  },
+  "781": {
+   "explanation": "Change = 25. Percentage decrease = 25 ÷ 100 × 100 = 25%."
+  },
+  "782": {
+   "explanation": "Change = 27. Percentage decrease = 27 ÷ 90 × 100 = 30%."
+  },
+  "786": {
+   "explanation": "Take the starting value as 100. After −30% it becomes 70; after +25% it becomes 70 × 1.25 = 87.5. Overall change = 87.5 − 100 = -12.5, i.e. a 12.5% decrease.",
+   "answer_index": 3
+  },
+  "787": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +15% it becomes 80 × 1.15 = 92. Overall change = 92 − 100 = -8, i.e. a 8% decrease.",
+   "answer_index": 3
+  },
+  "789": {
+   "explanation": "Increase = 30% of 200 = 60. New value = 200 + 60 = 260."
+  },
+  "790": {
+   "explanation": "Increase = 10% of 50 = 5. New value = 50 + 5 = 55."
+  },
+  "791": {
+   "explanation": "Increase = 40% of 150 = 60. New value = 150 + 60 = 210.",
+   "options": [
+    "170",
+    "180",
+    "220",
+    "210"
+   ],
+   "answer_index": 3
+  },
+  "792": {
+   "explanation": "Increase = 20% of 500 = 100. New value = 500 + 100 = 600."
+  },
+  "793": {
+   "explanation": "Increase = 25% of 800 = 200. New value = 800 + 200 = 1,000."
+  },
+  "794": {
+   "explanation": "Increase = 12% of 250 = 30. New value = 250 + 30 = 280."
+  },
+  "798": {
+   "explanation": "Reduction = 15% of 200 = 30. New value = 200 − 30 = 170.",
+   "answer_index": 0,
+   "question": "The price of a product is reduced by 15%. If the initial price was ₹200, what is the new price?",
+   "options": [
+    "₹170",
+    "₹180",
+    "₹160",
+    "₹150"
+   ]
+  },
+  "800": {
+   "explanation": "Increase = 25% of 150 = 37.5. New value = 150 + 37.5 = 187.5.",
+   "question": "A product's price is increased by 25%. If the initial price was ₹150, what is the new price?",
+   "options": [
+    "₹175",
+    "₹200",
+    "₹187.50",
+    "₹160"
+   ]
+  },
+  "801": {
+   "explanation": "Reduction = 12% of 10,000 = 1,200. New value = 10,000 − 1,200 = 8,800.",
+   "question": "A company's revenue decreases by 12% in a year. If the initial revenue was ₹10000, what is the new revenue?",
+   "options": [
+    "₹9200",
+    "₹8800",
+    "₹9000",
+    "₹9800"
+   ]
+  },
+  "802": {
+   "explanation": "Increase = 8% of 250 = 20. New value = 250 + 20 = 270.",
+   "answer_index": 3,
+   "question": "The price of a product is increased by 8%. If the initial price was ₹250, what is the new price?",
+   "options": [
+    "₹260",
+    "₹268",
+    "₹240",
+    "₹270"
+   ]
+  },
+  "803": {
+   "explanation": "90% of 600 = 600 × 90 ÷ 100 = 540 marks."
+  },
+  "805": {
+   "explanation": "Increase = 15% of 8,000 = 1,200. New value = 8,000 + 1,200 = 9,200.",
+   "question": "A company's profit increases by 15% in a year. If the initial profit was ₹8000, what is the new profit?",
+   "options": [
+    "₹9200",
+    "₹8800",
+    "₹9000",
+    "₹8400"
+   ]
+  },
+  "806": {
+   "explanation": "Reduction = 20% of 300 = 60. New value = 300 − 60 = 240.",
+   "question": "The price of a product is reduced by 20%. If the initial price was ₹300, what is the new price?",
+   "options": [
+    "₹240",
+    "₹260",
+    "₹280",
+    "₹220"
+   ]
+  },
+  "812": {
+   "explanation": "Increase = 30% of 120 = 36. New value = 120 + 36 = 156.",
+   "question": "A product's price is increased by 30%. If the initial price was ₹120, what is the new price?",
+   "options": [
+    "₹150",
+    "₹156",
+    "₹140",
+    "₹130"
+   ]
+  },
+  "814": {
+   "explanation": "Increase = 22% of 250 = 55. New value = 250 + 55 = 305.",
+   "question": "A product's price is increased by 22%. If the initial price was ₹250, what is the new price?",
+   "options": [
+    "₹280",
+    "₹300",
+    "₹305",
+    "₹270"
+   ]
+  },
+  "815": {
+   "explanation": "Reduction = 15% of 8,000 = 1,200. New value = 8,000 − 1,200 = 6,800.",
+   "question": "A company's revenue decreases by 15% in a year. If the initial revenue was ₹8000, what is the new revenue?",
+   "options": [
+    "₹7000",
+    "₹6800",
+    "₹6500",
+    "₹7200"
+   ]
+  },
+  "816": {
+   "explanation": "Reduction = 20% of 12,000 = 2,400. New value = 12,000 − 2,400 = 9,600.",
+   "question": "A company's revenue decreases by 20% in a year. If the initial revenue was ₹12000, what is the new revenue?",
+   "options": [
+    "₹10000",
+    "₹9600",
+    "₹9000",
+    "₹11000"
+   ]
+  },
+  "817": {
+   "explanation": "Reduction = 10% of 6,000 = 600. New value = 6,000 − 600 = 5,400.",
+   "question": "A company's revenue decreases by 10% in a year. If the initial revenue was ₹6000, what is the new revenue?",
+   "options": [
+    "₹5500",
+    "₹5400",
+    "₹5800",
+    "₹5600"
+   ]
+  },
+  "819": {
+   "explanation": "Increase = 15% of 300 = 45. New value = 300 + 45 = 345.",
+   "question": "The price of a product is increased by 15%. If the initial price was ₹300, what is the new price?",
+   "options": [
+    "₹330",
+    "₹350",
+    "₹345",
+    "₹320"
+   ]
+  },
+  "820": {
+   "explanation": "Increase = 20% of 400 = 80. New value = 400 + 80 = 480.",
+   "answer_index": 3,
+   "question": "The price of a product is increased by 20%. If the initial price was ₹400, what is the new price?",
+   "options": [
+    "₹500",
+    "₹440",
+    "₹420",
+    "₹480"
+   ]
+  },
+  "821": {
+   "explanation": "85% of 800 = 800 × 85 ÷ 100 = 680 marks."
+  },
+  "823": {
+   "explanation": "78% of 700 = 700 × 78 ÷ 100 = 546 marks."
+  },
+  "824": {
+   "explanation": "Reduction = 22% of 250 = 55. New value = 250 − 55 = 195.",
+   "answer_index": 0,
+   "question": "A product's price is reduced by 22%. If the initial price was ₹250, what is the new price?",
+   "options": [
+    "₹195",
+    "₹200",
+    "₹210",
+    "₹194.50"
+   ]
+  },
+  "825": {
+   "explanation": "Reduction = 12% of 300 = 36. New value = 300 − 36 = 264.",
+   "question": "A product's price is reduced by 12%. If the initial price was ₹300, what is the new price?",
+   "options": [
+    "₹270",
+    "₹280",
+    "₹260",
+    "₹264"
+   ]
+  },
+  "827": {
+   "explanation": "Increase = 20% of 10,000 = 2,000. New value = 10,000 + 2,000 = 12,000.",
+   "question": "A company's profit increases by 20% in a year. If the initial profit was ₹10000, what is the new profit?",
+   "options": [
+    "₹11000",
+    "₹11500",
+    "₹12200",
+    "₹12000"
+   ],
+   "answer_index": 3
+  },
+  "830": {
+   "explanation": "Increase = 15% of 200 = 30. New value = 200 + 30 = 230.",
+   "question": "A company's profit increases by 15% in a year. If the initial profit is ₹200, what is the new profit?",
+   "options": [
+    "₹230",
+    "₹215",
+    "₹240",
+    "₹250"
+   ]
+  },
+  "831": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 50 × 100 = 20%.",
+   "question": "The price of a stock increases from ₹50 to ₹60. What is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "832": {
+   "explanation": "Reduction = 10% of 80 = 8. New value = 80 − 8 = 72.",
+   "question": "A product is on sale for 10% off. If the original price is ₹80, how much will you pay?",
+   "options": [
+    "₹70",
+    "₹72",
+    "₹75",
+    "₹80"
+   ]
+  },
+  "833": {
+   "explanation": "Increase = 5% of 1,000 = 50. New value = 1,000 + 50 = 1,050.",
+   "options": [
+    "1020",
+    "1100",
+    "1200",
+    "1050"
+   ],
+   "answer_index": 3
+  },
+  "835": {
+   "explanation": "Increase = 12% of 500 = 60. New value = 500 + 60 = 560.",
+   "question": "A company's revenue increases by 12% in a year. If the initial revenue is ₹500, what is the new revenue?",
+   "options": [
+    "₹560",
+    "₹550",
+    "₹580",
+    "₹600"
+   ]
+  },
+  "836": {
+   "explanation": "Change = 15. Percentage decrease = 15 ÷ 75 × 100 = 20%.",
+   "question": "The price of a stock decreases from ₹75 to ₹60. What is the percentage decrease?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "12%"
+   ]
+  },
+  "837": {
+   "explanation": "Reduction = 15% of 60 = 9. New value = 60 − 9 = 51.",
+   "answer_index": 2,
+   "question": "A product is sold at a 15% discount. If the marked price is ₹60, what is the selling price?",
+   "options": [
+    "₹48",
+    "₹50",
+    "₹51",
+    "₹55"
+   ]
+  },
+  "839": {
+   "explanation": "Increase = 20% of 150 = 30. New value = 150 + 30 = 180.",
+   "question": "A company's profit increases by 20% in a year. If the initial profit is ₹150, what is the new profit?",
+   "options": [
+    "₹180",
+    "₹165",
+    "₹175",
+    "₹185"
+   ]
+  },
+  "840": {
+   "explanation": "Increase = 10% of 300 = 30. New value = 300 + 30 = 330.",
+   "answer_index": 1,
+   "question": "A company's profit increases by 10% in a year. If the initial profit is ₹300, what is the new profit?",
+   "options": [
+    "₹320",
+    "₹330",
+    "₹310",
+    "₹340"
+   ]
+  },
+  "841": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125.",
+   "question": "A company's profit increases by 25% in a year. If the initial profit is ₹100, what is the new profit?",
+   "options": [
+    "₹120",
+    "₹125",
+    "₹115",
+    "₹130"
+   ]
+  },
+  "842": {
+   "explanation": "Change = 4. Percentage increase = 4 ÷ 20 × 100 = 20%.",
+   "question": "The price of a stock increases from ₹20 to ₹24. What is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "843": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 75 × 100 = 20%.",
+   "answer_index": 2,
+   "question": "The price of a stock increases from ₹75 to ₹90. What is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "844": {
+   "explanation": "Change = 8. Percentage increase = 8 ÷ 40 × 100 = 20%.",
+   "question": "The price of a stock increases from ₹40 to ₹48. What is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "846": {
+   "explanation": "Reduction = 5% of 120 = 6. New value = 120 − 6 = 114.",
+   "question": "A product is on sale for 5% off. If the original price is ₹120, how much will you pay?",
+   "options": [
+    "₹110",
+    "₹112",
+    "₹114",
+    "₹116"
+   ]
+  },
+  "847": {
+   "explanation": "Reduction = 20% of 90 = 18. New value = 90 − 18 = 72.",
+   "question": "A product is on sale for 20% off. If the original price is ₹90, how much will you pay?",
+   "options": [
+    "₹68",
+    "₹70",
+    "₹72",
+    "₹75"
+   ]
+  },
+  "848": {
+   "explanation": "Increase = 10% of 500 = 50. New value = 500 + 50 = 550."
+  },
+  "850": {
+   "explanation": "Increase = 12% of 200 = 24. New value = 200 + 24 = 224.",
+   "answer_index": 1
+  },
+  "854": {
+   "explanation": "Increase = 8% of 700 = 56. New value = 700 + 56 = 756.",
+   "question": "A company's revenue increases by 8% in a year. If the initial revenue is ₹700, what is the new revenue?",
+   "options": [
+    "₹760",
+    "₹770",
+    "₹780",
+    "₹756"
+   ],
+   "answer_index": 3
+  },
+  "855": {
+   "explanation": "Increase = 15% of 300 = 45. New value = 300 + 45 = 345.",
+   "question": "A company's revenue increases by 15% in a year. If the initial revenue is ₹300, what is the new revenue?",
+   "options": [
+    "₹330",
+    "₹345",
+    "₹350",
+    "₹360"
+   ]
+  },
+  "856": {
+   "explanation": "Increase = 20% of 400 = 80. New value = 400 + 80 = 480.",
+   "question": "A company's revenue increases by 20% in a year. If the initial revenue is ₹400, what is the new revenue?",
+   "options": [
+    "₹450",
+    "₹460",
+    "₹480",
+    "₹500"
+   ]
+  },
+  "857": {
+   "explanation": "Change = 10. Percentage decrease = 10 ÷ 50 × 100 = 20%.",
+   "question": "The price of a stock decreases from ₹50 to ₹40. What is the percentage decrease?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "10%"
+   ]
+  },
+  "858": {
+   "explanation": "Change = 18. Percentage decrease = 18 ÷ 90 × 100 = 20%.",
+   "question": "The price of a stock decreases from ₹90 to ₹72. What is the percentage decrease?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "12%"
+   ]
+  },
+  "859": {
+   "explanation": "Change = 24. Percentage decrease = 24 ÷ 120 × 100 = 20%.",
+   "question": "The price of a stock decreases from ₹120 to ₹96. What is the percentage decrease?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "10%"
+   ]
+  },
+  "861": {
+   "explanation": "Reduction = 20% of 100 = 20. New value = 100 − 20 = 80.",
+   "question": "A product is sold at a 20% discount. If the marked price is ₹100, what is the selling price?",
+   "options": [
+    "₹80",
+    "₹85",
+    "₹90",
+    "₹95"
+   ]
+  },
+  "862": {
+   "explanation": "Reduction = 10% of 120 = 12. New value = 120 − 12 = 108.",
+   "question": "A product is sold at a 10% discount. If the marked price is ₹120, what is the selling price?",
+   "options": [
+    "₹110",
+    "₹112",
+    "₹115",
+    "₹108"
+   ],
+   "answer_index": 3
+  },
+  "863": {
+   "explanation": "Reduction = 6% of 1,000 = 60. New value = 1,000 − 60 = 940.",
+   "answer_index": 3,
+   "options": [
+    "950",
+    "960",
+    "970",
+    "940"
+   ]
+  },
+  "865": {
+   "explanation": "Reduction = 5% of 900 = 45. New value = 900 − 45 = 855."
+  },
+  "866": {
+   "explanation": "Reduction = 8% of 500 = 40. New value = 500 − 40 = 460.",
+   "question": "The price of a product is reduced by 8%. If the initial price is ₹500, what is the new price?",
+   "options": [
+    "₹460",
+    "₹480",
+    "₹450",
+    "₹420"
+   ]
+  },
+  "868": {
+   "explanation": "Increase = 12% of 250 = 30. New value = 250 + 30 = 280.",
+   "question": "A product's price is increased by 12%. If the initial price is ₹250, what is the new price?",
+   "options": [
+    "₹270",
+    "₹260",
+    "₹290",
+    "₹280"
+   ],
+   "answer_index": 3
+  },
+  "869": {
+   "explanation": "Reduction = 5% of 1,000 = 50. New value = 1,000 − 50 = 950.",
+   "question": "A company's revenue decreases by 5% in a year. If the initial revenue is ₹1000, what is the new revenue?",
+   "options": [
+    "₹950",
+    "₹900",
+    "₹980",
+    "₹920"
+   ]
+  },
+  "872": {
+   "explanation": "75% of 1,200 = 1,200 × 75 ÷ 100 = 900 marks.",
+   "options": [
+    "800",
+    "1000",
+    "600",
+    "900"
+   ],
+   "answer_index": 3
+  },
+  "874": {
+   "explanation": "Reduction = 12% of 600 = 72. New value = 600 − 72 = 528.",
+   "question": "The price of a product is reduced by 12%. If the initial price is ₹600, what is the new price?",
+   "options": [
+    "₹528",
+    "₹540",
+    "₹552",
+    "₹564"
+   ]
+  },
+  "876": {
+   "explanation": "Reduction = 15% of 400 = 60. New value = 400 − 60 = 340.",
+   "question": "The price of a product is reduced by 15%. If the initial price is ₹400, what is the new price?",
+   "options": [
+    "₹340",
+    "₹360",
+    "₹380",
+    "₹320"
+   ]
+  },
+  "880": {
+   "explanation": "Increase = 8% of 300 = 24. New value = 300 + 24 = 324.",
+   "question": "A product's price is increased by 8%. If the initial price is ₹300, what is the new price?",
+   "options": [
+    "₹324",
+    "₹320",
+    "₹316",
+    "₹312"
+   ]
+  },
+  "881": {
+   "explanation": "Increase = 18% of 200 = 36. New value = 200 + 36 = 236.",
+   "question": "A product's price is increased by 18%. If the initial price is ₹200, what is the new price?",
+   "options": [
+    "₹240",
+    "₹244",
+    "₹248",
+    "₹236"
+   ],
+   "answer_index": 3
+  },
+  "882": {
+   "explanation": "Increase = 20% of 350 = 70. New value = 350 + 70 = 420.",
+   "question": "A product's price is increased by 20%. If the initial price is ₹350, what is the new price?",
+   "options": [
+    "₹420",
+    "₹400",
+    "₹380",
+    "₹360"
+   ]
+  },
+  "883": {
+   "explanation": "Reduction = 8% of 1,200 = 96. New value = 1,200 − 96 = 1,104.",
+   "question": "A company's revenue decreases by 8% in a year. If the initial revenue is ₹1200, what is the new revenue?",
+   "options": [
+    "₹1120",
+    "₹1140",
+    "₹1160",
+    "₹1104"
+   ],
+   "answer_index": 3
+  },
+  "884": {
+   "explanation": "Reduction = 12% of 1,800 = 216. New value = 1,800 − 216 = 1,584.",
+   "question": "A company's revenue decreases by 12% in a year. If the initial revenue is ₹1800, what is the new revenue?",
+   "options": [
+    "₹1600",
+    "₹1620",
+    "₹1640",
+    "₹1584"
+   ],
+   "answer_index": 3
+  },
+  "885": {
+   "explanation": "Reduction = 9% of 2,500 = 225. New value = 2,500 − 225 = 2,275.",
+   "question": "A company's revenue decreases by 9% in a year. If the initial revenue is ₹2500, what is the new revenue?",
+   "options": [
+    "₹2300",
+    "₹2320",
+    "₹2350",
+    "₹2275"
+   ],
+   "answer_index": 3
+  },
+  "892": {
+   "explanation": "80% of 1,500 = 1,500 × 80 ÷ 100 = 1,200 marks.",
+   "options": [
+    "1000",
+    "1100",
+    "1300",
+    "1200"
+   ],
+   "answer_index": 3
+  },
+  "893": {
+   "explanation": "90% of 1,200 = 1,200 × 90 ÷ 100 = 1,080 marks."
+  },
+  "898": {
+   "explanation": "Cost = 100. Selling price = 100 × 1.2 = 120."
+  },
+  "901": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after +10% it becomes 120 × 1.1 = 132. Overall change = 132 − 100 = 32, i.e. a 32% increase."
+  },
+  "903": {
+   "explanation": "Loss = 10% of 1,400 = 140. Selling price = 1,400 − 140 = 1,260."
+  },
+  "908": {
+   "explanation": "Cost = 150. Selling price = 150 × 1.25 = 187.5."
+  },
+  "909": {
+   "explanation": "Cost = 120. Selling price = 120 × 1.15 = 138.",
+   "answer_index": 1
+  },
+  "910": {
+   "explanation": "Cost = 200. Selling price = 200 × 1.3 = 260.",
+   "answer_index": 0
+  },
+  "918": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after +20% it becomes 130 × 1.2 = 156. Overall change = 156 − 100 = 56, i.e. a 56% increase.",
+   "answer_index": 0
+  },
+  "919": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +5% it becomes 110 × 1.05 = 115.5. Overall change = 115.5 − 100 = 15.5, i.e. a 15.5% increase.",
+   "answer_index": 1
+  },
+  "925": {
+   "explanation": "Loss = 15% of 2,000 = 300. Selling price = 2,000 − 300 = 1,700.",
+   "answer_index": 3,
+   "options": [
+    "1600",
+    "1650",
+    "1750",
+    "1700"
+   ]
+  },
+  "938": {
+   "explanation": "Reduction = 20% of 100 = 20. New value = 100 − 20 = 80."
+  },
+  "940": {
+   "explanation": "Increase = 15% of 500 = 75. New value = 500 + 75 = 575."
+  },
+  "941": {
+   "explanation": "Reduction = 10% of 200 = 20. New value = 200 − 20 = 180.",
+   "options": [
+    "190",
+    "160",
+    "170",
+    "180"
+   ],
+   "answer_index": 3
+  },
+  "943": {
+   "explanation": "Reduction = 12% of 150,000 = 18,000. New value = 150,000 − 18,000 = 132,000."
+  },
+  "944": {
+   "explanation": "Increase = 8% of 250 = 20. New value = 250 + 20 = 270."
+  },
+  "945": {
+   "explanation": "Increase = 15% of 30,000 = 4,500. New value = 30,000 + 4,500 = 34,500."
+  },
+  "946": {
+   "explanation": "Reduction = 15% of 120 = 18. New value = 120 − 18 = 102."
+  },
+  "947": {
+   "explanation": "Reduction = 25% of 80 = 20. New value = 80 − 20 = 60."
+  },
+  "948": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220.",
+   "answer_index": 1
+  },
+  "952": {
+   "explanation": "Increase = 20% of 400 = 80. New value = 400 + 80 = 480."
+  },
+  "953": {
+   "explanation": "Increase = 10% of 300 = 30. New value = 300 + 30 = 330.",
+   "answer_index": 2
+  },
+  "954": {
+   "explanation": "Increase = 8% of 600 = 48. New value = 600 + 48 = 648."
+  },
+  "955": {
+   "explanation": "Reduction = 15% of 180 = 27. New value = 180 − 27 = 153.",
+   "options": [
+    "145",
+    "150",
+    "160",
+    "153"
+   ],
+   "answer_index": 3
+  },
+  "956": {
+   "explanation": "Reduction = 20% of 150 = 30. New value = 150 − 30 = 120."
+  },
+  "957": {
+   "explanation": "Reduction = 12% of 300 = 36. New value = 300 − 36 = 264."
+  },
+  "961": {
+   "explanation": "Reduction = 8% of 200,000 = 16,000. New value = 200,000 − 16,000 = 184,000.",
+   "answer_index": 0
+  },
+  "962": {
+   "explanation": "Reduction = 15% of 120,000 = 18,000. New value = 120,000 − 18,000 = 102,000."
+  },
+  "963": {
+   "explanation": "Reduction = 20% of 250,000 = 50,000. New value = 250,000 − 50,000 = 200,000."
+  },
+  "964": {
+   "explanation": "Increase = 12% of 300 = 36. New value = 300 + 36 = 336."
+  },
+  "965": {
+   "explanation": "Increase = 10% of 400 = 40. New value = 400 + 40 = 440.",
+   "answer_index": 3
+  },
+  "966": {
+   "explanation": "Increase = 5% of 500 = 25. New value = 500 + 25 = 525."
+  },
+  "967": {
+   "explanation": "Increase = 20% of 40,000 = 8,000. New value = 40,000 + 8,000 = 48,000."
+  },
+  "968": {
+   "explanation": "Increase = 10% of 50,000 = 5,000. New value = 50,000 + 5,000 = 55,000.",
+   "answer_index": 3
+  },
+  "969": {
+   "explanation": "Increase = 25% of 60,000 = 15,000. New value = 60,000 + 15,000 = 75,000.",
+   "answer_index": 2
+  },
+  "972": {
+   "explanation": "Reduction = 20% of 500 = 100. New value = 500 − 100 = 400."
+  },
+  "974": {
+   "explanation": "Increase = 15% of 1,200 = 180. New value = 1,200 + 180 = 1,380."
+  },
+  "978": {
+   "explanation": "Reduction = 15% of 1,200 = 180. New value = 1,200 − 180 = 1,020."
+  },
+  "980": {
+   "explanation": "Profit per dozen = 3. Profit % = 3 ÷ 6 × 100 = 50%.",
+   "answer_index": 2
+  },
+  "981": {
+   "explanation": "Profit per dozen = 3. Profit % = 3 ÷ 4 × 100 = 75%.",
+   "answer_index": 3
+  },
+  "982": {
+   "explanation": "Profit per dozen = 4. Profit % = 4 ÷ 8 × 100 = 50%.",
+   "answer_index": 3
+  },
+  "986": {
+   "explanation": "Reduction = 15% of 600 = 90. New value = 600 − 90 = 510."
+  },
+  "987": {
+   "explanation": "Reduction = 25% of 800 = 200. New value = 800 − 200 = 600."
+  },
+  "988": {
+   "explanation": "Reduction = 10% of 400 = 40. New value = 400 − 40 = 360."
+  },
+  "992": {
+   "explanation": "Increase = 20% of 1,500 = 300. New value = 1,500 + 300 = 1,800.",
+   "answer_index": 1
+  },
+  "993": {
+   "explanation": "Increase = 12% of 1,000 = 120. New value = 1,000 + 120 = 1,120."
+  },
+  "994": {
+   "explanation": "Increase = 25% of 2,000 = 500. New value = 2,000 + 500 = 2,500.",
+   "answer_index": 1
+  },
+  "1002": {
+   "explanation": "Increase = 15% of 6,000 = 900. New value = 6,000 + 900 = 6,900."
+  },
+  "1003": {
+   "explanation": "Increase = 20% of 5,000 = 1,000. New value = 5,000 + 1,000 = 6,000."
+  },
+  "1005": {
+   "explanation": "Reduction = 20% of 2,000 = 400. New value = 2,000 − 400 = 1,600."
+  },
+  "1011": {
+   "explanation": "Reduction = 25% of 400 = 100. New value = 400 − 100 = 300.",
+   "question": "A product is sold at a 25% discount. If the marked price is ₹400, what is the selling price?",
+   "options": [
+    "₹250",
+    "₹320",
+    "₹380",
+    "₹300"
+   ],
+   "answer_index": 3
+  },
+  "1012": {
+   "explanation": "Increase = 12% of 250 = 30. New value = 250 + 30 = 280.",
+   "question": "The price of a product increases by 12%. If the original price is ₹250, what is the new price?",
+   "options": [
+    "₹260",
+    "₹270",
+    "₹290",
+    "₹280"
+   ],
+   "answer_index": 3
+  },
+  "1013": {
+   "explanation": "Reduction = 8% of 1,000 = 80. New value = 1,000 − 80 = 920.",
+   "question": "A company's revenue decreases by 8%. If the initial revenue is ₹1000, what is the new revenue?",
+   "options": [
+    "₹900",
+    "₹950",
+    "₹980",
+    "₹920"
+   ],
+   "answer_index": 3
+  },
+  "1014": {
+   "explanation": "Cost = 75% of 300 = 225.",
+   "question": "The cost of a product is 75% of the selling price. If the selling price is ₹300, what is the cost?",
+   "options": [
+    "₹225",
+    "₹250",
+    "₹200",
+    "₹275"
+   ]
+  },
+  "1016": {
+   "explanation": "Reduction = 15% of 800 = 120. New value = 800 − 120 = 680.",
+   "question": "A product's price is reduced by 15%. If the original price is ₹800, what is the reduced price?",
+   "options": [
+    "₹680",
+    "₹700",
+    "₹720",
+    "₹750"
+   ]
+  },
+  "1019": {
+   "explanation": "Reduction = 30% of 600 = 180. New value = 600 − 180 = 420.",
+   "question": "A product is sold at a 30% discount. If the marked price is ₹600, what is the selling price?",
+   "options": [
+    "₹450",
+    "₹380",
+    "₹480",
+    "₹420"
+   ],
+   "answer_index": 3
+  },
+  "1020": {
+   "explanation": "Reduction = 20% of 500 = 100. New value = 500 − 100 = 400.",
+   "question": "A product is sold at a 20% discount. If the marked price is ₹500, what is the selling price?",
+   "options": [
+    "₹380",
+    "₹420",
+    "₹450",
+    "₹400"
+   ],
+   "answer_index": 3
+  },
+  "1021": {
+   "explanation": "Reduction = 40% of 800 = 320. New value = 800 − 320 = 480.",
+   "question": "A product is sold at a 40% discount. If the marked price is ₹800, what is the selling price?",
+   "options": [
+    "₹560",
+    "₹480",
+    "₹520",
+    "₹600"
+   ]
+  },
+  "1023": {
+   "explanation": "Increase = 15% of 400 = 60. New value = 400 + 60 = 460.",
+   "question": "The price of a product increases by 15%. If the original price is ₹400, what is the new price?",
+   "options": [
+    "₹440",
+    "₹420",
+    "₹460",
+    "₹450"
+   ]
+  },
+  "1024": {
+   "explanation": "Increase = 20% of 350 = 70. New value = 350 + 70 = 420.",
+   "question": "The price of a product increases by 20%. If the original price is ₹350, what is the new price?",
+   "options": [
+    "₹385",
+    "₹370",
+    "₹420",
+    "₹400"
+   ]
+  },
+  "1026": {
+   "explanation": "Reduction = 15% of 1,800 = 270. New value = 1,800 − 270 = 1,530.",
+   "question": "A company's revenue decreases by 15%. If the initial revenue is ₹1800, what is the new revenue?",
+   "options": [
+    "₹1530",
+    "₹1500",
+    "₹1550",
+    "₹1600"
+   ]
+  },
+  "1028": {
+   "explanation": "Cost = 80% of 400 = 320.",
+   "question": "The cost of a product is 80% of the selling price. If the selling price is ₹400, what is the cost?",
+   "options": [
+    "₹320",
+    "₹350",
+    "₹300",
+    "₹380"
+   ]
+  },
+  "1029": {
+   "explanation": "Cost = 60% of 600 = 360.",
+   "question": "The cost of a product is 60% of the selling price. If the selling price is ₹600, what is the cost?",
+   "options": [
+    "₹350",
+    "₹380",
+    "₹400",
+    "₹360"
+   ],
+   "answer_index": 3
+  },
+  "1030": {
+   "explanation": "Cost = 90% of 500 = 450.",
+   "question": "The cost of a product is 90% of the selling price. If the selling price is ₹500, what is the cost?",
+   "options": [
+    "₹450",
+    "₹460",
+    "₹470",
+    "₹480"
+   ]
+  },
+  "1034": {
+   "explanation": "Reduction = 20% of 600 = 120. New value = 600 − 120 = 480.",
+   "question": "A product's price is reduced by 20%. If the original price is ₹600, what is the reduced price?",
+   "options": [
+    "₹480",
+    "₹500",
+    "₹520",
+    "₹550"
+   ]
+  },
+  "1035": {
+   "explanation": "Reduction = 10% of 900 = 90. New value = 900 − 90 = 810.",
+   "question": "A product's price is reduced by 10%. If the original price is ₹900, what is the reduced price?",
+   "options": [
+    "₹810",
+    "₹820",
+    "₹850",
+    "₹880"
+   ]
+  },
+  "1036": {
+   "explanation": "Reduction = 25% of 1,200 = 300. New value = 1,200 − 300 = 900.",
+   "question": "A product's price is reduced by 25%. If the original price is ₹1200, what is the reduced price?",
+   "options": [
+    "₹900",
+    "₹950",
+    "₹1000",
+    "₹1100"
+   ]
+  },
+  "1038": {
+   "explanation": "Reduction = 12% of 1,000 = 120. New value = 1,000 − 120 = 880.",
+   "question": "A company's revenue decreases by 12% in a year. If the initial revenue is ₹1000, what is the new revenue?",
+   "options": [
+    "₹900",
+    "₹880",
+    "₹920",
+    "₹940"
+   ],
+   "answer_index": 1
+  },
+  "1040": {
+   "explanation": "Increase = 8% of 250 = 20. New value = 250 + 20 = 270.",
+   "answer_index": 0,
+   "question": "The price of a product increases by 8% in a month. If the initial price is ₹250, what is the new price?",
+   "options": [
+    "₹270",
+    "₹275",
+    "₹280",
+    "₹265"
+   ]
+  },
+  "1046": {
+   "explanation": "Reduction = 15% of 800 = 120. New value = 800 − 120 = 680.",
+   "question": "A company's revenue decreases by 15% in a year. If the initial revenue is ₹800, what is the new revenue?",
+   "options": [
+    "₹700",
+    "₹720",
+    "₹650",
+    "₹680"
+   ],
+   "answer_index": 3
+  },
+  "1047": {
+   "explanation": "Reduction = 20% of 1,500 = 300. New value = 1,500 − 300 = 1,200.",
+   "question": "A company's revenue decreases by 20% in a year. If the initial revenue is ₹1500, what is the new revenue?",
+   "options": [
+    "₹1250",
+    "₹1300",
+    "₹1280",
+    "₹1200"
+   ],
+   "answer_index": 3
+  },
+  "1051": {
+   "explanation": "Increase = 12% of 300 = 36. New value = 300 + 36 = 336.",
+   "question": "The price of a product increases by 12% in a month. If the initial price is ₹300, what is the new price?",
+   "options": [
+    "₹330",
+    "₹335",
+    "₹340",
+    "₹336"
+   ]
+  },
+  "1052": {
+   "explanation": "Increase = 10% of 200 = 20. New value = 200 + 20 = 220.",
+   "question": "The price of a product increases by 10% in a month. If the initial price is ₹200, what is the new price?",
+   "options": [
+    "₹210",
+    "₹212",
+    "₹220",
+    "₹215"
+   ]
+  },
+  "1053": {
+   "explanation": "Increase = 5% of 400 = 20. New value = 400 + 20 = 420.",
+   "question": "The price of a product increases by 5% in a month. If the initial price is ₹400, what is the new price?",
+   "options": [
+    "₹415",
+    "₹420",
+    "₹425",
+    "₹410"
+   ]
+  },
+  "1062": {
+   "explanation": "Reduction = 15% of 400 = 60. New value = 400 − 60 = 340."
+  },
+  "1063": {
+   "explanation": "25% of 240 = 240 × 25 ÷ 100 = 60."
+  },
+  "1064": {
+   "explanation": "Reduction = 10% of 1,000 = 100. New value = 1,000 − 100 = 900."
+  },
+  "1067": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100."
+  },
+  "1069": {
+   "explanation": "Reduction = 18% of 800 = 144. New value = 800 − 144 = 656.",
+   "options": [
+    "680",
+    "700",
+    "720",
+    "656"
+   ],
+   "answer_index": 3
+  },
+  "1076": {
+   "explanation": "Reduction = 20% of 500 = 100. New value = 500 − 100 = 400."
+  },
+  "1077": {
+   "explanation": "Reduction = 10% of 300 = 30. New value = 300 − 30 = 270.",
+   "answer_index": 1
+  },
+  "1078": {
+   "explanation": "Reduction = 25% of 600 = 150. New value = 600 − 150 = 450.",
+   "answer_index": 1
+  },
+  "1079": {
+   "explanation": "30% of 360 = 360 × 30 ÷ 100 = 108."
+  },
+  "1080": {
+   "explanation": "20% of 200 = 200 × 20 ÷ 100 = 40."
+  },
+  "1081": {
+   "explanation": "Reduction = 15% of 1,200 = 180. New value = 1,200 − 180 = 1,020."
+  },
+  "1090": {
+   "explanation": "Interest for one year = 12% of 2,000 = 240. Amount = 2,000 + 240 = 2,240."
+  },
+  "1091": {
+   "explanation": "Interest for one year = 15% of 1,500 = 225. Amount = 1,500 + 225 = 1,725."
+  },
+  "1092": {
+   "explanation": "Interest for one year = 8% of 2,500 = 200. Amount = 2,500 + 200 = 2,700.",
+   "options": [
+    "2650",
+    "2750",
+    "2800",
+    "2700"
+   ],
+   "answer_index": 3
+  },
+  "1096": {
+   "explanation": "Reduction = 22% of 900 = 198. New value = 900 − 198 = 702.",
+   "options": [
+    "700",
+    "720",
+    "750",
+    "702"
+   ],
+   "answer_index": 3
+  },
+  "1097": {
+   "explanation": "Reduction = 18% of 1,000 = 180. New value = 1,000 − 180 = 820.",
+   "options": [
+    "800",
+    "850",
+    "900",
+    "820"
+   ],
+   "answer_index": 3
+  },
+  "1098": {
+   "explanation": "Reduction = 25% of 700 = 175. New value = 700 − 175 = 525."
+  },
+  "1139": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "1140": {
+   "explanation": "Reduction = 15% of 500 = 75. New value = 500 − 75 = 425.",
+   "options": [
+    "415",
+    "400",
+    "450",
+    "425"
+   ],
+   "answer_index": 3
+  },
+  "1142": {
+   "explanation": "Change = 30. Percentage increase = 30 ÷ 120 × 100 = 25%."
+  },
+  "1143": {
+   "explanation": "Reduction = 18% of 1,000 = 180. New value = 1,000 − 180 = 820."
+  },
+  "1145": {
+   "explanation": "Reduction = 25% of 160 = 40. New value = 160 − 40 = 120."
+  },
+  "1146": {
+   "explanation": "Take the starting value as 100. After +40% it becomes 140; after −20% it becomes 140 × 0.8 = 112. Overall change = 112 − 100 = 12, i.e. a 12% increase.",
+   "options": [
+    "16",
+    "20",
+    "24",
+    "12"
+   ],
+   "answer_index": 3
+  },
+  "1149": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 1
+  },
+  "1150": {
+   "explanation": "Take the starting value as 100. After +40% it becomes 140; after −20% it becomes 140 × 0.8 = 112. Overall change = 112 − 100 = 12, i.e. a 12% increase.",
+   "answer_index": 0
+  },
+  "1151": {
+   "explanation": "Reduction = 20% of 800 = 160. New value = 800 − 160 = 640.",
+   "answer_index": 1
+  },
+  "1152": {
+   "explanation": "Reduction = 12% of 600 = 72. New value = 600 − 72 = 528."
+  },
+  "1153": {
+   "explanation": "Reduction = 15% of 900 = 135. New value = 900 − 135 = 765.",
+   "answer_index": 1
+  },
+  "1157": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 100 × 100 = 20%."
+  },
+  "1158": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 80 × 100 = 25%."
+  },
+  "1159": {
+   "explanation": "Change = 30. Percentage increase = 30 ÷ 150 × 100 = 20%."
+  },
+  "1161": {
+   "explanation": "Reduction = 20% of 1,200 = 240. New value = 1,200 − 240 = 960.",
+   "options": [
+    "900",
+    "920",
+    "1000",
+    "960"
+   ],
+   "answer_index": 3
+  },
+  "1162": {
+   "explanation": "Reduction = 15% of 1,500 = 225. New value = 1,500 − 225 = 1,275.",
+   "answer_index": 2
+  },
+  "1166": {
+   "explanation": "Reduction = 30% of 200 = 60. New value = 200 − 60 = 140."
+  },
+  "1176": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1180": {
+   "explanation": "Profit = 4,000. Profit % = 4,000 ÷ 20,000 × 100 = 20%.",
+   "question": "A car is purchased for ₹20,000 and sold for ₹24,000. What is the percentage profit?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1183": {
+   "explanation": "Change = 18. Percentage increase = 18 ÷ 90 × 100 = 20%.",
+   "question": "The price of a bond increases from ₹90 to ₹108, what is the percentage increase?",
+   "options": [
+    "16%",
+    "18%",
+    "20%",
+    "22%"
+   ]
+  },
+  "1187": {
+   "explanation": "Take the starting value as 100. After −25% it becomes 75; after +25% it becomes 75 × 1.25 = 93.75. Overall change = 93.75 − 100 = -6.25, i.e. a 6.25% decrease."
+  },
+  "1188": {
+   "explanation": "Take the starting value as 100. After −15% it becomes 85; after +20% it becomes 85 × 1.2 = 102. Overall change = 102 − 100 = 2, i.e. a 2% increase.",
+   "answer_index": 1
+  },
+  "1189": {
+   "explanation": "Take the starting value as 100. After −30% it becomes 70; after +30% it becomes 70 × 1.3 = 91. Overall change = 91 − 100 = -9, i.e. a 9% decrease."
+  },
+  "1193": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "1199": {
+   "explanation": "Profit = 3,000. Profit % = 3,000 ÷ 15,000 × 100 = 20%.",
+   "question": "A bike is purchased for ₹15,000 and sold for ₹18,000. What is the percentage profit?",
+   "options": [
+    "10%",
+    "15%",
+    "25%",
+    "20%"
+   ],
+   "answer_index": 3
+  },
+  "1200": {
+   "explanation": "Profit = 12,000. Profit % = 12,000 ÷ 120,000 × 100 = 10%.",
+   "question": "A house is purchased for ₹120,000 and sold for ₹132,000. What is the percentage profit?",
+   "options": [
+    "5%",
+    "8%",
+    "10%",
+    "12%"
+   ]
+  },
+  "1201": {
+   "explanation": "Profit = 160. Profit % = 160 ÷ 800 × 100 = 20%.",
+   "question": "A phone is purchased for ₹800 and sold for ₹960. What is the percentage profit?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1208": {
+   "explanation": "Change = 24. Percentage increase = 24 ÷ 120 × 100 = 20%.",
+   "question": "The price of a stock increases from ₹120 to ₹144, what is the percentage increase?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1209": {
+   "explanation": "Change = 12. Percentage increase = 12 ÷ 60 × 100 = 20%.",
+   "answer_index": 1,
+   "question": "The price of a commodity increases from ₹60 to ₹72, what is the percentage increase?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1210": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 75 × 100 = 20%.",
+   "question": "The price of a bond increases from ₹75 to ₹90, what is the percentage increase?",
+   "options": [
+    "16%",
+    "20%",
+    "24%",
+    "28%"
+   ]
+  },
+  "1212": {
+   "explanation": "Reduction = 10% of 100 = 10. New value = 100 − 10 = 90."
+  },
+  "1213": {
+   "explanation": "Increase = 25% of 40,000 = 10,000. New value = 40,000 + 10,000 = 50,000."
+  },
+  "1216": {
+   "explanation": "Increase = 30% of 100,000 = 30,000. New value = 100,000 + 30,000 = 130,000."
+  },
+  "1218": {
+   "explanation": "90% of 150 = 150 × 90 ÷ 100 = 135 marks."
+  },
+  "1223": {
+   "explanation": "Reduction = 15% of 120 = 18. New value = 120 − 18 = 102.",
+   "options": [
+    "95",
+    "100",
+    "105",
+    "102"
+   ],
+   "answer_index": 3
+  },
+  "1224": {
+   "explanation": "Reduction = 10% of 60 = 6. New value = 60 − 6 = 54."
+  },
+  "1225": {
+   "explanation": "Increase = 30% of 50,000 = 15,000. New value = 50,000 + 15,000 = 65,000."
+  },
+  "1226": {
+   "explanation": "Increase = 20% of 30,000 = 6,000. New value = 30,000 + 6,000 = 36,000."
+  },
+  "1227": {
+   "explanation": "Increase = 35% of 20,000 = 7,000. New value = 20,000 + 7,000 = 27,000.",
+   "answer_index": 3
+  },
+  "1234": {
+   "explanation": "Increase = 25% of 80,000 = 20,000. New value = 80,000 + 20,000 = 100,000."
+  },
+  "1235": {
+   "explanation": "Increase = 40% of 120,000 = 48,000. New value = 120,000 + 48,000 = 168,000."
+  },
+  "1236": {
+   "explanation": "Increase = 12% of 50,000 = 6,000. New value = 50,000 + 6,000 = 56,000."
+  },
+  "1240": {
+   "explanation": "85% of 200 = 200 × 85 ÷ 100 = 170 marks."
+  },
+  "1241": {
+   "explanation": "95% of 100 = 100 × 95 ÷ 100 = 95 marks.",
+   "answer_index": 2
+  },
+  "1242": {
+   "explanation": "80% of 250 = 250 × 80 ÷ 100 = 200 marks.",
+   "options": [
+    "190",
+    "195",
+    "210",
+    "200"
+   ],
+   "answer_index": 3
+  },
+  "1243": {
+   "explanation": "Increase = 20% of 1,000 = 200. New value = 1,000 + 200 = 1,200.",
+   "answer_index": 2,
+   "question": "A company's profit increases by 20% in a year. If the initial profit is ₹1000, what is the new profit?",
+   "options": [
+    "₹1000",
+    "₹1100",
+    "₹1200",
+    "₹1300"
+   ]
+  },
+  "1247": {
+   "explanation": "Change = 2,000. Percentage increase = 2,000 ÷ 10,000 × 100 = 20%.",
+   "question": "A company's revenue increases from ₹10000 to ₹12000, what is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "1249": {
+   "explanation": "Change = 12. Percentage increase = 12 ÷ 60 × 100 = 20%."
+  },
+  "1250": {
+   "explanation": "Change = 30. Percentage decrease = 30 ÷ 150 × 100 = 20%.",
+   "question": "The price of a product decreases from ₹150 to ₹120, what is the percentage decrease?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "1251": {
+   "explanation": "Increase = 15% of 800 = 120. New value = 800 + 120 = 920.",
+   "answer_index": 1,
+   "question": "A company's profit increases by 15% in a year. If the initial profit is ₹800, what is the new profit?",
+   "options": [
+    "₹880",
+    "₹920",
+    "₹940",
+    "₹960"
+   ]
+  },
+  "1252": {
+   "explanation": "Increase = 25% of 1,200 = 300. New value = 1,200 + 300 = 1,500.",
+   "answer_index": 1,
+   "question": "A company's profit increases by 25% in a year. If the initial profit is ₹1200, what is the new profit?",
+   "options": [
+    "₹1400",
+    "₹1500",
+    "₹1600",
+    "₹1700"
+   ]
+  },
+  "1253": {
+   "explanation": "Increase = 30% of 600 = 180. New value = 600 + 180 = 780.",
+   "question": "A company's profit increases by 30% in a year. If the initial profit is ₹600, what is the new profit?",
+   "options": [
+    "₹720",
+    "₹780",
+    "₹840",
+    "₹900"
+   ]
+  },
+  "1263": {
+   "explanation": "Change = 1,600. Percentage increase = 1,600 ÷ 8,000 × 100 = 20%.",
+   "question": "A company's revenue increases from ₹8000 to ₹9600, what is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "1264": {
+   "explanation": "Change = 3,000. Percentage increase = 3,000 ÷ 12,000 × 100 = 25%.",
+   "question": "A company's revenue increases from ₹12000 to ₹15000, what is the percentage increase?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1265": {
+   "explanation": "Change = 1,800. Percentage increase = 1,800 ÷ 9,000 × 100 = 20%.",
+   "question": "A company's revenue increases from ₹9000 to ₹10800, what is the percentage increase?",
+   "options": [
+    "10%",
+    "15%",
+    "25%",
+    "20%"
+   ],
+   "answer_index": 3
+  },
+  "1269": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 50 × 100 = 20%."
+  },
+  "1270": {
+   "explanation": "Change = 16. Percentage increase = 16 ÷ 80 × 100 = 20%."
+  },
+  "1271": {
+   "explanation": "Change = 8. Percentage increase = 8 ÷ 40 × 100 = 20%."
+  },
+  "1272": {
+   "explanation": "Change = 40. Percentage decrease = 40 ÷ 200 × 100 = 20%.",
+   "question": "The price of a product decreases from ₹200 to ₹160, what is the percentage decrease?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "1273": {
+   "explanation": "Change = 30. Percentage decrease = 30 ÷ 120 × 100 = 25%.",
+   "question": "The price of a product decreases from ₹120 to ₹90, what is the percentage decrease?",
+   "options": [
+    "10%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1274": {
+   "explanation": "Change = 50. Percentage decrease = 50 ÷ 250 × 100 = 20%.",
+   "question": "The price of a product decreases from ₹250 to ₹200, what is the percentage decrease?",
+   "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+   ]
+  },
+  "1277": {
+   "explanation": "Reduction = 15% of 80 = 12. New value = 80 − 12 = 68.",
+   "question": "A product is on sale for 15% off its original price of ₹80. What is the sale price?",
+   "options": [
+    "₹68",
+    "₹70",
+    "₹72",
+    "₹76"
+   ]
+  },
+  "1280": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100.",
+   "answer_index": 2,
+   "question": "A person invests ₹1000 at a 10% annual interest rate. How much will the person have after 1 year?",
+   "options": [
+    "₹1000",
+    "₹1050",
+    "₹1100",
+    "₹1200"
+   ]
+  },
+  "1281": {
+   "explanation": "Reduction = 18% of 50 = 9. New value = 50 − 9 = 41.",
+   "answer_index": 2,
+   "question": "A shirt is on sale for 18% off its original price of ₹50. What is the sale price?",
+   "options": [
+    "₹39",
+    "₹40",
+    "₹41",
+    "₹42"
+   ]
+  },
+  "1289": {
+   "explanation": "Reduction = 20% of 60 = 12. New value = 60 − 12 = 48.",
+   "question": "A product is on sale for 20% off its original price of ₹60. What is the sale price?",
+   "options": [
+    "₹45",
+    "₹48",
+    "₹50",
+    "₹52"
+   ]
+  },
+  "1290": {
+   "explanation": "Reduction = 10% of 90 = 9. New value = 90 − 9 = 81.",
+   "question": "A product is on sale for 10% off its original price of ₹90. What is the sale price?",
+   "options": [
+    "₹75",
+    "₹80",
+    "₹81",
+    "₹85"
+   ]
+  },
+  "1291": {
+   "explanation": "Reduction = 25% of 50 = 12.5. New value = 50 − 12.5 = 37.5.",
+   "question": "A product is on sale for 25% off its original price of ₹50. What is the sale price?",
+   "options": [
+    "₹35",
+    "₹37.50",
+    "₹40",
+    "₹42.50"
+   ]
+  },
+  "1299": {
+   "explanation": "Interest for one year = 9% of 1,200 = 108. Amount = 1,200 + 108 = 1,308.",
+   "question": "A person invests ₹1200 at a 9% annual interest rate. How much will the person have after 1 year?",
+   "options": [
+    "₹1300",
+    "₹1308",
+    "₹1310",
+    "₹1320"
+   ]
+  },
+  "1300": {
+   "explanation": "Interest for one year = 15% of 900 = 135. Amount = 900 + 135 = 1,035.",
+   "question": "A person invests ₹900 at a 15% annual interest rate. How much will the person have after 1 year?",
+   "options": [
+    "₹1000",
+    "₹1035",
+    "₹1050",
+    "₹1080"
+   ]
+  },
+  "1301": {
+   "explanation": "Reduction = 20% of 60 = 12. New value = 60 − 12 = 48.",
+   "answer_index": 2,
+   "question": "A shirt is on sale for 20% off its original price of ₹60. What is the sale price?",
+   "options": [
+    "₹45",
+    "₹46",
+    "₹48",
+    "₹50"
+   ]
+  },
+  "1308": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1309": {
+   "explanation": "Reduction = 15% of 80 = 12. New value = 80 − 12 = 68.",
+   "question": "A shirt is on sale for 15% off. If the original price is ₹80, how much will you pay?",
+   "options": [
+    "₹68",
+    "₹70",
+    "₹65",
+    "₹75"
+   ]
+  },
+  "1310": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −20% it becomes 125 × 0.8 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 0
+  },
+  "1311": {
+   "explanation": "Reduction = 10% of 50 = 5. New value = 50 − 5 = 45.",
+   "question": "A store is having a 10% off sale. If an item originally costs ₹50, how much will you pay?",
+   "options": [
+    "₹45",
+    "₹40",
+    "₹42",
+    "₹48"
+   ]
+  },
+  "1317": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +20% it becomes 90 × 1.2 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "1318": {
+   "explanation": "Reduction = 20% of 100 = 20. New value = 100 − 20 = 80.",
+   "question": "A shirt is on sale for 20% off. If the original price is ₹100, how much will you pay?",
+   "options": [
+    "₹85",
+    "₹90",
+    "₹95",
+    "₹80"
+   ],
+   "answer_index": 3
+  },
+  "1319": {
+   "explanation": "Reduction = 10% of 60 = 6. New value = 60 − 6 = 54.",
+   "question": "A shirt is on sale for 10% off. If the original price is ₹60, how much will you pay?",
+   "options": [
+    "₹55",
+    "₹56",
+    "₹57",
+    "₹54"
+   ],
+   "answer_index": 3
+  },
+  "1320": {
+   "explanation": "Reduction = 25% of 120 = 30. New value = 120 − 30 = 90.",
+   "question": "A shirt is on sale for 25% off. If the original price is ₹120, how much will you pay?",
+   "options": [
+    "₹90",
+    "₹95",
+    "₹100",
+    "₹105"
+   ]
+  },
+  "1321": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −20% it becomes 130 × 0.8 = 104. Overall change = 104 − 100 = 4, i.e. a 4% increase.",
+   "answer_index": 1
+  },
+  "1322": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −15% it becomes 120 × 0.85 = 102. Overall change = 102 − 100 = 2, i.e. a 2% increase.",
+   "answer_index": 1
+  },
+  "1323": {
+   "explanation": "Take the starting value as 100. After +40% it becomes 140; after −25% it becomes 140 × 0.75 = 105. Overall change = 105 − 100 = 5, i.e. a 5% increase.",
+   "answer_index": 0
+  },
+  "1324": {
+   "explanation": "Reduction = 15% of 75 = 11.25. New value = 75 − 11.25 = 63.75.",
+   "question": "A store is having a 15% off sale. If an item originally costs ₹75, how much will you pay?",
+   "options": [
+    "₹63.75",
+    "₹65",
+    "₹67.50",
+    "₹70"
+   ]
+  },
+  "1325": {
+   "explanation": "Reduction = 20% of 40 = 8. New value = 40 − 8 = 32.",
+   "question": "A store is having a 20% off sale. If an item originally costs ₹40, how much will you pay?",
+   "options": [
+    "₹33",
+    "₹34",
+    "₹35",
+    "₹32"
+   ],
+   "answer_index": 3
+  },
+  "1326": {
+   "explanation": "Reduction = 12% of 90 = 10.8. New value = 90 − 10.8 = 79.2.",
+   "question": "A store is having a 12% off sale. If an item originally costs ₹90, how much will you pay?",
+   "options": [
+    "₹79.20",
+    "₹80",
+    "₹82",
+    "₹85"
+   ]
+  },
+  "1331": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1332": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −20% it becomes 125 × 0.8 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 0
+  },
+  "1333": {
+   "explanation": "Change = 25. Percentage increase = 25 ÷ 25 × 100 = 100%."
+  },
+  "1334": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +10% it becomes 90 × 1.1 = 99. Overall change = 99 − 100 = -1, i.e. a 1% decrease."
+  },
+  "1335": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "1336": {
+   "explanation": "Change = 10. Percentage decrease = 10 ÷ 50 × 100 = 20%."
+  },
+  "1337": {
+   "explanation": "Profit = 20. Profit % = 20 ÷ 100 × 100 = 20%."
+  },
+  "1338": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +20% it becomes 110 × 1.2 = 132. Overall change = 132 − 100 = 32, i.e. a 32% increase.",
+   "answer_index": 2
+  },
+  "1340": {
+   "explanation": "Take the starting value as 100. After −30% it becomes 70; after +30% it becomes 70 × 1.3 = 91. Overall change = 91 − 100 = -9, i.e. a 9% decrease.",
+   "answer_index": 2
+  },
+  "1346": {
+   "explanation": "Change = 5. Percentage increase = 5 ÷ 10 × 100 = 50%.",
+   "answer_index": 1
+  },
+  "1347": {
+   "explanation": "Take the starting value as 100. After −8% it becomes 92; after +8% it becomes 92 × 1.08 = 99.36. Overall change = 99.36 − 100 = -0.64, i.e. a 0.64% decrease."
+  },
+  "1348": {
+   "explanation": "Take the starting value as 100. After −5% it becomes 95; after +5% it becomes 95 × 1.05 = 99.75. Overall change = 99.75 − 100 = -0.25, i.e. a 0.25% decrease."
+  },
+  "1351": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 0
+  },
+  "1352": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −5% it becomes 110 × 0.95 = 104.5. Overall change = 104.5 − 100 = 4.5, i.e. a 4.5% increase.",
+   "answer_index": 2
+  },
+  "1353": {
+   "explanation": "Change = 15. Percentage decrease = 15 ÷ 75 × 100 = 20%.",
+   "answer_index": 2
+  },
+  "1354": {
+   "explanation": "Change = 20. Percentage decrease = 20 ÷ 200 × 100 = 10%."
+  },
+  "1355": {
+   "explanation": "Change = 18. Percentage decrease = 18 ÷ 90 × 100 = 20%.",
+   "answer_index": 1
+  },
+  "1356": {
+   "explanation": "Profit = 30. Profit % = 30 ÷ 150 × 100 = 20%.",
+   "answer_index": 2
+  },
+  "1357": {
+   "explanation": "Profit = 50. Profit % = 50 ÷ 200 × 100 = 25%.",
+   "answer_index": 1
+  },
+  "1358": {
+   "explanation": "Profit = 30. Profit % = 30 ÷ 90 × 100 = 33.33%."
+  },
+  "1361": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after +10% it becomes 120 × 1.1 = 132. Overall change = 132 − 100 = 32, i.e. a 32% increase.",
+   "answer_index": 3,
+   "options": [
+    "28%",
+    "30%",
+    "36%",
+    "32%"
+   ]
+  },
+  "1363": {
+   "explanation": "Reduction = 20% of 100 = 20. New value = 100 − 20 = 80."
+  },
+  "1365": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125."
+  },
+  "1370": {
+   "explanation": "Increase = 18% of 1,000 = 180. New value = 1,000 + 180 = 1,180."
+  },
+  "1375": {
+   "explanation": "Reduction = 15% of 200 = 30. New value = 200 − 30 = 170.",
+   "answer_index": 3,
+   "options": [
+    "160",
+    "165",
+    "175",
+    "170"
+   ]
+  },
+  "1376": {
+   "explanation": "Reduction = 25% of 80 = 20. New value = 80 − 20 = 60."
+  },
+  "1377": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220.",
+   "answer_index": 1
+  },
+  "1381": {
+   "explanation": "Increase = 30% of 150 = 45. New value = 150 + 45 = 195.",
+   "answer_index": 3
+  },
+  "1382": {
+   "explanation": "Increase = 10% of 80 = 8. New value = 80 + 8 = 88.",
+   "options": [
+    "85",
+    "86",
+    "90",
+    "88"
+   ],
+   "answer_index": 3
+  },
+  "1383": {
+   "explanation": "Increase = 50% of 60 = 30. New value = 60 + 30 = 90."
+  },
+  "1397": {
+   "explanation": "Increase = 20% of 500 = 100. New value = 500 + 100 = 600."
+  },
+  "1398": {
+   "explanation": "Increase = 15% of 1,200 = 180. New value = 1,200 + 180 = 1,380.",
+   "answer_index": 2
+  },
+  "1405": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease.",
+   "options": [
+    "0%",
+    "4%",
+    "8%",
+    "-4%"
+   ],
+   "answer_index": 3
+  },
+  "1407": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −10% it becomes 110 × 0.9 = 99. Overall change = 99 − 100 = -1, i.e. a 1% decrease.",
+   "options": [
+    "0%",
+    "1%",
+    "2%",
+    "-1%"
+   ],
+   "answer_index": 3
+  },
+  "1408": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −20% it becomes 125 × 0.8 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 3,
+   "options": [
+    "2%",
+    "4%",
+    "6%",
+    "0%"
+   ]
+  },
+  "1422": {
+   "explanation": "Take the starting value as 100. After −30% it becomes 70; after +30% it becomes 70 × 1.3 = 91. Overall change = 91 − 100 = -9, i.e. a 9% decrease.",
+   "answer_index": 3,
+   "options": [
+    "-8%",
+    "-7%",
+    "-6%",
+    "-9%"
+   ]
+  },
+  "1423": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +10% it becomes 90 × 1.1 = 99. Overall change = 99 − 100 = -1, i.e. a 1% decrease."
+  },
+  "1428": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after −15% it becomes 115 × 0.85 = 97.75. Overall change = 97.75 − 100 = -2.25, i.e. a 2.25% decrease.",
+   "options": [
+    "0%",
+    "2.25%",
+    "4.25%",
+    "-2.25%"
+   ],
+   "answer_index": 3
+  },
+  "1429": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −20% it becomes 120 × 0.8 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1431": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −5% it becomes 110 × 0.95 = 104.5. Overall change = 104.5 − 100 = 4.5, i.e. a 4.5% increase."
+  },
+  "1446": {
+   "explanation": "Take the starting value as 100. After +5% it becomes 105; after +10% it becomes 105 × 1.1 = 115.5. Overall change = 115.5 − 100 = 15.5, i.e. a 15.5% increase."
+  },
+  "1455": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +25% it becomes 110 × 1.25 = 137.5. Overall change = 137.5 − 100 = 37.5, i.e. a 37.5% increase."
+  },
+  "1461": {
+   "explanation": "Take the starting value as 100. After +9% it becomes 109; after −6% it becomes 109 × 0.94 = 102.46. Overall change = 102.46 − 100 = 2.46, i.e. a 2.46% increase.",
+   "answer_index": 0
+  },
+  "1462": {
+   "explanation": "Take the starting value as 100. After +11% it becomes 111; after −9% it becomes 111 × 0.91 = 101.01. Overall change = 101.01 − 100 = 1.01, i.e. a 1.01% increase."
+  },
+  "1463": {
+   "explanation": "Take the starting value as 100. After +7% it becomes 107; after −4% it becomes 107 × 0.96 = 102.72. Overall change = 102.72 − 100 = 2.72, i.e. a 2.72% increase.",
+   "answer_index": 0
+  },
+  "1483": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1485": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −10% it becomes 125 × 0.9 = 112.5. Overall change = 112.5 − 100 = 12.5, i.e. a 12.5% increase.",
+   "answer_index": 0
+  },
+  "1490": {
+   "explanation": "Reduction = 20% of 500 = 100. New value = 500 − 100 = 400."
+  },
+  "1494": {
+   "explanation": "Take the starting value as 100. After −15% it becomes 85; after +15% it becomes 85 × 1.15 = 97.75. Overall change = 97.75 − 100 = -2.25, i.e. a 2.25% decrease."
+  },
+  "1496": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +10% it becomes 90 × 1.1 = 99. Overall change = 99 − 100 = -1, i.e. a 1% decrease.",
+   "options": [
+    "0%",
+    "1%",
+    "-10%",
+    "-1%"
+   ],
+   "answer_index": 3
+  },
+  "1500": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −12% it becomes 130 × 0.88 = 114.4. Overall change = 114.4 − 100 = 14.4, i.e. a 14.4% increase.",
+   "answer_index": 3,
+   "options": [
+    "15%",
+    "16%",
+    "18%",
+    "14.4%"
+   ]
+  },
+  "1502": {
+   "explanation": "Take the starting value as 100. After +40% it becomes 140; after −15% it becomes 140 × 0.85 = 119. Overall change = 119 − 100 = 19, i.e. a 19% increase.",
+   "options": [
+    "20%",
+    "22%",
+    "24%",
+    "19%"
+   ],
+   "answer_index": 3
+  },
+  "1515": {
+   "explanation": "Reduction = 15% of 600 = 90. New value = 600 − 90 = 510."
+  },
+  "1516": {
+   "explanation": "Reduction = 25% of 800 = 200. New value = 800 − 200 = 600."
+  },
+  "1517": {
+   "explanation": "Reduction = 10% of 400 = 40. New value = 400 − 40 = 360."
+  },
+  "1520": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 100 × 100 = 20%.",
+   "question": "The price of a stock increases from ₹100 to ₹120. What is the percentage increase in the price?",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ]
+  },
+  "1534": {
+   "explanation": "Change = 20. Percentage increase = 20 ÷ 80 × 100 = 25%.",
+   "answer_index": 2,
+   "question": "The price of a stock increases from ₹80 to ₹100. What is the percentage increase in the price?",
+   "options": [
+    "20%",
+    "22%",
+    "25%",
+    "28%"
+   ]
+  },
+  "1535": {
+   "explanation": "Change = 30. Percentage increase = 30 ÷ 120 × 100 = 25%.",
+   "question": "The price of a stock increases from ₹120 to ₹150. What is the percentage increase in the price?",
+   "options": [
+    "20%",
+    "22%",
+    "30%",
+    "25%"
+   ],
+   "answer_index": 3
+  },
+  "1536": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 50 × 100 = 30%.",
+   "answer_index": 2,
+   "question": "The price of a stock increases from ₹50 to ₹65. What is the percentage increase in the price?",
+   "options": [
+    "25%",
+    "28%",
+    "30%",
+    "32%"
+   ]
+  },
+  "1558": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase."
+  },
+  "1559": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −20% it becomes 125 × 0.8 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 0
+  },
+  "1564": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1565": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1568": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 3,
+   "options": [
+    "11%",
+    "12%",
+    "9%",
+    "10%"
+   ]
+  },
+  "1571": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −15% it becomes 120 × 0.85 = 102. Overall change = 102 − 100 = 2, i.e. a 2% increase.",
+   "answer_index": 0
+  },
+  "1575": {
+   "explanation": "After year 1: 12,000 × 1.1 = 13,200. After year 2: × 1.25 = 16,500.",
+   "answer_index": 0
+  },
+  "1582": {
+   "explanation": "Take the starting value as 100. After +12% it becomes 112; after +25% it becomes 112 × 1.25 = 140. Overall change = 140 − 100 = 40, i.e. a 40% increase.",
+   "answer_index": 1
+  },
+  "1584": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +30% it becomes 110 × 1.3 = 143. Overall change = 143 − 100 = 43, i.e. a 43% increase."
+  },
+  "1594": {
+   "explanation": "Increase = 25% of 100 = 25. New value = 100 + 25 = 125.",
+   "options": [
+    "110",
+    "120",
+    "130",
+    "125"
+   ],
+   "answer_index": 3
+  },
+  "1595": {
+   "explanation": "Increase = 15% of 100 = 15. New value = 100 + 15 = 115."
+  },
+  "1597": {
+   "explanation": "80% of 200 = 200 × 80 ÷ 100 = 160 marks."
+  },
+  "1598": {
+   "explanation": "Reduction = 10% of 100 = 10. New value = 100 − 10 = 90."
+  },
+  "1599": {
+   "explanation": "Increase = 15% of 1,000 = 150. New value = 1,000 + 150 = 1,150."
+  },
+  "1600": {
+   "explanation": "Increase = 30% of 150 = 45. New value = 150 + 45 = 195."
+  },
+  "1602": {
+   "explanation": "Increase = 50% of 200 = 100. New value = 200 + 100 = 300."
+  },
+  "1604": {
+   "explanation": "Increase = 25% of 80 = 20. New value = 80 + 20 = 100.",
+   "answer_index": 2
+  },
+  "1605": {
+   "explanation": "Increase = 12% of 250 = 30. New value = 250 + 30 = 280.",
+   "answer_index": 2
+  },
+  "1609": {
+   "explanation": "75% of 300 = 300 × 75 ÷ 100 = 225 marks.",
+   "answer_index": 3
+  },
+  "1610": {
+   "explanation": "90% of 250 = 250 × 90 ÷ 100 = 225 marks."
+  },
+  "1611": {
+   "explanation": "60% of 200 = 200 × 60 ÷ 100 = 120 marks.",
+   "answer_index": 2
+  },
+  "1613": {
+   "explanation": "Reduction = 20% of 80 = 16. New value = 80 − 16 = 64.",
+   "answer_index": 2
+  },
+  "1614": {
+   "explanation": "Reduction = 5% of 200 = 10. New value = 200 − 10 = 190.",
+   "answer_index": 1
+  },
+  "1615": {
+   "explanation": "Increase = 20% of 500 = 100. New value = 500 + 100 = 600."
+  },
+  "1616": {
+   "explanation": "Increase = 12% of 800 = 96. New value = 800 + 96 = 896."
+  },
+  "1617": {
+   "explanation": "Increase = 8% of 1,200 = 96. New value = 1,200 + 96 = 1,296.",
+   "options": [
+    "1200",
+    "1300",
+    "1250",
+    "1296"
+   ],
+   "answer_index": 3
+  },
+  "1618": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "options": [
+    "10%",
+    "12%",
+    "15%",
+    "8%"
+   ],
+   "answer_index": 3
+  },
+  "1619": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +20% it becomes 90 × 1.2 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "answer_index": 0
+  },
+  "1621": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −20% it becomes 120 × 0.8 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1622": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease.",
+   "options": [
+    "0%",
+    "4%",
+    "8%",
+    "-4%"
+   ],
+   "answer_index": 3
+  },
+  "1623": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after −8% it becomes 115 × 0.92 = 105.8. Overall change = 105.8 − 100 = 5.8, i.e. a 5.8% increase.",
+   "options": [
+    "6.2%",
+    "7%",
+    "8%",
+    "5.8%"
+   ],
+   "answer_index": 3
+  },
+  "1625": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +20% it becomes 110 × 1.2 = 132. Overall change = 132 − 100 = 32, i.e. a 32% increase.",
+   "answer_index": 2
+  },
+  "1626": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 1
+  },
+  "1628": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 0
+  },
+  "1632": {
+   "explanation": "Take the starting value as 100. After −15% it becomes 85; after +20% it becomes 85 × 1.2 = 102. Overall change = 102 − 100 = 2, i.e. a 2% increase.",
+   "answer_index": 0
+  },
+  "1642": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "answer_index": 0
+  },
+  "1649": {
+   "explanation": "Take the starting value as 100. After +8% it becomes 108; after +18% it becomes 108 × 1.18 = 127.44. Overall change = 127.44 − 100 = 27.44, i.e. a 27.44% increase."
+  },
+  "1651": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −15% it becomes 130 × 0.85 = 110.5. Overall change = 110.5 − 100 = 10.5, i.e. a 10.5% increase.",
+   "answer_index": 3,
+   "options": [
+    "12%",
+    "13.5%",
+    "15%",
+    "10.5%"
+   ]
+  },
+  "1652": {
+   "explanation": "Take the starting value as 100. After +22% it becomes 122; after −10% it becomes 122 × 0.9 = 109.8. Overall change = 109.8 − 100 = 9.8, i.e. a 9.8% increase.",
+   "answer_index": 3,
+   "options": [
+    "10.2%",
+    "11%",
+    "12.2%",
+    "9.8%"
+   ]
+  },
+  "1654": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "options": [
+    "10%",
+    "12%",
+    "15%",
+    "8%"
+   ],
+   "answer_index": 3
+  },
+  "1655": {
+   "explanation": "Change = 50. Percentage increase = 50 ÷ 100 × 100 = 50%."
+  },
+  "1658": {
+   "explanation": "Change = 200. Percentage increase = 200 ÷ 1,000 × 100 = 20%."
+  },
+  "1659": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +15% it becomes 90 × 1.15 = 103.5. Overall change = 103.5 − 100 = 3.5, i.e. a 3.5% increase.",
+   "answer_index": 3,
+   "options": [
+    "4%",
+    "4.5%",
+    "5%",
+    "3.5%"
+   ]
+  },
+  "1661": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 0
+  },
+  "1662": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after −8% it becomes 115 × 0.92 = 105.8. Overall change = 105.8 − 100 = 5.8, i.e. a 5.8% increase.",
+   "answer_index": 0
+  },
+  "1663": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 0
+  },
+  "1664": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −5% it becomes 110 × 0.95 = 104.5. Overall change = 104.5 − 100 = 4.5, i.e. a 4.5% increase."
+  },
+  "1665": {
+   "explanation": "Change = 80. Percentage increase = 80 ÷ 200 × 100 = 40%."
+  },
+  "1666": {
+   "explanation": "Change = 75. Percentage increase = 75 ÷ 150 × 100 = 50%."
+  },
+  "1667": {
+   "explanation": "Change = 60. Percentage increase = 60 ÷ 300 × 100 = 20%."
+  },
+  "1674": {
+   "explanation": "Change = 160. Percentage increase = 160 ÷ 800 × 100 = 20%."
+  },
+  "1675": {
+   "explanation": "Change = 300. Percentage increase = 300 ÷ 1,200 × 100 = 25%."
+  },
+  "1676": {
+   "explanation": "Change = 180. Percentage increase = 180 ÷ 900 × 100 = 20%.",
+   "answer_index": 2
+  },
+  "1683": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −15% it becomes 130 × 0.85 = 110.5. Overall change = 110.5 − 100 = 10.5, i.e. a 10.5% increase.",
+   "answer_index": 3,
+   "options": [
+    "11.5%",
+    "12.5%",
+    "13.5%",
+    "10.5%"
+   ]
+  },
+  "1684": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "answer_index": 1
+  },
+  "1688": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −20% it becomes 125 × 0.8 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 0
+  },
+  "1689": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "options": [
+    "10%",
+    "12%",
+    "15%",
+    "8%"
+   ],
+   "answer_index": 3
+  },
+  "1691": {
+   "explanation": "Change = 5. Percentage increase = 5 ÷ 25 × 100 = 20%.",
+   "answer_index": 2
+  },
+  "1693": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after −8% it becomes 115 × 0.92 = 105.8. Overall change = 105.8 − 100 = 5.8, i.e. a 5.8% increase.",
+   "answer_index": 0
+  },
+  "1697": {
+   "explanation": "Take the starting value as 100. After +15% it becomes 115; after −8% it becomes 115 × 0.92 = 105.8. Overall change = 105.8 − 100 = 5.8, i.e. a 5.8% increase."
+  },
+  "1698": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −5% it becomes 110 × 0.95 = 104.5. Overall change = 104.5 − 100 = 4.5, i.e. a 4.5% increase.",
+   "answer_index": 1
+  },
+  "1701": {
+   "explanation": "Take the starting value as 100. After −50% it becomes 50; after +30% it becomes 50 × 1.3 = 65. Overall change = 65 − 100 = -35, i.e. a 35% decrease.",
+   "answer_index": 3,
+   "options": [
+    "-30%",
+    "-25%",
+    "-20%",
+    "-35%"
+   ]
+  },
+  "1702": {
+   "explanation": "Change = 6. Percentage increase = 6 ÷ 30 × 100 = 20%.",
+   "answer_index": 3
+  },
+  "1703": {
+   "explanation": "Change = 10. Percentage increase = 10 ÷ 50 × 100 = 20%."
+  },
+  "1704": {
+   "explanation": "Change = 4. Percentage increase = 4 ÷ 20 × 100 = 20%.",
+   "answer_index": 3
+  },
+  "1708": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −5% it becomes 110 × 0.95 = 104.5. Overall change = 104.5 − 100 = 4.5, i.e. a 4.5% increase."
+  },
+  "1709": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "answer_index": 0
+  },
+  "1710": {
+   "explanation": "Take the starting value as 100. After +12% it becomes 112; after −7% it becomes 112 × 0.93 = 104.16. Overall change = 104.16 − 100 = 4.16, i.e. a 4.16% increase.",
+   "answer_index": 0
+  },
+  "1722": {
+   "explanation": "Interest for one year = 10% of 1,000 = 100. Amount = 1,000 + 100 = 1,100."
+  },
+  "1723": {
+   "explanation": "Increase = 25% of 1,000 = 250. New value = 1,000 + 250 = 1,250."
+  },
+  "1724": {
+   "explanation": "Increase = 15% of 10,000 = 1,500. New value = 10,000 + 1,500 = 11,500.",
+   "options": [
+    "12000",
+    "10000",
+    "11000",
+    "11500"
+   ],
+   "answer_index": 3
+  },
+  "1734": {
+   "explanation": "Interest for one year = 12% of 800 = 96. Amount = 800 + 96 = 896."
+  },
+  "1735": {
+   "explanation": "Interest for one year = 10% of 1,200 = 120. Amount = 1,200 + 120 = 1,320."
+  },
+  "1736": {
+   "explanation": "Interest for one year = 15% of 500 = 75. Amount = 500 + 75 = 575."
+  },
+  "1737": {
+   "explanation": "Increase = 30% of 800 = 240. New value = 800 + 240 = 1,040.",
+   "options": [
+    "1100",
+    "1000",
+    "1200",
+    "1040"
+   ],
+   "answer_index": 3
+  },
+  "1738": {
+   "explanation": "Increase = 20% of 1,200 = 240. New value = 1,200 + 240 = 1,440.",
+   "options": [
+    "1300",
+    "1440",
+    "1200",
+    "1100"
+   ],
+   "answer_index": 1
+  },
+  "1739": {
+   "explanation": "Increase = 35% of 600 = 210. New value = 600 + 210 = 810."
+  },
+  "1740": {
+   "explanation": "Increase = 20% of 12,000 = 2,400. New value = 12,000 + 2,400 = 14,400."
+  },
+  "1741": {
+   "explanation": "Increase = 25% of 8,000 = 2,000. New value = 8,000 + 2,000 = 10,000."
+  },
+  "1742": {
+   "explanation": "Increase = 12% of 15,000 = 1,800. New value = 15,000 + 1,800 = 16,800.",
+   "options": [
+    "16500",
+    "15000",
+    "16000",
+    "16800"
+   ],
+   "answer_index": 3
+  },
+  "1755": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after +25% it becomes 120 × 1.25 = 150. Overall change = 150 − 100 = 50, i.e. a 50% increase.",
+   "answer_index": 0
+  },
+  "1756": {
+   "explanation": "Change = 200. Percentage decrease = 200 ÷ 1,000 × 100 = 20%."
+  },
+  "1769": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +25% it becomes 110 × 1.25 = 137.5. Overall change = 137.5 − 100 = 37.5, i.e. a 37.5% increase."
+  },
+  "1771": {
+   "explanation": "Change = 300. Percentage decrease = 300 ÷ 1,200 × 100 = 25%."
+  },
+  "1772": {
+   "explanation": "Change = 200. Percentage decrease = 200 ÷ 800 × 100 = 25%."
+  },
+  "1773": {
+   "explanation": "Change = 300. Percentage decrease = 300 ÷ 1,500 × 100 = 20%."
+  },
+  "1774": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −8% it becomes 120 × 0.92 = 110.4. Overall change = 110.4 − 100 = 10.4, i.e. a 10.4% increase.",
+   "options": [
+    "12%",
+    "11%",
+    "9%",
+    "10.4%"
+   ],
+   "answer_index": 3
+  },
+  "1775": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −3% it becomes 110 × 0.97 = 106.7. Overall change = 106.7 − 100 = 6.7, i.e. a 6.7% increase.",
+   "answer_index": 2
+  },
+  "1780": {
+   "explanation": "Increase = 15% of 500 = 75. New value = 500 + 75 = 575."
+  },
+  "1784": {
+   "explanation": "90% of 400 = 400 × 90 ÷ 100 = 360 marks.",
+   "options": [
+    "320",
+    "350",
+    "380",
+    "360"
+   ],
+   "answer_index": 3
+  },
+  "1785": {
+   "explanation": "Reduction = 8% of 200 = 16. New value = 200 − 16 = 184."
+  },
+  "1789": {
+   "explanation": "Increase = 20% of 300 = 60. New value = 300 + 60 = 360."
+  },
+  "1790": {
+   "explanation": "Increase = 12% of 750 = 90. New value = 750 + 90 = 840."
+  },
+  "1791": {
+   "explanation": "Increase = 25% of 200 = 50. New value = 200 + 50 = 250."
+  },
+  "1801": {
+   "explanation": "85% of 500 = 500 × 85 ÷ 100 = 425 marks.",
+   "answer_index": 3
+  },
+  "1802": {
+   "explanation": "92% of 300 = 300 × 92 ÷ 100 = 276 marks."
+  },
+  "1803": {
+   "explanation": "78% of 600 = 600 × 78 ÷ 100 = 468 marks."
+  },
+  "1804": {
+   "explanation": "Reduction = 12% of 250 = 30. New value = 250 − 30 = 220.",
+   "options": [
+    "210",
+    "215",
+    "225",
+    "220"
+   ],
+   "answer_index": 3
+  },
+  "1806": {
+   "explanation": "Reduction = 15% of 120 = 18. New value = 120 − 18 = 102."
+  },
+  "1808": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −20% it becomes 125 × 0.8 = 100. Overall change = 100 − 100 = 0, i.e. no change (0%).",
+   "answer_index": 0
+  },
+  "1812": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after +10% it becomes 120 × 1.1 = 132. Overall change = 132 − 100 = 32, i.e. a 32% increase."
+  },
+  "1816": {
+   "explanation": "Change = 12. Percentage increase = 12 ÷ 60 × 100 = 20%."
+  },
+  "1833": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after +12% it becomes 125 × 1.12 = 140. Overall change = 140 − 100 = 40, i.e. a 40% increase.",
+   "answer_index": 0
+  },
+  "1834": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after +5% it becomes 110 × 1.05 = 115.5. Overall change = 115.5 − 100 = 15.5, i.e. a 15.5% increase.",
+   "options": [
+    "16%",
+    "14.5%",
+    "15%",
+    "15.5%"
+   ],
+   "answer_index": 3
+  },
+  "1844": {
+   "explanation": "Change = 16. Percentage increase = 16 ÷ 80 × 100 = 20%.",
+   "answer_index": 1
+  },
+  "1845": {
+   "explanation": "Change = 15. Percentage increase = 15 ÷ 50 × 100 = 30%.",
+   "answer_index": 1
+  },
+  "1846": {
+   "explanation": "Change = 18. Percentage increase = 18 ÷ 90 × 100 = 20%.",
+   "answer_index": 1
+  },
+  "1875": {
+   "explanation": "Reduction = 25% of 160 = 40. New value = 160 − 40 = 120."
+  },
+  "1877": {
+   "explanation": "Take the starting value as 100. After −20% it becomes 80; after +20% it becomes 80 × 1.2 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease.",
+   "options": [
+    "0%",
+    "4%",
+    "-2%",
+    "-4%"
+   ],
+   "answer_index": 3
+  },
+  "1878": {
+   "explanation": "Reduction = 15% of 200 = 30. New value = 200 − 30 = 170."
+  },
+  "1879": {
+   "explanation": "Take the starting value as 100. After +50% it becomes 150; after −25% it becomes 150 × 0.75 = 112.5. Overall change = 112.5 − 100 = 12.5, i.e. a 12.5% increase.",
+   "options": [
+    "15%",
+    "10%",
+    "7.5%",
+    "12.5%"
+   ],
+   "answer_index": 3
+  },
+  "1880": {
+   "explanation": "Take the starting value as 100. After +25% it becomes 125; after −12% it becomes 125 × 0.88 = 110. Overall change = 110 − 100 = 10, i.e. a 10% increase.",
+   "answer_index": 3
+  },
+  "1881": {
+   "explanation": "Reduction = 30% of 240 = 72. New value = 240 − 72 = 168."
+  },
+  "1882": {
+   "explanation": "Reduction = 12% of 500 = 60. New value = 500 − 60 = 440.",
+   "answer_index": 0
+  },
+  "1883": {
+   "explanation": "Reduction = 20% of 300 = 60. New value = 300 − 60 = 240."
+  },
+  "1888": {
+   "explanation": "Take the starting value as 100. After −10% it becomes 90; after +15% it becomes 90 × 1.15 = 103.5. Overall change = 103.5 − 100 = 3.5, i.e. a 3.5% increase.",
+   "answer_index": 0
+  },
+  "1890": {
+   "explanation": "Reduction = 8% of 400 = 32. New value = 400 − 32 = 368."
+  },
+  "1891": {
+   "explanation": "Reduction = 12% of 600 = 72. New value = 600 − 72 = 528.",
+   "options": [
+    "540",
+    "552",
+    "580",
+    "528"
+   ],
+   "answer_index": 3
+  },
+  "1892": {
+   "explanation": "Reduction = 20% of 250 = 50. New value = 250 − 50 = 200."
+  },
+  "1893": {
+   "explanation": "Take the starting value as 100. After +75% it becomes 175; after −20% it becomes 175 × 0.8 = 140. Overall change = 140 − 100 = 40, i.e. a 40% increase.",
+   "answer_index": 3,
+   "options": [
+    "45%",
+    "50%",
+    "35%",
+    "40%"
+   ]
+  },
+  "1895": {
+   "explanation": "Take the starting value as 100. After +60% it becomes 160; after −15% it becomes 160 × 0.85 = 136. Overall change = 136 − 100 = 36, i.e. a 36% increase.",
+   "answer_index": 3
+  },
+  "1897": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −10% it becomes 120 × 0.9 = 108. Overall change = 108 − 100 = 8, i.e. a 8% increase.",
+   "answer_index": 3,
+   "options": [
+    "9%",
+    "10%",
+    "12%",
+    "8%"
+   ]
+  },
+  "1898": {
+   "explanation": "Take the starting value as 100. After +40% it becomes 140; after −20% it becomes 140 × 0.8 = 112. Overall change = 112 − 100 = 12, i.e. a 12% increase.",
+   "answer_index": 3,
+   "options": [
+    "16%",
+    "18%",
+    "20%",
+    "12%"
+   ]
+  },
+  "1900": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after −20% it becomes 120 × 0.8 = 96. Overall change = 96 − 100 = -4, i.e. a 4% decrease."
+  },
+  "1901": {
+   "explanation": "Take the starting value as 100. After +20% it becomes 120; after +10% it becomes 120 × 1.1 = 132. Overall change = 132 − 100 = 32, i.e. a 32% increase."
+  },
+  "1905": {
+   "explanation": "Take the starting value as 100. After +30% it becomes 130; after −10% it becomes 130 × 0.9 = 117. Overall change = 117 − 100 = 17, i.e. a 17% increase.",
+   "options": [
+    "20%",
+    "16%",
+    "23%",
+    "17%"
+   ],
+   "answer_index": 3
+  },
+  "1906": {
+   "explanation": "Take the starting value as 100. After +50% it becomes 150; after −25% it becomes 150 × 0.75 = 112.5. Overall change = 112.5 − 100 = 12.5, i.e. a 12.5% increase."
+  },
+  "1907": {
+   "explanation": "Take the starting value as 100. After +10% it becomes 110; after −5% it becomes 110 × 0.95 = 104.5. Overall change = 104.5 − 100 = 4.5, i.e. a 4.5% increase.",
+   "options": [
+    "5%",
+    "4%",
+    "6%",
+    "4.5%"
+   ],
+   "answer_index": 3
+  },
+  "19": {
+   "options": [
+    "25%",
+    "30%",
+    "80%",
+    "20%"
+   ],
+   "answer_index": 3
+  },
+  "4": {
+   "options": [
+    "70%",
+    "72%",
+    "80%",
+    "75%"
+   ],
+   "answer_index": 3
+  },
+  "21": {
+   "options": [
+    "177%",
+    "175%",
+    "180%",
+    "177.78%"
+   ],
+   "answer_index": 3
+  },
+  "0": {
+   "options": [
+    "10%",
+    "20%",
+    "30%",
+    "25%"
+   ],
+   "answer_index": 3
+  },
+  "13": {
+   "options": [
+    "20%",
+    "25%",
+    "14.28%",
+    "16.67%"
+   ],
+   "answer_index": 3
+  },
+  "10": {
+   "options": [
+    "24%",
+    "28%",
+    "22%",
+    "26%"
+   ],
+   "answer_index": 3
+  },
+  "20": {
+   "options": [
+    "20%",
+    "10%",
+    "12.5%",
+    "25%"
+   ],
+   "answer_index": 3
+  },
+  "18": {
+   "options": [
+    "40%",
+    "75%",
+    "80%",
+    "60%"
+   ],
+   "answer_index": 3
+  },
+  "15": {
+   "options": [
+    "20%",
+    "25%",
+    "15%",
+    "16.67%"
+   ],
+   "answer_index": 3
+  }
+ },
+ "reviewed_to": 1919,
+ "note": "2026-12-25: every question re-solved by generators/solve_percentage.py (wrong keys fixed, worked explanations written); unsolvable, wrong-with-no-correct-option and duplicate questions retired; 25 page samples checked by hand."
 }
