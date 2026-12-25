@@ -1,11 +1,3940 @@
 {
  "retire": [
+  2,
+  3,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
   12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  62,
+  63,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  83,
+  84,
+  85,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  104,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  126,
+  128,
+  130,
+  131,
+  132,
+  136,
+  137,
+  138,
+  142,
+  143,
+  144,
+  149,
+  150,
+  155,
+  156,
+  157,
+  158,
+  159,
+  168,
+  170,
+  179,
+  180,
+  181,
+  185,
+  186,
+  194,
+  196,
+  203,
+  204,
+  205,
+  208,
+  209,
+  210,
+  212,
+  215,
+  219,
+  220,
+  221,
+  226,
+  227,
+  228,
+  229,
+  232,
+  233,
+  234,
+  235,
+  242,
+  243,
+  244,
+  271,
+  280,
+  282,
+  283,
+  307,
+  310,
+  311,
+  312,
+  335,
+  338,
+  339,
+  340,
+  341,
+  350,
+  353,
+  355,
+  356,
+  357,
+  364,
+  365,
+  366,
+  370,
+  372,
+  374,
+  376,
+  377,
+  378,
+  382,
+  383,
+  384,
+  388,
+  389,
+  390,
+  395,
+  396,
+  399,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
   418,
+  419,
+  420,
+  421,
+  428,
+  430,
+  431,
+  432,
+  433,
+  434,
+  438,
+  439,
+  440,
+  441,
+  442,
+  443,
+  445,
+  446,
+  451,
+  452,
+  453,
+  454,
+  455,
+  456,
+  460,
+  461,
+  462,
+  464,
+  465,
+  466,
+  467,
+  468,
+  469,
+  470,
+  471,
+  472,
+  473,
+  477,
+  478,
+  479,
+  480,
+  482,
+  484,
+  485,
+  486,
+  487,
+  491,
+  492,
+  493,
+  497,
+  498,
+  499,
+  500,
+  502,
+  503,
+  505,
+  506,
+  507,
+  510,
+  511,
+  512,
+  513,
+  514,
+  518,
+  519,
+  520,
+  521,
+  524,
+  525,
+  526,
+  527,
+  528,
+  529,
+  530,
+  531,
+  532,
+  533,
+  534,
+  535,
+  538,
+  541,
+  543,
+  544,
+  545,
+  546,
+  548,
+  549,
+  550,
+  558,
+  567,
+  569,
+  571,
+  572,
+  575,
+  576,
+  593,
+  595,
+  596,
+  597,
+  598,
+  599,
+  600,
+  603,
+  604,
+  605,
+  606,
+  607,
+  608,
+  609,
+  612,
+  613,
+  614,
+  615,
+  622,
+  623,
+  624,
+  625,
+  626,
+  629,
+  631,
+  632,
+  633,
+  634,
+  635,
+  636,
+  642,
+  643,
+  644,
+  645,
+  650,
+  652,
+  655,
+  656,
+  657,
+  660,
+  661,
+  662,
+  663,
+  664,
+  665,
+  666,
+  667,
+  668,
+  669,
+  670,
+  671,
+  672,
+  673,
+  674,
+  675,
+  676,
+  677,
+  678,
+  679,
+  681,
+  686,
+  687,
+  688,
+  691,
+  694,
+  695,
+  718,
+  720,
+  721,
+  722,
+  723,
+  724,
+  728,
+  729,
+  730,
+  731,
+  732,
+  733,
+  735,
+  737,
+  741,
+  742,
+  743,
+  747,
+  748,
+  749,
+  758,
+  760,
+  761,
+  762,
+  763,
+  764,
+  765,
+  768,
+  769,
+  770,
+  771,
+  772,
+  773,
+  774,
+  775,
+  776,
+  777,
+  778,
+  779,
+  780,
+  781,
+  782,
+  783,
+  786,
+  787,
+  788,
+  789,
+  790,
+  791,
+  792,
+  793,
   794,
+  795,
+  796,
+  797,
+  798,
+  799,
+  800,
+  801,
+  802,
+  803,
+  804,
+  805,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  821,
+  826,
+  827,
+  828,
+  841,
+  843,
+  845,
+  846,
+  847,
+  848,
+  849,
+  850,
+  851,
+  852,
+  853,
+  854,
+  855,
+  856,
+  857,
+  858,
+  861,
+  862,
+  863,
+  872,
+  875,
+  876,
+  877,
+  882,
+  884,
+  887,
+  888,
+  889,
+  890,
+  893,
+  894,
+  896,
+  897,
+  898,
+  899,
+  900,
+  901,
+  902,
+  903,
+  904,
+  905,
+  906,
+  907,
+  908,
+  909,
+  910,
+  911,
+  913,
+  915,
+  919,
+  920,
+  921,
+  923,
+  924,
+  925,
+  926,
+  928,
+  929,
+  930,
+  931,
+  932,
+  933,
+  934,
+  935,
+  936,
+  937,
+  938,
+  939,
+  940,
+  941,
+  942,
+  943,
+  945,
+  946,
+  947,
+  948,
+  949,
+  950,
+  954,
+  956,
+  958,
+  960,
+  961,
+  962,
+  964,
+  965,
+  966,
+  967,
+  968,
+  971,
+  972,
+  973,
+  974,
+  978,
+  980,
+  981,
+  982,
+  986,
+  987,
+  988,
+  990,
+  991,
+  992,
+  993,
+  994,
+  995,
+  996,
+  997,
+  998,
+  999,
+  1003,
+  1004,
+  1005,
+  1006,
+  1007,
+  1008,
+  1009,
+  1010,
+  1011,
+  1012,
+  1013,
+  1014,
+  1015,
+  1016,
+  1017,
+  1018,
+  1019,
+  1022,
+  1023,
+  1024,
+  1029,
+  1032,
+  1034,
+  1035,
+  1036,
+  1042,
+  1043,
+  1044,
+  1048,
+  1050,
+  1052,
+  1053,
+  1054,
+  1058,
+  1059,
+  1060,
+  1061,
+  1062,
+  1063,
+  1065,
+  1067,
+  1068,
+  1069,
+  1071,
+  1072,
+  1073,
+  1076,
+  1078,
+  1079,
+  1080,
+  1081,
+  1084,
+  1085,
+  1086,
+  1087,
+  1089,
+  1091,
+  1092,
+  1093,
+  1094,
+  1095,
+  1096,
+  1098,
+  1100,
+  1102,
+  1104,
+  1105,
+  1106,
+  1110,
+  1112,
+  1114,
+  1115,
+  1116,
+  1117,
+  1118,
+  1122,
+  1123,
+  1124,
+  1126,
+  1127,
+  1128,
+  1129,
+  1130,
+  1131,
+  1134,
+  1138,
+  1142,
+  1143,
+  1144,
+  1149,
+  1151,
+  1152,
+  1153,
+  1154,
+  1155,
+  1156,
+  1157,
+  1158,
+  1159,
+  1160,
+  1161,
+  1162,
+  1163,
+  1164,
+  1165,
+  1166,
+  1167,
+  1168,
+  1169,
+  1170,
+  1180,
+  1184,
+  1187,
+  1188,
+  1189,
+  1190,
+  1191,
+  1193,
+  1194,
+  1195,
+  1196,
+  1197,
+  1198,
+  1201,
+  1203,
+  1204,
+  1205,
+  1206,
+  1210,
+  1211,
+  1212,
+  1213,
+  1214,
+  1215,
+  1216,
+  1217,
+  1218,
+  1219,
+  1220,
+  1221,
+  1222,
+  1223,
+  1224,
+  1225,
+  1226,
+  1227,
+  1228,
+  1229,
+  1231,
+  1232,
+  1233,
+  1237,
+  1238,
+  1239,
+  1240,
+  1241,
+  1242,
+  1243,
+  1244,
+  1264,
+  1265,
+  1266,
+  1267,
+  1269,
+  1270,
+  1272,
+  1273,
+  1274,
+  1275,
+  1276,
+  1277,
+  1278,
+  1279,
+  1280,
+  1281,
+  1282,
+  1283,
+  1284,
+  1288,
+  1289,
+  1290,
+  1291,
+  1292,
+  1293,
+  1297,
+  1298,
+  1299,
+  1305,
+  1306,
+  1307,
+  1308,
+  1309,
+  1310,
+  1311,
+  1312,
+  1313,
+  1319,
   1320,
+  1321,
+  1326,
+  1327,
+  1328,
+  1329,
+  1333,
+  1334,
+  1335,
+  1339,
+  1340,
+  1342,
+  1343,
+  1344,
+  1345,
+  1346,
+  1347,
+  1348,
+  1356,
+  1360,
+  1362,
+  1364,
+  1366,
+  1367,
+  1370,
+  1371,
+  1372,
+  1376,
+  1377,
+  1378,
+  1382,
+  1383,
+  1384,
+  1388,
+  1389,
+  1390,
+  1391,
+  1392,
+  1393,
+  1394,
+  1397,
+  1398,
+  1399,
+  1400,
+  1407,
+  1408,
+  1409,
+  1410,
+  1411,
+  1412,
+  1413,
+  1414,
+  1415,
+  1416,
+  1417,
+  1418,
+  1419,
+  1420,
+  1421,
+  1422,
+  1423,
+  1424,
+  1425,
+  1426,
+  1427,
+  1428,
+  1429,
+  1430,
+  1434,
+  1437,
+  1438,
+  1439,
+  1446,
+  1447,
+  1448,
+  1454,
+  1458,
+  1459,
+  1460,
+  1461,
+  1470,
+  1471,
+  1472,
+  1473,
+  1474,
+  1475,
+  1476,
+  1477,
+  1478,
+  1479,
+  1480,
+  1481,
+  1482,
+  1483,
+  1484,
+  1485,
+  1486,
+  1487,
+  1488,
+  1489,
+  1490,
+  1491,
+  1492,
+  1493,
+  1494,
+  1495,
+  1496,
+  1497,
+  1498,
+  1499,
+  1500,
+  1501,
+  1502,
+  1503,
+  1504,
+  1505,
+  1506,
+  1510,
+  1511,
+  1513,
+  1514,
+  1515,
+  1516,
+  1517,
+  1518,
+  1528,
+  1529,
+  1530,
+  1531,
+  1532,
+  1533,
+  1537,
+  1540,
+  1542,
+  1543,
+  1544,
+  1547,
+  1550,
+  1551,
+  1552,
+  1553,
+  1559,
+  1562,
+  1564,
+  1568,
+  1570,
+  1572,
+  1573,
+  1574,
+  1576,
+  1579,
+  1580,
+  1581,
+  1582,
+  1583,
+  1584,
+  1586,
+  1587,
+  1588,
+  1592,
+  1593,
+  1594,
+  1595,
+  1596,
+  1597,
+  1598,
+  1599,
+  1600,
+  1601,
+  1602,
+  1603,
+  1604,
+  1605,
+  1606,
+  1607,
+  1608,
+  1609,
+  1610,
+  1611,
+  1612,
+  1613,
+  1614,
+  1615,
+  1617,
+  1619,
+  1625,
+  1626,
+  1627,
+  1631,
+  1632,
+  1633,
+  1648,
+  1649,
+  1650,
+  1651,
+  1652,
+  1653,
+  1654,
+  1655,
+  1656,
+  1657,
+  1658,
+  1659,
+  1660,
+  1661,
+  1662,
+  1663,
+  1664,
+  1665,
+  1666,
+  1667,
+  1668,
+  1669,
+  1670,
+  1671,
+  1672,
+  1673,
+  1674,
+  1675,
+  1676,
+  1677,
+  1678,
+  1679,
+  1686,
+  1694,
+  1695,
+  1696,
+  1699,
+  1700,
+  1701,
+  1702,
+  1703,
+  1704,
+  1705,
+  1706,
+  1707,
+  1708,
+  1715,
+  1716,
+  1717,
   1720,
-  1766
+  1734,
+  1736,
+  1737,
+  1738,
+  1739,
+  1740,
+  1742,
+  1743,
+  1744,
+  1748,
+  1749,
+  1750,
+  1751,
+  1752,
+  1753,
+  1754,
+  1755,
+  1756,
+  1757,
+  1758,
+  1759,
+  1760,
+  1761,
+  1762,
+  1763,
+  1766,
+  1768,
+  1770,
+  1771,
+  1772,
+  1773,
+  1774,
+  1777,
+  1778,
+  1779,
+  1780,
+  1783,
+  1784,
+  1785,
+  1786,
+  1787,
+  1789,
+  1791,
+  1793,
+  1794,
+  1795,
+  1796,
+  1797,
+  1798,
+  1800,
+  1801,
+  1802,
+  1806,
+  1807,
+  1808,
+  1810,
+  1811,
+  1812,
+  1813,
+  1814,
+  1815,
+  1816,
+  1817,
+  1818,
+  1819
  ],
- "fix": {}
+ "fix": {
+  "0": {
+   "explanation": "Prime factors: 4 = 2 × 2; 6 = 2 × 3. LCM = product of every prime with its highest power = 12."
+  },
+  "1": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "4": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "5": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "22": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "23": {
+   "explanation": "Prime factors: 4 = 2 × 2; 5 = 5. LCM = product of every prime with its highest power = 20."
+  },
+  "24": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "25": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "26": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 180."
+  },
+  "27": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "28": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "29": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 120 = 1200."
+  },
+  "30": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2; 10 = 2 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "31": {
+   "explanation": "Prime factors: 15 = 3 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "32": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 2."
+  },
+  "33": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "34": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "35": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 24.",
+   "options": [
+    "12",
+    "24",
+    "16",
+    "32"
+   ],
+   "answer_index": 1
+  },
+  "36": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "37": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5. LCM = product of every prime with its highest power = 40."
+  },
+  "38": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 36 = 144."
+  },
+  "39": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 42 = 126."
+  },
+  "40": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 50 = 100."
+  },
+  "41": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3; 28 = 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "42": {
+   "explanation": "Prime factors: 15 = 3 × 5; 21 = 3 × 7; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "43": {
+   "explanation": "Prime factors: 10 = 2 × 5; 12 = 2 × 2 × 3; 18 = 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 2."
+  },
+  "44": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "45": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 120.",
+   "answer_index": 3
+  },
+  "46": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 144."
+  },
+  "47": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "48": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768."
+  },
+  "49": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 99 = 891."
+  },
+  "50": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 25 = 5 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "51": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "52": {
+   "explanation": "Prime factors: 14 = 2 × 7; 21 = 3 × 7; 28 = 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 7."
+  },
+  "53": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 150 = 2250."
+  },
+  "54": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 180 = 2160."
+  },
+  "55": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 200 = 2000."
+  },
+  "56": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "57": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 180."
+  },
+  "58": {
+   "explanation": "Prime factors: 10 = 2 × 5; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "59": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "60": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "61": {
+   "explanation": "Prime factors: 22 = 2 × 11; 33 = 3 × 11; 44 = 2 × 2 × 11. HCF = product of the common primes with the lowest powers = 11."
+  },
+  "64": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "65": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2; 9 = 3 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "66": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6.",
+   "options": [
+    "1",
+    "6",
+    "2",
+    "12"
+   ],
+   "answer_index": 1
+  },
+  "67": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "68": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "75": {
+   "explanation": "Prime factors: 48 = 2 × 2 × 2 × 2 × 3; 60 = 2 × 2 × 3 × 5; 72 = 2 × 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "76": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "77": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 180."
+  },
+  "78": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 28 = 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "79": {
+   "explanation": "Prime factors: 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "80": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "81": {
+   "explanation": "Prime factors: 40 = 2 × 2 × 2 × 5; 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "82": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 48."
+  },
+  "86": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "94": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 420 = 2520."
+  },
+  "95": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 240 = 1920."
+  },
+  "96": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 300 = 1200."
+  },
+  "103": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 24."
+  },
+  "105": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "116": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5. LCM = product of every prime with its highest power = 30."
+  },
+  "117": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "125": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "127": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "129": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 75 = 3 × 5 × 5. HCF = product of the common primes with the lowest powers = 25."
+  },
+  "133": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 168 = 1176."
+  },
+  "134": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 108 = 324."
+  },
+  "135": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 216 = 1944."
+  },
+  "139": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 60 = 720."
+  },
+  "140": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "141": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 72 = 648."
+  },
+  "145": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "146": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 27 = 3 × 3 × 3. HCF = product of the common primes with the lowest powers = 9."
+  },
+  "147": {
+   "explanation": "Prime factors: 40 = 2 × 2 × 2 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 20."
+  },
+  "148": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "151": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "152": {
+   "explanation": "Prime factors: 15 = 3 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "153": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "154": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "160": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 60 = 600.",
+   "options": [
+    "300",
+    "600",
+    "400",
+    "500"
+   ],
+   "answer_index": 1
+  },
+  "161": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 36 = 432."
+  },
+  "162": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 30 = 450."
+  },
+  "163": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "164": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "165": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "166": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "167": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "169": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6.",
+   "options": [
+    "1",
+    "6",
+    "2",
+    "3"
+   ],
+   "answer_index": 1
+  },
+  "171": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5. HCF = product of the common primes with the lowest powers = 5.",
+   "options": [
+    "1",
+    "5",
+    "2",
+    "4"
+   ],
+   "answer_index": 1
+  },
+  "172": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 24."
+  },
+  "173": {
+   "explanation": "Prime factors: 15 = 3 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "174": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 42 = 2 × 3 × 7. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "175": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "176": {
+   "explanation": "Prime factors: 28 = 2 × 2 × 7; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 4.",
+   "answer_index": 1,
+   "options": [
+    "1",
+    "4",
+    "2",
+    "8"
+   ]
+  },
+  "177": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60.",
+   "answer_index": 2
+  },
+  "178": {
+   "explanation": "Prime factors: 6 = 2 × 3; 9 = 3 × 3. LCM = product of every prime with its highest power = 18."
+  },
+  "182": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10.",
+   "answer_index": 1,
+   "options": [
+    "1",
+    "10",
+    "2",
+    "5"
+   ]
+  },
+  "183": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "184": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "187": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "188": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "189": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5. LCM = product of every prime with its highest power = 30."
+  },
+  "190": {
+   "explanation": "Prime factors: 7 = 7; 11 = 11. LCM = product of every prime with its highest power = 77.",
+   "answer_index": 3
+  },
+  "191": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "192": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "193": {
+   "explanation": "Prime factors: 4 = 2 × 2; 5 = 5. LCM = product of every prime with its highest power = 20."
+  },
+  "195": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 24."
+  },
+  "197": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "198": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "199": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "200": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 24."
+  },
+  "201": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "202": {
+   "explanation": "Prime factors: 7 = 7; 11 = 11. LCM = product of every prime with its highest power = 77.",
+   "answer_index": 1
+  },
+  "206": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5. LCM = product of every prime with its highest power = 40.",
+   "answer_index": 2
+  },
+  "207": {
+   "explanation": "Prime factors: 7 = 7; 9 = 3 × 3. LCM = product of every prime with its highest power = 63."
+  },
+  "211": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "213": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "214": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768.",
+   "answer_index": 3
+  },
+  "216": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 168 = 1176."
+  },
+  "217": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 120 = 360.",
+   "options": [
+    "240",
+    "360",
+    "300",
+    "390"
+   ],
+   "answer_index": 1
+  },
+  "218": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 225 = 2025."
+  },
+  "222": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "223": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "224": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "225": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 144 = 1296."
+  },
+  "230": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "231": {
+   "explanation": "Prime factors: 5 = 5; 7 = 7. LCM = product of every prime with its highest power = 35.",
+   "options": [
+    "25",
+    "35",
+    "30",
+    "40"
+   ],
+   "answer_index": 1
+  },
+  "236": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "237": {
+   "explanation": "Prime factors: 40 = 2 × 2 × 2 × 5; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "238": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "239": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 24."
+  },
+  "240": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "241": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5. LCM = product of every prime with its highest power = 40."
+  },
+  "245": {
+   "explanation": "Prime factors: 3 = 3; 4 = 2 × 2. LCM = product of every prime with its highest power = 12."
+  },
+  "246": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "247": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 24."
+  },
+  "248": {
+   "explanation": "Prime factors: 5 = 5; 6 = 2 × 3. LCM = product of every prime with its highest power = 30."
+  },
+  "249": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "250": {
+   "explanation": "Prime factors: 6 = 2 × 3; 7 = 7. LCM = product of every prime with its highest power = 42.",
+   "options": [
+    "30",
+    "42",
+    "35",
+    "48"
+   ],
+   "answer_index": 1
+  },
+  "251": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 9 = 3 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "252": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "253": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 2."
+  },
+  "254": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 28 = 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "255": {
+   "explanation": "Prime factors: 9 = 3 × 3; 10 = 2 × 5. LCM = product of every prime with its highest power = 90."
+  },
+  "256": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 14 = 2 × 7. LCM = product of every prime with its highest power = 84."
+  },
+  "257": {
+   "explanation": "Prime factors: 15 = 3 × 5; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 240."
+  },
+  "258": {
+   "explanation": "Prime factors: 7 = 7; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 56.",
+   "options": [
+    "28",
+    "56",
+    "35",
+    "42"
+   ],
+   "answer_index": 1
+  },
+  "259": {
+   "explanation": "Prime factors: 9 = 3 × 3; 11 = 11. LCM = product of every prime with its highest power = 99."
+  },
+  "260": {
+   "explanation": "Prime factors: 10 = 2 × 5; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 60."
+  },
+  "261": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "262": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "263": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "264": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 120 = 1200."
+  },
+  "265": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "266": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 120 = 600."
+  },
+  "267": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 11 × 363 = 3993."
+  },
+  "268": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 210 = 2940."
+  },
+  "269": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588."
+  },
+  "270": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 180 = 2700."
+  },
+  "272": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "273": {
+   "explanation": "Prime factors: 32 = 2 × 2 × 2 × 2 × 2; 48 = 2 × 2 × 2 × 2 × 3; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "274": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "275": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 168 = 1008."
+  },
+  "276": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 240 = 1920."
+  },
+  "277": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 270 = 2430."
+  },
+  "278": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 13 × 507 = 6591."
+  },
+  "279": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 17 × 663 = 11271."
+  },
+  "281": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 280 = 5600."
+  },
+  "284": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 36 = 108."
+  },
+  "285": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 100 = 500.",
+   "answer_index": 1
+  },
+  "286": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 72 = 648."
+  },
+  "287": {
+   "explanation": "Prime factors: 4 = 2 × 2; 6 = 2 × 3. LCM = product of every prime with its highest power = 12."
+  },
+  "288": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "289": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "290": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 40 = 400."
+  },
+  "291": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 100."
+  },
+  "292": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "293": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 63 = 189.",
+   "answer_index": 2
+  },
+  "294": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588.",
+   "answer_index": 3
+  },
+  "295": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 50 = 100."
+  },
+  "296": {
+   "explanation": "Prime factors: 30 = 2 × 3 × 5; 42 = 2 × 3 × 7; 54 = 2 × 3 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "297": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 28 = 2 × 2 × 7; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "298": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 60 = 900."
+  },
+  "299": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "300": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 36 = 432."
+  },
+  "301": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "302": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 180.",
+   "options": [
+    "36",
+    "180",
+    "45",
+    "90"
+   ],
+   "answer_index": 1
+  },
+  "303": {
+   "explanation": "Prime factors: 32 = 2 × 2 × 2 × 2 × 2; 36 = 2 × 2 × 3 × 3. LCM = product of every prime with its highest power = 288."
+  },
+  "304": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 18 = 108."
+  },
+  "305": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 32 = 128."
+  },
+  "306": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 27 = 243."
+  },
+  "308": {
+   "explanation": "Prime factors: 5 = 5; 7 = 7. LCM = product of every prime with its highest power = 35."
+  },
+  "309": {
+   "explanation": "Prime factors: 2 = 2; 3 = 3. LCM = product of every prime with its highest power = 6."
+  },
+  "313": {
+   "explanation": "Prime factors: 3 = 3; 4 = 2 × 2. LCM = product of every prime with its highest power = 12."
+  },
+  "314": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36.",
+   "options": [
+    "18",
+    "36",
+    "24",
+    "30"
+   ],
+   "answer_index": 1
+  },
+  "315": {
+   "explanation": "Prime factors: 4 = 2 × 2; 5 = 5. LCM = product of every prime with its highest power = 20.",
+   "options": [
+    "10",
+    "20",
+    "12",
+    "15"
+   ],
+   "answer_index": 1
+  },
+  "316": {
+   "explanation": "Prime factors: 6 = 2 × 3; 9 = 3 × 3. LCM = product of every prime with its highest power = 18."
+  },
+  "317": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 24.",
+   "options": [
+    "16",
+    "24",
+    "20",
+    "32"
+   ],
+   "answer_index": 1
+  },
+  "318": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "319": {
+   "explanation": "HCF(15, 20) = 5 and LCM = 60. Their product = 5 × 60 = 300."
+  },
+  "320": {
+   "explanation": "Prime factors: 7 = 7; 11 = 11. LCM = product of every prime with its highest power = 77."
+  },
+  "321": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 24."
+  },
+  "322": {
+   "explanation": "Prime factors: 6 = 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 30."
+  },
+  "323": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5. LCM = product of every prime with its highest power = 30."
+  },
+  "324": {
+   "explanation": "HCF(12, 18) = 6 and LCM = 36. Their product = 6 × 36 = 216."
+  },
+  "325": {
+   "explanation": "HCF(8, 12) = 4 and LCM = 24. Their product = 4 × 24 = 96."
+  },
+  "326": {
+   "explanation": "HCF(9, 15) = 3 and LCM = 45. Their product = 3 × 45 = 135."
+  },
+  "327": {
+   "explanation": "Prime factors: 9 = 3 × 3; 11 = 11. LCM = product of every prime with its highest power = 99."
+  },
+  "328": {
+   "explanation": "Prime factors: 5 = 5; 7 = 7. LCM = product of every prime with its highest power = 35."
+  },
+  "329": {
+   "explanation": "Prime factors: 4 = 2 × 2; 9 = 3 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "330": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "331": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "332": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384.",
+   "answer_index": 3
+  },
+  "333": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 36 = 108."
+  },
+  "334": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 120 = 1200."
+  },
+  "336": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 25 × 150 = 3750."
+  },
+  "337": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 200 = 4000."
+  },
+  "342": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 12 = 36."
+  },
+  "343": {
+   "explanation": "HCF × LCM = product, so LCM = 50 ÷ 5 = 10."
+  },
+  "344": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 16 = 64."
+  },
+  "345": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 10 = 20."
+  },
+  "346": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 25 = 125."
+  },
+  "347": {
+   "explanation": "HCF × LCM = product, so LCM = 27 ÷ 3 = 9."
+  },
+  "348": {
+   "explanation": "HCF × LCM = product, so LCM = 16 ÷ 2 = 8."
+  },
+  "349": {
+   "explanation": "HCF × LCM = product, so LCM = 64 ÷ 4 = 16."
+  },
+  "351": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "352": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 40 = 400."
+  },
+  "354": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "358": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250."
+  },
+  "359": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 75 = 225."
+  },
+  "360": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 100 = 200."
+  },
+  "361": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 50 = 500."
+  },
+  "362": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 75 = 1125."
+  },
+  "363": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 30 = 180."
+  },
+  "367": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "368": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 96 = 384."
+  },
+  "369": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 64 = 512."
+  },
+  "371": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 270 = 810."
+  },
+  "373": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400."
+  },
+  "375": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "379": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 480 = 1920."
+  },
+  "380": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 840 = 5040."
+  },
+  "381": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 960 = 7680."
+  },
+  "385": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 150 = 900."
+  },
+  "386": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "387": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 300 = 3000.",
+   "answer_index": 1
+  },
+  "391": {
+   "explanation": "Prime factors: 6 = 2 × 3; 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "392": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "393": {
+   "explanation": "Prime factors: 4 = 2 × 2; 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "394": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "397": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 48."
+  },
+  "398": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 96 = 384."
+  },
+  "400": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "401": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567.",
+   "answer_index": 1,
+   "options": [
+    "189",
+    "567",
+    "252",
+    "315"
+   ]
+  },
+  "402": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 96 = 1152.",
+   "answer_index": 3
+  },
+  "410": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "417": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "422": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 126 = 756."
+  },
+  "423": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 168 = 1344."
+  },
+  "424": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 189 = 1701."
+  },
+  "425": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 280 = 2800."
+  },
+  "426": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 315 = 2835."
+  },
+  "427": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 240 = 1920."
+  },
+  "429": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (3 × 420) ÷ 84 = 15. Check: HCF(84, 15) = 3 and LCM = 420."
+  },
+  "435": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (4 × 280) ÷ 56 = 20. Check: HCF(56, 20) = 4 and LCM = 280.",
+   "answer_index": 1,
+   "options": [
+    "10",
+    "20",
+    "14",
+    "16"
+   ]
+  },
+  "436": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (2 × 210) ÷ 42 = 10. Check: HCF(42, 10) = 2 and LCM = 210.",
+   "answer_index": 2
+  },
+  "437": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (6 × 420) ÷ 84 = 30. Check: HCF(84, 30) = 6 and LCM = 420."
+  },
+  "444": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400.",
+   "answer_index": 2
+  },
+  "447": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 100 = 500.",
+   "answer_index": 1,
+   "options": [
+    "100",
+    "500",
+    "200",
+    "400"
+   ]
+  },
+  "448": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 120 = 600."
+  },
+  "449": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 150 = 450."
+  },
+  "450": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 80 = 160.",
+   "options": [
+    "100",
+    "160",
+    "120",
+    "200"
+   ],
+   "answer_index": 1
+  },
+  "457": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "458": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 60 = 360."
+  },
+  "459": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 80 = 640."
+  },
+  "463": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "474": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 36 = 432."
+  },
+  "475": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 45 = 675."
+  },
+  "476": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 50 = 500."
+  },
+  "481": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "483": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 60 = 300."
+  },
+  "488": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "489": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 64 = 512.",
+   "answer_index": 3
+  },
+  "490": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 99 = 891.",
+   "answer_index": 3
+  },
+  "494": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588."
+  },
+  "495": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768."
+  },
+  "496": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 108 = 972."
+  },
+  "501": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "504": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "508": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5. HCF = product of the common primes with the lowest powers = 2."
+  },
+  "509": {
+   "explanation": "Prime factors: 6 = 2 × 3; 9 = 3 × 3. HCF = product of the common primes with the lowest powers = 3."
+  },
+  "515": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 48 = 288."
+  },
+  "516": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "517": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 36 = 108."
+  },
+  "522": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400."
+  },
+  "523": {
+   "explanation": "Prime factors: 6 = 2 × 3; 9 = 3 × 3. LCM = product of every prime with its highest power = 18."
+  },
+  "536": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 150 = 900."
+  },
+  "537": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "539": {
+   "explanation": "Prime factors: 9 = 3 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 45."
+  },
+  "540": {
+   "explanation": "Prime factors: 4 = 2 × 2; 10 = 2 × 5. LCM = product of every prime with its highest power = 20."
+  },
+  "542": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "547": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "551": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 210 = 2940."
+  },
+  "552": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588.",
+   "answer_index": 2
+  },
+  "553": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "554": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "555": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 140 = 1400."
+  },
+  "556": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 21 × 315 = 6615."
+  },
+  "557": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 120 = 960.",
+   "options": [
+    "800",
+    "960",
+    "920",
+    "1000"
+   ],
+   "answer_index": 1
+  },
+  "559": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 90 = 810."
+  },
+  "560": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 63 = 441."
+  },
+  "561": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 70 = 2 × 5 × 7; 90 = 2 × 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "562": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 93 = 279."
+  },
+  "563": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 124 = 496."
+  },
+  "564": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 98 = 196."
+  },
+  "565": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250."
+  },
+  "566": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192.",
+   "options": [
+    "64",
+    "192",
+    "96",
+    "128"
+   ],
+   "answer_index": 1
+  },
+  "568": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "570": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 30 = 90."
+  },
+  "573": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 16 = 64."
+  },
+  "574": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 27 = 243.",
+   "answer_index": 3
+  },
+  "577": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 60.",
+   "answer_index": 2
+  },
+  "578": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 24."
+  },
+  "579": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "580": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 300."
+  },
+  "581": {
+   "explanation": "HCF(16, 24) = 8 and LCM = 48. Their product = 8 × 48 = 384."
+  },
+  "582": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 100 = 500."
+  },
+  "583": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252.",
+   "answer_index": 2
+  },
+  "584": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567.",
+   "answer_index": 2
+  },
+  "585": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 36 = 144."
+  },
+  "586": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 360."
+  },
+  "587": {
+   "explanation": "HCF(20, 30) = 10 and LCM = 60. Their product = 10 × 60 = 600.",
+   "answer_index": 3
+  },
+  "588": {
+   "explanation": "HCF(12, 18) = 6 and LCM = 36. Their product = 6 × 36 = 216.",
+   "answer_index": 3
+  },
+  "589": {
+   "explanation": "HCF(8, 12) = 4 and LCM = 24. Their product = 4 × 24 = 96.",
+   "answer_index": 3
+  },
+  "590": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 50 = 500.",
+   "answer_index": 3
+  },
+  "591": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 75 = 1125.",
+   "answer_index": 3
+  },
+  "592": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 18 × 90 = 1620.",
+   "answer_index": 3
+  },
+  "594": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "601": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384.",
+   "answer_index": 3
+  },
+  "602": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 54 = 486.",
+   "answer_index": 3
+  },
+  "610": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (3 × 105) ÷ 15 = 21. Check: HCF(15, 21) = 3 and LCM = 105."
+  },
+  "611": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768.",
+   "answer_index": 3
+  },
+  "616": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (4 × 140) ÷ 20 = 28. Check: HCF(20, 28) = 4 and LCM = 140."
+  },
+  "617": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (5 × 165) ÷ 15 = 55. Check: HCF(15, 55) = 5 and LCM = 165.",
+   "answer_index": 3
+  },
+  "618": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (6 × 210) ÷ 30 = 42. Check: HCF(30, 42) = 6 and LCM = 210.",
+   "answer_index": 3
+  },
+  "619": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 144 = 1728.",
+   "answer_index": 2
+  },
+  "620": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 225 = 3375."
+  },
+  "621": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 108 = 972."
+  },
+  "627": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "628": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588.",
+   "answer_index": 1
+  },
+  "630": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384.",
+   "answer_index": 1
+  },
+  "637": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10.",
+   "answer_index": 2
+  },
+  "638": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "639": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "640": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 120 = 1200."
+  },
+  "641": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "646": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "647": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567."
+  },
+  "648": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 96 = 1152."
+  },
+  "649": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 100 = 500."
+  },
+  "651": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 96 = 384."
+  },
+  "653": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 240 = 720."
+  },
+  "654": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 144 = 1296."
+  },
+  "658": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 120 = 720."
+  },
+  "659": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "680": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "682": {
+   "explanation": "HCF(20, 25) = 5 and LCM = 100. Their product = 5 × 100 = 500.",
+   "answer_index": 1
+  },
+  "683": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 120 = 360."
+  },
+  "684": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 210 = 1470."
+  },
+  "685": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 180 = 1620."
+  },
+  "689": {
+   "explanation": "HCF(15, 20) = 5 and LCM = 60. Their product = 5 × 60 = 300."
+  },
+  "690": {
+   "explanation": "HCF(12, 15) = 3 and LCM = 60. Their product = 3 × 60 = 180."
+  },
+  "692": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250."
+  },
+  "693": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "696": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 70 = 490."
+  },
+  "697": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 40 = 160."
+  },
+  "698": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 90 = 810."
+  },
+  "699": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "700": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 64 = 256.",
+   "answer_index": 3
+  },
+  "701": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 96 = 1152.",
+   "options": [
+    "600",
+    "1152",
+    "800",
+    "1000"
+   ],
+   "answer_index": 1
+  },
+  "702": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 120 = 1200."
+  },
+  "703": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "704": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 100 = 500."
+  },
+  "705": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "706": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 180 = 2700."
+  },
+  "707": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 21 × 210 = 4410."
+  },
+  "708": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 240 = 4800."
+  },
+  "709": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 168 = 1008."
+  },
+  "710": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "711": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 225 = 2025."
+  },
+  "712": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 120 = 720."
+  },
+  "713": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 140 = 980."
+  },
+  "714": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 160 = 1280."
+  },
+  "715": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 60 = 720."
+  },
+  "716": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 75 = 1125."
+  },
+  "717": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 18 × 90 = 1620."
+  },
+  "719": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400."
+  },
+  "725": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 150 = 900.",
+   "answer_index": 2
+  },
+  "726": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "727": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 180 = 1620.",
+   "answer_index": 3
+  },
+  "734": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400.",
+   "answer_index": 2
+  },
+  "736": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "738": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 210 = 1260."
+  },
+  "739": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768."
+  },
+  "740": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 144 = 1296."
+  },
+  "744": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 168 = 1176."
+  },
+  "745": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 11 × 165 = 1815."
+  },
+  "746": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 13 × 156 = 2028."
+  },
+  "750": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "751": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 60 = 720."
+  },
+  "752": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 72 = 864."
+  },
+  "753": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "754": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 120 = 2400."
+  },
+  "755": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 84 = 1176.",
+   "answer_index": 2
+  },
+  "756": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 11 × 110 = 1210."
+  },
+  "757": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768.",
+   "answer_index": 3
+  },
+  "759": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6.",
+   "options": [
+    "1",
+    "6",
+    "2",
+    "3"
+   ],
+   "answer_index": 1
+  },
+  "766": {
+   "explanation": "Prime factors: 32 = 2 × 2 × 2 × 2 × 2; 40 = 2 × 2 × 2 × 5; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "767": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 28 = 2 × 2 × 7; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 4.",
+   "answer_index": 2
+  },
+  "784": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (4 × 48) ÷ 12 = 16. Check: HCF(12, 16) = 4 and LCM = 48.",
+   "answer_index": 1
+  },
+  "785": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (5 × 100) ÷ 25 = 20. Check: HCF(25, 20) = 5 and LCM = 100.",
+   "options": [
+    "10",
+    "20",
+    "15",
+    "25"
+   ],
+   "answer_index": 1
+  },
+  "812": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "813": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 35 = 175."
+  },
+  "814": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 60 = 360.",
+   "answer_index": 3
+  },
+  "815": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 80 = 640."
+  },
+  "816": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 90 = 810."
+  },
+  "817": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "818": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 28 = 112."
+  },
+  "819": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "820": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 40 = 200."
+  },
+  "822": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "823": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 60 = 600.",
+   "options": [
+    "120",
+    "600",
+    "240",
+    "300"
+   ],
+   "answer_index": 1
+  },
+  "824": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "825": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "829": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567."
+  },
+  "830": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 84 = 1008."
+  },
+  "831": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "832": {
+   "explanation": "Prime factors: 3 = 3; 4 = 2 × 2; 5 = 5. LCM = product of every prime with its highest power = 60."
+  },
+  "833": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "834": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12.",
+   "answer_index": 3
+  },
+  "835": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 70 = 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 10.",
+   "answer_index": 2
+  },
+  "836": {
+   "explanation": "Prime factors: 6 = 2 × 3; 8 = 2 × 2 × 2; 9 = 3 × 3. LCM = product of every prime with its highest power = 72.",
+   "answer_index": 1
+  },
+  "837": {
+   "explanation": "Prime factors: 2 = 2; 5 = 5; 7 = 7. LCM = product of every prime with its highest power = 70."
+  },
+  "838": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 180.",
+   "answer_index": 3
+  },
+  "839": {
+   "explanation": "Prime factors: 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "840": {
+   "explanation": "Prime factors: 42 = 2 × 3 × 7; 56 = 2 × 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 14."
+  },
+  "842": {
+   "explanation": "Prime factors: 6 = 2 × 3; 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 36."
+  },
+  "844": {
+   "explanation": "Prime factors: 4 = 2 × 2; 6 = 2 × 3; 8 = 2 × 2 × 2. LCM = product of every prime with its highest power = 24."
+  },
+  "859": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 4.",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer_index": 1
+  },
+  "860": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 20 = 100."
+  },
+  "864": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 36 = 108."
+  },
+  "865": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 20 = 40."
+  },
+  "866": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250.",
+   "options": [
+    "50",
+    "250",
+    "100",
+    "200"
+   ],
+   "answer_index": 1
+  },
+  "867": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 3.",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "answer_index": 1
+  },
+  "868": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "869": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 32 = 128."
+  },
+  "870": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 48 = 288."
+  },
+  "871": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 64 = 512."
+  },
+  "873": {
+   "explanation": "Prime factors: 48 = 2 × 2 × 2 × 2 × 3; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "874": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 300."
+  },
+  "878": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "879": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "880": {
+   "explanation": "Prime factors: 28 = 2 × 2 × 7; 42 = 2 × 3 × 7. HCF = product of the common primes with the lowest powers = 14."
+  },
+  "881": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 360."
+  },
+  "883": {
+   "explanation": "Prime factors: 25 = 5 × 5; 30 = 2 × 3 × 5; 35 = 5 × 7. LCM = product of every prime with its highest power = 1050."
+  },
+  "885": {
+   "explanation": "HCF × LCM = product, so LCM = 48 ÷ 4 = 12."
+  },
+  "886": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "891": {
+   "explanation": "HCF × LCM = product, so LCM = 128 ÷ 8 = 16."
+  },
+  "892": {
+   "explanation": "HCF × LCM = product, so LCM = 288 ÷ 12 = 24."
+  },
+  "895": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567.",
+   "answer_index": 3
+  },
+  "912": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "914": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "916": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 84 = 252."
+  },
+  "917": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 140 = 980."
+  },
+  "918": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 180 = 1620."
+  },
+  "922": {
+   "explanation": "Prime factors: 32 = 2 × 2 × 2 × 2 × 2; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "927": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "944": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "951": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "952": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "953": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250."
+  },
+  "955": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 105 = 315."
+  },
+  "957": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400."
+  },
+  "959": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "963": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 210 = 1050."
+  },
+  "969": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 210 = 1260."
+  },
+  "970": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 240 = 1920."
+  },
+  "975": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 18 = 108."
+  },
+  "976": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 32 = 128."
+  },
+  "977": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 27 = 243."
+  },
+  "979": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 75 = 3 × 5 × 5. HCF = product of the common primes with the lowest powers = 25."
+  },
+  "983": {
+   "explanation": "Prime factors: 60 = 2 × 2 × 3 × 5; 90 = 2 × 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 30."
+  },
+  "984": {
+   "explanation": "Prime factors: 42 = 2 × 3 × 7; 63 = 3 × 3 × 7. HCF = product of the common primes with the lowest powers = 21."
+  },
+  "985": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12.",
+   "options": [
+    "1",
+    "12",
+    "2",
+    "3"
+   ],
+   "answer_index": 1
+  },
+  "989": {
+   "explanation": "Prime factors: 42 = 2 × 3 × 7; 63 = 3 × 3 × 7; 84 = 2 × 2 × 3 × 7. HCF = product of the common primes with the lowest powers = 21."
+  },
+  "1000": {
+   "explanation": "Prime factors: 56 = 2 × 2 × 2 × 7; 72 = 2 × 2 × 2 × 3 × 3; 90 = 2 × 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 2."
+  },
+  "1001": {
+   "explanation": "Prime factors: 48 = 2 × 2 × 2 × 2 × 3; 63 = 3 × 3 × 7; 80 = 2 × 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 1."
+  },
+  "1002": {
+   "explanation": "Prime factors: 75 = 3 × 5 × 5; 90 = 2 × 3 × 3 × 5; 105 = 3 × 5 × 7. HCF = product of the common primes with the lowest powers = 15.",
+   "options": [
+    "5",
+    "15",
+    "10",
+    "30"
+   ],
+   "answer_index": 1
+  },
+  "1020": {
+   "explanation": "Prime factors: 48 = 2 × 2 × 2 × 2 × 3; 18 = 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1021": {
+   "explanation": "Prime factors: 7 = 7; 14 = 2 × 7; 21 = 3 × 7. LCM = product of every prime with its highest power = 42."
+  },
+  "1025": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 75 = 3 × 5 × 5. HCF = product of the common primes with the lowest powers = 25."
+  },
+  "1026": {
+   "explanation": "Prime factors: 9 = 3 × 3; 18 = 2 × 3 × 3; 27 = 3 × 3 × 3. LCM = product of every prime with its highest power = 54."
+  },
+  "1027": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 150.",
+   "answer_index": 3
+  },
+  "1028": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 24."
+  },
+  "1030": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (3 × 105) ÷ 21 = 15. Check: HCF(21, 15) = 3 and LCM = 105."
+  },
+  "1031": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588."
+  },
+  "1033": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 36 = 144."
+  },
+  "1037": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (4 × 120) ÷ 24 = 20. Check: HCF(24, 20) = 4 and LCM = 120."
+  },
+  "1038": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (5 × 150) ÷ 30 = 25. Check: HCF(30, 25) = 5 and LCM = 150.",
+   "answer_index": 0
+  },
+  "1039": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (6 × 168) ÷ 42 = 24. Check: HCF(42, 24) = 6 and LCM = 168.",
+   "answer_index": 1,
+   "options": [
+    "12",
+    "24",
+    "18",
+    "28"
+   ]
+  },
+  "1040": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768."
+  },
+  "1041": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 108 = 972."
+  },
+  "1045": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250.",
+   "answer_index": 1
+  },
+  "1046": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "1047": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768.",
+   "answer_index": 2
+  },
+  "1049": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 420 = 1260."
+  },
+  "1051": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 96 = 384."
+  },
+  "1055": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 280 = 1120."
+  },
+  "1056": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 300 = 1500.",
+   "answer_index": 1
+  },
+  "1057": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 420 = 2520."
+  },
+  "1064": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "1066": {
+   "explanation": "Prime factors: 40 = 2 × 2 × 2 × 5; 50 = 2 × 5 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1070": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1074": {
+   "explanation": "Prime factors: 28 = 2 × 2 × 7; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 7."
+  },
+  "1075": {
+   "explanation": "Prime factors: 45 = 3 × 3 × 5; 55 = 5 × 11. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "1077": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "1082": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 180 = 1080."
+  },
+  "1083": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 120 = 480."
+  },
+  "1088": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 36 = 108."
+  },
+  "1090": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 16 = 64."
+  },
+  "1097": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 36 = 216."
+  },
+  "1099": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 168 = 2352.",
+   "options": [
+    "1176",
+    "2352",
+    "1680",
+    "3528"
+   ],
+   "answer_index": 1
+  },
+  "1101": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 240 = 2880."
+  },
+  "1103": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 100 = 1000."
+  },
+  "1107": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 120 = 1440.",
+   "options": [
+    "600",
+    "1440",
+    "800",
+    "1200"
+   ],
+   "answer_index": 1
+  },
+  "1108": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 150 = 2250.",
+   "answer_index": 3
+  },
+  "1109": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 18 × 180 = 3240.",
+   "answer_index": 3
+  },
+  "1111": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "1113": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "1119": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 96 = 576.",
+   "answer_index": 3
+  },
+  "1120": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 120 = 960.",
+   "answer_index": 3
+  },
+  "1121": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 180 = 2160.",
+   "answer_index": 3
+  },
+  "1125": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 180."
+  },
+  "1132": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750.",
+   "answer_index": 3
+  },
+  "1133": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "1135": {
+   "explanation": "Prime factors: 15 = 3 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "1136": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 210 = 2940."
+  },
+  "1137": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 108 = 324."
+  },
+  "1139": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 25 = 5 × 5. HCF = product of the common primes with the lowest powers = 5.",
+   "options": [
+    "1",
+    "5",
+    "2",
+    "10"
+   ],
+   "answer_index": 1
+  },
+  "1140": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 6.",
+   "options": [
+    "1",
+    "6",
+    "2",
+    "12"
+   ],
+   "answer_index": 1
+  },
+  "1141": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "1145": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 30 = 2 × 3 × 5; 42 = 2 × 3 × 7. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1146": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 35 = 5 × 7; 50 = 2 × 5 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "1147": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 40 = 2 × 2 × 2 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 4.",
+   "answer_index": 2
+  },
+  "1148": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 140 = 1400."
+  },
+  "1150": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 300 = 4500."
+  },
+  "1171": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 50 = 500."
+  },
+  "1172": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "1173": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 70 = 980."
+  },
+  "1174": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 30 = 180."
+  },
+  "1175": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "1176": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 64 = 256."
+  },
+  "1177": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567."
+  },
+  "1178": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 105 = 525."
+  },
+  "1179": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 48 = 288."
+  },
+  "1181": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 93 = 279."
+  },
+  "1182": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 133 = 931."
+  },
+  "1183": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 207 = 1863."
+  },
+  "1185": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 72 = 648."
+  },
+  "1186": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 90 = 900."
+  },
+  "1192": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 28 = 2 × 2 × 7; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "1199": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 42 = 2 × 3 × 7. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1200": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5; 28 = 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "1202": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "1207": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 36 = 432.",
+   "answer_index": 3
+  },
+  "1208": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 27 = 243.",
+   "answer_index": 2
+  },
+  "1209": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 60 = 900."
+  },
+  "1230": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 16 = 64."
+  },
+  "1234": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 25 = 125."
+  },
+  "1235": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 12 = 36.",
+   "answer_index": 2
+  },
+  "1236": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 8 = 16."
+  },
+  "1245": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "1246": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "1247": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 24 = 192."
+  },
+  "1248": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 90 = 270.",
+   "options": [
+    "20",
+    "270",
+    "30",
+    "60"
+   ],
+   "answer_index": 1
+  },
+  "1249": {
+   "explanation": "Prime factors: 3 = 3; 5 = 5. LCM = product of every prime with its highest power = 15."
+  },
+  "1250": {
+   "explanation": "Prime factors: 4 = 2 × 2; 7 = 7. LCM = product of every prime with its highest power = 28.",
+   "options": [
+    "1",
+    "28",
+    "4",
+    "7"
+   ],
+   "answer_index": 1
+  },
+  "1251": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 120 = 480."
+  },
+  "1252": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 180 = 1080."
+  },
+  "1253": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "1254": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 210 = 1470."
+  },
+  "1255": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 120 = 480."
+  },
+  "1256": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 210 = 1470."
+  },
+  "1257": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 180 = 1080."
+  },
+  "1258": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 150 = 1500."
+  },
+  "1259": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "1260": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 30 = 150."
+  },
+  "1261": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 48 = 144.",
+   "answer_index": 1,
+   "options": [
+    "120",
+    "144",
+    "128",
+    "160"
+   ]
+  },
+  "1262": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 18 = 36."
+  },
+  "1263": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 300.",
+   "answer_index": 0
+  },
+  "1268": {
+   "explanation": "HCF × LCM = product, so LCM = 256 ÷ 4 = 64."
+  },
+  "1271": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "1285": {
+   "explanation": "HCF × LCM = product, so LCM = 432 ÷ 6 = 72."
+  },
+  "1286": {
+   "explanation": "HCF × LCM = product, so LCM = 640 ÷ 8 = 80."
+  },
+  "1287": {
+   "explanation": "HCF × LCM = product, so LCM = 1296 ÷ 12 = 108."
+  },
+  "1294": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10.",
+   "options": [
+    "2",
+    "10",
+    "5",
+    "20"
+   ],
+   "answer_index": 1
+  },
+  "1295": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 27 = 3 × 3 × 3; 45 = 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 9.",
+   "answer_index": 3
+  },
+  "1296": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 300.",
+   "answer_index": 1
+  },
+  "1300": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 180."
+  },
+  "1301": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 35 = 175."
+  },
+  "1302": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 360."
+  },
+  "1303": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 240."
+  },
+  "1304": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "1314": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 240."
+  },
+  "1315": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "1316": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "1317": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 42 = 126."
+  },
+  "1318": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 40 = 80."
+  },
+  "1322": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 100 = 1000."
+  },
+  "1323": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 300 = 1500.",
+   "answer_index": 1
+  },
+  "1324": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 420 = 2520."
+  },
+  "1325": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 180 = 540."
+  },
+  "1330": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 200 = 4000."
+  },
+  "1331": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 120 = 1440."
+  },
+  "1332": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "1336": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 100 = 500."
+  },
+  "1337": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 210 = 1470."
+  },
+  "1338": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 90 = 270."
+  },
+  "1341": {
+   "explanation": "HCF(8, 12) = 4 and LCM = 24. Their sum = 4 + 24 = 28."
+  },
+  "1349": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 120 = 720."
+  },
+  "1350": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 150 = 1500.",
+   "answer_index": 3
+  },
+  "1351": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "1352": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96.",
+   "answer_index": 3
+  },
+  "1353": {
+   "explanation": "Prime factors: 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "1354": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 30 = 150.",
+   "answer_index": 2
+  },
+  "1355": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 40 = 320.",
+   "answer_index": 3
+  },
+  "1357": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5; 70 = 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 10.",
+   "answer_index": 1
+  },
+  "1358": {
+   "explanation": "Prime factors: 28 = 2 × 2 × 7; 42 = 2 × 3 × 7; 56 = 2 × 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 14."
+  },
+  "1359": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 60 = 300."
+  },
+  "1361": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 300."
+  },
+  "1363": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1365": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 48.",
+   "answer_index": 2
+  },
+  "1368": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350.",
+   "answer_index": 3
+  },
+  "1369": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 25 × 150 = 3750.",
+   "answer_index": 3
+  },
+  "1373": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "1374": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 360.",
+   "options": [
+    "72",
+    "360",
+    "120",
+    "180"
+   ],
+   "answer_index": 1
+  },
+  "1375": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 150."
+  },
+  "1379": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10.",
+   "options": [
+    "1",
+    "10",
+    "2",
+    "5"
+   ],
+   "answer_index": 1
+  },
+  "1380": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "1381": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "1385": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 144."
+  },
+  "1386": {
+   "explanation": "Prime factors: 10 = 2 × 5; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 60.",
+   "answer_index": 1
+  },
+  "1387": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 9 = 3 × 3; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "1395": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 1 × 14 = 14."
+  },
+  "1396": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "1401": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 21 = 63."
+  },
+  "1402": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 18 = 36."
+  },
+  "1403": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 20 = 80."
+  },
+  "1404": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 48 = 288."
+  },
+  "1405": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 64 = 512."
+  },
+  "1406": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 50 = 250."
+  },
+  "1431": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "1432": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1433": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "1435": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "1436": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3; 28 = 2 × 2 × 7. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "1440": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 300."
+  },
+  "1441": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 72.",
+   "answer_index": 0
+  },
+  "1442": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10.",
+   "options": [
+    "2",
+    "10",
+    "5",
+    "20"
+   ],
+   "answer_index": 1
+  },
+  "1443": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "1444": {
+   "explanation": "Prime factors: 15 = 3 × 5; 25 = 5 × 5; 35 = 5 × 7. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "1445": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 10 = 2 × 5; 12 = 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "1449": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "1450": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 48.",
+   "answer_index": 2
+  },
+  "1451": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1452": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4.",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer_index": 1
+  },
+  "1453": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1455": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 180."
+  },
+  "1456": {
+   "explanation": "Prime factors: 40 = 2 × 2 × 2 × 5; 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1457": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 14 × 210 = 2940.",
+   "answer_index": 0
+  },
+  "1462": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 360."
+  },
+  "1463": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "1464": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 300."
+  },
+  "1465": {
+   "explanation": "Prime factors: 48 = 2 × 2 × 2 × 2 × 3; 60 = 2 × 2 × 3 × 5; 72 = 2 × 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "1466": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5; 70 = 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1467": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 140 = 1400."
+  },
+  "1468": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 168 = 2016.",
+   "answer_index": 0
+  },
+  "1469": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 16 × 240 = 3840."
+  },
+  "1507": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 150 = 750."
+  },
+  "1508": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1509": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 48 = 288."
+  },
+  "1512": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 120 = 960."
+  },
+  "1519": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 300 = 3000."
+  },
+  "1520": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "1521": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 450 = 6750."
+  },
+  "1522": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 28 = 2 × 2 × 7; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 4.",
+   "answer_index": 1,
+   "options": [
+    "1",
+    "4",
+    "2",
+    "8"
+   ]
+  },
+  "1523": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1524": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "1525": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 60 = 720."
+  },
+  "1526": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 80 = 800."
+  },
+  "1527": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "1534": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 150 = 1500."
+  },
+  "1535": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600."
+  },
+  "1536": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 90 = 540."
+  },
+  "1538": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (3 × 420) ÷ 84 = 15. Check: HCF(84, 15) = 3 and LCM = 420.",
+   "answer_index": 2
+  },
+  "1539": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 240 = 960."
+  },
+  "1541": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 100 = 400."
+  },
+  "1545": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (4 × 280) ÷ 56 = 20. Check: HCF(56, 20) = 4 and LCM = 280.",
+   "answer_index": 3
+  },
+  "1546": {
+   "explanation": "HCF × LCM = product of the numbers, so the other number = (6 × 420) ÷ 84 = 30. Check: HCF(84, 30) = 6 and LCM = 420."
+  },
+  "1548": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 180 = 1080."
+  },
+  "1549": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 300 = 3000."
+  },
+  "1554": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 168 = 1008.",
+   "options": [
+    "600",
+    "1008",
+    "720",
+    "900"
+   ],
+   "answer_index": 1
+  },
+  "1555": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 200 = 1600.",
+   "answer_index": 3
+  },
+  "1556": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 240 = 2400.",
+   "answer_index": 1,
+   "options": [
+    "1200",
+    "2400",
+    "1500",
+    "2000"
+   ]
+  },
+  "1557": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 300 = 3600."
+  },
+  "1558": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12."
+  },
+  "1560": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "1561": {
+   "explanation": "HCF(18, 24) = 6 and LCM = 72. Their sum = 6 + 72 = 78."
+  },
+  "1563": {
+   "explanation": "HCF × LCM = product, so LCM = 400 ÷ 4 = 100."
+  },
+  "1565": {
+   "explanation": "Prime factors: 90 = 2 × 3 × 3 × 5; 120 = 2 × 2 × 2 × 3 × 5; 150 = 2 × 3 × 5 × 5. HCF = product of the common primes with the lowest powers = 30."
+  },
+  "1566": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 360 = 5400."
+  },
+  "1567": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 420 = 8400."
+  },
+  "1569": {
+   "explanation": "Prime factors: 30 = 2 × 3 × 5; 42 = 2 × 3 × 7; 54 = 2 × 3 × 3 × 3. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1571": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 75 = 3 × 5 × 5; 100 = 2 × 2 × 5 × 5. HCF = product of the common primes with the lowest powers = 25.",
+   "answer_index": 3
+  },
+  "1575": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. LCM = product of every prime with its highest power = 180."
+  },
+  "1577": {
+   "explanation": "HCF(20, 30) = 10 and LCM = 60. Their sum = 10 + 60 = 70.",
+   "answer_index": 2
+  },
+  "1578": {
+   "explanation": "HCF(24, 36) = 12 and LCM = 72. Their sum = 12 + 72 = 84."
+  },
+  "1585": {
+   "explanation": "HCF × LCM = product, so LCM = 1000 ÷ 10 = 100."
+  },
+  "1589": {
+   "explanation": "Prime factors: 100 = 2 × 2 × 5 × 5; 140 = 2 × 2 × 5 × 7; 180 = 2 × 2 × 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 20."
+  },
+  "1590": {
+   "explanation": "Prime factors: 120 = 2 × 2 × 2 × 3 × 5; 150 = 2 × 3 × 5 × 5; 180 = 2 × 2 × 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 30."
+  },
+  "1591": {
+   "explanation": "Prime factors: 200 = 2 × 2 × 2 × 5 × 5; 240 = 2 × 2 × 2 × 2 × 3 × 5; 280 = 2 × 2 × 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 40."
+  },
+  "1616": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 240 = 960."
+  },
+  "1618": {
+   "explanation": "Prime factors: 9 = 3 × 3; 12 = 2 × 2 × 3; 15 = 3 × 5. LCM = product of every prime with its highest power = 180.",
+   "answer_index": 3
+  },
+  "1620": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 4.",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "8"
+   ],
+   "answer_index": 1
+  },
+  "1621": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5; 36 = 2 × 2 × 3 × 3. LCM = product of every prime with its highest power = 360.",
+   "answer_index": 3
+  },
+  "1622": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 300 = 1800.",
+   "answer_index": 2
+  },
+  "1623": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 420 = 2940.",
+   "answer_index": 2
+  },
+  "1624": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 180 = 1620."
+  },
+  "1628": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 20 = 2 × 2 × 5. LCM = product of every prime with its highest power = 60."
+  },
+  "1629": {
+   "explanation": "Prime factors: 8 = 2 × 2 × 2; 12 = 2 × 2 × 3; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 72."
+  },
+  "1630": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 25 = 5 × 5. LCM = product of every prime with its highest power = 150."
+  },
+  "1634": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 16 = 2 × 2 × 2 × 2; 20 = 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "1635": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1636": {
+   "explanation": "Prime factors: 10 = 2 × 5; 15 = 3 × 5; 25 = 5 × 5. HCF = product of the common primes with the lowest powers = 5.",
+   "options": [
+    "1",
+    "5",
+    "2",
+    "10"
+   ],
+   "answer_index": 1
+  },
+  "1637": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 25 = 5 × 5; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 300.",
+   "answer_index": 1,
+   "options": [
+    "100",
+    "300",
+    "150",
+    "200"
+   ]
+  },
+  "1638": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. LCM = product of every prime with its highest power = 288."
+  },
+  "1639": {
+   "explanation": "Prime factors: 12 = 2 × 2 × 3; 15 = 3 × 5; 18 = 2 × 3 × 3. LCM = product of every prime with its highest power = 180.",
+   "answer_index": 3
+  },
+  "1640": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 16 = 64."
+  },
+  "1641": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384.",
+   "answer_index": 3
+  },
+  "1642": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 24 = 144.",
+   "options": [
+    "48",
+    "144",
+    "72",
+    "96"
+   ],
+   "answer_index": 1
+  },
+  "1643": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 32 = 256."
+  },
+  "1644": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 20 = 100.",
+   "answer_index": 2
+  },
+  "1645": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 60 = 720."
+  },
+  "1646": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 80 = 800."
+  },
+  "1647": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "1680": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384."
+  },
+  "1681": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1682": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 20 = 80."
+  },
+  "1683": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 8.",
+   "answer_index": 3
+  },
+  "1684": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 42 = 252."
+  },
+  "1685": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567."
+  },
+  "1687": {
+   "explanation": "Prime factors: 25 = 5 × 5; 35 = 5 × 7; 45 = 3 × 3 × 5. HCF = product of the common primes with the lowest powers = 5."
+  },
+  "1688": {
+   "explanation": "Prime factors: 42 = 2 × 3 × 7; 56 = 2 × 2 × 2 × 7; 70 = 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 14."
+  },
+  "1689": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 30 = 150."
+  },
+  "1690": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 40 = 320."
+  },
+  "1691": {
+   "explanation": "Prime factors: 28 = 2 × 2 × 7; 36 = 2 × 2 × 3 × 3; 44 = 2 × 2 × 11. HCF = product of the common primes with the lowest powers = 4."
+  },
+  "1692": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5; 70 = 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1693": {
+   "explanation": "Prime factors: 16 = 2 × 2 × 2 × 2; 24 = 2 × 2 × 2 × 3; 32 = 2 × 2 × 2 × 2 × 2. HCF = product of the common primes with the lowest powers = 8."
+  },
+  "1697": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 1 × 20 = 20."
+  },
+  "1698": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 108 = 324."
+  },
+  "1709": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 2 × 24 = 48."
+  },
+  "1710": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 36 = 108."
+  },
+  "1711": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "1712": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 144 = 576."
+  },
+  "1713": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 240 = 1440."
+  },
+  "1714": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 288 = 2304."
+  },
+  "1718": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 120 = 480."
+  },
+  "1719": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384.",
+   "answer_index": 0
+  },
+  "1721": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 5 × 60 = 300."
+  },
+  "1722": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 210 = 1470."
+  },
+  "1723": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 168 = 1008."
+  },
+  "1724": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 240 = 1920."
+  },
+  "1725": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 72 = 864."
+  },
+  "1726": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 63 = 567."
+  },
+  "1727": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "1728": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 90 = 540."
+  },
+  "1729": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 96 = 768."
+  },
+  "1730": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 99 = 891."
+  },
+  "1731": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 84 = 588."
+  },
+  "1732": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 100 = 1000."
+  },
+  "1733": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 120 = 960."
+  },
+  "1735": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 240 = 960."
+  },
+  "1741": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 24 = 96."
+  },
+  "1745": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 300 = 1800."
+  },
+  "1746": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 180 = 540.",
+   "answer_index": 1
+  },
+  "1747": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 7 × 420 = 2940.",
+   "answer_index": 2
+  },
+  "1764": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 64 = 512."
+  },
+  "1765": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 9 × 99 = 891."
+  },
+  "1767": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 240 = 960."
+  },
+  "1769": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 48 = 192."
+  },
+  "1775": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 180 = 1080.",
+   "options": [
+    "900",
+    "1080",
+    "1000",
+    "1200"
+   ],
+   "answer_index": 1
+  },
+  "1776": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 10 × 300 = 3000."
+  },
+  "1781": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 144 = 1728."
+  },
+  "1782": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 72 = 432."
+  },
+  "1788": {
+   "explanation": "Prime factors: 15 = 3 × 5; 20 = 2 × 2 × 5; 24 = 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 120."
+  },
+  "1790": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 3 × 2520 = 7560."
+  },
+  "1792": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. LCM = product of every prime with its highest power = 144."
+  },
+  "1799": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. LCM = product of every prime with its highest power = 360."
+  },
+  "1803": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 4 × 1000 = 4000."
+  },
+  "1804": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 6 × 2520 = 15120."
+  },
+  "1805": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 4032 = 32256."
+  },
+  "1809": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. LCM = product of every prime with its highest power = 120."
+  },
+  "1820": {
+   "explanation": "Prime factors: 24 = 2 × 2 × 2 × 3; 36 = 2 × 2 × 3 × 3; 48 = 2 × 2 × 2 × 2 × 3. HCF = product of the common primes with the lowest powers = 12.",
+   "answer_index": 3
+  },
+  "1821": {
+   "explanation": "Prime factors: 20 = 2 × 2 × 5; 30 = 2 × 3 × 5; 40 = 2 × 2 × 2 × 5. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1822": {
+   "explanation": "Prime factors: 18 = 2 × 3 × 3; 24 = 2 × 2 × 2 × 3; 30 = 2 × 3 × 5. HCF = product of the common primes with the lowest powers = 6."
+  },
+  "1823": {
+   "explanation": "Prime factors: 50 = 2 × 5 × 5; 60 = 2 × 2 × 3 × 5; 70 = 2 × 5 × 7. HCF = product of the common primes with the lowest powers = 10."
+  },
+  "1824": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 12 × 72 = 864."
+  },
+  "1825": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 15 × 90 = 1350."
+  },
+  "1826": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 8 × 48 = 384.",
+   "answer_index": 1
+  },
+  "1827": {
+   "explanation": "For any two numbers, HCF × LCM = product of the numbers. So the product = 20 × 100 = 2000."
+  }
+ },
+ "reviewed_to": 1828,
+ "note": "2026-12-26: every question re-solved by generators/solve_hcf_lcm.py; wrong keys fixed, worked explanations; off-topic (interest/ratio/work), ambiguous (\"find the numbers\"), unsolvable and duplicate items retired."
 }
