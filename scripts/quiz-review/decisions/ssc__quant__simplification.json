@@ -1,30 +1,86 @@
 {
  "retire": [
+  9,
+  34,
   38,
+  74,
+  81,
+  90,
+  92,
+  94,
+  95,
+  122,
+  140,
+  141,
   187,
-  249
+  188,
+  192,
+  196,
+  214,
+  230,
+  236,
+  241,
+  246,
+  249,
+  252,
+  257
  ],
  "fix": {
   "18": {
    "question": "Sin30° + cos60° + tan45° = ?"
   },
   "78": {
-   "question": "Log₂(64) = ?"
+   "question": "Log₂(64) = ?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer_index": 1
   },
   "79": {
-   "question": "Log(a×b) = ?"
+   "question": "Log(a×b) = ?",
+   "options": [
+    "log a − log b",
+    "log a + log b",
+    "log a × log b",
+    "log(a/b)"
+   ],
+   "answer_index": 1
   },
   "102": {
-   "question": "Cos(A+B)=cosA cosB − sinA sinB. cos75° = ?"
+   "question": "Cos(A+B)=cosA cosB − sinA sinB. cos75° = ?",
+   "options": [
+    "(√6+√2)/4",
+    "√3/2",
+    "1/2",
+    "(√6−√2)/4"
+   ],
+   "answer_index": 3
   },
   "104": {
    "question": "Cosec 30° = ?"
   },
   "107": {
-   "question": "SinA/cosA = ?"
+   "question": "SinA/cosA = ?",
+   "options": [
+    "cotA",
+    "cosecA",
+    "tanA",
+    "secA"
+   ],
+   "answer_index": 2
   },
   "191": {
-   "question": "Cube root of 2197:"
+   "question": "Cube root of 2197:",
+   "options": [
+    "11",
+    "13",
+    "12",
+    "14"
+   ],
+   "answer_index": 1
   },
   "219": {
    "question": "Tan(90°−θ) = ?"
@@ -33,7 +89,1282 @@
    "question": "Sin²θ + cos²θ = ?"
   },
   "222": {
-   "question": "Sec²θ − tan²θ = ?"
+   "question": "Sec²θ − tan²θ = ?",
+   "options": [
+    "0",
+    "−1",
+    "2",
+    "1"
+   ],
+   "answer_index": 3
+  },
+  "145": {
+   "answer_index": 1
+  },
+  "166": {
+   "answer_index": 2
+  },
+  "63": {
+   "options": [
+    "360",
+    "720",
+    "90",
+    "120"
+   ],
+   "answer_index": 3
+  },
+  "163": {
+   "options": [
+    "5",
+    "−6",
+    "−5",
+    "6"
+   ],
+   "answer_index": 3
+  },
+  "103": {
+   "options": [
+    "sinθ",
+    "−cosθ",
+    "−sinθ",
+    "cosθ"
+   ],
+   "answer_index": 3
+  },
+  "258": {
+   "options": [
+    "6/10",
+    "3/5",
+    "6/9",
+    "2/3"
+   ],
+   "answer_index": 3
+  },
+  "131": {
+   "options": [
+    "5a³b⁵c³",
+    "6a²b⁵c³",
+    "6a³b⁵c",
+    "6a³b⁵c³"
+   ],
+   "answer_index": 3
+  },
+  "172": {
+   "options": [
+    "n+2",
+    "n×2",
+    "n/2",
+    "n+1"
+   ],
+   "answer_index": 3
+  },
+  "160": {
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "answer_index": 2
+  },
+  "167": {
+   "options": [
+    "0.35",
+    "0.65",
+    "2",
+    "1"
+   ],
+   "answer_index": 3
+  },
+  "232": {
+   "options": [
+    "₹60,000",
+    "₹48,000",
+    "₹72,000",
+    "₹84,000"
+   ],
+   "answer_index": 2
+  },
+  "130": {
+   "options": [
+    "6",
+    "1/2",
+    "3/2",
+    "2"
+   ],
+   "answer_index": 3
+  },
+  "69": {
+   "options": [
+    "5",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer_index": 2
+  },
+  "153": {
+   "options": [
+    "20",
+    "22",
+    "18",
+    "21"
+   ],
+   "answer_index": 3
+  },
+  "62": {
+   "options": [
+    "12",
+    "48",
+    "24",
+    "6"
+   ],
+   "answer_index": 2
+  },
+  "52": {
+   "options": [
+    "90°",
+    "60°",
+    "45°",
+    "75°"
+   ],
+   "answer_index": 3
+  },
+  "199": {
+   "options": [
+    "₹8,800",
+    "₹2,200",
+    "₹4,400",
+    "₹6,600"
+   ],
+   "answer_index": 2
+  },
+  "250": {
+   "options": [
+    "₹50,000",
+    "₹40,000",
+    "₹43,333",
+    "₹45,000"
+   ],
+   "answer_index": 3
+  },
+  "150": {
+   "options": [
+    "36 days",
+    "27 days",
+    "30 days",
+    "45 days"
+   ],
+   "answer_index": 2
+  },
+  "251": {
+   "options": [
+    "25",
+    "18",
+    "22",
+    "20"
+   ],
+   "answer_index": 3
+  },
+  "152": {
+   "options": [
+    "24 min",
+    "15 min",
+    "18 min",
+    "30 min"
+   ],
+   "answer_index": 2
+  },
+  "259": {
+   "options": [
+    "3.25",
+    "3.75",
+    "4.5",
+    "3.5"
+   ],
+   "answer_index": 3
+  },
+  "110": {
+   "options": [
+    "2",
+    "0",
+    "1",
+    "−1"
+   ],
+   "answer_index": 2
+  },
+  "175": {
+   "options": [
+    "6%",
+    "7%",
+    "10%",
+    "8.57%"
+   ],
+   "answer_index": 3
+  },
+  "41": {
+   "options": [
+    "5% increase",
+    "5% decrease",
+    "0%",
+    "10% increase"
+   ],
+   "answer_index": 2
+  },
+  "245": {
+   "options": [
+    "35",
+    "49",
+    "30",
+    "36"
+   ],
+   "answer_index": 3
+  },
+  "174": {
+   "options": [
+    "100",
+    "110",
+    "85",
+    "75"
+   ],
+   "answer_index": 2
+  },
+  "205": {
+   "options": [
+    "11",
+    "25",
+    "12",
+    "13"
+   ],
+   "answer_index": 3
+  },
+  "253": {
+   "options": [
+    "22",
+    "22.33",
+    "23",
+    "21.5"
+   ],
+   "answer_index": 1
+  },
+  "183": {
+   "options": [
+    "6/9",
+    "7/10",
+    "8/11",
+    "4/7"
+   ],
+   "answer_index": 2
+  },
+  "215": {
+   "options": [
+    "120°",
+    "45°",
+    "90°",
+    "60°"
+   ],
+   "answer_index": 3
+  },
+  "255": {
+   "options": [
+    "34°C",
+    "38°C",
+    "40°C",
+    "35°C"
+   ],
+   "answer_index": 1
+  },
+  "43": {
+   "options": [
+    "44,000",
+    "40,000",
+    "36,000",
+    "38,000"
+   ],
+   "answer_index": 2
+  },
+  "210": {
+   "options": [
+    "1 and 6",
+    "−2 and −3",
+    "3 and 4",
+    "2 and 3"
+   ],
+   "answer_index": 3
+  },
+  "265": {
+   "options": [
+    "₹5,000",
+    "₹2,500",
+    "₹2,000",
+    "₹3,000"
+   ],
+   "answer_index": 1
+  },
+  "82": {
+   "options": [
+    "41",
+    "37",
+    "39",
+    "43"
+   ],
+   "answer_index": 2
+  },
+  "71": {
+   "options": [
+    "36",
+    "16",
+    "100",
+    "64"
+   ],
+   "answer_index": 3
+  },
+  "237": {
+   "options": [
+    "5/36",
+    "1/6",
+    "7/36",
+    "1/12"
+   ],
+   "answer_index": 1
+  },
+  "164": {
+   "options": [
+    "7",
+    "9",
+    "5",
+    "4"
+   ],
+   "answer_index": 2
+  },
+  "200": {
+   "options": [
+    "2.25",
+    "4.5",
+    "3.5",
+    "3.375"
+   ],
+   "answer_index": 3
+  },
+  "227": {
+   "options": [
+    "₹900",
+    "₹909.09",
+    "₹910",
+    "₹950"
+   ],
+   "answer_index": 1
+  },
+  "198": {
+   "options": [
+    "a³−b³",
+    "(a+b)³",
+    "a³+b³",
+    "a²+b²"
+   ],
+   "answer_index": 2
+  },
+  "118": {
+   "options": [
+    "6",
+    "10",
+    "12",
+    "8"
+   ],
+   "answer_index": 3
+  },
+  "235": {
+   "options": [
+    "⅓",
+    "½",
+    "⅕",
+    "¼"
+   ],
+   "answer_index": 1
+  },
+  "202": {
+   "options": [
+    "32",
+    "128",
+    "64",
+    "256"
+   ],
+   "answer_index": 2
+  },
+  "159": {
+   "options": [
+    "(3,5)",
+    "(8,12)",
+    "(4,4)",
+    "(4,6)"
+   ],
+   "answer_index": 3
+  },
+  "123": {
+   "options": [
+    "16",
+    "20",
+    "28",
+    "24"
+   ],
+   "answer_index": 1
+  },
+  "36": {
+   "options": [
+    "120",
+    "180",
+    "60",
+    "30"
+   ],
+   "answer_index": 2
+  },
+  "10": {
+   "options": [
+    "5/3",
+    "4/5",
+    "3/4",
+    "5/4"
+   ],
+   "answer_index": 1
+  },
+  "226": {
+   "options": [
+    "₹1,30,000",
+    "₹1,31,000",
+    "₹1,33,100",
+    "₹1,20,000"
+   ],
+   "answer_index": 2
+  },
+  "136": {
+   "options": [
+    "81",
+    "99",
+    "100",
+    "90"
+   ],
+   "answer_index": 3
+  },
+  "58": {
+   "options": [
+    "Saturday",
+    "Friday",
+    "Thursday",
+    "Sunday"
+   ],
+   "answer_index": 1
+  },
+  "248": {
+   "options": [
+    "n+3",
+    "3n−2",
+    "3n+2",
+    "5n−3"
+   ],
+   "answer_index": 2
+  },
+  "184": {
+   "options": [
+    "0.16",
+    "0.0016",
+    "1.6",
+    "0.016"
+   ],
+   "answer_index": 3
+  },
+  "261": {
+   "options": [
+    "8",
+    "2",
+    "√15",
+    "1"
+   ],
+   "answer_index": 1
+  },
+  "217": {
+   "options": [
+    "360°",
+    "720°",
+    "540°",
+    "480°"
+   ],
+   "answer_index": 2
+  },
+  "116": {
+   "options": [
+    "8.6",
+    "10.2",
+    "7.4",
+    "9.6"
+   ],
+   "answer_index": 3
+  },
+  "139": {
+   "options": [
+    "640",
+    "320",
+    "160",
+    "480"
+   ],
+   "answer_index": 1
+  },
+  "158": {
+   "options": [
+    "42",
+    "50",
+    "46",
+    "48"
+   ],
+   "answer_index": 3
+  },
+  "98": {
+   "options": [
+    "(x+1)(x+6)",
+    "(x+2)(x+3)",
+    "(x−2)(x−3)",
+    "(x+6)(x−1)"
+   ],
+   "answer_index": 1
+  },
+  "148": {
+   "options": [
+    "3:4:6",
+    "5:4:6",
+    "15:20:24",
+    "9:12:16"
+   ],
+   "answer_index": 2
+  },
+  "161": {
+   "options": [
+    "1",
+    "Undefined",
+    "−1",
+    "0"
+   ],
+   "answer_index": 3
+  },
+  "113": {
+   "options": [
+    "9",
+    "10",
+    "11",
+    "8"
+   ],
+   "answer_index": 1
+  },
+  "180": {
+   "options": [
+    "4/52",
+    "1/13",
+    "1/221",
+    "1/52"
+   ],
+   "answer_index": 2
+  },
+  "239": {
+   "options": [
+    "0.12",
+    "0.1",
+    "0.5",
+    "0.7"
+   ],
+   "answer_index": 3
+  },
+  "93": {
+   "options": [
+    "8:45",
+    "16:45",
+    "4:15",
+    "32:45"
+   ],
+   "answer_index": 1
+  },
+  "223": {
+   "options": [
+    "cosec²θ",
+    "1",
+    "sec²θ",
+    "2"
+   ],
+   "answer_index": 2
+  },
+  "75": {
+   "options": [
+    "5",
+    "125",
+    "√5",
+    "25"
+   ],
+   "answer_index": 3
+  },
+  "254": {
+   "options": [
+    "30",
+    "25",
+    "35",
+    "20"
+   ],
+   "answer_index": 1
+  },
+  "44": {
+   "options": [
+    "5,20,000",
+    "5,41,200",
+    "5,40,800",
+    "5,40,000"
+   ],
+   "answer_index": 2
+  },
+  "88": {
+   "options": [
+    "2000",
+    "3000",
+    "1800",
+    "2400"
+   ],
+   "answer_index": 3
+  },
+  "240": {
+   "options": [
+    "1/8",
+    "3/8",
+    "1/2",
+    "3/4"
+   ],
+   "answer_index": 1
+  },
+  "224": {
+   "options": [
+    "30 cm",
+    "20 cm",
+    "25 cm",
+    "28 cm"
+   ],
+   "answer_index": 2
+  },
+  "157": {
+   "options": [
+    "68",
+    "62",
+    "60",
+    "65"
+   ],
+   "answer_index": 3
+  },
+  "57": {
+   "options": [
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Wednesday"
+   ],
+   "answer_index": 1
+  },
+  "169": {
+   "options": [
+    "38",
+    "45",
+    "43",
+    "53"
+   ],
+   "answer_index": 2
+  },
+  "213": {
+   "options": [
+    "x≤4",
+    "x≥3",
+    "x≤3",
+    "x≥4"
+   ],
+   "answer_index": 3
+  },
+  "76": {
+   "options": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "answer_index": 1
+  },
+  "32": {
+   "options": [
+    "15",
+    "24",
+    "20",
+    "30"
+   ],
+   "answer_index": 2
+  },
+  "133": {
+   "options": [
+    "1",
+    "0",
+    "2",
+    "Negative"
+   ],
+   "answer_index": 1
+  },
+  "256": {
+   "options": [
+    "7/12",
+    "5/6",
+    "3/4",
+    "2/3"
+   ],
+   "answer_index": 2
+  },
+  "23": {
+   "options": [
+    "6",
+    "27",
+    "18",
+    "3"
+   ],
+   "answer_index": 3
+  },
+  "97": {
+   "options": [
+    "2√3",
+    "4",
+    "2+√3",
+    "√3"
+   ],
+   "answer_index": 1
+  },
+  "114": {
+   "options": [
+    "3",
+    "4",
+    "6",
+    "12"
+   ],
+   "answer_index": 2
+  },
+  "229": {
+   "options": [
+    "8",
+    "7",
+    "10",
+    "9"
+   ],
+   "answer_index": 3
+  },
+  "207": {
+   "options": [
+    "5",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer_index": 2
+  },
+  "115": {
+   "options": [
+    "50",
+    "45",
+    "60",
+    "55"
+   ],
+   "answer_index": 3
+  },
+  "31": {
+   "options": [
+    "144",
+    "72",
+    "36",
+    "48"
+   ],
+   "answer_index": 1
+  },
+  "181": {
+   "options": [
+    "9000",
+    "9800",
+    "9600",
+    "9400"
+   ],
+   "answer_index": 2
+  },
+  "105": {
+   "options": [
+    "3/5",
+    "4/3",
+    "3/4",
+    "4/5"
+   ],
+   "answer_index": 3
+  },
+  "89": {
+   "options": [
+    "20%",
+    "16.67%",
+    "25%",
+    "15%"
+   ],
+   "answer_index": 1
+  },
+  "231": {
+   "options": [
+    "8999",
+    "8001",
+    "9000",
+    "9999"
+   ],
+   "answer_index": 2
+  },
+  "185": {
+   "options": [
+    "13200",
+    "13000",
+    "13400",
+    "13300"
+   ],
+   "answer_index": 3
+  },
+  "266": {
+   "options": [
+    "₹4.50",
+    "₹5",
+    "₹6",
+    "₹4"
+   ],
+   "answer_index": 1
+  },
+  "243": {
+   "options": [
+    "35",
+    "36",
+    "37",
+    "38"
+   ],
+   "answer_index": 2
+  },
+  "84": {
+   "options": [
+    "9% increase",
+    "0%",
+    "6% decrease",
+    "9% decrease"
+   ],
+   "answer_index": 3
+  },
+  "80": {
+   "options": [
+    "1.301",
+    "2.301",
+    "3.301",
+    "0.301"
+   ],
+   "answer_index": 1
+  },
+  "211": {
+   "options": [
+    "13",
+    "11",
+    "15",
+    "17"
+   ],
+   "answer_index": 2
+  },
+  "212": {
+   "options": [
+    "x−y",
+    "xy",
+    "x²+y²",
+    "x+y"
+   ],
+   "answer_index": 3
+  },
+  "55": {
+   "options": [
+    "30 min",
+    "60 min",
+    "12 hours",
+    "24 hours"
+   ],
+   "answer_index": 1
+  },
+  "40": {
+   "options": [
+    "135",
+    "130",
+    "140",
+    "145"
+   ],
+   "answer_index": 2
+  },
+  "83": {
+   "options": [
+    "256",
+    "254",
+    "128",
+    "255"
+   ],
+   "answer_index": 3
+  },
+  "263": {
+   "options": [
+    "5½",
+    "5 7/12",
+    "5¾",
+    "5⅓"
+   ],
+   "answer_index": 1
+  },
+  "168": {
+   "options": [
+    "1/3",
+    "1",
+    "3",
+    "9"
+   ],
+   "answer_index": 2
+  },
+  "247": {
+   "options": [
+    "100",
+    "120",
+    "90",
+    "110"
+   ],
+   "answer_index": 3
+  },
+  "221": {
+   "options": [
+    "30√3 m",
+    "10 m",
+    "10√3 m",
+    "30 m"
+   ],
+   "answer_index": 2
+  },
+  "49": {
+   "options": [
+    "A=24, B=14",
+    "A=16, B=10",
+    "A=28, B=16",
+    "A=20, B=12"
+   ],
+   "answer_index": 3
+  },
+  "156": {
+   "options": [
+    "84",
+    "112",
+    "100",
+    "124"
+   ],
+   "answer_index": 1
+  },
+  "51": {
+   "options": [
+    "10 years",
+    "15 years",
+    "12 years",
+    "18 years"
+   ],
+   "answer_index": 2
+  },
+  "186": {
+   "options": [
+    "20 days",
+    "12 days",
+    "18 days",
+    "15 days"
+   ],
+   "answer_index": 3
+  },
+  "61": {
+   "options": [
+    "2520",
+    "5040",
+    "720",
+    "1260"
+   ],
+   "answer_index": 1
+  },
+  "194": {
+   "options": [
+    "64",
+    "0.64",
+    "6.4",
+    "640"
+   ],
+   "answer_index": 2
+  },
+  "244": {
+   "options": [
+    "36",
+    "42",
+    "50",
+    "48"
+   ],
+   "answer_index": 3
+  },
+  "87": {
+   "options": [
+    "250",
+    "200",
+    "300",
+    "150"
+   ],
+   "answer_index": 1
+  },
+  "134": {
+   "options": [
+    "20",
+    "24",
+    "22",
+    "26"
+   ],
+   "answer_index": 2
+  },
+  "96": {
+   "options": [
+    "105°",
+    "115°",
+    "100°",
+    "110°"
+   ],
+   "answer_index": 3
+  },
+  "144": {
+   "options": [
+    "₹75",
+    "₹50",
+    "₹100",
+    "₹25"
+   ],
+   "answer_index": 1
+  },
+  "135": {
+   "options": [
+    "3",
+    "0.75",
+    "1.5",
+    "6"
+   ],
+   "answer_index": 2
+  },
+  "138": {
+   "options": [
+    "−2.5",
+    "3",
+    "1.5",
+    "2.5"
+   ],
+   "answer_index": 3
+  },
+  "67": {
+   "options": [
+    "252",
+    "126",
+    "504",
+    "63"
+   ],
+   "answer_index": 1
+  },
+  "208": {
+   "options": [
+    "9",
+    "11",
+    "7",
+    "5"
+   ],
+   "answer_index": 2
+  },
+  "195": {
+   "options": [
+    "30",
+    "15",
+    "90",
+    "60"
+   ],
+   "answer_index": 3
+  },
+  "86": {
+   "options": [
+    "10% increase",
+    "8% increase",
+    "2% decrease",
+    "10% decrease"
+   ],
+   "answer_index": 1
+  },
+  "101": {
+   "options": [
+    "10",
+    "14",
+    "12",
+    "8"
+   ],
+   "answer_index": 2
+  },
+  "100": {
+   "options": [
+    "8",
+    "4",
+    "16",
+    "0"
+   ],
+   "answer_index": 3
+  },
+  "154": {
+   "options": [
+    "36",
+    "49",
+    "55",
+    "56"
+   ],
+   "answer_index": 1
+  },
+  "262": {
+   "options": [
+    "22",
+    "14",
+    "15",
+    "20"
+   ],
+   "answer_index": 2
+  },
+  "126": {
+   "options": [
+    "7",
+    "8",
+    "−8",
+    "−7"
+   ],
+   "answer_index": 3
+  },
+  "179": {
+   "options": [
+    "1",
+    "1/(sin²θ cos²θ)",
+    "sin²θ cos²θ",
+    "tan²θ cot²θ"
+   ],
+   "answer_index": 1
+  },
+  "182": {
+   "options": [
+    "120",
+    "124",
+    "116",
+    "112"
+   ],
+   "answer_index": 2
+  },
+  "73": {
+   "options": [
+    "128",
+    "512",
+    "64",
+    "256"
+   ],
+   "answer_index": 3
+  },
+  "121": {
+   "options": [
+    "7500",
+    "7200",
+    "6000",
+    "8000"
+   ],
+   "answer_index": 1
+  },
+  "137": {
+   "options": [
+    "15",
+    "17",
+    "16",
+    "14"
+   ],
+   "answer_index": 2
+  },
+  "56": {
+   "options": [
+    "20 min past 4",
+    "22 min past 4",
+    "21 min past 4",
+    "21 9/11 min past 4"
+   ],
+   "answer_index": 3
+  },
+  "119": {
+   "options": [
+    "30",
+    "31",
+    "32.4",
+    "33"
+   ],
+   "answer_index": 2
+  },
+  "170": {
+   "options": [
+    "54",
+    "42",
+    "36",
+    "48"
+   ],
+   "answer_index": 3
+  },
+  "238": {
+   "options": [
+    "1",
+    "0",
+    "0.5",
+    "Undefined"
+   ],
+   "answer_index": 1
+  },
+  "117": {
+   "options": [
+    "25",
+    "6.25",
+    "12.5",
+    "50"
+   ],
+   "answer_index": 2
+  },
+  "234": {
+   "options": [
+    "14",
+    "12",
+    "19",
+    "16"
+   ],
+   "answer_index": 3
+  },
+  "45": {
+   "options": [
+    "75",
+    "90",
+    "60",
+    "120"
+   ],
+   "answer_index": 1
+  },
+  "177": {
+   "options": [
+    "1900",
+    "1800",
+    "2000",
+    "1700"
+   ],
+   "answer_index": 2
+  },
+  "48": {
+   "options": [
+    "₹13.50/kg",
+    "₹13/kg",
+    "₹14/kg",
+    "₹13.20/kg"
+   ],
+   "answer_index": 3
   }
- }
+ },
+ "reviewed_to": 267,
+ "note": "2026-12-26: all 264 hand-solved. 21 retired (no correct option, two equal options such as 3:10/6:20 or 9/√81, undefined or junk premises); #145 (sum = 11,000) and #166 (= 48) re-keyed."
 }
