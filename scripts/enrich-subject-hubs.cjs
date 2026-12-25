@@ -47,7 +47,7 @@ function walk(d) {
     const list = kids.map(k => `<li><a href="${k.href}">${esc(k.name)}</a>${k.count ? ` — ${k.count.toLocaleString('en-IN')} questions` : ''}</li>`).join('');
     const intro = `<!-- MG_HUB_INTRO_START --><section class="mg-hub-intro" style="margin:28px 0 8px;line-height:1.6"><h2 style="margin:0 0 8px">About these ${esc(ex.name)} ${esc(subject)} quizzes</h2><p>${ex.about(esc(subject))}</p><p>${kids.length === 1 ? 'This page has one topic' : `This page has ${kids.length} topics`}${total ? ` with ${total.toLocaleString('en-IN')} questions in all` : ''}:</p><ul>${list}</ul><p>Each quiz shuffles its questions and shows an explanation after every answer. <a href="/how-we-make-questions/">How these questions are made and checked</a>.</p></section><!-- MG_HUB_INTRO_END -->`;
     if (MARK.test(s)) s = s.replace(MARK, intro);
-    else s = s.replace(/(<\/div><\/section>)(<!-- inner-bento:start -->|\s*<\/main>)/, `$1${intro}$2`);
+    else s = s.replace(/(<\/div><\/section>(?:<!-- MG_CLUSTER_LINK_[^>]*-->)?)(<!-- inner-bento:start -->|\s*<\/main>)/, `$1${intro}$2`);
     if (!s.includes('MG_HUB_INTRO_START')) { console.warn('no anchor', rel.join('/')); continue; }
     fs.writeFileSync(p, s); n++;
   }
