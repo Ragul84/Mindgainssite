@@ -1,0 +1,104 @@
+"""Re-solve simple time-and-work / pipes questions; never guesses.
+Covers: A in x, B in y (, C in z) together; pipes filling together (and one emptying);
+N men in D days -> men for D2 days / days for N2 men.
+Usage: python solve_time_work.py <bank.json> -> JSON {index: {status, value, kind, hit, explanation}}"""
+import json, re, sys
+from fractions import Fraction as F
+
+N = r'(\d+(?:\.\d+)?)'
+
+
+def f(x):
+    x = float(x); return str(int(round(x))) if abs(x - round(x)) < 1e-9 else f'{x:.2f}'.rstrip('0').rstrip('.')
+
+
+def solve(t):
+    low = ' '.join(t.lower().split())
+    if re.search(r'left|leaves|after|joined|join|alternate|efficien|times as|wage|earn|paid|share|rs|₹|fraction|part of|1/|2/|3/|remaining|then|first|more days|less|women|boys|children|hours a day|hours per day|per day|faster|slower|percent|%|¼|⅓|½|¾|⅔|⅕', low):
+        return None
+    if re.search(r'pipe|tap|tank|cistern', low):
+        m = re.findall(r'(?:fill|fills|empty|empties|drain)s? (?:the |a )?(?:tank|cistern)? ?in ' + N + r' (?:hours?|minutes?|mins?)', low)
+        vals = re.findall(N + r'(?:,| and| or)', low)
+        nums = [F(x) for x in re.findall(N + r'(?=\s*(?:,|and|hours?|minutes?|mins?|respectively))', low)]
+        if re.search(r'empt|drain|leak|outlet', low) or not re.search(r'together|simultaneously|all .* open|both', low): return None
+        if len(nums) not in (2, 3) or len(set(re.findall(r'(hours?|minutes?)', low))) > 1: return None
+        unit = 'hours' if 'hour' in low else 'minutes'
+        rate = sum(1 / n for n in nums); v = 1 / rate
+        return float(v), 'num', f"Each pipe fills 1/{', 1/'.join(f(n) for n in nums)} of the tank per {unit[:-1]}. Together: {' + '.join('1/' + f(n) for n in nums)} = {rate.numerator}/{rate.denominator}. Time = {rate.denominator}/{rate.numerator} = {f(v)} {unit}."
+    m = re.search(r'^(\d+) (men|workers|persons|people) can (?:complete|do|finish|build) (?:a|the|this) (?:piece of )?(?:work|job|task|wall)? ?in (\d+) days\. how many (?:men|workers|persons|people) (?:are|will be) (?:needed|required) to (?:complete|do|finish) (?:it|the same (?:work|job|task)|the (?:work|job|task)) in (\d+) days\??$', low)
+    if m:
+        a, b, c = int(m.group(1)), int(m.group(3)), int(m.group(4)); v = F(a * b, c)
+        return float(v), 'num', f"Work = {a} × {b} = {a * b} man-days. Men needed = {a * b} ÷ {c} = {f(v)}."
+    m = re.search(r'^(\d+) (men|workers|persons|people) can (?:complete|do|finish|build) (?:a|the|this) (?:piece of )?(?:work|job|task|wall)? ?in (\d+) days\. (?:in )?how many days will (\d+) (?:men|workers|persons|people) take(?: to (?:complete|do|finish) (?:it|the same (?:work|job|task)))?\??$', low)
+    if m:
+        a, b, c = int(m.group(1)), int(m.group(3)), int(m.group(4)); v = F(a * b, c)
+        return float(v), 'num', f"Work = {a} × {b} = {a * b} man-days. Days = {a * b} ÷ {c} = {f(v)}."
+    if not re.search(r'together|working together|work together|both|all three', low): return None
+    days = re.findall(r'\b[abc]\b[^.,;]*? in ' + N + r' days', low)
+    if not days:
+        m = re.search(r'\ba,? b(?:,? and c| and c)? can (?:do|complete|finish) (?:a|the) (?:piece of )?work in ' + N + r'(?:,| and) ' + N + r'(?:(?:,| and) ' + N + r')? days(?: respectively)?', low)
+        if m: days = [x for x in m.groups() if x]
+    if len(days) not in (2, 3) or re.search(r'\ba and b (?:together )?(?:can )?(?:do|complete|finish)[^.]* in \d+', low): return None
+    nums = [F(x) for x in days]; rate = sum(1 / n for n in nums); v = 1 / rate
+    return float(v), 'num', f"One day's work: {' + '.join('1/' + f(n) for n in nums)} = {rate.numerator}/{rate.denominator}. Together they take {rate.denominator}/{rate.numerator} = {f(v)} days."
+
+
+def val(o):
+    o = o.replace(',', '')
+    m = re.search(r'(\d+)\s+(\d+)/(\d+)', o)
+    if m: return int(m.group(1)) + int(m.group(2)) / int(m.group(3))
+    m = re.search(r'(\d+)/(\d+)', o)
+    if m: return int(m.group(1)) / int(m.group(2))
+    m = re.search(r'\d+(?:\.\d+)?', o); return float(m.group(0)) if m else None
+
+
+
+WORD = {'twice': 2, 'thrice': 3, 'three times': 3, 'four times': 4, 'two times': 2}
+
+
+def solve2(t):
+    """Extra patterns: efficiency multiples, together-minus-alone, fill-and-empty taps, men-days."""
+    low = ' '.join(t.lower().split())
+    if re.search(r'left|leaves|then|after|wage|₹|rs\.|%|women|boys|hours a day|per day|remaining', low): return None
+    m = re.search(r'^(?:if )?(\d+) (?:men|workers|persons|people) can (?:complete|do|finish|build) (?:a|the) (?:piece of )?work in (\d+) days, how many (days will (\d+)|(?:men|workers|persons|people) (?:are|will be) (?:needed|required) to (?:complete|do|finish) it in (\d+) days)', low)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2)); c = int(m.group(4) or m.group(5)); v = F(a * b, c)
+        return float(v), 'num', f"Work = {a} × {b} = {a * b} man-days; {a * b} ÷ {c} = {f(v)}."
+    m = re.search(r'(\w) and (\w) together can do (?:a|the) (?:piece of )?work in (\d+) days\. \1 alone can do it in (\d+) days\. in how many days can \2 alone do it', low)
+    if m:
+        t2, a = F(m.group(3)), F(m.group(4)); r = 1 / t2 - 1 / a
+        if r <= 0: return None
+        return float(1 / r), 'num', f"{m.group(2).upper()}'s one day's work = 1/{f(t2)} − 1/{f(a)} = {r.numerator}/{r.denominator}, so {m.group(2).upper()} alone takes {f(1 / r)} days."
+    m = re.search(r'(\w) is (twice|thrice|three times|four times|two times) as (?:efficient|good a workman) as (\w)\. if \3 alone can (?:do|finish) (?:a|the) work in (\d+) days, how many days will \1 and \3 together take', low)
+    if m:
+        k = WORD[m.group(2)]; b = F(m.group(4)); v = b / (k + 1)
+        return float(v), 'num', f"{m.group(1).upper()} works {k}× as fast, so {m.group(1).upper()} alone takes {f(b / k)} days. Together: 1/{f(b)} + {k}/{f(b)} = {k + 1}/{f(b)}, so {f(v)} days."
+    m = re.search(r'tap can fill (?:a|the) tank in (\d+) hours\. another tap can empty it in (\d+) hours\. if both are opened together, how long will it take to fill the tank', low)
+    if m:
+        a, b = F(m.group(1)), F(m.group(2)); r = 1 / a - 1 / b
+        if r <= 0: return None
+        return float(1 / r), 'num', f"Net filling per hour = 1/{f(a)} − 1/{f(b)} = {r.numerator}/{r.denominator}. Time = {f(1 / r)} hours."
+    return None
+
+
+_solve1 = solve
+
+
+def solve(t):
+    return _solve1(t) or solve2(t)
+
+
+if __name__ == '__main__':
+    qs = json.load(open(sys.argv[1], encoding='utf-8')); qs = qs['questions'] if isinstance(qs, dict) else qs
+    out = {}
+    for i, q in enumerate(qs):
+        if q.get('retired'): continue
+        try: r = solve(q['question'])
+        except Exception: r = None
+        if not r: out[i] = {'status': 'unparsed'}; continue
+        v, kind, e = r
+        hits = [k for k, o in enumerate(q['options']) if val(o) is not None and abs(val(o) - v) < 0.011 + (0.006 if re.search(r'\.\d{2}', o) else 0)]
+        st = 'ok' if hits == [q['answer_index']] else ('fix' if len(hits) == 1 else ('ambiguous' if hits else 'wrong'))
+        out[i] = {'status': st, 'value': round(v, 3), 'kind': kind, 'hit': hits[0] if len(hits) == 1 else None, 'explanation': e}
+    json.dump(out, sys.stdout, ensure_ascii=False)
+
