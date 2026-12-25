@@ -50,10 +50,11 @@ def holds(p, model, terms):
 
 def judge(q):
     t = ' '.join(q['question'].split())
-    if not re.search(r'definitely true|must be true|follows|valid (conclusion|deduction|inference)|correct inference|logically correct|definite conclusion|can be inferred|is correct\?', t, re.I): return None
+    if not re.search(r'definitely true|must be true|follows|valid (conclusion|deduction|inference)|correct inference|logically correct|definite conclusion|can be inferred|is correct\?|what can be concluded|which (?:conclusion|of the following) (?:is|can be) (?:true|concluded|drawn)|concluded', t, re.I): return None
     if re.search(r'possible|not necessar|cannot|does not follow|only a few|only those|either|if ', t, re.I): return None
-    m = re.search(r'(?:statements?|given)\s*:\s*(.*?)(?:which|what)\b', t, re.I)
+    m = re.search(r'(?:statements?|given)\s*:\s*(.*?)(?:which|what)\b', t, re.I) or re.search(r'^(.*?\.)\s*(?:which|what|therefore)\b', t, re.I)
     if not m: return None
+    if any(re.search(r'no (valid )?conclusion|none|cannot be determined|both|all of', o, re.I) for o in q['options']): return None
     prem = [prop(s) for s in re.split(r'\.\s*', m.group(1)) if s.strip()]
     opts = [prop(o) for o in q['options']]
     if not prem or None in prem or None in opts: return None

@@ -1,6 +1,905 @@
 {
  "retire": [
-  466
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  56,
+  57,
+  59,
+  61,
+  62,
+  63,
+  65,
+  67,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  89,
+  90,
+  92,
+  93,
+  94,
+  96,
+  99,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  124,
+  126,
+  127,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  137,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  149,
+  150,
+  152,
+  153,
+  154,
+  156,
+  157,
+  158,
+  160,
+  161,
+  162,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  182,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  196,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  209,
+  211,
+  213,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  253,
+  254,
+  255,
+  256,
+  257,
+  259,
+  260,
+  262,
+  263,
+  264,
+  265,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  297,
+  298,
+  299,
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  328,
+  330,
+  332,
+  333,
+  334,
+  336,
+  337,
+  338,
+  339,
+  341,
+  342,
+  343,
+  344,
+  346,
+  349,
+  352,
+  354,
+  355,
+  356,
+  357,
+  358,
+  359,
+  360,
+  361,
+  362,
+  363,
+  364,
+  365,
+  366,
+  367,
+  368,
+  369,
+  370,
+  371,
+  372,
+  373,
+  375,
+  376,
+  377,
+  378,
+  379,
+  380,
+  382,
+  383,
+  385,
+  386,
+  387,
+  388,
+  389,
+  391,
+  392,
+  393,
+  394,
+  395,
+  396,
+  397,
+  398,
+  399,
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421,
+  422,
+  423,
+  424,
+  425,
+  427,
+  428,
+  430,
+  431,
+  432,
+  434,
+  435,
+  436,
+  437,
+  438,
+  439,
+  440,
+  441,
+  442,
+  443,
+  444,
+  445,
+  446,
+  447,
+  448,
+  449,
+  450,
+  452,
+  454,
+  455,
+  456,
+  457,
+  458,
+  459,
+  460,
+  461,
+  462,
+  463,
+  464,
+  465,
+  466,
+  473,
+  474,
+  475,
+  476,
+  477,
+  478,
+  479,
+  480,
+  481,
+  484,
+  485,
+  486,
+  487,
+  488,
+  489,
+  490,
+  491,
+  492,
+  493,
+  494,
+  495,
+  496,
+  497,
+  498,
+  499
  ],
- "fix": {}
+ "fix": {
+  "55": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 3
+  },
+  "58": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All animals are mammals",
+    "All snakes are animals",
+    "Some animals are not mammals",
+    "No animals are snakes"
+   ],
+   "answer_index": 2
+  },
+  "60": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All cities are important",
+    "All important cities are capitals",
+    "Some cities are important",
+    "Some capitals are not cities"
+   ],
+   "answer_index": 2
+  },
+  "64": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "66": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All books are stories",
+    "All stories are books",
+    "Some books are stories",
+    "No books are stories"
+   ],
+   "answer_index": 2
+  },
+  "68": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All students are healthy",
+    "All healthy people are students",
+    "No students are healthy",
+    "Some students are healthy"
+   ],
+   "answer_index": 3
+  },
+  "69": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All pens are pencils",
+    "All pencils are pens",
+    "Some stationery are pencils",
+    "Some pencils are pens"
+   ],
+   "answer_index": 2
+  },
+  "70": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "No iPhones are computers",
+    "All iPhones are computers",
+    "Some iPhones are computers",
+    "All computers are iPhones"
+   ],
+   "answer_index": 0
+  },
+  "71": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 1
+  },
+  "72": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "88": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All men are happy",
+    "All happy people are men",
+    "Some men are happy",
+    "No men are happy"
+   ],
+   "answer_index": 2
+  },
+  "91": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All students are educated",
+    "All educated people are graduates",
+    "No students are educated",
+    "Some students are educated"
+   ],
+   "answer_index": 3
+  },
+  "95": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All books are readable",
+    "All readable items are books",
+    "All papers are books",
+    "All readable items are papers"
+   ],
+   "answer_index": 0
+  },
+  "97": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "98": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "100": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "101": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All phones are electronic",
+    "No phones are electronic",
+    "Some phones are electronic",
+    "All electronic items are phones"
+   ],
+   "answer_index": 2
+  },
+  "122": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "123": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All students are tall",
+    "No students are tall",
+    "All tall are students",
+    "Some students are tall"
+   ],
+   "answer_index": 3
+  },
+  "125": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All employees are well-paid",
+    "No employees are well-paid",
+    "Some employees are well-paid",
+    "All well-paid are managers"
+   ],
+   "answer_index": 2
+  },
+  "128": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 3
+  },
+  "129": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "Some students are talented",
+    "All students are talented",
+    "No student is talented",
+    "Some athletes are not students"
+   ],
+   "answer_index": 0
+  },
+  "136": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "138": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All mammals are birds",
+    "No birds are mammals",
+    "All birds are mammals",
+    "Some animals are birds"
+   ],
+   "answer_index": 3
+  },
+  "139": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "148": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "151": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "155": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "159": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "163": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "181": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "183": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "184": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "194": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All trucks are cars",
+    "All cars are trucks",
+    "Some vehicles are cars",
+    "No cars are trucks"
+   ],
+   "answer_index": 2
+  },
+  "195": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All professors are teachers",
+    "All teachers are professors",
+    "No teachers are professors",
+    "Some educators are teachers"
+   ],
+   "answer_index": 3
+  },
+  "197": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All skyscrapers are houses",
+    "All houses are skyscrapers",
+    "Some buildings are houses",
+    "No houses are skyscrapers"
+   ],
+   "answer_index": 2
+  },
+  "198": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "199": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All surgeons are doctors",
+    "All doctors are surgeons",
+    "No doctors are surgeons",
+    "Some medical professionals are doctors"
+   ],
+   "answer_index": 3
+  },
+  "208": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "210": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "Some animals are mammals",
+    "All animals are mammals",
+    "All mammals are dogs",
+    "No animals are mammals"
+   ],
+   "answer_index": 0
+  },
+  "212": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 3
+  },
+  "214": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "243": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All elephants are trees",
+    "Some trees are elephants",
+    "All trees are animals",
+    "No elephants are trees"
+   ],
+   "answer_index": 3
+  },
+  "251": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All lazy people are students",
+    "No lazy people are students",
+    "Some lazy people are students",
+    "All students are lazy"
+   ],
+   "answer_index": 2
+  },
+  "252": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All athletes are sportsmen",
+    "No athletes are sportsmen",
+    "All sportsmen are athletes",
+    "Some athletes are sportsmen"
+   ],
+   "answer_index": 3
+  },
+  "258": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "261": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "Some cities are important",
+    "All cities are important",
+    "No cities are important",
+    "All important places are cities"
+   ],
+   "answer_index": 0
+  },
+  "266": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "273": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "295": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "296": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "327": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "329": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All valuable things are expensive",
+    "No valuable things are expensive",
+    "All expensive things are valuable",
+    "Some cheap things are valuable"
+   ],
+   "answer_index": 3
+  },
+  "331": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 1
+  },
+  "335": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All students are tall",
+    "No students are tall",
+    "Some students are tall",
+    "All tall people are students"
+   ],
+   "answer_index": 2
+  },
+  "340": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "No poor person is a good student",
+    "All poor people are good students",
+    "Some good students are poor",
+    "All good students are rich"
+   ],
+   "answer_index": 0
+  },
+  "345": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "No whales are fish",
+    "All whales are fish",
+    "Some whales are fish",
+    "All fish are whales"
+   ],
+   "answer_index": 0
+  },
+  "347": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "348": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "350": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "351": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "353": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "374": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All doctors are teachers",
+    "No doctor is a teacher",
+    "Some professionals are teachers",
+    "Some teachers are doctors"
+   ],
+   "answer_index": 2
+  },
+  "381": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 3
+  },
+  "384": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "390": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 3
+  },
+  "426": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All teachers are professionals",
+    "No teacher is a professional",
+    "All professionals are teachers",
+    "Some teachers are professionals"
+   ],
+   "answer_index": 3
+  },
+  "429": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "433": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All students are winners",
+    "No student is a winner",
+    "Some students are winners",
+    "All winners are students"
+   ],
+   "answer_index": 2
+  },
+  "451": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "453": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "467": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "468": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 0,
+   "options": [
+    "Some healthcare professionals are nurses",
+    "No healthcare professionals are doctors",
+    "All nurses are doctors",
+    "Some doctors are nurses"
+   ]
+  },
+  "469": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All medical professionals are doctors",
+    "No medical professionals are nurses",
+    "Some medical professionals are nurses",
+    "All nurses are doctors"
+   ],
+   "answer_index": 2
+  },
+  "470": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "471": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "472": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "options": [
+    "All academics are historians",
+    "No academics are economists",
+    "Some academics are historians",
+    "All economists are academics"
+   ],
+   "answer_index": 2
+  },
+  "482": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement."
+  },
+  "483": {
+   "explanation": "Draw the two statements as circles (Venn diagram). In every arrangement the statements allow, only this conclusion is always true; each other option fails in at least one arrangement.",
+   "answer_index": 3
+  }
+ },
+ "reviewed_to": 500,
+ "note": "2026-12-26: every question checked by generators/solve_syllogism.py (all Venn models); fallacies keyed as valid ('All A are B, some B are C => some A are C'), two-valid-answer items, unparsable/'no conclusion' items and duplicates retired."
 }
