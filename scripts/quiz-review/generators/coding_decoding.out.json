@@ -1,0 +1,1562 @@
+[
+ {
+  "question": "In a certain code, 'CANDLE' is coded as 'DZOCMD'. How is 'WATER' coded?",
+  "options": [
+   "XZUDS",
+   "XYUDS",
+   "VBSFQ",
+   "XBUFS"
+  ],
+  "answer_index": 0,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For WATER: W+1=X, A−1=Z, T+1=U, E−1=D, R+1=S. Answer: XZUDS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'LIGHT' is written as 'KHFGS'. How will 'HONEY' be written in that code?",
+  "options": [
+   "FMLCW",
+   "GNMDX",
+   "GNNDX",
+   "XDMNG"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 1 place back in the alphabet (L−1=K, I−1=H, ...). For HONEY: H−1=G, O−1=N, N−1=M, E−1=D, Y−1=X. So HONEY is written as GNMDX.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BOTTLE' is coded as 'CNUSMD'. How is 'JUNGLE' coded?",
+  "options": [
+   "KVOHMF",
+   "IVMHKF",
+   "KTOFMD",
+   "KTOGMD"
+  ],
+  "answer_index": 2,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For JUNGLE: J+1=K, U−1=T, N+1=O, G−1=F, L+1=M, E−1=D. Answer: KTOFMD.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'NIGHT' is written as 'MRTSG'. How will 'BUTTER' be written in that code?",
+  "options": [
+   "ZGHHWJ",
+   "IVGGFY",
+   "XFGGVI",
+   "YFGGVI"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For BUTTER: B→Y, U→F, T→G, T→G, E→V, R→I. Answer: YFGGVI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'VALLEY' is written as 'ZFMMBW'. How will 'BUTTER' be written in that language?",
+  "options": [
+   "SFUUVC",
+   "CVUUFS",
+   "RETTUB",
+   "SFUUVB"
+  ],
+  "answer_index": 0,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. BUTTER reversed is RETTUB; moving each letter +1 gives SFUUVC.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BREAD' is written as '25-9-22-26-23'. How will 'QUEEN' be written in that code?",
+  "options": [
+   "13-22-22-6-10",
+   "10-6-22-22-13",
+   "9-5-21-21-12",
+   "17-21-5-5-14"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For QUEEN: Q=10, U=6, E=22, E=22, N=13. Answer: 10-6-22-22-13.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'ISLAND' is written as 'FPCNUK'. How will 'FIELD' be written in that language?",
+  "options": [
+   "HKGNF",
+   "FMGKH",
+   "FNGKH",
+   "DLEIF"
+  ],
+  "answer_index": 2,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. FIELD reversed is DLEIF; moving each letter +2 gives FNGKH.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'NIGHT' is coded as 'OKJLY', then how will 'CHAIR' be coded in the same way?",
+  "options": [
+   "DIBJS",
+   "CICLV",
+   "DKDMW",
+   "DJDMW"
+  ],
+  "answer_index": 3,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For CHAIR: C+1=D, H+2=J, A+3=D, I+4=M, R+5=W. Answer: DJDMW.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'SCHOOL' is coded as 'TBINPK'. How is 'TEMPLE' coded?",
+  "options": [
+   "UDNOMD",
+   "UFNQMF",
+   "VDNOMD",
+   "SFLQKF"
+  ],
+  "answer_index": 0,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For TEMPLE: T+1=U, E−1=D, M+1=N, P−1=O, L+1=M, E−1=D. Answer: UDNOMD.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'TABLE' is coded as 40 (the sum of the alphabet positions of its letters), what is the code for 'FIELD'?",
+  "options": [
+   "35",
+   "36",
+   "34",
+   "37"
+  ],
+  "answer_index": 1,
+  "explanation": "Add the alphabet positions: F(6) + I(9) + E(5) + L(12) + D(4) = 36.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'TRAIN' is written as 'WUDLQ'. How will 'BRAIN' be written in that code?",
+  "options": [
+   "QLDUE",
+   "EUDLR",
+   "EUDLQ",
+   "FVEMR"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter moves 3 places forward in the alphabet (T+3=W, R+3=U, ...). For BRAIN: B+3=E, R+3=U, A+3=D, I+3=L, N+3=Q. So BRAIN is written as EUDLQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'COTTON' is written as 'EQVVQP'. How will 'PENCIL' be written in that code?",
+  "options": [
+   "NKEPGR",
+   "RGPEKO",
+   "SHQFLO",
+   "RGPEKN"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter moves 2 places forward in the alphabet (C+2=E, O+2=Q, ...). For PENCIL: P+2=R, E+2=G, N+2=P, C+2=E, I+2=K, L+2=N. So PENCIL is written as RGPEKN.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'FIELD' is coded as 'GKHPI', then how will 'DREAM' be coded in the same way?",
+  "options": [
+   "ETHER",
+   "ESFBN",
+   "ETHFR",
+   "DSGDQ"
+  ],
+  "answer_index": 0,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For DREAM: D+1=E, R+2=T, E+3=H, A+4=E, M+5=R. Answer: ETHER.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'EARTH' is written as '22-26-9-7-19'. How will 'HOUSE' be written in that code?",
+  "options": [
+   "8-15-21-19-5",
+   "19-12-6-8-22",
+   "18-11-5-7-21",
+   "22-8-6-12-19"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For HOUSE: H=19, O=12, U=6, S=8, E=22. Answer: 19-12-6-8-22.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'CLOUD' is written as '3-12-15-21-4'. How will 'FIELD' be written in that code?",
+  "options": [
+   "21-18-22-15-23",
+   "7-10-6-13-5",
+   "6-9-5-12-4",
+   "4-12-5-9-6"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For FIELD: F=6, I=9, E=5, L=12, D=4. Answer: 6-9-5-12-4.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'ISLAND' is written as 'EOBMTJ'. How will 'JUNGLE' be written in that language?",
+  "options": [
+   "FMHNVK",
+   "KVOHMF",
+   "ELGNUJ",
+   "FMHOVK"
+  ],
+  "answer_index": 3,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. JUNGLE reversed is ELGNUJ; moving each letter +1 gives FMHOVK.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BUTTER' is coded as 'CTUSFQ'. How is 'LEMON' coded?",
+  "options": [
+   "MDNNO",
+   "MDNNN",
+   "MFNPO",
+   "KFLPM"
+  ],
+  "answer_index": 0,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For LEMON: L+1=M, E−1=D, M+1=N, O−1=N, N+1=O. Answer: MDNNO.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BREAD' is written as '2-18-5-1-4'. How will 'FIELD' be written in that code?",
+  "options": [
+   "4-12-5-9-6",
+   "6-9-5-12-4",
+   "7-10-6-13-5",
+   "21-18-22-15-23"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For FIELD: F=6, I=9, E=5, L=12, D=4. Answer: 6-9-5-12-4.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'BREAD' is coded as 'CTHEI', then how will 'OCEAN' be coded in the same way?",
+  "options": [
+   "PDFBO",
+   "ODGDR",
+   "PEHES",
+   "PEHDS"
+  ],
+  "answer_index": 2,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For OCEAN: O+1=P, C+2=E, E+3=H, A+4=E, N+5=S. Answer: PEHES.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'MUSIC' is coded as 65 (the sum of the alphabet positions of its letters), what is the code for 'HOUSE'?",
+  "options": [
+   "67",
+   "66",
+   "69",
+   "68"
+  ],
+  "answer_index": 3,
+  "explanation": "Add the alphabet positions: H(8) + O(15) + U(21) + S(19) + E(5) = 68.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 2 places after it in the alphabet. Which word is written as 'DQVVNG'?",
+  "options": [
+   "BOTTLE",
+   "ELTTOB",
+   "FSXXPI",
+   "BOUTLE"
+  ],
+  "answer_index": 0,
+  "explanation": "To decode, move each letter of DQVVNG 2 places back: D−2=B, Q−2=O, V−2=T, V−2=T, N−2=L, G−2=E. The word is BOTTLE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'VALLEY' is written as 'ZFMMBW'. How will 'DREAM' be written in that language?",
+  "options": [
+   "OBFSE",
+   "NBFSE",
+   "MAERD",
+   "ESFBN"
+  ],
+  "answer_index": 1,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. DREAM reversed is MAERD; moving each letter +1 gives NBFSE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'DREAM' is coded as 'ETHER', then how will 'TRAIN' be coded in the same way?",
+  "options": [
+   "TSCLR",
+   "UTEMS",
+   "UTDMS",
+   "USBJO"
+  ],
+  "answer_index": 2,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For TRAIN: T+1=U, R+2=T, A+3=D, I+4=M, N+5=S. Answer: UTDMS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 1 place after it in the alphabet. Which word is written as 'USBJO'?",
+  "options": [
+   "NIART",
+   "VTCKP",
+   "TRAIO",
+   "TRAIN"
+  ],
+  "answer_index": 3,
+  "explanation": "To decode, move each letter of USBJO 1 place back: U−1=T, S−1=R, B−1=A, J−1=I, O−1=N. The word is TRAIN.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'POWER' is written as 'ONVDQ'. How will 'RIVER' be written in that code?",
+  "options": [
+   "QHUDQ",
+   "QDUHQ",
+   "PGTCP",
+   "QHUDP"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 1 place back in the alphabet (P−1=O, O−1=N, ...). For RIVER: R−1=Q, I−1=H, V−1=U, E−1=D, R−1=Q. So RIVER is written as QHUDQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 1 place after it in the alphabet. Which word is written as 'EPDUPS'?",
+  "options": [
+   "ROTCOD",
+   "DOCTOR",
+   "DOCTOS",
+   "FQEVQT"
+  ],
+  "answer_index": 1,
+  "explanation": "To decode, move each letter of EPDUPS 1 place back: E−1=D, P−1=O, D−1=C, U−1=T, P−1=O, S−1=R. The word is DOCTOR.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'HONEY' is coded as 67 (the sum of the alphabet positions of its letters), what is the code for 'TABLE'?",
+  "options": [
+   "41",
+   "42",
+   "40",
+   "39"
+  ],
+  "answer_index": 2,
+  "explanation": "Add the alphabet positions: T(20) + A(1) + B(2) + L(12) + E(5) = 40.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'QUEEN' is coded as 'RWHIS', then how will 'GREEN' be coded in the same way?",
+  "options": [
+   "GSGHR",
+   "HSFFO",
+   "ITHIS",
+   "HTHIS"
+  ],
+  "answer_index": 3,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For GREEN: G+1=H, R+2=T, E+3=H, E+4=I, N+5=S. Answer: HTHIS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'TABLE' is written as 'SZAKD'. How will 'OCEAN' be written in that code?",
+  "options": [
+   "NBDZM",
+   "MBDZM",
+   "MZDBN",
+   "MACYL"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 1 place back in the alphabet (T−1=S, A−1=Z, ...). For OCEAN: O−1=N, C−1=B, E−1=D, A−1=Z, N−1=M. So OCEAN is written as NBDZM.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'SPORT' is coded as 88 (the sum of the alphabet positions of its letters), what is the code for 'SWEET'?",
+  "options": [
+   "71",
+   "72",
+   "82",
+   "75"
+  ],
+  "answer_index": 1,
+  "explanation": "Add the alphabet positions: S(19) + W(23) + E(5) + E(5) + T(20) = 72.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'EARTH' is written as '22-26-9-7-19'. How will 'CROWN' be written in that code?",
+  "options": [
+   "13-4-12-9-24",
+   "3-18-15-23-14",
+   "24-9-12-4-13",
+   "23-8-11-3-12"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For CROWN: C=24, R=9, O=12, W=4, N=13. Answer: 24-9-12-4-13.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'FIELD' is written as 'EMFJG'. How will 'CAMERA' be written in that language?",
+  "options": [
+   "DBNFSB",
+   "BSFMBD",
+   "AREMAC",
+   "BSFNBD"
+  ],
+  "answer_index": 3,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. CAMERA reversed is AREMAC; moving each letter +1 gives BSFNBD.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'PLANT' is coded as 'QNDRY', then how will 'CLOUD' be coded in the same way?",
+  "options": [
+   "DNRYI",
+   "CMQXH",
+   "DMPVE",
+   "ENRYI"
+  ],
+  "answer_index": 0,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For CLOUD: C+1=D, L+2=N, O+3=R, U+4=Y, D+5=I. Answer: DNRYI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'PRINCE' is coded as 'QQJMDD'. How is 'QUEEN' coded?",
+  "options": [
+   "RTFDP",
+   "RTFDO",
+   "RVFFO",
+   "PVDFM"
+  ],
+  "answer_index": 1,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For QUEEN: Q+1=R, U−1=T, E+1=F, E−1=D, N+1=O. Answer: RTFDO.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'LIGHT' is coded as 'MKJLY', then how will 'GREEN' be coded in the same way?",
+  "options": [
+   "GSGHR",
+   "HTHJS",
+   "HTHIS",
+   "HSFFO"
+  ],
+  "answer_index": 2,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For GREEN: G+1=H, R+2=T, E+3=H, E+4=I, N+5=S. Answer: HTHIS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'TIGER' is written as 'SHFDQ'. How will 'MUSIC' be written in that code?",
+  "options": [
+   "BHRTL",
+   "LTRHC",
+   "KSQGA",
+   "LTRHB"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter moves 1 place back in the alphabet (T−1=S, I−1=H, ...). For MUSIC: M−1=L, U−1=T, S−1=R, I−1=H, C−1=B. So MUSIC is written as LTRHB.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BRIDGE' is written as 'YIRWTV'. How will 'SILVER' be written in that code?",
+  "options": [
+   "HROEVI",
+   "HQOEVI",
+   "ISPFWJ",
+   "IVEORH"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For SILVER: S→H, I→R, L→O, V→E, E→V, R→I. Answer: HROEVI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'HONEY' is coded as 'IQQID', then how will 'WATER' be coded in the same way?",
+  "options": [
+   "WBVHV",
+   "XCWIW",
+   "XBUFS",
+   "XDWIW"
+  ],
+  "answer_index": 1,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For WATER: W+1=X, A+2=C, T+3=W, E+4=I, R+5=W. Answer: XCWIW.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'MIRROR' is written as 'NRIILI'. How will 'EARTH' be written in that code?",
+  "options": [
+   "WAJHT",
+   "SGIZV",
+   "VZIGS",
+   "VZIHS"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For EARTH: E→V, A→Z, R→I, T→G, H→S. Answer: VZIGS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 1 place after it in the alphabet. Which word is written as 'TXFFU'?",
+  "options": [
+   "UYGGV",
+   "TEEWS",
+   "TWEET",
+   "SWEET"
+  ],
+  "answer_index": 3,
+  "explanation": "To decode, move each letter of TXFFU 1 place back: T−1=S, X−1=W, F−1=E, F−1=E, U−1=T. The word is SWEET.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'GREEN' is written as '20-9-22-22-13'. How will 'CROWN' be written in that code?",
+  "options": [
+   "24-9-12-4-13",
+   "13-4-12-9-24",
+   "23-8-11-3-12",
+   "3-18-15-23-14"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For CROWN: C=24, R=9, O=12, W=4, N=13. Answer: 24-9-12-4-13.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'MANGO' is coded as 'NZOFP'. How is 'CAMERA' coded?",
+  "options": [
+   "DBNFSB",
+   "DZNDSZ",
+   "BBLFQB",
+   "DYNDSZ"
+  ],
+  "answer_index": 1,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For CAMERA: C+1=D, A−1=Z, M+1=N, E−1=D, R+1=S, A−1=Z. Answer: DZNDSZ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'LIGHT' is coded as 'MKJLY', then how will 'TRAIN' be coded in the same way?",
+  "options": [
+   "USBJO",
+   "UTDMT",
+   "UTDMS",
+   "TSCLR"
+  ],
+  "answer_index": 2,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For TRAIN: T+1=U, R+2=T, A+3=D, I+4=M, N+5=S. Answer: UTDMS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'SPORT' is written as '19-16-15-18-20'. How will 'QUEEN' be written in that code?",
+  "options": [
+   "18-22-6-6-15",
+   "14-5-5-21-17",
+   "10-6-22-22-13",
+   "17-21-5-5-14"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For QUEEN: Q=17, U=21, E=5, E=5, N=14. Answer: 17-21-5-5-14.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'JUNGLE' is coded as 'KTOFMD'. How is 'CANDLE' coded?",
+  "options": [
+   "DZOCMD",
+   "DBOEMF",
+   "BBMEKF",
+   "DZOCME"
+  ],
+  "answer_index": 0,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For CANDLE: C+1=D, A−1=Z, N+1=O, D−1=C, L+1=M, E−1=D. Answer: DZOCMD.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'RIVER' is written as 'IREVI'. How will 'JUNGLE' be written in that code?",
+  "options": [
+   "RGNUPW",
+   "QFMTOV",
+   "QFMUOV",
+   "VOTMFQ"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For JUNGLE: J→Q, U→F, N→M, G→T, L→O, E→V. Answer: QFMTOV.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'WATER' is written as 'UYRCP'. How will 'LEMON' be written in that code?",
+  "options": [
+   "IBJLK",
+   "LMKCJ",
+   "JCKML",
+   "JCKMK"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter moves 2 places back in the alphabet (W−2=U, A−2=Y, ...). For LEMON: L−2=J, E−2=C, M−2=K, O−2=M, N−2=L. So LEMON is written as JCKML.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'SPORT' is coded as 88 (the sum of the alphabet positions of its letters), what is the code for 'LEMON'?",
+  "options": [
+   "60",
+   "61",
+   "58",
+   "59"
+  ],
+  "answer_index": 3,
+  "explanation": "Add the alphabet positions: L(12) + E(5) + M(13) + O(15) + N(14) = 59.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'ORANGE' is written as 'RUDQJH'. How will 'DREAM' be written in that code?",
+  "options": [
+   "GUHDP",
+   "PDHUG",
+   "FUHDP",
+   "HVIEQ"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 3 places forward in the alphabet (O+3=R, R+3=U, ...). For DREAM: D+3=G, R+3=U, E+3=H, A+3=D, M+3=P. So DREAM is written as GUHDP.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'CLOUD' is written as 'ENQWF'. How will 'PURPLE' be written in that code?",
+  "options": [
+   "GNRTWR",
+   "RWTRNG",
+   "SXUSOH",
+   "RWTSNG"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 2 places forward in the alphabet (C+2=E, L+2=N, ...). For PURPLE: P+2=R, U+2=W, R+2=T, P+2=R, L+2=N, E+2=G. So PURPLE is written as RWTRNG.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 3 places after it in the alphabet. Which word is written as 'GUHDP'?",
+  "options": [
+   "JXKGS",
+   "MAERD",
+   "DREAM",
+   "EREAM"
+  ],
+  "answer_index": 2,
+  "explanation": "To decode, move each letter of GUHDP 3 places back: G−3=D, U−3=R, H−3=E, D−3=A, P−3=M. The word is DREAM.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'CROWN' is written as '24-9-12-4-13'. How will 'LEMON' be written in that code?",
+  "options": [
+   "12-5-13-15-14",
+   "13-12-14-22-15",
+   "14-21-13-11-12",
+   "15-22-14-12-13"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For LEMON: L=15, E=22, M=14, O=12, N=13. Answer: 15-22-14-12-13.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'PURPLE' is coded as 'QTSOMD'. How is 'ORANGE' coded?",
+  "options": [
+   "PQBMHD",
+   "PSBOHF",
+   "NSZOFF",
+   "PQBNHD"
+  ],
+  "answer_index": 0,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For ORANGE: O+1=P, R−1=Q, A+1=B, N−1=M, G+1=H, E−1=D. Answer: PQBMHD.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'GARDEN' is written as 'EYPBCL'. How will 'SPORT' be written in that code?",
+  "options": [
+   "RPMNQ",
+   "QNMPR",
+   "PMLOQ",
+   "QNNPR"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 2 places back in the alphabet (G−2=E, A−2=Y, ...). For SPORT: S−2=Q, P−2=N, O−2=M, R−2=P, T−2=R. So SPORT is written as QNMPR.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'HOUSE' is written as '8-15-21-19-5'. How will 'GREEN' be written in that code?",
+  "options": [
+   "20-9-22-22-13",
+   "8-19-6-6-15",
+   "7-18-5-5-14",
+   "14-5-5-18-7"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For GREEN: G=7, R=18, E=5, E=5, N=14. Answer: 7-18-5-5-14.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'OCEAN' is written as '12-24-22-26-13'. How will 'PLANT' be written in that code?",
+  "options": [
+   "7-13-26-15-11",
+   "16-12-1-14-20",
+   "10-14-25-12-6",
+   "11-15-26-13-7"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For PLANT: P=11, L=15, A=26, N=13, T=7. Answer: 11-15-26-13-7.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'VALLEY' is written as 'UZKKDX'. How will 'MONKEY' be written in that code?",
+  "options": [
+   "LNMJDX",
+   "LNMJDW",
+   "KMLICW",
+   "XDJMNL"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 1 place back in the alphabet (V−1=U, A−1=Z, ...). For MONKEY: M−1=L, O−1=N, N−1=M, K−1=J, E−1=D, Y−1=X. So MONKEY is written as LNMJDX.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'TRUCK' is coded as 73 (the sum of the alphabet positions of its letters), what is the code for 'DREAM'?",
+  "options": [
+   "43",
+   "41",
+   "39",
+   "42"
+  ],
+  "answer_index": 1,
+  "explanation": "Add the alphabet positions: D(4) + R(18) + E(5) + A(1) + M(13) = 41.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'SILVER' is written as 'TGXNKU'. How will 'TRUCK' be written in that language?",
+  "options": [
+   "LEWTV",
+   "VTWEM",
+   "MEWTV",
+   "KCURT"
+  ],
+  "answer_index": 2,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. TRUCK reversed is KCURT; moving each letter +2 gives MEWTV.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 1 place after it in the alphabet. Which word is written as 'TNJMF'?",
+  "options": [
+   "UOKNG",
+   "SMIME",
+   "ELIMS",
+   "SMILE"
+  ],
+  "answer_index": 3,
+  "explanation": "To decode, move each letter of TNJMF 1 place back: T−1=S, N−1=M, J−1=I, M−1=L, F−1=E. The word is SMILE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'WINDOW' is written as 'XJOEPX'. How will 'PRINCE' be written in that code?",
+  "options": [
+   "QSJODF",
+   "QSJODE",
+   "RTKPEG",
+   "FDOJSQ"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 1 place forward in the alphabet (W+1=X, I+1=J, ...). For PRINCE: P+1=Q, R+1=S, I+1=J, N+1=O, C+1=D, E+1=F. So PRINCE is written as QSJODF.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'PURPLE' is written as 'FMQSVQ'. How will 'PRINCE' be written in that language?",
+  "options": [
+   "QSJODF",
+   "FDOJSQ",
+   "ECNIRP",
+   "FDOJSR"
+  ],
+  "answer_index": 1,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. PRINCE reversed is ECNIRP; moving each letter +1 gives FDOJSQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'PAPER' is coded as 56 (the sum of the alphabet positions of its letters), what is the code for 'FIELD'?",
+  "options": [
+   "35",
+   "34",
+   "36",
+   "39"
+  ],
+  "answer_index": 2,
+  "explanation": "Add the alphabet positions: F(6) + I(9) + E(5) + L(12) + D(4) = 36.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'SCHOOL' is written as 'HXSLLO'. How will 'CAMERA' be written in that code?",
+  "options": [
+   "WZNVIZ",
+   "YAOWJA",
+   "ZIVNZX",
+   "XZNVIZ"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For CAMERA: C→X, A→Z, M→N, E→V, R→I, A→Z. Answer: XZNVIZ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'MARKET' is written as 'PDUNHW'. How will 'OCEAN' be written in that code?",
+  "options": [
+   "RFHDQ",
+   "SFHDQ",
+   "QDHFR",
+   "SGIER"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 3 places forward in the alphabet (M+3=P, A+3=D, ...). For OCEAN: O+3=R, C+3=F, E+3=H, A+3=D, N+3=Q. So OCEAN is written as RFHDQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'LEMON' is written as 'OVNLM'. How will 'BREAD' be written in that code?",
+  "options": [
+   "ZJWAX",
+   "YIVZW",
+   "WZVIY",
+   "YIVZV"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For BREAD: B→Y, R→I, E→V, A→Z, D→W. Answer: YIVZW.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 1 place after it in the alphabet. Which word is written as 'QVSQMF'?",
+  "options": [
+   "RWTRNG",
+   "ELPRUP",
+   "PURPLE",
+   "PTRPLE"
+  ],
+  "answer_index": 2,
+  "explanation": "To decode, move each letter of QVSQMF 1 place back: Q−1=P, V−1=U, S−1=R, Q−1=P, M−1=L, F−1=E. The word is PURPLE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 2 places after it in the alphabet. Which word is written as 'RNCPGV'?",
+  "options": [
+   "TPERIX",
+   "TENALP",
+   "PLANES",
+   "PLANET"
+  ],
+  "answer_index": 3,
+  "explanation": "To decode, move each letter of RNCPGV 2 places back: R−2=P, N−2=L, C−2=A, P−2=N, G−2=E, V−2=T. The word is PLANET.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BREAD' is written as '25-9-22-26-23'. How will 'OCEAN' be written in that code?",
+  "options": [
+   "12-24-22-26-13",
+   "13-26-22-24-12",
+   "15-3-5-1-14",
+   "11-23-21-25-12"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For OCEAN: O=12, C=24, E=22, A=26, N=13. Answer: 12-24-22-26-13.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'SWEET' is coded as 72 (the sum of the alphabet positions of its letters), what is the code for 'BRAIN'?",
+  "options": [
+   "54",
+   "44",
+   "45",
+   "42"
+  ],
+  "answer_index": 1,
+  "explanation": "Add the alphabet positions: B(2) + R(18) + A(1) + I(9) + N(14) = 44.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'POWER' is coded as 'QNXDS'. How is 'QUEEN' coded?",
+  "options": [
+   "RVFFO",
+   "RTFCO",
+   "RTFDO",
+   "PVDFM"
+  ],
+  "answer_index": 2,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For QUEEN: Q+1=R, U−1=T, E+1=F, E−1=D, N+1=O. Answer: RTFDO.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'POWER' is coded as 'QQZIW', then how will 'TRAIN' be coded in the same way?",
+  "options": [
+   "USBJO",
+   "TSCLR",
+   "UTDLS",
+   "UTDMS"
+  ],
+  "answer_index": 3,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For TRAIN: T+1=U, R+2=T, A+3=D, I+4=M, N+5=S. Answer: UTDMS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'ISLAND' is written as 'KUNCPF'. How will 'MOTHER' be written in that code?",
+  "options": [
+   "OQVJGT",
+   "PRWKHU",
+   "TGJVQO",
+   "OQVIGT"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 2 places forward in the alphabet (I+2=K, S+2=U, ...). For MOTHER: M+2=O, O+2=Q, T+2=V, H+2=J, E+2=G, R+2=T. So MOTHER is written as OQVJGT.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'EARTH' is written as 'JVTCG'. How will 'CHAIR' be written in that language?",
+  "options": [
+   "RIAHC",
+   "TKCJE",
+   "EJCKT",
+   "SKCJE"
+  ],
+  "answer_index": 1,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. CHAIR reversed is RIAHC; moving each letter +2 gives TKCJE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'FARMER' is written as 'IDUPHU'. How will 'TIGER' be written in that code?",
+  "options": [
+   "UHJLW",
+   "WLJHT",
+   "WLJHU",
+   "XMKIV"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter moves 3 places forward in the alphabet (F+3=I, A+3=D, ...). For TIGER: T+3=W, I+3=L, G+3=J, E+3=H, R+3=U. So TIGER is written as WLJHU.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'LIGHT' is coded as 'MHHGU'. How is 'ORANGE' coded?",
+  "options": [
+   "PQBMGD",
+   "NSZOFF",
+   "PSBOHF",
+   "PQBMHD"
+  ],
+  "answer_index": 3,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For ORANGE: O+1=P, R−1=Q, A+1=B, N−1=M, G+1=H, E−1=D. Answer: PQBMHD.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'WATER' is written as 'TGVCY'. How will 'LIGHT' be written in that language?",
+  "options": [
+   "VJIKN",
+   "WJIKN",
+   "THGIL",
+   "NKIJV"
+  ],
+  "answer_index": 0,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. LIGHT reversed is THGIL; moving each letter +2 gives VJIKN.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'COTTON' is written as 'PQVVQE'. How will 'PURPLE' be written in that language?",
+  "options": [
+   "GNRTWS",
+   "GNRTWR",
+   "ELPRUP",
+   "RWTRNG"
+  ],
+  "answer_index": 1,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. PURPLE reversed is ELPRUP; moving each letter +2 gives GNRTWR.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'SISTER' is written as 'HRHGVI'. How will 'FLOWER' be written in that code?",
+  "options": [
+   "IVDLOU",
+   "VPMEWJ",
+   "UOLDVI",
+   "UPLDVI"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For FLOWER: F→U, L→O, O→L, W→D, E→V, R→I. Answer: UOLDVI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'OCEAN' is written as 'PCGEQ'. How will 'LIGHT' be written in that language?",
+  "options": [
+   "VIIKN",
+   "NKIJV",
+   "THGIL",
+   "VJIKN"
+  ],
+  "answer_index": 3,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. LIGHT reversed is THGIL; moving each letter +2 gives VJIKN.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'FRIEND' is written as 'UIRVMW'. How will 'MUSIC' be written in that code?",
+  "options": [
+   "NFHRX",
+   "XRHFN",
+   "NFHRW",
+   "OGISY"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For MUSIC: M→N, U→F, S→H, I→R, C→X. Answer: NFHRX.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'JUNGLE' is coded as 'KTOFMD'. How is 'MOTHER' coded?",
+  "options": [
+   "NPUIFS",
+   "NNUGFQ",
+   "LPSIDS",
+   "NMUGFQ"
+  ],
+  "answer_index": 1,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For MOTHER: M+1=N, O−1=N, T+1=U, H−1=G, E+1=F, R−1=Q. Answer: NNUGFQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 3 places after it in the alphabet. Which word is written as 'SXUSOH'?",
+  "options": [
+   "VAXVRK",
+   "ELPRUP",
+   "PURPLE",
+   "PUSPLE"
+  ],
+  "answer_index": 2,
+  "explanation": "To decode, move each letter of SXUSOH 3 places back: S−3=P, X−3=U, U−3=R, S−3=P, O−3=L, H−3=E. The word is PURPLE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'DREAM' is written as 'WIVZN'. How will 'MIRROR' be written in that code?",
+  "options": [
+   "OSJJMJ",
+   "NRIIKI",
+   "ILIIRN",
+   "NRIILI"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For MIRROR: M→N, I→R, R→I, R→I, O→L, R→I. Answer: NRIILI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BREAD' is written as '2-18-5-1-4'. How will 'OCEAN' be written in that code?",
+  "options": [
+   "15-3-5-1-14",
+   "12-24-22-26-13",
+   "14-1-5-3-15",
+   "16-4-6-2-15"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For OCEAN: O=15, C=3, E=5, A=1, N=14. Answer: 15-3-5-1-14.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'BOTTLE' is written as 'ANSSKD'. How will 'MONKEY' be written in that code?",
+  "options": [
+   "KMLICW",
+   "LNMJDX",
+   "XDJMNL",
+   "KNMJDX"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 1 place back in the alphabet (B−1=A, O−1=N, ...). For MONKEY: M−1=L, O−1=N, N−1=M, K−1=J, E−1=D, Y−1=X. So MONKEY is written as LNMJDX.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'QUEEN' is coded as 'RWHIS', then how will 'RIVER' be coded in the same way?",
+  "options": [
+   "RJXHV",
+   "SKYHW",
+   "SKYIW",
+   "SJWFS"
+  ],
+  "answer_index": 2,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For RIVER: R+1=S, I+2=K, V+3=Y, E+4=I, R+5=W. Answer: SKYIW.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'SWEET' is written as '19-23-5-5-20'. How will 'TRAIN' be written in that code?",
+  "options": [
+   "14-9-1-18-20",
+   "21-19-2-10-15",
+   "7-9-26-18-13",
+   "20-18-1-9-14"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For TRAIN: T=20, R=18, A=1, I=9, N=14. Answer: 20-18-1-9-14.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'BOTTLE' is written as 'DQVVNG'. How will 'WINDOW' be written in that code?",
+  "options": [
+   "YKPFQY",
+   "ZLQGRZ",
+   "YKPFQX",
+   "YQFPKY"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 2 places forward in the alphabet (B+2=D, O+2=Q, ...). For WINDOW: W+2=Y, I+2=K, N+2=P, D+2=F, O+2=Q, W+2=Y. So WINDOW is written as YKPFQY.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'SPORT' is coded as 88 (the sum of the alphabet positions of its letters), what is the code for 'OCEAN'?",
+  "options": [
+   "39",
+   "38",
+   "41",
+   "36"
+  ],
+  "answer_index": 1,
+  "explanation": "Add the alphabet positions: O(15) + C(3) + E(5) + A(1) + N(14) = 38.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a code language every letter is written as the letter 1 place after it in the alphabet. Which word is written as 'QSJODF'?",
+  "options": [
+   "ECNIRP",
+   "RTKPEG",
+   "PRINCE",
+   "QRINCE"
+  ],
+  "answer_index": 2,
+  "explanation": "To decode, move each letter of QSJODF 1 place back: Q−1=P, S−1=R, J−1=I, O−1=N, D−1=C, F−1=E. The word is PRINCE.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'CAMERA' is written as 'XZNVIZ'. How will 'MIRROR' be written in that code?",
+  "options": [
+   "NRJILI",
+   "OSJJMJ",
+   "ILIIRN",
+   "NRIILI"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For MIRROR: M→N, I→R, R→I, R→I, O→L, R→I. Answer: NRIILI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BOTTLE' is coded as 'CNUSMD'. How is 'FARMER' coded?",
+  "options": [
+   "GZSLFQ",
+   "EBQNDS",
+   "GBSNFS",
+   "GYSLFQ"
+  ],
+  "answer_index": 0,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For FARMER: F+1=G, A−1=Z, R+1=S, M−1=L, E+1=F, R−1=Q. Answer: GZSLFQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'BUTTER' is written as 'ZSRRCP'. How will 'COTTON' be written in that code?",
+  "options": [
+   "AMSRML",
+   "AMRRML",
+   "LMRRMA",
+   "ZLQQLK"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 2 places back in the alphabet (B−2=Z, U−2=S, ...). For COTTON: C−2=A, O−2=M, T−2=R, T−2=R, O−2=M, N−2=L. So COTTON is written as AMRRML.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'QUEEN' is written as 'RVFFO'. How will 'TRAIN' be written in that code?",
+  "options": [
+   "OJBSU",
+   "USBIO",
+   "USBJO",
+   "VTCKP"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter moves 1 place forward in the alphabet (Q+1=R, U+1=V, ...). For TRAIN: T+1=U, R+1=S, A+1=B, I+1=J, N+1=O. So TRAIN is written as USBJO.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'POWER' is written as '16-15-23-5-18'. How will 'CHAIR' be written in that code?",
+  "options": [
+   "18-9-1-8-3",
+   "24-19-26-18-9",
+   "4-9-2-10-19",
+   "3-8-1-9-18"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For CHAIR: C=3, H=8, A=1, I=9, R=18. Answer: 3-8-1-9-18.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'PLANT' is written as '11-15-26-13-7'. How will 'CLOUD' be written in that code?",
+  "options": [
+   "24-15-12-6-23",
+   "3-12-15-21-4",
+   "23-6-12-15-24",
+   "23-14-11-5-22"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For CLOUD: C=24, L=15, O=12, U=6, D=23. Answer: 24-15-12-6-23.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'RIVER' is written as 'PGTCP'. How will 'HOUSE' be written in that code?",
+  "options": [
+   "FMSRC",
+   "FMSQC",
+   "ELRPB",
+   "CQSMF"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 2 places back in the alphabet (R−2=P, I−2=G, ...). For HOUSE: H−2=F, O−2=M, U−2=S, S−2=Q, E−2=C. So HOUSE is written as FMSQC.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'FIELD' is written as '6-9-5-12-4'. How will 'CROWN' be written in that code?",
+  "options": [
+   "24-9-12-4-13",
+   "4-19-16-24-15",
+   "3-18-15-23-14",
+   "14-23-15-18-3"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For CROWN: C=3, R=18, O=15, W=23, N=14. Answer: 3-18-15-23-14.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'STONE' is written as 'GPQVU'. How will 'FLOWER' be written in that language?",
+  "options": [
+   "HNQYGT",
+   "REWOLF",
+   "TGYRNH",
+   "TGYQNH"
+  ],
+  "answer_index": 3,
+  "explanation": "The word is written in reverse order and then each letter moves 2 places forward. FLOWER reversed is REWOLF; moving each letter +2 gives TGYQNH.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'MUSIC' is written as '14-6-8-18-24'. How will 'LIGHT' be written in that code?",
+  "options": [
+   "15-18-20-19-7",
+   "14-17-19-18-6",
+   "7-19-20-18-15",
+   "12-9-7-8-20"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For LIGHT: L=15, I=18, G=20, H=19, T=7. Answer: 15-18-20-19-7.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'MUSIC' is coded as 'NWVMH', then how will 'STONE' be coded in the same way?",
+  "options": [
+   "SVRRJ",
+   "TVRRJ",
+   "SUQQI",
+   "TUPOF"
+  ],
+  "answer_index": 1,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For STONE: S+1=T, T+2=V, O+3=R, N+4=R, E+5=J. Answer: TVRRJ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'PLANT' is coded as 'QNDRY', then how will 'DREAM' be coded in the same way?",
+  "options": [
+   "ESFBN",
+   "ETHFR",
+   "ETHER",
+   "DSGDQ"
+  ],
+  "answer_index": 2,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For DREAM: D+1=E, R+2=T, E+3=H, A+4=E, M+5=R. Answer: ETHER.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'SWEET' is coded as 72 (the sum of the alphabet positions of its letters), what is the code for 'GREEN'?",
+  "options": [
+   "47",
+   "59",
+   "50",
+   "49"
+  ],
+  "answer_index": 3,
+  "explanation": "Add the alphabet positions: G(7) + R(18) + E(5) + E(5) + N(14) = 49.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'TABLE' is written as 'FMCBU'. How will 'TRUCK' be written in that language?",
+  "options": [
+   "LDVSU",
+   "USVDL",
+   "KCURT",
+   "LEVSU"
+  ],
+  "answer_index": 0,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. TRUCK reversed is KCURT; moving each letter +1 gives LDVSU.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'WATER' is written as 'ZDWHU'. How will 'MUSIC' be written in that code?",
+  "options": [
+   "QYWMG",
+   "PXVLF",
+   "FLVXP",
+   "PXVKF"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter moves 3 places forward in the alphabet (W+3=Z, A+3=D, ...). For MUSIC: M+3=P, U+3=X, S+3=V, I+3=L, C+3=F. So MUSIC is written as PXVLF.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'BREAD' is written as '2-18-5-1-4'. How will 'STONE' be written in that code?",
+  "options": [
+   "8-7-12-13-22",
+   "20-21-16-15-6",
+   "19-20-15-14-5",
+   "5-14-15-20-19"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For STONE: S=19, T=20, O=15, N=14, E=5. Answer: 19-20-15-14-5.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'BUTTER' is written as 'SFUUVC'. How will 'TRUCK' be written in that language?",
+  "options": [
+   "MDVSU",
+   "USVDL",
+   "KCURT",
+   "LDVSU"
+  ],
+  "answer_index": 3,
+  "explanation": "The word is written in reverse order and then each letter moves 1 place forward. TRUCK reversed is KCURT; moving each letter +1 gives LDVSU.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code language, 'PLANET' is written as 'QMBOFU'. How will 'GREEN' be written in that code?",
+  "options": [
+   "HSFFO",
+   "HTFFO",
+   "ITGGP",
+   "OFFSH"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter moves 1 place forward in the alphabet (P+1=Q, L+1=M, ...). For GREEN: G+1=H, R+1=S, E+1=F, E+1=F, N+1=O. So GREEN is written as HSFFO.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'TRUCK' is coded as 'UTXGP', then how will 'TRAIN' be coded in the same way?",
+  "options": [
+   "USBJO",
+   "UTDMS",
+   "VTDMS",
+   "TSCLR"
+  ],
+  "answer_index": 1,
+  "explanation": "The first letter moves 1 place forward, the second 2, the third 3, and so on. For TRAIN: T+1=U, R+2=T, A+3=D, I+4=M, N+5=S. Answer: UTDMS.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'CROWN' is coded as 73 (the sum of the alphabet positions of its letters), what is the code for 'LEMON'?",
+  "options": [
+   "61",
+   "69",
+   "59",
+   "57"
+  ],
+  "answer_index": 2,
+  "explanation": "Add the alphabet positions: L(12) + E(5) + M(13) + O(15) + N(14) = 59.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'STONE' is written as '19-20-15-14-5'. How will 'SPORT' be written in that code?",
+  "options": [
+   "20-17-16-19-21",
+   "20-18-15-16-19",
+   "8-11-12-9-7",
+   "19-16-15-18-20"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is written as its position in the alphabet (A=1, B=2, ..., Z=26). For SPORT: S=19, P=16, O=15, R=18, T=20. Answer: 19-16-15-18-20.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "If 'TRAIN' is coded as 62 (the sum of the alphabet positions of its letters), what is the code for 'TIGER'?",
+  "options": [
+   "59",
+   "57",
+   "62",
+   "60"
+  ],
+  "answer_index": 0,
+  "explanation": "Add the alphabet positions: T(20) + I(9) + G(7) + E(5) + R(18) = 59.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'TRAIN' is coded as 'UQBHO'. How is 'OCEAN' coded?",
+  "options": [
+   "PDFBO",
+   "PBFZO",
+   "NDDBM",
+   "PBFYO"
+  ],
+  "answer_index": 1,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For OCEAN: O+1=P, C−1=B, E+1=F, A−1=Z, N+1=O. Answer: PBFZO.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'SWEET' is written as 'HDVVG'. How will 'BRAIN' be written in that code?",
+  "options": [
+   "ZJASN",
+   "MRZIY",
+   "YIZRM",
+   "YIZRL"
+  ],
+  "answer_index": 2,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For BRAIN: B→Y, R→I, A→Z, I→R, N→M. Answer: YIZRM.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'MOTHER' is written as 'NLGSVI'. How will 'SILVER' be written in that code?",
+  "options": [
+   "ISPFWJ",
+   "IVEORH",
+   "HRNEVI",
+   "HROEVI"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For SILVER: S→H, I→R, L→O, V→E, E→V, R→I. Answer: HROEVI.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'CHAIR' is written as '24-19-26-18-9'. How will 'SPORT' be written in that code?",
+  "options": [
+   "8-11-12-9-7",
+   "7-10-11-8-6",
+   "7-9-12-11-8",
+   "19-16-15-18-20"
+  ],
+  "answer_index": 0,
+  "explanation": "Each letter is written as its position counted from Z (Z=1, Y=2, ..., A=26), i.e. 27 minus its usual position. For SPORT: S=8, P=11, O=12, R=9, T=7. Answer: 8-11-12-9-7.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'QUEEN' is written as 'JFVVM'. How will 'ISLAND' be written in that code?",
+  "options": [
+   "RHOZLW",
+   "RHOZMW",
+   "WMZOHR",
+   "SIPANX"
+  ],
+  "answer_index": 1,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For ISLAND: I→R, S→H, L→O, A→Z, N→M, D→W. Answer: RHOZMW.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'VALLEY' is coded as 'WZMKFX'. How is 'FARMER' coded?",
+  "options": [
+   "GZSLGQ",
+   "GBSNFS",
+   "GZSLFQ",
+   "EBQNDS"
+  ],
+  "answer_index": 2,
+  "explanation": "Letters in odd places move one step forward and letters in even places move one step back (+1, −1, +1, −1, ...). For FARMER: F+1=G, A−1=Z, R+1=S, M−1=L, E+1=F, R−1=Q. Answer: GZSLFQ.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ },
+ {
+  "question": "In a certain code, 'GREEN' is written as 'TIVVM'. How will 'TEMPLE' be written in that code?",
+  "options": [
+   "VOKNVG",
+   "GUNKOV",
+   "HWOLPW",
+   "GVNKOV"
+  ],
+  "answer_index": 3,
+  "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, C↔X, ...): a letter at position n becomes the letter at position 27 − n. For TEMPLE: T→G, E→V, M→N, P→K, L→O, E→V. Answer: GVNKOV.",
+  "difficulty": "medium",
+  "source": "mindgains-verified-generator-2026-12-25"
+ }
+]
