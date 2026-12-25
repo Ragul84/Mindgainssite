@@ -88,6 +88,61 @@ def solve(t):
     return _solve1(t) or solve2(t)
 
 
+
+def nums_in(t):
+    return [F(x) for x in re.findall(r'(\d+(?:\.\d+)?)(?=\s*(?:,|and\b|hours?|minutes?|mins?|days?|respectively))', t)]
+
+
+def solve3(t):
+    """RRB-style: leak from fill times, fill+empty, k together, fraction done/left after n days, A leaves after n days."""
+    low = ' '.join(t.lower().split())
+    if re.search(r'liter|litre|alternate|efficien|wage|₹|rs\.|%|women|men\b|boys|statements?', low): return None
+    m = re.search(r'fill(?:ed)? (?:a |the )?(?:tank|cistern)?\s*(?:by a pipe )?in (\d+) (hours?|minutes?)[^.]*?due to a leak,? it takes (\d+) (?:hours?|minutes?)', low)
+    if m and re.search(r'leak (?:alone )?(?:to )?empty|leak empty|for the leak to empty|leak take', low):
+        a, b = F(m.group(1)), F(m.group(3))
+        if b <= a: return None
+        r = 1 / a - 1 / b; v = 1 / r
+        return float(v), 'num', f"Leak empties 1/{f(a)} − 1/{f(b)} = {r.numerator}/{r.denominator} per {m.group(2).rstrip('s')}. Leak alone empties the tank in {f(v)} {m.group(2) if m.group(2).endswith('s') else m.group(2) + 's'}."
+    m = re.search(r'(?:fill|fills) (?:a |the )?(?:tank|cistern) in (\d+) (hours?|minutes?),? and (?:a leak|another pipe|a second pipe)[^.]*?(?:empty|empties) (?:it|the tank|the cistern) in (\d+) (?:hours?|minutes?)', low)
+    if m and re.search(r'(both|together|simultaneously)', low) and 'after' not in low:
+        a, b = F(m.group(1)), F(m.group(3)); r = 1 / a - 1 / b
+        if r <= 0: return None
+        return float(1 / r), 'num', f"Net filling = 1/{f(a)} − 1/{f(b)} = {r.numerator}/{r.denominator} per {m.group(2).rstrip('s')}. Time = {f(1 / r)} {m.group(2) if m.group(2).endswith('s') else m.group(2) + 's'}."
+    first = low.split('?')[0]
+    m = re.search(r'can (?:do|complete|finish|fill) (?:a |the )?(?:piece of )?(?:work|job|task|tank|cistern) in ([\d, and]+?) (days|hours|minutes)(?: respectively)?[.,]', first + '.')
+    if not m: return None
+    ns = [F(x) for x in re.findall(r'\d+', m.group(1))]; unit = m.group(2)
+    if len(ns) not in (2, 3) or len(ns) != len(re.findall(r'\b(?:[a-z]),|\b[a-z] and [a-z]\b|two|three', low[:m.start()])) and not re.search(r'\b(two|three)\b', low[:m.start()]) and len(ns) == 3 and not re.search(r'\w, \w,? and \w', low[:m.start()]):
+        pass
+    if len(ns) not in (2, 3): return None
+    rate = sum(1 / n for n in ns); rs = ' + '.join('1/' + f(n) for n in ns)
+    rest = low[m.end():]
+    mm = re.search(r'(?:work together|they work together|together) for (\d+) (?:days|hours|minutes), what fraction of the (?:work|tank) (?:will be |is |would be )?(completed|done|left|remaining|filled)', rest)
+    if mm:
+        n = int(mm.group(1)); done = n * rate
+        if done >= 1: return None
+        v = done if mm.group(2) in ('completed', 'done', 'filled') else 1 - done
+        return v, 'frac', f"Together per {unit[:-1]}: {rs} = {rate.numerator}/{rate.denominator}. In {n} {unit}: {done.numerator}/{done.denominator} done" + ('' if v == done else f", so {v.numerator}/{v.denominator} left") + "."
+    mm = re.search(r'(?:they )?(?:work together|start together|together) for (\d+) (?:days|hours|minutes),? (?:then|after which|and then) ([a-z]) leaves', rest) or re.search(r'after (\d+) (?:days|hours|minutes),? ([a-z]) leaves', rest)
+    if mm and len(ns) == 2 and re.search(r'how many more|remaining', rest):
+        n = int(mm.group(1)); who = mm.group(2); names = re.findall(r'\b([a-z])\b(?= and | can|,)', low[:m.start()])[:2]
+        if len(names) != 2 or who not in names: return None
+        stay = ns[1] if who == names[0] else ns[0]; done = n * rate
+        if done >= 1: return None
+        v = (1 - done) * stay
+        return float(v), 'num', f"Together: {rs} = {rate.numerator}/{rate.denominator} per {unit[:-1]}. After {n} {unit}: {done.numerator}/{done.denominator} done, {(1 - done).numerator}/{(1 - done).denominator} left. The other finishes it in {(1 - done).numerator}/{(1 - done).denominator} × {f(stay)} = {f(v)} {unit}."
+    if re.search(r'(together|simultaneously|all (?:three |the )?(?:taps|pipes) (?:are )?open|both)', rest) and not re.search(r'after|then|leave|close|fraction|more', rest):
+        v = 1 / rate
+        return float(v), 'num', f"Together per {unit[:-1]}: {rs} = {rate.numerator}/{rate.denominator}. Time = {rate.denominator}/{rate.numerator} = {f(v)} {unit}."
+    return None
+
+
+_solve12 = solve
+
+
+def solve(t):
+    return _solve12(t) or solve3(t)
+
 if __name__ == '__main__':
     qs = json.load(open(sys.argv[1], encoding='utf-8')); qs = qs['questions'] if isinstance(qs, dict) else qs
     out = {}
@@ -97,7 +152,10 @@ if __name__ == '__main__':
         except Exception: r = None
         if not r: out[i] = {'status': 'unparsed'}; continue
         v, kind, e = r
-        hits = [k for k, o in enumerate(q['options']) if val(o) is not None and abs(val(o) - v) < 0.011 + (0.006 if re.search(r'\.\d{2}', o) else 0)]
+        if kind == 'frac':
+            hits = [k for k, o in enumerate(q['options']) if re.fullmatch(r'\s*\d+/\d+\s*', o) and F(o.strip()) == v]; v = float(v)
+        else:
+            hits = [k for k, o in enumerate(q['options']) if val(o) is not None and abs(val(o) - v) < 0.011 + (0.006 if re.search(r'\.\d{2}', o) else 0)]
         st = 'ok' if hits == [q['answer_index']] else ('fix' if len(hits) == 1 else ('ambiguous' if hits else 'wrong'))
         out[i] = {'status': st, 'value': round(v, 3), 'kind': kind, 'hit': hits[0] if len(hits) == 1 else None, 'explanation': e}
     json.dump(out, sys.stdout, ensure_ascii=False)
