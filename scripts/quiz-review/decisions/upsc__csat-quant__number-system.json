@@ -1,5 +1,32 @@
 {
- "retire": [],
+ "retire": [
+  72,
+  91,
+  92,
+  126,
+  127,
+  138,
+  149,
+  199,
+  201,
+  211,
+  239,
+  241,
+  270,
+  271,
+  274,
+  280,
+  282,
+  284,
+  331,
+  332,
+  335,
+  348,
+  349,
+  377,
+  379,
+  392
+ ],
  "fix": {
   "176": {
    "options": [
@@ -19,11 +46,12 @@
   },
   "178": {
    "options": [
-    "x ends with 4 or 6",
     "x ends with 2 or 8",
     "x ends with 4",
-    "x ends with 6"
-   ]
+    "x ends with 6",
+    "x ends with 4 or 6"
+   ],
+   "answer_index": 3
   },
   "179": {
    "options": [
@@ -35,11 +63,12 @@
   },
   "180": {
    "options": [
-    "36",
     "72",
     "24",
-    "54"
-   ]
+    "54",
+    "36"
+   ],
+   "answer_index": 3
   },
   "181": {
    "options": [
@@ -80,6 +109,566 @@
     "2 and 3 only",
     "1,2,3"
    ]
+  },
+  "25": {
+   "answer_index": 2
+  },
+  "67": {
+   "answer_index": 2
+  },
+  "69": {
+   "answer_index": 0
+  },
+  "80": {
+   "answer_index": 0
+  },
+  "93": {
+   "answer_index": 3
+  },
+  "98": {
+   "answer_index": 3
+  },
+  "115": {
+   "answer_index": 3,
+   "options": [
+    "8",
+    "4",
+    "12",
+    "6"
+   ]
+  },
+  "116": {
+   "answer_index": 3,
+   "options": [
+    "72380",
+    "71071",
+    "69300",
+    "70336"
+   ]
+  },
+  "119": {
+   "answer_index": 0
+  },
+  "124": {
+   "answer_index": 2
+  },
+  "128": {
+   "answer_index": 2
+  },
+  "132": {
+   "answer_index": 2
+  },
+  "139": {
+   "answer_index": 2
+  },
+  "143": {
+   "answer_index": 0
+  },
+  "155": {
+   "answer_index": 2
+  },
+  "156": {
+   "answer_index": 0
+  },
+  "159": {
+   "answer_index": 0
+  },
+  "166": {
+   "answer_index": 2
+  },
+  "167": {
+   "answer_index": 2
+  },
+  "168": {
+   "answer_index": 1
+  },
+  "169": {
+   "answer_index": 2
+  },
+  "186": {
+   "answer_index": 0,
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "187": {
+   "answer_index": 3,
+   "options": [
+    "x = 68",
+    "x = 83",
+    "x = 98",
+    "x = 53"
+   ]
+  },
+  "198": {
+   "answer_index": 2
+  },
+  "204": {
+   "answer_index": 2
+  },
+  "232": {
+   "answer_index": 0
+  },
+  "244": {
+   "answer_index": 2
+  },
+  "248": {
+   "answer_index": 2
+  },
+  "262": {
+   "answer_index": 3
+  },
+  "263": {
+   "answer_index": 2
+  },
+  "264": {
+   "answer_index": 2
+  },
+  "269": {
+   "answer_index": 2
+  },
+  "275": {
+   "answer_index": 3,
+   "options": [
+    "1",
+    "2",
+    "Infinite",
+    "0"
+   ]
+  },
+  "277": {
+   "answer_index": 1
+  },
+  "289": {
+   "answer_index": 0
+  },
+  "295": {
+   "answer_index": 0
+  },
+  "329": {
+   "answer_index": 0
+  },
+  "330": {
+   "answer_index": 2
+  },
+  "333": {
+   "answer_index": 0
+  },
+  "334": {
+   "answer_index": 0
+  },
+  "344": {
+   "answer_index": 1
+  },
+  "351": {
+   "answer_index": 2
+  },
+  "353": {
+   "answer_index": 2
+  },
+  "188": {
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "189": {
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "190": {
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "191": {
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "192": {
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "193": {
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ]
+  },
+  "33": {
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer_index": 3
+  },
+  "6": {
+   "options": [
+    "120",
+    "30",
+    "40",
+    "60"
+   ],
+   "answer_index": 3
+  },
+  "299": {
+   "options": [
+    "1 if n is even",
+    "2 if n is odd",
+    "0 if n is even",
+    "0 if n is odd"
+   ],
+   "answer_index": 3
+  },
+  "78": {
+   "options": [
+    "18",
+    "27",
+    "36",
+    "9"
+   ],
+   "answer_index": 3
+  },
+  "7": {
+   "options": [
+    "46",
+    "44",
+    "47",
+    "45"
+   ],
+   "answer_index": 3
+  },
+  "15": {
+   "options": [
+    "1023",
+    "1025",
+    "1022",
+    "1024"
+   ],
+   "answer_index": 3
+  },
+  "18": {
+   "options": [
+    "24",
+    "6",
+    "18",
+    "12"
+   ],
+   "answer_index": 3
+  },
+  "361": {
+   "options": [
+    "7",
+    "49",
+    "43",
+    "1"
+   ],
+   "answer_index": 3
+  },
+  "14": {
+   "options": [
+    "24",
+    "72",
+    "54",
+    "36"
+   ],
+   "answer_index": 3
+  },
+  "309": {
+   "options": [
+    "3",
+    "6",
+    "0",
+    "9"
+   ],
+   "answer_index": 3
+  },
+  "258": {
+   "options": [
+    "121",
+    "61",
+    "421",
+    "301"
+   ],
+   "answer_index": 3
+  },
+  "259": {
+   "options": [
+    "20",
+    "10",
+    "5",
+    "24"
+   ],
+   "answer_index": 3
+  },
+  "45": {
+   "options": [
+    "119",
+    "29",
+    "89",
+    "59"
+   ],
+   "answer_index": 3
+  },
+  "222": {
+   "options": [
+    "169",
+    "145",
+    "121",
+    "181"
+   ],
+   "answer_index": 3
+  },
+  "324": {
+   "options": [
+    "9999",
+    "9989",
+    "9900",
+    "9909"
+   ],
+   "answer_index": 3
+  },
+  "210": {
+   "options": [
+    "N is divisible by 3 but not 9",
+    "N is divisible by 3",
+    "N may or may not be divisible by 3",
+    "N is divisible by 9"
+   ],
+   "answer_index": 3
+  },
+  "360": {
+   "options": [
+    "a = 73, b = 0",
+    "a = 36, b = 35",
+    "a = 35, b = 34",
+    "a = 37, b = 36"
+   ],
+   "answer_index": 3
+  },
+  "358": {
+   "options": [
+    "1",
+    "0",
+    "9",
+    "3"
+   ],
+   "answer_index": 3
+  },
+  "391": {
+   "options": [
+    "5",
+    "6",
+    "1",
+    "0"
+   ],
+   "answer_index": 3
+  },
+  "230": {
+   "options": [
+    "467",
+    "600",
+    "400",
+    "534"
+   ],
+   "answer_index": 3
+  },
+  "302": {
+   "options": [
+    "12",
+    "24",
+    "18",
+    "6"
+   ],
+   "answer_index": 3
+  },
+  "235": {
+   "options": [
+    "5",
+    "3",
+    "1",
+    "9"
+   ],
+   "answer_index": 3
+  },
+  "314": {
+   "options": [
+    "17",
+    "23",
+    "25",
+    "21"
+   ],
+   "answer_index": 3
+  },
+  "249": {
+   "options": [
+    "5040",
+    "2520",
+    "1890",
+    "7560"
+   ],
+   "answer_index": 1
+  },
+  "145": {
+   "options": [
+    "25",
+    "24",
+    "21",
+    "16"
+   ],
+   "answer_index": 1
+  },
+  "94": {
+   "options": [
+    "36",
+    "18",
+    "19",
+    "37"
+   ],
+   "answer_index": 3
+  },
+  "36": {
+   "options": [
+    "9",
+    "10",
+    "11",
+    "5"
+   ],
+   "answer_index": 1
+  },
+  "215": {
+   "options": [
+    "48",
+    "49",
+    "47",
+    "50"
+   ],
+   "answer_index": 1
+  },
+  "38": {
+   "options": [
+    "5040",
+    "1260",
+    "7560",
+    "2520"
+   ],
+   "answer_index": 3
+  },
+  "120": {
+   "options": [
+    "57",
+    "75",
+    "84",
+    "48"
+   ],
+   "answer_index": 1
+  },
+  "0": {
+   "options": [
+    "1234567",
+    "1234321",
+    "9876543",
+    "1111111"
+   ],
+   "answer_index": 1
+  },
+  "27": {
+   "options": [
+    "144/25",
+    "25/12",
+    "12/25",
+    "25/144"
+   ],
+   "answer_index": 3
+  },
+  "229": {
+   "options": [
+    "125",
+    "1124",
+    "999",
+    "1125"
+   ],
+   "answer_index": 1
+  },
+  "112": {
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer_index": 3
+  },
+  "388": {
+   "options": [
+    "log3(4)",
+    "log2(3)",
+    "log4(5)",
+    "log5(6)"
+   ],
+   "answer_index": 1
+  },
+  "390": {
+   "options": [
+    "200",
+    "175",
+    "150",
+    "225"
+   ],
+   "answer_index": 3
+  },
+  "214": {
+   "options": [
+    "18",
+    "19",
+    "20",
+    "17"
+   ],
+   "answer_index": 1
+  },
+  "117": {
+   "options": [
+    "60",
+    "77",
+    "107",
+    "67"
+   ],
+   "answer_index": 3
+  },
+  "251": {
+   "options": [
+    "7",
+    "8",
+    "4",
+    "5"
+   ],
+   "answer_index": 1
   }
- }
+ },
+ "reviewed_to": 400,
+ "note": "2026-12-26: all 400 hand-solved. 26 retired (wrong with no correct option, two correct options, junk options); 43 re-keyed to the correct option; A:/B: prefixes stripped."
 }

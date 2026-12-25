@@ -1,5 +1,105 @@
 {
- "retire": [],
+ "retire": [
+  0,
+  1,
+  8,
+  9,
+  16,
+  18,
+  21,
+  28,
+  32,
+  35,
+  41,
+  46,
+  47,
+  54,
+  63,
+  67,
+  69,
+  70,
+  80,
+  81,
+  84,
+  87,
+  92,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  120,
+  128,
+  132,
+  133,
+  135,
+  142,
+  147,
+  148,
+  149,
+  154,
+  160,
+  161,
+  163,
+  166,
+  174,
+  182,
+  183,
+  184,
+  193,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  208,
+  213,
+  217,
+  242,
+  262,
+  266,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  282,
+  286,
+  287,
+  289,
+  294,
+  297,
+  300,
+  307,
+  308,
+  317,
+  330,
+  337,
+  362,
+  374,
+  375,
+  376,
+  377,
+  378,
+  379,
+  380,
+  395,
+  399
+ ],
  "fix": {
   "58": {
    "options": [
@@ -464,6 +564,88 @@
     "Both statements together are sufficient, but neither alone is sufficient.",
     "Each statement alone is sufficient."
    ]
+  },
+  "236": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "237": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "238": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "239": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "240": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "241": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "242": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "243": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "244": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
+  },
+  "245": {
+   "options": [
+    "Statement I alone is sufficient, but Statement II alone is not.",
+    "Statement II alone is sufficient, but Statement I alone is not.",
+    "Both statements together are sufficient, but neither alone is sufficient.",
+    "Each statement alone is sufficient."
+   ]
   }
- }
+ },
+ "reviewed_to": 400,
+ "note": "2026-12-26: all 400 hand-checked. ~110 retired: wrong sufficiency key, correct choice missing from options, A/B/C/D-only options, questions with no statements, inconsistent data. A:/B: prefixes stripped."
 }
