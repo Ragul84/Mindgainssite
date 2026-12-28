@@ -38,33 +38,25 @@
   37,
   41,
   44,
-  47,
   48,
   49,
-  50,
   51,
   52,
-  53,
   54,
   55,
-  56,
   57,
   58,
-  59,
   60,
   61,
   63,
   64,
   65,
-  66,
   67,
   68,
   69,
   70,
   71,
   74,
-  75,
-  78,
   79,
   80,
   81,
@@ -75,10 +67,8 @@
   86,
   87,
   88,
-  89,
   90,
   91,
-  92,
   93,
   94,
   97,
@@ -87,14 +77,12 @@
   102,
   103,
   104,
-  105,
   106,
   107,
   109,
   111,
   112,
   113,
-  117,
   118,
   119,
   120,
@@ -102,10 +90,8 @@
   122,
   123,
   124,
-  130,
   131,
   132,
-  133,
   134,
   135,
   139,
@@ -242,10 +228,8 @@
   294,
   295,
   296,
-  297,
   298,
   299,
-  300,
   301,
   302,
   305,
@@ -527,7 +511,6 @@
   660,
   661,
   662,
-  665,
   666,
   667,
   668,
@@ -562,10 +545,8 @@
   700,
   701,
   702,
-  703,
   704,
   705,
-  706,
   707,
   708,
   709,
@@ -594,7 +575,6 @@
   734,
   739,
   741,
-  742,
   743,
   744,
   745,
@@ -656,9 +636,7 @@
   802,
   803,
   804,
-  805,
   806,
-  807,
   808,
   809,
   810,
@@ -729,13 +707,9 @@
   879,
   880,
   882,
-  883,
-  884,
   885,
-  886,
   887,
   888,
-  889,
   893,
   894,
   895,
@@ -796,7 +770,6 @@
   950,
   951,
   952,
-  953,
   954,
   955,
   956,
@@ -826,12 +799,9 @@
   984,
   985,
   986,
-  987,
-  988,
   989,
   990,
   991,
-  992,
   993,
   994,
   995,
@@ -981,13 +951,10 @@
   1155,
   1156,
   1157,
-  1158,
-  1159,
   1160,
   1161,
   1162,
   1164,
-  1165,
   1166,
   1167,
   1168,
@@ -1015,11 +982,7 @@
   1193,
   1194,
   1195,
-  1197,
-  1198,
-  1199,
   1200,
-  1202,
   1203,
   1204,
   1205,
@@ -1042,11 +1005,7 @@
   1227,
   1228,
   1229,
-  1230,
-  1231,
   1232,
-  1233,
-  1234,
   1235,
   1236,
   1237,
@@ -1080,12 +1039,8 @@
   1265,
   1266,
   1268,
-  1269,
   1271,
-  1272,
-  1273,
   1274,
-  1275,
   1279,
   1280,
   1281,
@@ -2048,8 +2003,269 @@
     "37.50",
     "38.33"
    ]
+  },
+  "297": {
+   "answer_index": 1,
+   "explanation": "44 and 76 are 2 SDs either side of 60; for roughly normal data about 95% lie within 2 SD.",
+   "retired": false
+  },
+  "300": {
+   "answer_index": 1,
+   "explanation": "Q3 = Q1 + IQR = 25 + 15 = 40.",
+   "retired": false
+  },
+  "665": {
+   "answer_index": 1,
+   "explanation": "CV = 2/18 × 100 ≈ 11%.",
+   "retired": false
+  },
+  "703": {
+   "answer_index": 0,
+   "explanation": "Adding 4 raises the mean to 16; the SD is unchanged at 3.",
+   "retired": false
+  },
+  "706": {
+   "answer_index": 1,
+   "explanation": "Highest = 15 + 25 = 40.",
+   "retired": false
+  },
+  "742": {
+   "answer_index": 1,
+   "explanation": "y = (slope)x + (intercept) = 3x + 2.",
+   "retired": false
+  },
+  "805": {
+   "answer_index": 0,
+   "explanation": "CV = 3/15 × 100 = 20%.",
+   "retired": false
+  },
+  "807": {
+   "answer_index": 2,
+   "explanation": "About 95% of normal data lies within 2 SDs of the mean.",
+   "retired": false
+  },
+  "883": {
+   "answer_index": 0,
+   "explanation": "Adding a constant does not change the SD: still 5.",
+   "retired": false,
+   "options": [
+    "5",
+    "6",
+    "7",
+    "10"
+   ]
+  },
+  "884": {
+   "answer_index": 3,
+   "explanation": "Coffee or tea = 60% + 30% = 90%.",
+   "retired": false
+  },
+  "886": {
+   "answer_index": 2,
+   "explanation": "100 × 1.1² = 121.",
+   "retired": false
+  },
+  "889": {
+   "answer_index": 2,
+   "explanation": "40% + 30% = 70%.",
+   "retired": false
+  },
+  "953": {
+   "answer_index": 2,
+   "explanation": "R² = 0.8, so 80% of the variation in Y is explained.",
+   "retired": false
+  },
+  "987": {
+   "answer_index": 1,
+   "explanation": "The middle 68% of roughly normal data lies within one SD: 165 to 175 cm.",
+   "retired": false
+  },
+  "988": {
+   "answer_index": 0,
+   "explanation": "800 to 1200 is within one SD of the mean, about 68% for roughly normal data.",
+   "retired": false
+  },
+  "992": {
+   "answer_index": 0,
+   "explanation": "The middle 50% spans the IQR: 10.",
+   "retired": false
+  },
+  "1159": {
+   "answer_index": 0,
+   "explanation": "60 : 40 = 1.5.",
+   "retired": false
+  },
+  "1165": {
+   "answer_index": 0,
+   "explanation": "100 − 40 − 30 = 30%.",
+   "retired": false
+  },
+  "1198": {
+   "answer_index": 3,
+   "explanation": "Cov = r × SD₁ × SD₂ = 0.8 × 2 × 3 = 4.8.",
+   "retired": false
+  },
+  "1199": {
+   "answer_index": 1,
+   "explanation": "Largest = 5 + 10 = 15.",
+   "retired": false
+  },
+  "1202": {
+   "answer_index": 1,
+   "explanation": "Adding a constant does not change the variance: 16.",
+   "retired": false
+  },
+  "1230": {
+   "answer_index": 0,
+   "explanation": "Multiplying variables by positive constants does not change r: 0.8.",
+   "retired": false
+  },
+  "1231": {
+   "answer_index": 0,
+   "explanation": "50 × 0.8 = 40 hours.",
+   "retired": false,
+   "options": [
+    "40",
+    "50",
+    "60",
+    "30"
+   ]
+  },
+  "1233": {
+   "answer_index": 0,
+   "explanation": "Adding 10 shifts all three: 60, 55, 50.",
+   "retired": false
+  },
+  "1234": {
+   "answer_index": 0,
+   "explanation": "Doubling doubles both: 40 and 20.",
+   "retired": false
+  },
+  "1269": {
+   "answer_index": 1,
+   "explanation": "(80 − 70)/10 = 1 SD.",
+   "retired": false
+  },
+  "1272": {
+   "answer_index": 1,
+   "explanation": "SE = 5/√20 ≈ 1.12, about 1.1.",
+   "retired": false
+  },
+  "1273": {
+   "answer_index": 3,
+   "explanation": "The slope is the change in y per unit change in x: 2.",
+   "retired": false
+  },
+  "1275": {
+   "answer_index": 1,
+   "explanation": "The IQR measures spread (variability).",
+   "retired": false
+  },
+  "47": {
+   "answer_index": 0,
+   "explanation": "Sum = 55, so x = 55 − 44 = 11.",
+   "retired": false
+  },
+  "50": {
+   "answer_index": 1,
+   "explanation": "Sum = 60, so x = 12. Sorted: 8, 10, 12, 13, 17; median 12.",
+   "retired": false
+  },
+  "53": {
+   "answer_index": 3,
+   "explanation": "New total = 6 × 75 = 450; the five sum to 360, so the sixth is 90.",
+   "retired": false
+  },
+  "56": {
+   "answer_index": 2,
+   "explanation": "The highest frequency (15) is in 20-30.",
+   "retired": false
+  },
+  "59": {
+   "answer_index": 2,
+   "explanation": "Variance = 7² = 49.",
+   "retired": false
+  },
+  "75": {
+   "answer_index": 0,
+   "explanation": "I and II are true; r = 1 shows a perfect linear relation, not causation.",
+   "retired": false
+  },
+  "78": {
+   "answer_index": 2,
+   "explanation": "2 + 4 + x + 8 = 20, so x = 6.",
+   "retired": false
+  },
+  "89": {
+   "answer_index": 0,
+   "explanation": "SD = 6, CV = 6/60 = 0.1.",
+   "retired": false
+  },
+  "92": {
+   "answer_index": 0,
+   "explanation": "Y = 50 + 3 × 8 = 74.",
+   "retired": false
+  },
+  "105": {
+   "answer_index": 1,
+   "explanation": "Sum = 75, so x = 75 − 54 = 21.",
+   "retired": false
+  },
+  "117": {
+   "answer_index": 2,
+   "explanation": "(2,6), (3,5), (4,4), (5,3), (6,2): 5 of 36 outcomes, 5/36.",
+   "retired": false
+  },
+  "133": {
+   "answer_index": 1,
+   "explanation": "0.6 × 0.6 = 0.36.",
+   "retired": false
+  },
+  "1158": {
+   "answer_index": 0,
+   "explanation": "Variance = SD² = 2² = 4.",
+   "retired": false,
+   "options": [
+    "4",
+    "20",
+    "22",
+    "24"
+   ]
+  },
+  "1197": {
+   "answer_index": 2,
+   "explanation": "Mean = (30 + 40 + 40 + 50 + 60)/5 = 220/5 = 44.",
+   "retired": false,
+   "options": [
+    "40",
+    "45",
+    "44",
+    "50"
+   ]
+  },
+  "66": {
+   "answer_index": 0,
+   "explanation": "For positive skew Mean > Median > Mode, and Mean ≈ (3 × 28 − 20)/2 = 32.",
+   "retired": false,
+   "options": [
+    "Mean > Median > Mode; 32",
+    "Mode > Median > Mean; 24",
+    "Median > Mean > Mode; 28",
+    "Mean = Median = Mode; 20"
+   ]
+  },
+  "130": {
+   "answer_index": 3,
+   "explanation": "100 − 55 − 15 = 30%.",
+   "retired": false,
+   "options": [
+    "10%",
+    "12%",
+    "15%",
+    "30%"
+   ]
   }
  },
  "reviewed_to": 1302,
- "note": "2026-12-26: re-solved by generators/solve_statistics.py (mean/median/mode/range of listed sets, z-scores, variance/SD, shifts and scaling, CV). About a quarter of checkable keys were wrong (z-scores rounded to a wrong option, CV, new-mean), and a hand sample of 30 had ~8 wrong or meaningless (range/IQR 'skewed' conclusions, contradictory data), so only verified items are kept. 2026-12-29: hand-solved one question per unparsed template (top 110); restored only well-defined computations/definitions, skipped vague skewness/\"spread is large\" items; explanations rewritten."
+ "note": "2026-12-26: re-solved by generators/solve_statistics.py (mean/median/mode/range of listed sets, z-scores, variance/SD, shifts and scaling, CV). About a quarter of checkable keys were wrong (z-scores rounded to a wrong option, CV, new-mean), and a hand sample of 30 had ~8 wrong or meaningless (range/IQR 'skewed' conclusions, contradictory data), so only verified items are kept. 2026-12-29: hand-solved one question per unparsed template (top 110); restored only well-defined computations/definitions, skipped vague skewness/\"spread is large\" items; explanations rewritten. 2026-12-29 batch 2: next 110 templates hand-solved."
 }
