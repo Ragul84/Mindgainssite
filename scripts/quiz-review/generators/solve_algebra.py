@@ -11,9 +11,16 @@ LET = {c: sp.Symbol(c) for c in 'abcdefghjkmnpqrstuvwxyz'}
 
 
 def norm(s):
-    s = s.replace('−', '-').replace('–', '-').replace('×', '*').replace('÷', '/').replace('²', '^2').replace('³', '^3')
+    s = s.replace('−', '-').replace('–', '-').replace('×', '*').replace('÷', '/')
+    SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹'
+    s = re.sub('[' + SUP + ']+', lambda m: '^' + ''.join(str(SUP.index(c)) for c in m.group()), s)
+    s = s.replace('\\(', '').replace('\\)', '').replace('\\left', '').replace('\\right', '').replace('\\cdot', '*').replace('\\times', '*')
+    for _ in range(3):
+        s = re.sub(r'\\[dt]?frac\{([^{}]*)\}\{([^{}]*)\}', r'((\1)/(\2))', s)
+    s = re.sub(r'\\sqrt\{([^{}]*)\}', r'sqrt(\1)', s)
     s = re.sub(r'√\s*\(?(\w+)\)?', r'sqrt(\1)', s)
-    return s.strip().rstrip('?.').strip()
+    s = s.replace('{', '(').replace('}', ')')
+    return s.strip().rstrip('?.:').strip()
 
 
 def P(s):
@@ -93,11 +100,33 @@ def solve(q, opts):
             sy = list(ex.free_symbols)
             return len(sy) == 1 and sp.degree(ex, sy[0]) == 2 and set(sp.solve(ex, sy[0])) == rs
         return hit_by(pr, opts), 'roots %s' % sorted(rs)
+    # sum / product of roots
+    m = re.search(r'(sum|product) of (?:the )?roots of (?:the )?(?:equation )?(.+?)(?: is|$)', norm(ql)) or \
+        re.search(r'^(?:if )?(.+?=\s*0),? (?:then )?(?:what is |find )?the (sum|product) of (?:the |its )?roots', norm(ql))
+    if m:
+        kind, e = (m.group(1), m.group(2)) if m.group(1) in ('sum', 'product') else (m.group(2), m.group(1))
+        e = eqn(e); sy = list(e.free_symbols)
+        if len(sy) != 1: return None
+        c = sp.Poly(e, sy[0]).all_coeffs()
+        if len(c) < 3: return None
+        v = -c[1] / c[0] if kind == 'sum' else (-1) ** (len(c) - 1) * c[-1] / c[0]
+        return hit_by(lambda o: vals(o) == {v}, opts), '%s of roots = %s' % (kind, v)
+    # equal roots -> k
+    m = re.search(r'if (.+?=\s*0) has (?:real and )?equal roots,? (?:then )?(?:what is |find )?(?:the value of )?([a-z])', norm(ql))
+    if m:
+        e = eqn(m.group(1)); k = LET[m.group(2)]; xs = [y for y in e.free_symbols if y != k]
+        if len(xs) != 1: return None
+        pl = sp.Poly(e, xs[0]); a, b, c = pl.all_coeffs() if pl.degree() == 2 else (None,) * 3
+        if a is None: return None
+        ks = set(sp.solve(b * b - 4 * a * c, k)); ks = {v for v in ks if v != 0} or ks
+        if len(ks) != 1: return None
+        v = ks.pop()
+        return hit_by(lambda o: vals(o) == {v}, opts), 'equal roots need b^2 - 4ac = 0, so %s = %s' % (k, v)
     # x + 1/x = k identities
     m = re.search(r'if ([a-z]) ([+-]) 1/\1 = (-?\d+)', norm(ql))
     if m:
         x = LET[m.group(1)]; k = int(m.group(3)); rest = norm(ql)[m.end():]
-        mm = re.search(r'then (?:the value of |find )?(.+?)(?: is| equals| =|$)', rest)
+        mm = re.search(r'then (?:find )?(?:the value of |find )?(.+?)(?: is| equals| =|$)', rest)
         if not mm: return None
         expr = P(mm.group(1).replace('x2', 'x^2'))
         sol = [s for s in sp.solve(x + (1 if m.group(2) == '+' else -1) / x - k, x)]
@@ -117,7 +146,9 @@ def solve(q, opts):
         expr = parse_expr(norm(ex), local_dict={'A': a, 'B': b}, transformations=T)
         v = sp.nsimplify(sp.simplify(expr.subs({a: r[0], b: r[1]})))
         return hit_by(lambda o: vals(o) == {v}, opts), 'value %s' % v
-    m = re.search(r'equation (.+?) has roots (\w+) and (\w+),? then (?:the value of )?(.+?)$', norm(ql))
+    m = re.search(r'equation (.+?) has roots (\w+) and (\w+),? then (?:what is )?(?:the value of )?(.+?)$', norm(ql))
+    if not m:
+        m = re.search(r'roots of (?:the )?(?:quadratic )?(?:equation )?(.+?=\s*0) are (\w+) and (\w+),? then (?:what is )?(?:the value of )?(.+?)$', norm(ql))
     if m:
         a, b = sp.Symbol('A'), sp.Symbol('B')
         e = eqn(m.group(1)); sy = list(e.free_symbols)
@@ -144,10 +175,16 @@ def solve(q, opts):
         if kind == 'none' and len(h) > 1: h = []
         return h, 'discriminant b^2 - 4ac = %s, so the roots are %s' % (D, {'distinct': 'real and distinct', 'equal': 'real and equal', 'none': 'not real'}[kind])
     # f(x) = ..., f(k)
-    m = re.search(r'f\((\w)\)\s*=\s*(.+?),\s*then f\((-?[\d/]+)\)', norm(ql))
+    m = re.search(r'f\((\w)\)\s*=\s*(.+?),\s*(?:then |find |what is )(?:the value of )?f\((-?[\d/]+)\)\s*(?:is|equals|=|is equal to)?\s*$', norm(ql))
     if m:
         x = LET[m.group(1)]; v = sp.nsimplify(P(m.group(2)).subs(x, sp.Rational(m.group(3))))
         return hit_by(lambda o: vals(o) == {v}, opts), 'f(%s) = %s' % (m.group(3), v)
+    m = re.search(r'value of (.+?) when ((?:[a-z]\s*=\s*-?[\d/]+(?:,| and |, and )\s*)*[a-z]\s*=\s*-?[\d/]+)(?: is)?$', norm(ql))
+    if m:
+        sub = {LET[k]: sp.Rational(v) for k, v in re.findall(r'([a-z])\s*=\s*(-?[\d/]+)', m.group(2))}
+        v = sp.nsimplify(P(m.group(1)).subs(sub))
+        if v.free_symbols: return None
+        return hit_by(lambda o: vals(o) == {v}, opts), 'value %s' % v
     # substitution: if a = 2 and b = 3, then <expr>
     m = re.search(r'^if ((?:[a-z] = -?[\d/]+(?:,| and |, and )\s*)+[a-z] = -?[\d/]+|[a-z] = -?[\d/]+),? (?:then |find |what is )(?:the value of )?(.+?)(?: is| equals|$)', norm(ql))
     if m:
