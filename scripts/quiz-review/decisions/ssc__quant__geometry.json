@@ -37,8 +37,6 @@
   39,
   40,
   41,
-  42,
-  45,
   46,
   47,
   48,
@@ -62,12 +60,9 @@
   76,
   77,
   78,
-  83,
   84,
-  85,
   86,
   87,
-  88,
   92,
   93,
   94,
@@ -87,7 +82,6 @@
   108,
   109,
   110,
-  111,
   112,
   113,
   114,
@@ -101,11 +95,9 @@
   122,
   123,
   124,
-  125,
   126,
   127,
   128,
-  132,
   137,
   142,
   143,
@@ -114,9 +106,6 @@
   147,
   149,
   150,
-  152,
-  153,
-  154,
   155,
   156,
   160,
@@ -128,12 +117,8 @@
   166,
   167,
   168,
-  170,
-  171,
   172,
-  173,
   175,
-  176,
   180,
   181,
   182,
@@ -161,11 +146,8 @@
   208,
   209,
   210,
-  211,
   212,
   215,
-  217,
-  218,
   220,
   221,
   222,
@@ -184,10 +166,7 @@
   242,
   243,
   249,
-  250,
-  251,
   252,
-  254,
   261,
   262,
   263,
@@ -216,8 +195,6 @@
   291,
   292,
   293,
-  294,
-  295,
   296,
   297,
   298,
@@ -231,10 +208,6 @@
   306,
   307,
   308,
-  309,
-  311,
-  312,
-  313,
   314,
   315,
   316,
@@ -258,12 +231,6 @@
   336,
   337,
   338,
-  340,
-  341,
-  342,
-  343,
-  344,
-  345,
   349,
   350,
   351,
@@ -307,10 +274,7 @@
   405,
   406,
   407,
-  408,
   410,
-  411,
-  412,
   413,
   414,
   415,
@@ -326,8 +290,6 @@
   428,
   429,
   430,
-  431,
-  432,
   433,
   434,
   435,
@@ -348,10 +310,7 @@
   451,
   452,
   453,
-  458,
   459,
-  460,
-  461,
   462,
   466,
   467,
@@ -368,10 +327,6 @@
   478,
   479,
   480,
-  482,
-  483,
-  484,
-  486,
   490,
   491,
   492,
@@ -401,7 +356,6 @@
   523,
   524,
   525,
-  527,
   529,
   533,
   534,
@@ -414,17 +368,12 @@
   543,
   544,
   545,
-  546,
-  547,
   548,
   549,
   550,
   551,
   552,
   553,
-  554,
-  555,
-  557,
   558,
   559,
   560,
@@ -434,7 +383,6 @@
   567,
   568,
   569,
-  570,
   571,
   572,
   573,
@@ -632,7 +580,6 @@
   773,
   774,
   775,
-  776,
   777,
   778,
   779,
@@ -994,7 +941,6 @@
   1140,
   1141,
   1142,
-  1143,
   1144,
   1145,
   1146,
@@ -2024,8 +1970,308 @@
   "1239": {
    "explanation": "Area = ½|x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)| = 50 sq units.",
    "answer_index": 2
+  },
+  "570": {
+   "answer_index": 0,
+   "explanation": "6² + 8² = 10², so triangle PAB is right-angled at A. The angle in a semicircle is 90°, so PB = 10 cm is a diameter and the radius is 5 cm.",
+   "retired": false
+  },
+  "1143": {
+   "answer_index": 1,
+   "explanation": "5² + 12² = 13², so the area = ½ × 5 × 12 = 30. Altitude to 13 = 2 × 30/13 = 60/13 units.",
+   "retired": false,
+   "options": [
+    "12/5 units",
+    "60/13 units",
+    "12/13*5 units",
+    "13/5 units"
+   ]
+  },
+  "341": {
+   "answer_index": 0,
+   "explanation": "The sphere's radius is 7 cm: volume = 4/3 × 22/7 × 343 ≈ 1437.33 cm³. Cube = 14³ = 2744 cm³, so the space is 2744 − 1437.33 cm³.",
+   "retired": false
+  },
+  "343": {
+   "answer_index": 0,
+   "explanation": "2πr × 10 = 440 gives r = 7. TSA = CSA + 2πr² = 440 + 2 × 154 = 748 cm².",
+   "retired": false
+  },
+  "42": {
+   "answer_index": 0,
+   "explanation": "Area = 7² = 49 cm².",
+   "retired": false
+  },
+  "45": {
+   "answer_index": 0,
+   "explanation": "Square = 14² = 196; circle (r = 7) = 22/7 × 49 = 154. Difference = 42 cm².",
+   "retired": false
+  },
+  "83": {
+   "answer_index": 1,
+   "explanation": "2(w + w + 4) = 40 gives w = 8 and l = 12, so area = 96 sq cm.",
+   "retired": false
+  },
+  "85": {
+   "answer_index": 0,
+   "explanation": "Side = diagonal/√2 = 12 cm, so area = 144 sq cm.",
+   "retired": false
+  },
+  "88": {
+   "answer_index": 1,
+   "explanation": "Half-diagonals 12 and 5 give side 13. Area = ½ × 24 × 10 = 120 = ½ × perimeter × r = 26r, so r = 60/13 cm.",
+   "retired": false
+  },
+  "111": {
+   "answer_index": 2,
+   "explanation": "Radius = distance from (3,4) to (7,4) = 4, so (x − 3)² + (y − 4)² = 16.",
+   "retired": false
+  },
+  "125": {
+   "answer_index": 1,
+   "explanation": "For a right triangle r = (a + b − c)/2 = (6 + 8 − 10)/2 = 2 cm.",
+   "retired": false
+  },
+  "132": {
+   "answer_index": 1,
+   "explanation": "Radii are in the ratio ∛8 : ∛27 = 2 : 3, so surface areas are 4 : 9.",
+   "retired": false
+  },
+  "152": {
+   "answer_index": 0,
+   "explanation": "New area factor = 1.2 × 0.9 = 1.08, an 8% increase.",
+   "retired": false
+  },
+  "153": {
+   "answer_index": 1,
+   "explanation": "Intersecting chords: AE × EB = CE × ED, so 24 = 3 × ED and ED = 8 cm.",
+   "retired": false
+  },
+  "170": {
+   "answer_index": 1,
+   "explanation": "AP × PB = CP × PD, so 24 = 3 × PD and PD = 8 cm.",
+   "retired": false
+  },
+  "171": {
+   "answer_index": 0,
+   "explanation": "The triangle is right-angled at (0,0) with hypotenuse 5; the median to the hypotenuse is half of it: 2.5 units.",
+   "retired": false
+  },
+  "173": {
+   "answer_index": 0,
+   "explanation": "The radius is perpendicular to the tangent, so PO = √(12² + 5²) = 13 cm.",
+   "retired": false
+  },
+  "176": {
+   "answer_index": 0,
+   "explanation": "The angle at the circumference is half the angle at the centre: 55°.",
+   "retired": false
+  },
+  "217": {
+   "answer_index": 0,
+   "explanation": "BD/DC = AB/AC = 10/14, so BD = 18 × 10/24 = 7.5 cm.",
+   "retired": false
+  },
+  "218": {
+   "answer_index": 1,
+   "explanation": "PA = √(13² − 5²) = 12 cm.",
+   "retired": false
+  },
+  "250": {
+   "answer_index": 2,
+   "explanation": "Surface area scales with r²: 1.1² = 1.21, a 21% increase.",
+   "retired": false
+  },
+  "251": {
+   "answer_index": 1,
+   "explanation": "OP bisects ∠APB, so ∠OPB = 30° and PB = OP cos 30° = 10 × √3/2 = 5√3 cm.",
+   "retired": false
+  },
+  "254": {
+   "answer_index": 2,
+   "explanation": "Wire length = 44 cm = 2πr, so r = 7 and the area = 22/7 × 49 = 154 cm².",
+   "retired": false
+  },
+  "294": {
+   "answer_index": 0,
+   "explanation": "Volume is proportional to height when the radius is fixed, so doubling the height gives 1 : 2.",
+   "retired": false
+  },
+  "295": {
+   "answer_index": 1,
+   "explanation": "AB/AC = 3/5, so AC = 9 × 5/3 = 15 cm.",
+   "retired": false
+  },
+  "309": {
+   "answer_index": 3,
+   "explanation": "Altitudes are in the ratio √25 : √49 = 5 : 7, so the smaller altitude = 14.7 × 5/7 = 10.5 cm.",
+   "retired": false
+  },
+  "311": {
+   "answer_index": 0,
+   "explanation": "tan 30° = OA/PA, so PA = 5/tan 30° = 5√3 cm.",
+   "retired": false
+  },
+  "312": {
+   "answer_index": 1,
+   "explanation": "πr + 2r = 36 gives r(22/7 + 2) = 36, so r = 7. Area = ½ × 22/7 × 49 = 77 cm².",
+   "retired": false
+  },
+  "313": {
+   "answer_index": 2,
+   "explanation": "AD/AB = 3/7, so area ADE/ABC = 9/49 and ABC = 18 × 49/9 = 98 cm².",
+   "retired": false
+  },
+  "340": {
+   "answer_index": 0,
+   "explanation": "BD/DC = 10/15, so BD = 12 × 10/25 = 4.8 cm.",
+   "retired": false
+  },
+  "342": {
+   "answer_index": 0,
+   "explanation": "Right angle at (0,0), hypotenuse = 10; the median to it is half: 5.",
+   "retired": false
+  },
+  "344": {
+   "answer_index": 0,
+   "explanation": "Diagonal = a√3 = 6√3, so a = 6 and TSA = 6 × 36 = 216 cm².",
+   "retired": false
+  },
+  "345": {
+   "answer_index": 0,
+   "explanation": "AC = 13, so the perpendicular = AB × BC/AC = 60/13 ≈ 4.61 cm.",
+   "retired": false
+  },
+  "408": {
+   "answer_index": 1,
+   "explanation": "PA² = PB × PC = 4 × 9 = 36, so PA = 6 cm.",
+   "retired": false
+  },
+  "411": {
+   "answer_index": 1,
+   "explanation": "Area = ½|1(4 − 2) + 3(2 − 2) + 5(2 − 4)| = ½|2 − 10| = 4 sq units.",
+   "retired": false
+  },
+  "412": {
+   "answer_index": 1,
+   "explanation": "Sides are 3 : 4, so surface areas are 9 : 16.",
+   "retired": false
+  },
+  "431": {
+   "answer_index": 1,
+   "explanation": "r = (9 + 12 − 15)/2 = 3 cm.",
+   "retired": false
+  },
+  "432": {
+   "answer_index": 1,
+   "explanation": "Sector area = ½ × r × arc, so 38.5 = ½ × 7 × arc and arc = 11 cm.",
+   "retired": false
+  },
+  "458": {
+   "answer_index": 2,
+   "explanation": "The chord touches the smaller circle, so it is 5 cm from the centre: length = 2√(13² − 5²) = 24 cm.",
+   "retired": false
+  },
+  "460": {
+   "answer_index": 1,
+   "explanation": "A cone has one-third the volume of the matching cylinder: 50 cm³.",
+   "retired": false
+  },
+  "461": {
+   "answer_index": 2,
+   "explanation": "Surface area scales with side²: 1.2² = 1.44, a 44% increase.",
+   "retired": false
+  },
+  "482": {
+   "answer_index": 1,
+   "explanation": "AD/DB = AE/EC, so EC = 6 × 5/3 = 10 cm.",
+   "retired": false
+  },
+  "483": {
+   "answer_index": 0,
+   "explanation": "r = √(12² + 5²) = 13, so the chord at 12 cm is 2√(169 − 144) = 10 cm.",
+   "retired": false
+  },
+  "484": {
+   "answer_index": 1,
+   "explanation": "Other side = √(17² − 8²) = 15, so r = (8 + 15 − 17)/2 = 3 cm.",
+   "retired": false
+  },
+  "486": {
+   "answer_index": 2,
+   "explanation": "∠OAP = 90°, so ∠AOP = 180° − 90° − 30° = 60°.",
+   "retired": false
+  },
+  "527": {
+   "answer_index": 1,
+   "explanation": "A cone has one-third the volume of the matching cylinder: 40 cm³.",
+   "retired": false
+  },
+  "546": {
+   "answer_index": 0,
+   "explanation": "r = √(25² − 24²) = 7, so the area is 49π.",
+   "retired": false
+  },
+  "547": {
+   "answer_index": 0,
+   "explanation": "AB/AC = 3/4, so AC = 9 × 4/3 = 12 cm.",
+   "retired": false
+  },
+  "557": {
+   "answer_index": 1,
+   "explanation": "PO = √(12² + 5²) = 13 cm.",
+   "retired": false
+  },
+  "776": {
+   "answer_index": 2,
+   "explanation": "Distance = √(10² − 6²) = 8 cm.",
+   "retired": false
+  },
+  "154": {
+   "answer_index": 0,
+   "explanation": "4πr² = 616 gives r² = 49, r = 7. Volume = 4/3 × 22/7 × 343 ≈ 1437.33 cu cm.",
+   "retired": false,
+   "options": [
+    "1437.33 cu cm",
+    "1452 cu cm",
+    "1512 cu cm",
+    "1620 cu cm"
+   ]
+  },
+  "211": {
+   "answer_index": 0,
+   "explanation": "AD/AB = 3/7, so ADE/ABC = 9/49 and ABC = 27 × 49/9 = 147. DBCE = 147 − 27 = 120 sq cm.",
+   "retired": false,
+   "options": [
+    "120 sq cm",
+    "108 sq cm",
+    "81 sq cm",
+    "54 sq cm"
+   ]
+  },
+  "554": {
+   "answer_index": 1,
+   "explanation": "AD/AB = 2/5, so ADE/ABC = 4/25 and ABC = 200. DBCE = 200 − 32 = 168 sq cm.",
+   "retired": false,
+   "options": [
+    "128 sq cm",
+    "168 sq cm",
+    "112 sq cm",
+    "96 sq cm"
+   ]
+  },
+  "555": {
+   "answer_index": 0,
+   "explanation": "TSA = πr(r + l) = π × 5 × 18 = 90π sq cm.",
+   "retired": false,
+   "options": [
+    "90π sq cm",
+    "130π sq cm",
+    "150π sq cm",
+    "180π sq cm"
+   ]
   }
  },
  "reviewed_to": 1243,
- "note": "Dec 2026: kept only questions re-solved by solve_geometry.py (keys fixed); sample was ~47% wrong; rest retired"
+ "note": "Dec 2026: kept only questions re-solved by solve_geometry.py (keys fixed); sample was ~47% wrong; rest retired 2026-12-29: hand-solved one question per unparsed template (top 100); restored only well-posed ones, explanations rewritten."
 }

@@ -36,15 +36,8 @@
   35,
   36,
   37,
-  38,
-  39,
-  40,
   41,
-  42,
-  43,
   44,
-  45,
-  46,
   47,
   48,
   49,
@@ -60,7 +53,6 @@
   59,
   60,
   61,
-  62,
   63,
   64,
   65,
@@ -70,12 +62,8 @@
   69,
   70,
   71,
-  72,
-  73,
   74,
   75,
-  76,
-  77,
   78,
   79,
   80,
@@ -93,9 +81,7 @@
   92,
   93,
   94,
-  95,
   97,
-  99,
   100,
   101,
   102,
@@ -116,10 +102,6 @@
   122,
   123,
   124,
-  125,
-  126,
-  128,
-  129,
   130,
   131,
   132,
@@ -142,16 +124,11 @@
   152,
   153,
   154,
-  155,
   156,
   157,
-  158,
-  159,
   160,
   161,
   162,
-  163,
-  164,
   165,
   166,
   167,
@@ -181,15 +158,12 @@
   191,
   192,
   193,
-  194,
-  195,
   196,
   197,
   198,
   199,
   200,
   201,
-  202,
   203,
   204,
   205,
@@ -224,11 +198,7 @@
   234,
   235,
   236,
-  237,
   239,
-  240,
-  241,
-  242,
   243,
   244,
   245,
@@ -256,14 +226,7 @@
   270,
   271,
   272,
-  273,
-  274,
-  275,
-  276,
   277,
-  278,
-  279,
-  281,
   282,
   283,
   284,
@@ -290,11 +253,9 @@
   307,
   308,
   309,
-  310,
   311,
   312,
   313,
-  314,
   315,
   316,
   317,
@@ -326,11 +287,6 @@
   343,
   344,
   345,
-  346,
-  347,
-  348,
-  349,
-  350,
   351,
   352,
   353,
@@ -360,11 +316,6 @@
   377,
   378,
   379,
-  380,
-  381,
-  382,
-  383,
-  384,
   385,
   386,
   387,
@@ -393,11 +344,7 @@
   410,
   411,
   412,
-  415,
-  416,
   417,
-  418,
-  420,
   421,
   422,
   423,
@@ -416,14 +363,7 @@
   445,
   446,
   447,
-  448,
-  449,
-  450,
-  451,
-  452,
-  454,
   455,
-  456,
   457,
   458,
   459,
@@ -448,12 +388,8 @@
   481,
   482,
   483,
-  484,
-  485,
   487,
-  489,
   490,
-  491,
   492,
   493,
   494,
@@ -476,7 +412,6 @@
   517,
   518,
   519,
-  521,
   522,
   523,
   524,
@@ -562,12 +497,8 @@
   615,
   616,
   617,
-  618,
-  620,
   621,
   622,
-  623,
-  625,
   626,
   627,
   628,
@@ -590,15 +521,12 @@
   651,
   652,
   653,
-  655,
   656,
   657,
   658,
-  659,
   660,
   661,
   662,
-  663,
   665,
   666,
   667,
@@ -628,9 +556,6 @@
   691,
   692,
   693,
-  694,
-  695,
-  696,
   697,
   698,
   699,
@@ -664,15 +589,9 @@
   727,
   728,
   729,
-  730,
   731,
   732,
-  733,
   734,
-  735,
-  736,
-  737,
-  738,
   739,
   741,
   742,
@@ -704,7 +623,6 @@
   768,
   769,
   770,
-  771,
   772,
   773,
   774,
@@ -744,7 +662,6 @@
   808,
   809,
   810,
-  811,
   812,
   813,
   814,
@@ -1698,8 +1615,441 @@
   },
   "1287": {
    "explanation": "z = (x − mean) ÷ SD = (1575 − 1500) ÷ 75 = 1."
+  },
+  "278": {
+   "answer_index": 1,
+   "explanation": "50 and 90 are 2 standard deviations either side of 70; for roughly normal data about 95% of scores lie within 2 SD.",
+   "retired": false
+  },
+  "279": {
+   "answer_index": 1,
+   "explanation": "IQR = Q3 − Q1, so Q3 = 30 + 20 = 50.",
+   "retired": false
+  },
+  "694": {
+   "answer_index": 0,
+   "explanation": "Adding 5 shifts the mean to 15 but does not change the spread, so the SD stays 2.",
+   "retired": false
+  },
+  "695": {
+   "answer_index": 1,
+   "explanation": "Highest = lowest + range = 10 + 20 = 30.",
+   "retired": false
+  },
+  "811": {
+   "answer_index": 0,
+   "explanation": "When the mean (10) is below the median (12), the long tail is on the left: the data is skewed to the left.",
+   "retired": false
+  },
+  "730": {
+   "answer_index": 1,
+   "explanation": "y = (slope)x + (intercept) = 2x + 3.",
+   "retired": false
+  },
+  "38": {
+   "answer_index": 2,
+   "explanation": "Sum = 5 × 14 = 70, so x = 70 − (10 + 12 + 15 + 18) = 15.",
+   "retired": false
+  },
+  "39": {
+   "answer_index": 1,
+   "explanation": "Sum = 70, so x = 13. Sorted: 10, 12, 13, 15, 20, so the median is 13.",
+   "retired": false
+  },
+  "42": {
+   "answer_index": 2,
+   "explanation": "The modal class has the highest frequency: 20-30 (12).",
+   "retired": false
+  },
+  "43": {
+   "answer_index": 3,
+   "explanation": "Variance = SD² = 4² = 16.",
+   "retired": false
+  },
+  "45": {
+   "answer_index": 0,
+   "explanation": "For positive skew, Mean > Median > Mode. Empirically Mode ≈ 3 Median − 2 Mean, so Mean ≈ (3 × 30 − 25)/2 = 32.5.",
+   "retired": false
+  },
+  "62": {
+   "answer_index": 1,
+   "explanation": "Σx² of the first 10 = 10(9 + 15²) = 2340. Adding 12 and 18: Σx = 180, Σx² = 2340 + 144 + 324 = 2808. Mean = 15, variance = 2808/12 − 225 = 9, so SD = 3.",
+   "retired": false
+  },
+  "72": {
+   "answer_index": 0,
+   "explanation": "3 + 5 + x + 9 = 4 × 6 = 24, so x = 7.",
+   "retired": false
+  },
+  "73": {
+   "answer_index": 0,
+   "explanation": "Mean: (60 + 5) × 2 = 130. Adding does not change SD; doubling does: 8 × 2 = 16.",
+   "retired": false
+  },
+  "76": {
+   "answer_index": 0,
+   "explanation": "SD = √25 = 5, so CV = 5/50 × 100 = 10%.",
+   "retired": false
+  },
+  "77": {
+   "answer_index": 2,
+   "explanation": "Y = 45 + 2.5 × 10 = 70.",
+   "retired": false
+  },
+  "95": {
+   "answer_index": 0,
+   "explanation": "Sum = 5 × 18 = 90, so x = 90 − (12 + 15 + 18 + 21) = 24.",
+   "retired": false
+  },
+  "99": {
+   "answer_index": 0,
+   "explanation": "Six of the 36 outcomes give 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). 6/36 = 1/6.",
+   "retired": false
+  },
+  "125": {
+   "answer_index": 2,
+   "explanation": "Undecided = 100 − 60 − 25 = 15%.",
+   "retired": false
+  },
+  "126": {
+   "answer_index": 0,
+   "explanation": "P(no rain on a day) = 0.7, so for two days 0.7 × 0.7 = 0.49.",
+   "retired": false
+  },
+  "128": {
+   "answer_index": 0,
+   "explanation": "Blue / total = 7/(5 + 7 + 8) = 7/20.",
+   "retired": false
+  },
+  "129": {
+   "answer_index": 3,
+   "explanation": "Mean = 6; squared deviations 16, 4, 0, 4, 16 sum to 40; population variance = 40/5 = 8.",
+   "retired": false
+  },
+  "155": {
+   "answer_index": 0,
+   "explanation": "Total = 5 × 24 = 120, so the other four sum to 120 − 30 = 90.",
+   "retired": false
+  },
+  "158": {
+   "answer_index": 1,
+   "explanation": "Expected defectives = 25 × 0.08 = 2.",
+   "retired": false
+  },
+  "159": {
+   "answer_index": 1,
+   "explanation": "IQR = Q3 − Q1 = 30 − 18 = 12.",
+   "retired": false
+  },
+  "164": {
+   "answer_index": 1,
+   "explanation": "SD = √16 = 4.",
+   "retired": false
+  },
+  "194": {
+   "answer_index": 2,
+   "explanation": "Adding 5 to every number adds 5 to the mean: 25.",
+   "retired": false
+  },
+  "195": {
+   "answer_index": 1,
+   "explanation": "Highest = 20 + 30 = 50.",
+   "retired": false
+  },
+  "202": {
+   "answer_index": 1,
+   "explanation": "IQR = 20 − 10 = 10.",
+   "retired": false
+  },
+  "237": {
+   "answer_index": 1,
+   "explanation": "z = (12 − 10)/2 = 1.",
+   "retired": false
+  },
+  "240": {
+   "answer_index": 1,
+   "explanation": "Adding a constant does not change the SD: still 4.",
+   "retired": false
+  },
+  "241": {
+   "answer_index": 0,
+   "explanation": "Scaling by 0.5 halves the range: 5.",
+   "retired": false
+  },
+  "242": {
+   "answer_index": 0,
+   "explanation": "Subtracting 3 from each lowers the mean by 3: 12.",
+   "retired": false
+  },
+  "273": {
+   "answer_index": 2,
+   "explanation": "New mean = 20 + 5 = 25.",
+   "retired": false
+  },
+  "274": {
+   "answer_index": 1,
+   "explanation": "Highest = 10 + 30 = 40.",
+   "retired": false
+  },
+  "275": {
+   "answer_index": 2,
+   "explanation": "The mode is the value that occurs most often.",
+   "retired": false
+  },
+  "276": {
+   "answer_index": 2,
+   "explanation": "Multiplying by 2 doubles the SD: 10.",
+   "retired": false
+  },
+  "281": {
+   "answer_index": 1,
+   "explanation": "CV = SD/mean, so SD = 0.5 × 20 = 10.",
+   "retired": false
+  },
+  "310": {
+   "answer_index": 1,
+   "explanation": "With 10 values the median is the average of the 5th and 6th values.",
+   "retired": false
+  },
+  "314": {
+   "answer_index": 2,
+   "explanation": "For roughly normal data about 68% lies within one SD of the mean.",
+   "retired": false
+  },
+  "346": {
+   "answer_index": 3,
+   "explanation": "Coffee : tea = 60 : 40 = 3 : 2.",
+   "retired": false
+  },
+  "347": {
+   "answer_index": 1,
+   "explanation": "Doubling every value doubles the SD: 10.",
+   "retired": false
+  },
+  "348": {
+   "answer_index": 2,
+   "explanation": "For roughly normal data about 68% lies within one SD of the mean.",
+   "retired": false
+  },
+  "349": {
+   "answer_index": 3,
+   "explanation": "The total rises by 10 × 5 = 50, so the mean rises by 50/20 = 2.5 to 12.5.",
+   "retired": false
+  },
+  "350": {
+   "answer_index": 2,
+   "explanation": "Multiplying by 3 triples the IQR: 60.",
+   "retired": false
+  },
+  "380": {
+   "answer_index": 3,
+   "explanation": "Multiplying by 3 multiplies the variance by 3² = 9: 144.",
+   "retired": false
+  },
+  "381": {
+   "answer_index": 2,
+   "explanation": "Adding 5 raises the mean to 75; the SD stays 10.",
+   "retired": false
+  },
+  "382": {
+   "answer_index": 2,
+   "explanation": "Increasing all values by 20% scales the median: 30 × 1.2 = 36.",
+   "retired": false
+  },
+  "383": {
+   "answer_index": 3,
+   "explanation": "Doubling doubles both: mean 80, SD 16.",
+   "retired": false
+  },
+  "384": {
+   "answer_index": 0,
+   "explanation": "Decreasing by 10% scales the range by 0.9: 36.",
+   "retired": false
+  },
+  "415": {
+   "answer_index": 2,
+   "explanation": "Largest = 5 + 10 = 15.",
+   "retired": false
+  },
+  "416": {
+   "answer_index": 2,
+   "explanation": "Multiplying by 3 triples the SD: 6.",
+   "retired": false
+  },
+  "418": {
+   "answer_index": 1,
+   "explanation": "SD = √16 = 4.",
+   "retired": false
+  },
+  "420": {
+   "answer_index": 2,
+   "explanation": "r = 0.8 is close to +1, a strong positive relationship.",
+   "retired": false
+  },
+  "448": {
+   "answer_index": 2,
+   "explanation": "Doubling every value doubles the median: 30.",
+   "retired": false
+  },
+  "449": {
+   "answer_index": 2,
+   "explanation": "Adding 2 to each value adds 2 to the mode: 14.",
+   "retired": false
+  },
+  "450": {
+   "answer_index": 2,
+   "explanation": "Multiplying by 3 triples the SD: 15.",
+   "retired": false
+  },
+  "451": {
+   "answer_index": 2,
+   "explanation": "Doubling doubles the range: 40.",
+   "retired": false
+  },
+  "452": {
+   "answer_index": 2,
+   "explanation": "Multiplying by 4 multiplies the variance by 16: 256.",
+   "retired": false
+  },
+  "454": {
+   "answer_index": 0,
+   "explanation": "Scaling multiplies both the SD and the mean by 5, so CV = SD/mean is unchanged at 20%.",
+   "retired": false,
+   "options": [
+    "20%",
+    "40%",
+    "60%",
+    "100%"
+   ]
+  },
+  "456": {
+   "answer_index": 2,
+   "explanation": "Multiplying by 3 triples the IQR: 30.",
+   "retired": false
+  },
+  "484": {
+   "answer_index": 2,
+   "explanation": "60% of 100 = 60.",
+   "retired": false
+  },
+  "485": {
+   "answer_index": 1,
+   "explanation": "Sorted: 1, 2, 3, 4, 5; the middle value is 3.",
+   "retired": false
+  },
+  "489": {
+   "answer_index": 3,
+   "explanation": "For roughly normal data about 95% lies within two SDs of the mean.",
+   "retired": false
+  },
+  "491": {
+   "answer_index": 0,
+   "explanation": "Lower CV means less relative variation, so the 20% dataset is more consistent.",
+   "retired": false
+  },
+  "521": {
+   "answer_index": 0,
+   "explanation": "Adding 2 raises the mean to 17; the SD stays 3.",
+   "retired": false
+  },
+  "618": {
+   "answer_index": 2,
+   "explanation": "New mean = 30 + 5 = 35.",
+   "retired": false
+  },
+  "620": {
+   "answer_index": 3,
+   "explanation": "P(coffee) = 60/100 = 0.6.",
+   "retired": false
+  },
+  "623": {
+   "answer_index": 2,
+   "explanation": "The range is exactly that difference: 30.",
+   "retired": false
+  },
+  "625": {
+   "answer_index": 3,
+   "explanation": "Doubling doubles the IQR: 20.",
+   "retired": false
+  },
+  "655": {
+   "answer_index": 1,
+   "explanation": "z = (180 − 170)/5 = 2.",
+   "retired": false
+  },
+  "659": {
+   "answer_index": 1,
+   "explanation": "Adding 5 raises the mean by 5; the SD is unchanged.",
+   "retired": false
+  },
+  "663": {
+   "answer_index": 0,
+   "explanation": "R² = 0.7 means 70% of the variance in Y is explained by the model.",
+   "retired": false
+  },
+  "696": {
+   "answer_index": 2,
+   "explanation": "P(A) = 60/100 = 0.6.",
+   "retired": false
+  },
+  "733": {
+   "answer_index": 0,
+   "explanation": "R² = r² = 0.8² = 0.64.",
+   "retired": false
+  },
+  "735": {
+   "answer_index": 1,
+   "explanation": "Variance = 5² = 25.",
+   "retired": false
+  },
+  "736": {
+   "answer_index": 1,
+   "explanation": "Lower bound = 15 − 2 = 13.",
+   "retired": false
+  },
+  "737": {
+   "answer_index": 1,
+   "explanation": "That difference is the IQR itself: 10.",
+   "retired": false
+  },
+  "738": {
+   "answer_index": 0,
+   "explanation": "p = 0.01 is below α = 0.05, so reject the null hypothesis.",
+   "retired": false
+  },
+  "771": {
+   "answer_index": 0,
+   "explanation": "r = 0.8 indicates a strong positive relationship.",
+   "retired": false
+  },
+  "163": {
+   "answer_index": 0,
+   "explanation": "6 of the 36 outcomes sum to 7, so the probability is 1/6.",
+   "retired": false
+  },
+  "40": {
+   "answer_index": 2,
+   "explanation": "The new total is 6 × 80 = 480 and the five scores sum to 400, so the sixth is 80.",
+   "retired": false,
+   "options": [
+    "85",
+    "90",
+    "80",
+    "100"
+   ]
+  },
+  "46": {
+   "answer_index": 0,
+   "explanation": "N = 40, so Q3 is the 30th value. Cumulative frequencies 5, 13, 25, 35 put it in 30-40: Q3 = 30 + (30 − 25)/10 × 10 = 35.",
+   "retired": false,
+   "options": [
+    "35",
+    "36.25",
+    "37.50",
+    "38.33"
+   ]
   }
  },
  "reviewed_to": 1302,
- "note": "2026-12-26: re-solved by generators/solve_statistics.py (mean/median/mode/range of listed sets, z-scores, variance/SD, shifts and scaling, CV). About a quarter of checkable keys were wrong (z-scores rounded to a wrong option, CV, new-mean), and a hand sample of 30 had ~8 wrong or meaningless (range/IQR 'skewed' conclusions, contradictory data), so only verified items are kept."
+ "note": "2026-12-26: re-solved by generators/solve_statistics.py (mean/median/mode/range of listed sets, z-scores, variance/SD, shifts and scaling, CV). About a quarter of checkable keys were wrong (z-scores rounded to a wrong option, CV, new-mean), and a hand sample of 30 had ~8 wrong or meaningless (range/IQR 'skewed' conclusions, contradictory data), so only verified items are kept. 2026-12-29: hand-solved one question per unparsed template (top 110); restored only well-defined computations/definitions, skipped vague skewness/\"spread is large\" items; explanations rewritten."
 }

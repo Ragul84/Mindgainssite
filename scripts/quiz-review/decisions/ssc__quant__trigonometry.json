@@ -6,9 +6,7 @@
   8,
   9,
   10,
-  11,
   12,
-  13,
   14,
   15,
   16,
@@ -40,7 +38,6 @@
   42,
   43,
   44,
-  45,
   46,
   47,
   48,
@@ -67,7 +64,6 @@
   69,
   70,
   71,
-  72,
   73,
   74,
   75,
@@ -87,11 +83,9 @@
   89,
   90,
   91,
-  92,
   93,
   94,
   95,
-  96,
   97,
   98,
   99,
@@ -111,9 +105,7 @@
   113,
   114,
   115,
-  116,
   117,
-  118,
   119,
   120,
   121,
@@ -147,7 +139,6 @@
   149,
   150,
   151,
-  152,
   153,
   154,
   155,
@@ -156,7 +147,6 @@
   158,
   159,
   160,
-  161,
   162,
   163,
   164,
@@ -176,12 +166,10 @@
   178,
   179,
   180,
-  181,
   182,
   183,
   184,
   185,
-  187,
   189,
   190,
   191,
@@ -197,7 +185,6 @@
   207,
   208,
   209,
-  213,
   214,
   216,
   217,
@@ -221,8 +208,6 @@
   241,
   242,
   243,
-  244,
-  246,
   248,
   249,
   250,
@@ -233,9 +218,7 @@
   261,
   262,
   263,
-  264,
   265,
-  266,
   267,
   268,
   269,
@@ -262,7 +245,6 @@
   291,
   292,
   294,
-  295,
   299,
   300,
   301,
@@ -274,9 +256,7 @@
   307,
   308,
   309,
-  310,
   311,
-  312,
   313,
   314,
   316,
@@ -308,7 +288,6 @@
   352,
   353,
   354,
-  355,
   356,
   357,
   358,
@@ -352,8 +331,6 @@
   397,
   398,
   399,
-  400,
-  401,
   402,
   403,
   404,
@@ -367,7 +344,6 @@
   412,
   413,
   414,
-  415,
   416,
   417,
   418,
@@ -378,11 +354,9 @@
   423,
   424,
   425,
-  426,
   427,
   428,
   429,
-  430,
   431,
   432,
   433,
@@ -398,10 +372,7 @@
   443,
   444,
   445,
-  446,
-  447,
   450,
-  451,
   453,
   456,
   457,
@@ -418,7 +389,6 @@
   475,
   476,
   477,
-  482,
   483,
   484,
   486,
@@ -433,8 +403,6 @@
   498,
   499,
   500,
-  501,
-  502,
   503,
   504,
   505,
@@ -457,9 +425,7 @@
   522,
   523,
   524,
-  526,
   527,
-  528,
   532,
   533,
   534,
@@ -469,11 +435,8 @@
   538,
   539,
   540,
-  541,
   542,
-  543,
   544,
-  545,
   546,
   547,
   548,
@@ -529,8 +492,6 @@
   598,
   599,
   600,
-  601,
-  602,
   603,
   604,
   605,
@@ -546,7 +507,6 @@
   615,
   616,
   617,
-  618,
   619,
   620,
   621,
@@ -582,9 +542,6 @@
   655,
   656,
   657,
-  658,
-  659,
-  660,
   661,
   662,
   663,
@@ -603,7 +560,6 @@
   676,
   677,
   678,
-  679,
   680,
   682,
   683,
@@ -619,7 +575,6 @@
   693,
   697,
   698,
-  699,
   700,
   701,
   703,
@@ -639,8 +594,6 @@
   717,
   721,
   722,
-  723,
-  724,
   725,
   726,
   727,
@@ -652,13 +605,9 @@
   733,
   734,
   735,
-  736,
-  737,
   738,
   739,
   740,
-  741,
-  742,
   743,
   744,
   745,
@@ -687,7 +636,6 @@
   768,
   769,
   770,
-  771,
   772,
   773,
   774,
@@ -697,7 +645,6 @@
   778,
   779,
   780,
-  781,
   782,
   784,
   785,
@@ -723,8 +670,6 @@
   808,
   809,
   810,
-  811,
-  812,
   813,
   814,
   815,
@@ -799,7 +744,6 @@
   889,
   890,
   891,
-  892,
   893,
   894,
   895,
@@ -819,7 +763,6 @@
   910,
   911,
   912,
-  913,
   914,
   915,
   916,
@@ -854,8 +797,6 @@
   946,
   947,
   948,
-  949,
-  950,
   951,
   952,
   953,
@@ -914,7 +855,6 @@
   1007,
   1008,
   1010,
-  1011,
   1013,
   1014,
   1016,
@@ -986,7 +926,6 @@
   1107,
   1108,
   1109,
-  1110,
   1111,
   1112,
   1113,
@@ -1181,7 +1120,9 @@
  ],
  "fix": {
   "528": {
-   "question": "Sin 45° + cos 45° equals:"
+   "answer_index": 1,
+   "explanation": "√2/2 + √2/2 = √2.",
+   "retired": false
   },
   "538": {
    "question": "Sin 30° + cos 60° equals:"
@@ -2154,8 +2095,332 @@
   },
   "1256": {
    "explanation": "Take the acute angle with cot θ = 1/2; substituting gives 2."
+  },
+  "618": {
+   "answer_index": 0,
+   "explanation": "cot 80° = tan 10° and tan 80° = cot 10°, so the top is sec²10° − tan²10° = 1 and the bottom is cosec²10° − cot²10° = 1. The value is 1.",
+   "retired": false
+  },
+  "660": {
+   "answer_index": 1,
+   "explanation": "(1 − tan²θ)/(1 + tan²θ) = cos²θ − sin²θ = 2cos²θ − 1 = 2/9 − 1 = −7/9.",
+   "retired": false
+  },
+  "181": {
+   "answer_index": 2,
+   "explanation": "(1/2 + 1/2)/(√3/2 + √3/2) = 1/√3.",
+   "retired": false
+  },
+  "312": {
+   "answer_index": 2,
+   "explanation": "One factor is cos 90° = 0, so the product is 0.",
+   "retired": false
+  },
+  "1110": {
+   "answer_index": 0,
+   "explanation": "cos x = 4/5, so sin x = 3/5 and tan x = 3/4.",
+   "retired": false
+  },
+  "72": {
+   "answer_index": 0,
+   "explanation": "sin 45° = cos 45°, so the ratio (tan 45°) is 1.",
+   "retired": false
+  },
+  "161": {
+   "answer_index": 1,
+   "explanation": "sec²θ − tan²θ = 1, so sec θ − tan θ = 1/(sec θ + tan θ) = 1/2.",
+   "retired": false
+  },
+  "602": {
+   "answer_index": 0,
+   "explanation": "sin θ = 5/13, tan θ = 5/12. Top = 5/12 + 5/13 = 125/156; bottom = 25/13. Value = 125/156 × 13/25 = 5/12.",
+   "retired": false
+  },
+  "11": {
+   "answer_index": 0,
+   "explanation": "7sin²θ + 3(1 − sin²θ) = 4 gives sin²θ = 1/4, so θ = 30° and tan θ = 1/√3.",
+   "retired": false
+  },
+  "45": {
+   "answer_index": 3,
+   "explanation": "The denominator 5sin θ − 4cos θ is 0, so the expression is undefined.",
+   "retired": false
+  },
+  "92": {
+   "answer_index": 0,
+   "explanation": "Use a 3-4-5 triangle: sin θ = 3/5, cos θ = 4/5, sum = 7/5.",
+   "retired": false
+  },
+  "96": {
+   "answer_index": 0,
+   "explanation": "cos θ = 5/13, so sin θ = 12/13 and tan θ = 12/5.",
+   "retired": false
+  },
+  "116": {
+   "answer_index": 0,
+   "explanation": "cos θ = √(1 − 64/289) = 15/17.",
+   "retired": false
+  },
+  "118": {
+   "answer_index": 1,
+   "explanation": "1/2 × 1/2 + √3/2 × √3/2 = 1/4 + 3/4 = 1.",
+   "retired": false
+  },
+  "152": {
+   "answer_index": 1,
+   "explanation": "sin θ = 12/13, so cot θ = cos θ/sin θ = 5/12.",
+   "retired": false
+  },
+  "187": {
+   "answer_index": 0,
+   "explanation": "cos θ = 3/5, so sin θ = 4/5 and cosec θ = 5/4.",
+   "retired": false
+  },
+  "213": {
+   "answer_index": 1,
+   "explanation": "(1/2 + 1/2)/1 = 1.",
+   "retired": false
+  },
+  "244": {
+   "answer_index": 0,
+   "explanation": "Top = 1 + 1 = 2; bottom = 2 + 2/√3. The value is 2/(2 + 2/√3).",
+   "retired": false
+  },
+  "246": {
+   "answer_index": 1,
+   "explanation": "sin 65° = cos 25°, so the sum is sin²25° + cos²25° = 1.",
+   "retired": false
+  },
+  "264": {
+   "answer_index": 0,
+   "explanation": "cos θ = 15/17, so tan θ = 8/15.",
+   "retired": false
+  },
+  "266": {
+   "answer_index": 2,
+   "explanation": "cos θ = 1/sec θ = 5/13.",
+   "retired": false
+  },
+  "295": {
+   "answer_index": 1,
+   "explanation": "sin 45° + cos 45° = 2/√2 = √2, and (√2)² = 2.",
+   "retired": false
+  },
+  "310": {
+   "answer_index": 1,
+   "explanation": "cos θ = 5/13, so sin θ = 12/13 and cosec θ = 13/12.",
+   "retired": false
+  },
+  "355": {
+   "answer_index": 1,
+   "explanation": "sec²θ − tan²θ = 1 for every θ.",
+   "retired": false
+  },
+  "400": {
+   "answer_index": 1,
+   "explanation": "cosec²45° = sec²45° = 2, so the sum is 4.",
+   "retired": false
+  },
+  "401": {
+   "answer_index": 0,
+   "explanation": "Divide by cos θ: (5tan θ − 3)/(5tan θ + 2) = (4 − 3)/(4 + 2) = 1/6.",
+   "retired": false
+  },
+  "415": {
+   "answer_index": 0,
+   "explanation": "cos²θ = 1/4 and sin²θ = 3/4, so 4(1/4) + 3/4 = 7/4.",
+   "retired": false
+  },
+  "430": {
+   "answer_index": 1,
+   "explanation": "Divide by cos θ: (tan θ + 1)/(tan θ − 1) = (7/4)/(−1/4) = −7.",
+   "retired": false
+  },
+  "446": {
+   "answer_index": 0,
+   "explanation": "cos θ = √(1 − 9/25) = 4/5 in the first quadrant.",
+   "retired": false
+  },
+  "447": {
+   "answer_index": 0,
+   "explanation": "cos θ = 3/5, so cot θ = 3/4.",
+   "retired": false
+  },
+  "451": {
+   "answer_index": 0,
+   "explanation": "cos²θ = 1 − 0.36 = 0.64.",
+   "retired": false
+  },
+  "482": {
+   "answer_index": 0,
+   "explanation": "(2 + 2)/(1 + 1) = 2.",
+   "retired": false
+  },
+  "501": {
+   "answer_index": 1,
+   "explanation": "cos θ = 5/13, sin θ = 12/13, so cot θ = 5/12.",
+   "retired": false
+  },
+  "502": {
+   "answer_index": 2,
+   "explanation": "√3/2 × √3/2 + 1/2 × 1/2 = 3/4 + 1/4 = 1.",
+   "retired": false
+  },
+  "526": {
+   "answer_index": 0,
+   "explanation": "cos 60° = 1/2.",
+   "retired": false
+  },
+  "541": {
+   "answer_index": 1,
+   "explanation": "cot 80° = tan 10°, so the first bracket is 1; tan 70° = cot 20°, so the second is 1. Product = 1.",
+   "retired": false
+  },
+  "543": {
+   "answer_index": 2,
+   "explanation": "The top is 1/4 + 3/4 = 1 and tan 45° = 1, so the value is 1.",
+   "retired": false
+  },
+  "545": {
+   "answer_index": 0,
+   "explanation": "sin θ = 4/5, so cos θ = 3/5 and 5cos θ = 3.",
+   "retired": false
+  },
+  "601": {
+   "answer_index": 1,
+   "explanation": "tan 1° tan 89° = 1 and tan 2° tan 88° = 1, so the product is 1.",
+   "retired": false
+  },
+  "658": {
+   "answer_index": 2,
+   "explanation": "sec θ − tan θ = 1/5. Adding to sec θ + tan θ = 5: 2sec θ = 26/5, so sec θ = 13/5.",
+   "retired": false
+  },
+  "659": {
+   "answer_index": 1,
+   "explanation": "sin²θ = 1/4, cos²θ = 3/4, so tan²θ = 1/3.",
+   "retired": false
+  },
+  "679": {
+   "answer_index": 0,
+   "explanation": "sin 30° + cos 30° = 1/2 + √3/2, the same as sin 60° + cos 60°, so the value is 1.",
+   "retired": false
+  },
+  "699": {
+   "answer_index": 0,
+   "explanation": "sin A = 3/5, tan A = 3/4. (3/4 + 3/5)/(9/5) = (27/20)(5/9) = 3/4.",
+   "retired": false
+  },
+  "723": {
+   "answer_index": 0,
+   "explanation": "(1 − 4/5)/(1 + 4/5) = (1/5)/(9/5) = 1/9.",
+   "retired": false
+  },
+  "724": {
+   "answer_index": 0,
+   "explanation": "(1/3 + 1/3)/(1/3 × 1/3) = (2/3)/(1/9) = 6.",
+   "retired": false
+  },
+  "736": {
+   "answer_index": 0,
+   "explanation": "sin θ + 1/sin θ = 2 only when sin θ = 1, so sin²θ + cosec²θ = 1 + 1 = 2.",
+   "retired": false
+  },
+  "737": {
+   "answer_index": 1,
+   "explanation": "Divide by cos θ: (tan θ + 1)/(tan θ − 1) = (17/12)/(−7/12) = −17/7.",
+   "retired": false,
+   "options": [
+    "17/7",
+    "−17/7",
+    "7/17",
+    "-7/17"
+   ]
+  },
+  "741": {
+   "answer_index": 1,
+   "explanation": "sec θ − tan θ = 1/(sec θ + tan θ) = 1/3.",
+   "retired": false
+  },
+  "742": {
+   "answer_index": 2,
+   "explanation": "Each of the 44 pairs tan k° tan(90° − k°) equals 1, and tan²45° = 1, so the sum is 45.",
+   "retired": false
+  },
+  "771": {
+   "answer_index": 0,
+   "explanation": "(1 + tan²θ)/(1 + cot²θ) = sec²θ/cosec²θ = tan²θ = (3/4)² = 9/16.",
+   "retired": false
+  },
+  "781": {
+   "answer_index": 1,
+   "explanation": "tan k° tan(90° − k°) = 1 for each pair and tan 45° = 1, so the product is 1.",
+   "retired": false
+  },
+  "811": {
+   "answer_index": 1,
+   "explanation": "cos θ = 4/5, so tan θ = 3/4.",
+   "retired": false
+  },
+  "812": {
+   "answer_index": 0,
+   "explanation": "cos(5π/6) = −cos(π/6) = −√3/2.",
+   "retired": false
+  },
+  "892": {
+   "answer_index": 2,
+   "explanation": "3x = 0, π, 2π, 3π, so x = 0, π/3, 2π/3, π: 4 solutions.",
+   "retired": false
+  },
+  "913": {
+   "answer_index": 3,
+   "explanation": "In the second quadrant cos α = −3/5, and cos(π − α) = −cos α = 3/5.",
+   "retired": false
+  },
+  "949": {
+   "answer_index": 0,
+   "explanation": "∏ sin(kπ/n) = n/2^(n−1), so for n = 9 it is 9/2⁸.",
+   "retired": false
+  },
+  "950": {
+   "answer_index": 1,
+   "explanation": "tan(π/2 + θ) = −cot θ. In the second quadrant cos θ = −4/5, so cot θ = −4/3 and the value is 4/3.",
+   "retired": false
+  },
+  "1011": {
+   "answer_index": 1,
+   "explanation": "With tan x = 1/3, the hypotenuse is √10, so sin x = 1/√10.",
+   "retired": false,
+   "options": [
+    "1/3",
+    "1/sqrt(10)",
+    "1",
+    "3/sqrt(10)"
+   ]
+  },
+  "426": {
+   "answer_index": 0,
+   "explanation": "(1/2 + 1/2)/(√3/2 + √3/2) = 1/√3.",
+   "retired": false,
+   "options": [
+    "1/√3",
+    "1/2",
+    "√3/2",
+    "2/√3"
+   ]
+  },
+  "13": {
+   "answer_index": 2,
+   "explanation": "Top = 1/2 + 1/2 + 1 = 2; bottom = 2 + 2 − 1 = 3. The value is 2/3.",
+   "retired": false,
+   "options": [
+    "1/2",
+    "1",
+    "2/3",
+    "2"
+   ]
   }
  },
  "reviewed_to": 1319,
- "note": "2026-12-26: re-solved numerically by generators/solve_numeric_expr.py (standard-angle values, given-ratio substitutions). 29 of 172 checkable keys were wrong, sign-ambiguous items (no quadrant given) retired, and a hand sample of 12 others had ~6 wrong, so only verified items are kept."
+ "note": "2026-12-26: re-solved numerically by generators/solve_numeric_expr.py (standard-angle values, given-ratio substitutions). 29 of 172 checkable keys were wrong, sign-ambiguous items (no quadrant given) retired, and a hand sample of 12 others had ~6 wrong, so only verified items are kept. 2026-12-29: hand-solved one question per retired template (top 90), dropping exact repeats; explanations rewritten."
 }
