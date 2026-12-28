@@ -1,14 +1,11 @@
 {
  "retire": [
   2,
-  3,
-  5,
   7,
   8,
   9,
   10,
   12,
-  13,
   15,
   16,
   17,
@@ -59,8 +56,6 @@
   70,
   71,
   72,
-  75,
-  78,
   79,
   82,
   83,
@@ -74,13 +69,11 @@
   91,
   92,
   95,
-  96,
   106,
   109,
   114,
   115,
   116,
-  117,
   118,
   119,
   122,
@@ -98,7 +91,6 @@
   143,
   144,
   148,
-  149,
   150,
   152,
   153,
@@ -109,10 +101,7 @@
   158,
   159,
   160,
-  161,
   162,
-  163,
-  165,
   166,
   168,
   169,
@@ -129,9 +118,7 @@
   186,
   189,
   193,
-  194,
   195,
-  196,
   197,
   201,
   202,
@@ -157,7 +144,6 @@
   228,
   230,
   231,
-  233,
   237,
   238,
   239,
@@ -170,7 +156,6 @@
   250,
   252,
   254,
-  257,
   258,
   259,
   261,
@@ -193,7 +178,6 @@
   285,
   286,
   287,
-  292,
   293,
   294,
   295,
@@ -216,7 +200,6 @@
   320,
   324,
   325,
-  327,
   328,
   331,
   332,
@@ -238,13 +221,9 @@
   363,
   368,
   369,
-  370,
   372,
-  373,
   374,
   375,
-  376,
-  377,
   378,
   382,
   383,
@@ -280,7 +259,6 @@
   417,
   418,
   419,
-  424,
   425,
   426,
   427,
@@ -289,15 +267,10 @@
   433,
   434,
   435,
-  436,
   438,
   439,
   440,
-  442,
-  444,
   446,
-  447,
-  450,
   453,
   454,
   455,
@@ -329,7 +302,6 @@
   500,
   501,
   502,
-  504,
   505,
   506,
   507,
@@ -351,8 +323,6 @@
   551,
   554,
   555,
-  556,
-  557,
   558,
   559,
   560,
@@ -420,8 +390,6 @@
   628,
   629,
   630,
-  631,
-  632,
   633,
   634,
   635,
@@ -530,7 +498,6 @@
   742,
   743,
   744,
-  746,
   749,
   750,
   751,
@@ -555,7 +522,6 @@
   783,
   784,
   785,
-  787,
   789,
   801,
   802,
@@ -569,7 +535,6 @@
   825,
   827,
   831,
-  834,
   835,
   839,
   842,
@@ -581,7 +546,6 @@
   849,
   851,
   853,
-  855,
   861,
   862,
   869,
@@ -749,7 +713,6 @@
   1140,
   1141,
   1142,
-  1143,
   1144,
   1145,
   1146,
@@ -806,7 +769,6 @@
   1201,
   1202,
   1203,
-  1204,
   1205,
   1206,
   1207,
@@ -910,7 +872,6 @@
   1341,
   1342,
   1343,
-  1344,
   1345,
   1346,
   1349,
@@ -3977,8 +3938,239 @@
   "1494": {
    "explanation": "Value 25, so the answer is 25.",
    "retired": false
+  },
+  "746": {
+   "answer_index": 1,
+   "explanation": "x² − 6x + 9 = (x − 3)², so both roots are 3.",
+   "retired": false
+  },
+  "834": {
+   "answer_index": 2,
+   "explanation": "1/a + 1/b = (a + b)/ab = 5/6.",
+   "retired": false
+  },
+  "5": {
+   "answer_index": 0,
+   "explanation": "x² + 1/x² = 3² − 2 = 7, so x⁴ + 1/x⁴ = 7² − 2 = 47.",
+   "retired": false
+  },
+  "117": {
+   "answer_index": 1,
+   "explanation": "ab = [(a + b)² − (a − b)²]/4 = (64 − 4)/4 = 15.",
+   "retired": false
+  },
+  "149": {
+   "answer_index": 1,
+   "explanation": "a² − b² = (a + b)(a − b) = 15 × 5 = 75.",
+   "retired": false
+  },
+  "504": {
+   "answer_index": 0,
+   "explanation": "Divide by x: x + 1/x = 5, so x² + 1/x² = 25 − 2 = 23.",
+   "retired": false
+  },
+  "855": {
+   "answer_index": 0,
+   "explanation": "x² − 5x − 6 = (x − 6)(x + 1), so the roots are 6 and −1.",
+   "retired": false,
+   "options": [
+    "6, -1",
+    "-6, 1",
+    "2, 3",
+    "1, -6"
+   ]
+  },
+  "1143": {
+   "answer_index": 2,
+   "explanation": "1/a + 1/b = (a + b)/ab = 6/5.",
+   "retired": false
+  },
+  "1344": {
+   "answer_index": 3,
+   "explanation": "Replace x by 1/x: 1/x² + 2/x − 4 = 0, i.e. −4x² + 2x + 1 = 0.",
+   "retired": false
+  },
+  "3": {
+   "answer_index": 0,
+   "explanation": "x² + 1/x² = 5² − 2 = 23.",
+   "retired": false
+  },
+  "13": {
+   "answer_index": 0,
+   "explanation": "P(2) = 8 − 4k + 24 − 8 = 0, so k = 6.",
+   "retired": false
+  },
+  "78": {
+   "answer_index": 1,
+   "explanation": "(x + 1/x)² = 14 + 2 = 16, and x > 0, so x + 1/x = 4.",
+   "retired": false
+  },
+  "96": {
+   "answer_index": 2,
+   "explanation": "(x − 1/x)² = 27 − 2 = 25, so x − 1/x = 5 (taking the positive root).",
+   "retired": false
+  },
+  "161": {
+   "answer_index": 2,
+   "explanation": "x³ − 1/x³ = (x − 1/x)³ + 3(x − 1/x) = 27 + 9 = 36.",
+   "retired": false
+  },
+  "163": {
+   "answer_index": 0,
+   "explanation": "x² + 1/x² = 14, so x⁴ + 1/x⁴ = 196 − 2 = 194.",
+   "retired": false
+  },
+  "165": {
+   "answer_index": 0,
+   "explanation": "xy = (49 − 9)/4 = 10.",
+   "retired": false
+  },
+  "194": {
+   "answer_index": 2,
+   "explanation": "x² + 1/x² = (x − 1/x)² + 2 = 18.",
+   "retired": false
+  },
+  "196": {
+   "answer_index": 2,
+   "explanation": "(x + y)² = 25 + 24 = 49, so x + y = 7 (taking the positive value).",
+   "retired": false
+  },
+  "257": {
+   "answer_index": 0,
+   "explanation": "(0.25)³ ÷ (0.25)² = 0.25.",
+   "retired": false
+  },
+  "292": {
+   "answer_index": 0,
+   "explanation": "x² + 1/x² = 5 − 2 = 3, so x⁴ + 1/x⁴ = 9 − 2 = 7.",
+   "retired": false
+  },
+  "327": {
+   "answer_index": 0,
+   "explanation": "(a − b)² = a² + b² − 2ab = 25 − 24 = 1.",
+   "retired": false
+  },
+  "370": {
+   "answer_index": 1,
+   "explanation": "A : C = (2/3)(4/5) = 8 : 15.",
+   "retired": false
+  },
+  "373": {
+   "answer_index": 1,
+   "explanation": "Together they do 1/6 + 1/9 = 5/18 a day, so 18/5 = 3.6 days.",
+   "retired": false
+  },
+  "376": {
+   "answer_index": 0,
+   "explanation": "Product = LCM × HCF = 180 × 15 = 2700.",
+   "retired": false
+  },
+  "377": {
+   "answer_index": 0,
+   "explanation": "SI = 1000 × 5 × 2/100 = ₹100.",
+   "retired": false
+  },
+  "424": {
+   "answer_index": 0,
+   "explanation": "4x² + 1/(4x²) = (2x + 1/(2x))² − 2 = 25 − 2 = 23.",
+   "retired": false
+  },
+  "436": {
+   "answer_index": 1,
+   "explanation": "a² − b² = 4 × 10 = 40.",
+   "retired": false
+  },
+  "442": {
+   "answer_index": 1,
+   "explanation": "2/3 × 6 = 4.",
+   "retired": false
+  },
+  "444": {
+   "answer_index": 1,
+   "explanation": "1 + 2 + 3 + 4 + 5 = 15.",
+   "retired": false
+  },
+  "447": {
+   "answer_index": 0,
+   "explanation": "Number = 6 × 5/2 = 15.",
+   "retired": false
+  },
+  "450": {
+   "answer_index": 0,
+   "explanation": "25 − 9 = 16.",
+   "retired": false
+  },
+  "557": {
+   "answer_index": 1,
+   "explanation": "(3^½)⁴ = 9 and 9^(3/2) = 27, so 9 × 27 = 243.",
+   "retired": false
+  },
+  "631": {
+   "answer_index": 0,
+   "explanation": "Sum of roots = k/3 = 5, so k = 15.",
+   "retired": false
+  },
+  "632": {
+   "answer_index": 2,
+   "explanation": "ab = [(a + b)² − (a² + b²)]/2 = (100 − 50)/2 = 25.",
+   "retired": false
+  },
+  "787": {
+   "answer_index": 1,
+   "explanation": "x/4 = 8, so x = 32.",
+   "retired": false,
+   "options": [
+    "28",
+    "32",
+    "30",
+    "31"
+   ]
+  },
+  "1204": {
+   "answer_index": 2,
+   "explanation": "The roots are 2 and 3, so a³ + b³ = 8 + 27 = 35.",
+   "retired": false,
+   "options": [
+    "50",
+    "60",
+    "35",
+    "64"
+   ]
+  },
+  "75": {
+   "answer_index": 0,
+   "explanation": "a³ − b³ = (a − b)³ + 3ab(a − b) = 64 + 60 = 124.",
+   "retired": false,
+   "options": [
+    "124",
+    "64",
+    "76",
+    "88"
+   ]
+  },
+  "233": {
+   "answer_index": 0,
+   "explanation": "x + 1/x = 4, so x² + 1/x² = 16 − 2 = 14.",
+   "retired": false,
+   "options": [
+    "14",
+    "9",
+    "11",
+    "13"
+   ]
+  },
+  "556": {
+   "answer_index": 1,
+   "explanation": "x = 2 or 3, so y = 3 or 5, and the sum is 8.",
+   "retired": false,
+   "options": [
+    "5",
+    "8",
+    "9",
+    "11"
+   ]
   }
  },
  "reviewed_to": 1502,
- "note": "Dec 2026 (2nd pass): re-solved with generators/solve_algebra.py (sympy); wrong keys re-keyed when the right option is listed, duplicate-correct options rewritten as distractors, earlier solve_numeric_expr-verified items kept; no-correct-option and unparsed items retired; exact duplicates removed, max 3 per number template"
+ "note": "Dec 2026 (2nd pass): re-solved with generators/solve_algebra.py (sympy); wrong keys re-keyed when the right option is listed, duplicate-correct options rewritten as distractors, earlier solve_numeric_expr-verified items kept; no-correct-option and unparsed items retired; exact duplicates removed, max 3 per number template 2026-12-29 batch 2: hand-solved top 70 retired templates."
 }
